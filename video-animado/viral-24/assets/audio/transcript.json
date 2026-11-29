@@ -1,0 +1,386 @@
+[
+ {
+  "text": "Soy",
+  "start": 0.12,
+  "end": 0.381,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 0.391,
+  "end": 0.491,
+  "frase": 1
+ },
+ {
+  "text": "banco",
+  "start": 0.501,
+  "end": 0.758,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.768,
+  "end": 0.89,
+  "frase": 1
+ },
+ {
+  "text": "press.",
+  "start": 0.9,
+  "end": 1.242,
+  "frase": 1
+ },
+ {
+  "text": "Y",
+  "start": 1.252,
+  "end": 1.37,
+  "frase": 1
+ },
+ {
+  "text": "hoy…",
+  "start": 1.38,
+  "end": 1.681,
+  "frase": 1
+ },
+ {
+  "text": "es",
+  "start": 1.691,
+  "end": 1.883,
+  "frase": 1
+ },
+ {
+  "text": "lunes.",
+  "start": 1.893,
+  "end": 2.329,
+  "frase": 1
+ },
+ {
+  "text": "Seis",
+  "start": 2.569,
+  "end": 2.834,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 2.844,
+  "end": 2.985,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 2.995,
+  "end": 3.148,
+  "frase": 2
+ },
+ {
+  "text": "tarde.",
+  "start": 3.158,
+  "end": 3.58,
+  "frase": 2
+ },
+ {
+  "text": "Tengo",
+  "start": 3.59,
+  "end": 3.882,
+  "frase": 2
+ },
+ {
+  "text": "más",
+  "start": 3.892,
+  "end": 4.139,
+  "frase": 2
+ },
+ {
+  "text": "cola",
+  "start": 4.149,
+  "end": 4.47,
+  "frase": 2
+ },
+ {
+  "text": "que",
+  "start": 4.48,
+  "end": 4.553,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 4.563,
+  "end": 4.66,
+  "frase": 2
+ },
+ {
+  "text": "carnicería.",
+  "start": 4.67,
+  "end": 5.399,
+  "frase": 2
+ },
+ {
+  "text": "El",
+  "start": 5.639,
+  "end": 5.74,
+  "frase": 3
+ },
+ {
+  "text": "primero:",
+  "start": 5.75,
+  "end": 6.229,
+  "frase": 3
+ },
+ {
+  "text": "«me",
+  "start": 6.239,
+  "end": 6.38,
+  "frase": 3
+ },
+ {
+  "text": "quedan",
+  "start": 6.39,
+  "end": 6.682,
+  "frase": 3
+ },
+ {
+  "text": "dos",
+  "start": 6.692,
+  "end": 6.911,
+  "frase": 3
+ },
+ {
+  "text": "series».",
+  "start": 6.921,
+  "end": 7.365,
+  "frase": 3
+ },
+ {
+  "text": "Lleva",
+  "start": 7.375,
+  "end": 7.84,
+  "frase": 3
+ },
+ {
+  "text": "cuarenta",
+  "start": 7.85,
+  "end": 8.258,
+  "frase": 3
+ },
+ {
+  "text": "minutos.",
+  "start": 8.268,
+  "end": 8.807,
+  "frase": 3
+ },
+ {
+  "text": "El",
+  "start": 9.047,
+  "end": 9.107,
+  "frase": 4
+ },
+ {
+  "text": "segundo:",
+  "start": 9.117,
+  "end": 9.71,
+  "frase": 4
+ },
+ {
+  "text": "«¿te",
+  "start": 9.72,
+  "end": 9.836,
+  "frase": 4
+ },
+ {
+  "text": "importa",
+  "start": 9.846,
+  "end": 10.26,
+  "frase": 4
+ },
+ {
+  "text": "si",
+  "start": 10.27,
+  "end": 10.437,
+  "frase": 4
+ },
+ {
+  "text": "voy",
+  "start": 10.447,
+  "end": 10.66,
+  "frase": 4
+ },
+ {
+  "text": "contigo?»",
+  "start": 10.67,
+  "end": 11.297,
+  "frase": 4
+ },
+ {
+  "text": "Y",
+  "start": 11.537,
+  "end": 11.611,
+  "frase": 5
+ },
+ {
+  "text": "el",
+  "start": 11.621,
+  "end": 11.7,
+  "frase": 5
+ },
+ {
+  "text": "tercero",
+  "start": 11.71,
+  "end": 12.121,
+  "frase": 5
+ },
+ {
+  "text": "me",
+  "start": 12.131,
+  "end": 12.259,
+  "frase": 5
+ },
+ {
+  "text": "deja",
+  "start": 12.269,
+  "end": 12.557,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 12.567,
+  "end": 12.696,
+  "frase": 5
+ },
+ {
+  "text": "mochila",
+  "start": 12.706,
+  "end": 13.18,
+  "frase": 5
+ },
+ {
+  "text": "encima…",
+  "start": 13.19,
+  "end": 13.75,
+  "frase": 5
+ },
+ {
+  "text": "y",
+  "start": 13.76,
+  "end": 13.82,
+  "frase": 5
+ },
+ {
+  "text": "se",
+  "start": 13.83,
+  "end": 14.006,
+  "frase": 5
+ },
+ {
+  "text": "va.",
+  "start": 14.016,
+  "end": 14.217,
+  "frase": 5
+ },
+ {
+  "text": "Martes:",
+  "start": 14.457,
+  "end": 15.065,
+  "frase": 6
+ },
+ {
+  "text": "nadie.",
+  "start": 15.075,
+  "end": 15.329,
+  "frase": 6
+ },
+ {
+  "text": "Ni",
+  "start": 15.339,
+  "end": 15.499,
+  "frase": 6
+ },
+ {
+  "text": "una",
+  "start": 15.509,
+  "end": 15.666,
+  "frase": 6
+ },
+ {
+  "text": "visita.",
+  "start": 15.676,
+  "end": 16.187,
+  "frase": 6
+ },
+ {
+  "text": "Consejo:",
+  "start": 16.427,
+  "end": 16.98,
+  "frase": 7
+ },
+ {
+  "text": "comparte",
+  "start": 16.99,
+  "end": 17.571,
+  "frase": 7
+ },
+ {
+  "text": "el",
+  "start": 17.581,
+  "end": 17.696,
+  "frase": 7
+ },
+ {
+  "text": "banco",
+  "start": 17.706,
+  "end": 18.038,
+  "frase": 7
+ },
+ {
+  "text": "y",
+  "start": 18.048,
+  "end": 18.155,
+  "frase": 7
+ },
+ {
+  "text": "alterna",
+  "start": 18.165,
+  "end": 18.56,
+  "frase": 7
+ },
+ {
+  "text": "series.",
+  "start": 18.57,
+  "end": 19.117,
+  "frase": 7
+ },
+ {
+  "text": "¿Qué",
+  "start": 19.357,
+  "end": 19.485,
+  "frase": 8
+ },
+ {
+  "text": "día",
+  "start": 19.495,
+  "end": 19.762,
+  "frase": 8
+ },
+ {
+  "text": "entrenas",
+  "start": 19.773,
+  "end": 20.287,
+  "frase": 8
+ },
+ {
+  "text": "tú",
+  "start": 20.297,
+  "end": 20.45,
+  "frase": 8
+ },
+ {
+  "text": "pecho?",
+  "start": 20.46,
+  "end": 20.74,
+  "frase": 8
+ },
+ {
+  "text": "Comenta.",
+  "start": 20.75,
+  "end": 21.321,
+  "frase": 8
+ }
+]

@@ -1,0 +1,168 @@
+{
+  "duracion": 21.866666666666667,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.893,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -12,
+      "que": "lunes",
+      "dur": null
+    },
+    {
+      "t": 2.569,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -16,
+      "que": "corte a la cola",
+      "dur": null
+    },
+    {
+      "t": 4.149,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -14,
+      "que": "turno",
+      "dur": null
+    },
+    {
+      "t": 5.75,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 6.239,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "me quedan dos series",
+      "dur": null
+    },
+    {
+      "t": 7.375,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -12,
+      "que": "reloj",
+      "dur": null
+    },
+    {
+      "t": 7.85,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -14,
+      "que": "cuarenta minutos",
+      "dur": null
+    },
+    {
+      "t": 9.117,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 9.846,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "¿voy contigo?",
+      "dur": null
+    },
+    {
+      "t": 11.71,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -15,
+      "que": "llega la tercera",
+      "dur": null
+    },
+    {
+      "t": 12.706,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -10,
+      "que": "mochila",
+      "dur": null
+    },
+    {
+      "t": 14.016,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -15,
+      "que": "se va",
+      "dur": null
+    },
+    {
+      "t": 14.457,
+      "archivo": "assets/sfx/crujido.mp3",
+      "db": -14,
+      "que": "martes",
+      "dur": null
+    },
+    {
+      "t": 16.427,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 18.165,
+      "archivo": "assets/sfx/choque-manos.mp3",
+      "db": -12,
+      "que": "chocan",
+      "dur": null
+    },
+    {
+      "t": 19.095,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 20.85,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 21,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "soy": 0.12,
+    "banco1": 0.501,
+    "lunes": 1.893,
+    "seis": 2.569,
+    "cola": 4.149,
+    "carniceria": 4.67,
+    "primero": 5.75,
+    "me1": 6.239,
+    "quedan": 6.39,
+    "lleva": 7.375,
+    "cuarenta": 7.85,
+    "minutos": 8.268,
+    "segundo": 9.117,
+    "importa": 9.846,
+    "contigo": 10.67,
+    "tercero": 11.71,
+    "mochila": 12.706,
+    "encima": 13.19,
+    "va": 14.016,
+    "martes": 14.457,
+    "nadie": 15.075,
+    "visita": 15.676,
+    "consejo": 16.427,
+    "comparte": 16.99,
+    "alterna": 18.165,
+    "dia": 19.495,
+    "pecho": 20.46,
+    "comenta": 20.75,
+    "fin": 21.321
+  }
+}

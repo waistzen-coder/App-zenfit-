@@ -1,0 +1,117 @@
+// Vídeo viral 24: «POV: eres el banco de press un lunes». El banco habla (tiene cara): lunes a las seis, más cola
+// que la carnicería; el primero «me quedan dos series» (lleva cuarenta minutos), el segundo «¿voy contigo?», el
+// tercero le deja la mochila encima y se va. Martes: nadie (telarañas). Consejo: comparte el banco y alterna series.
+const fuera = (x, momento) => [[momento, -0.02], x];
+
+export default {
+  numero: 24,
+  sinMarcador: true,
+  palabras: {
+    soy: ["Soy"], banco1: ["banco", 1], lunes: ["lunes"], seis: ["Seis"], cola: ["cola"], carniceria: ["carnicería"],
+    primero: ["primero"], me1: ["me", 1], quedan: ["quedan"], lleva: ["Lleva"], cuarenta: ["cuarenta"], minutos: ["minutos"],
+    segundo: ["segundo"], importa: ["importa"], contigo: ["contigo"], tercero: ["tercero"], mochila: ["mochila"], encima: ["encima"],
+    va: ["va"], martes: ["Martes"], nadie: ["nadie"], visita: ["visita"], consejo: ["Consejo"], comparte: ["comparte"],
+    alterna: ["alterna"], dia: ["día"], pecho: ["pecho"], comenta: ["Comenta"], fin: ["Comenta", 1, "fin"],
+  },
+  clave: ["banco", "lunes", "cola", "carniceria", "series", "cuarenta", "contigo", "mochila", "martes", "nadie", "consejo", "comparte", "alterna", "pecho", "comenta"],
+
+  cam: [
+    [0, 3440, 1450, 1.4],
+    [["seis", -0.02], 3440, 1446, 1.45, "s"],
+    [["seis", 0], 3800, 1400, 0.85, "step"],
+    [["primero", -0.02], 3800, 1398, 0.88, "s"],
+    [["primero", 0], 3340, 1420, 1.3, "step"],
+    [["segundo", -0.02], 3342, 1418, 1.33, "s"],
+    [["segundo", 0], 3500, 1420, 1.3, "step"],
+    [["tercero", -0.02], 3502, 1418, 1.33, "s"],
+    [["tercero", 0], 3500, 1420, 1.0, "step"],
+    [["martes", -0.02], 3500, 1418, 1.03, "s"],
+    [["martes", 0], 3440, 1450, 1.4, "step"],
+    [["consejo", -0.25], 3440, 1448, 1.43, "s"],
+    [["consejo", 0.2], 3440, 1390, 0.95, "io3"],
+    [["dia", -0.4], 3440, 1386, 0.96, "s"],
+    [["dia", 0.05], 3440, 1150, 0.97, "io3"],
+    [["fin", 0.5], 3440, 1149, 0.99, "s"],
+  ],
+  sacudidas: [["cuarenta", 0.05, 5], ["mochila", 0.1, 7]],
+
+  actores: {
+    ruben: {
+      m: 0.45,
+      x: [[0, 3200], fuera(3200, "martes"), [["martes", 0], 2500], [["consejo", 0.1], 2500], [["consejo", 0.15], 3190]],
+      face: [[0, 1]],
+      pose: [[0, "telefono"], [["consejo", 0.1], "pecho"], [["comparte", 0], "pecho"], [["comparte", 0.2], "brazos", "io"], [["alterna", 0], "brazos"], [["alterna", 0.2], "choca", "back"]],
+      gesto: [[0, "sonrisa"], ["segundo", "serio"], ["consejo", "sonrisa"]],
+      mira: [[0, 0.4, 0.6], ["segundo", 0.9, 0], ["mochila", 0.9, 0.1], ["consejo", 0.9, 0]],
+    },
+    gym: {
+      m: 0.5,
+      x: [[0, 3780], [["segundo", -0.02], 3780], [["segundo", 0.6], 3660, "io"], fuera(3660, "martes"), [["martes", 0], 4800], [["consejo", 0.1], 4800], [["consejo", 0.15], 3690]],
+      face: [[0, -1]],
+      pose: [[0, "reposo"], [["importa", -0.1], "reposo"], [["importa", 0.15], "senala", "back"], [["contigo", 0.6], "reposo", "io"],
+        [["alterna", 0], "reposo"], [["alterna", 0.2], "choca", "back"]],
+      gesto: [[0, "neutro"], ["segundo", "sonrisa"], ["consejo", "sonrisa"]],
+      mira: [[0, 0.9, 0]],
+    },
+    comp: { m: 0.25, x: [[0, 3930], fuera(3930, "martes"), [["martes", 0], 4900]], face: [[0, -1]], pose: [[0, "cruzados"]], gesto: [[0, "cansado"], ["cuarenta", "pena"]], mira: [[0, 0.9, 0]] },
+    laura: { m: 0.1, x: [[0, 4070], fuera(4070, "martes"), [["martes", 0], 5000]], face: [[0, -1]], pose: [[0, "telefono"]], gesto: [[0, "neutro"], ["cuarenta", "serio"]], mira: [[0, 0.5, 0.6]] },
+    antonio: { m: 0.2, x: [[0, 4210], fuera(4210, "martes"), [["martes", 0], 5100]], face: [[0, -1]], pose: [[0, "baston"]], gesto: [[0, "dormido"]], mira: [[0, 0.9, 0]] },
+    flaco: { m: 0, x: [[0, 4350], fuera(4350, "martes"), [["martes", 0], 5200]], face: [[0, -1]], pose: [[0, "cruzados"]], gesto: [[0, "ceja"], ["cuarenta", "cansado"]], mira: [[0, 0.9, 0]] },
+    marta: {
+      m: 0.1,
+      x: [[0, 4700], [["tercero", 0], 4700], [["mochila", -0.1], 3750, "o"], [["va", -0.1], 3750], [["va", 0.6], 4700, "i"]],
+      face: [[0, -1], [["va", -0.1], 1]],
+      pose: [[0, "reposo"], [["mochila", -0.1], "reposo"], [["mochila", 0.1], "senala", "back"], [["encima", 0.2], "reposo", "io"]],
+      gesto: [[0, "sonrisa"]],
+      mira: [[0, 0.9, 0]],
+    },
+  },
+
+  objetos: [
+    { tipo: "pared", x: 2700, w: 1900, t0: -1 },
+    {
+      tipo: "banco", x: 3440, y: 1548, t0: -1,
+      cejas: [[0, 0], ["cola", -0.6], ["cuarenta", 1], ["importa", 0.5], ["mochila", 1], ["martes", -1], ["consejo", 0], ["dia", 0.2]],
+      mira: [[0, 0], ["seis", 1], ["primero", -1], ["segundo", 1], ["tercero", 1], ["martes", 0], ["comparte", -0.6], ["alterna", 0.6], ["dia", 0]],
+    },
+    { tipo: "mochila", x: 3440, y: 1548, t0: "mochila", t1: "martes" },
+    { tipo: "telarana", x: 3190, y: 1548, r: 120, t0: "nadie", t1: ["consejo", 0.1] },
+    { tipo: "telarana", x: 3690, y: 1548, r: 120, sx: -1, t0: "nadie", t1: ["consejo", 0.1] },
+    { tipo: "pildora", x: 3440, y: 1100, texto: "POV: ERES EL BANCO", icono: "barbell", color: "#1D6BFF", t0: -1, t1: ["lunes", -0.05], size: 40 },
+    { tipo: "pildora", x: 3440, y: 1100, texto: "LUNES · 18:00", icono: "clock", color: "#EF4444", t0: "lunes", t1: ["seis", -0.05], size: 46 },
+    { tipo: "pildora", x: 3800, y: 880, texto: "TURNO Nº 47", icono: "ticket", color: "#F59E0B", t0: "cola", t1: ["primero", -0.05], size: 56 },
+    { tipo: "bocadillo", quien: "ruben", dx: 120, dy: 40, t0: "me1", t1: ["lleva", -0.05], lineas: ["ME QUEDAN", "DOS SERIES"], size: 44 },
+    { tipo: "reloj", quien: "ruben", dx: 120, dy: -190, t0: "lleva", t1: ["segundo", -0.05], desde: 0, sube: true, hasta: 2400, velocidad: 2600 },
+    { tipo: "bocadillo", quien: "gym", dx: -60, dy: 40, t0: "importa", t1: ["tercero", -0.05], lineas: ["¿VOY CONTIGO?"], size: 44 },
+    { tipo: "pildora", x: 3440, y: 1100, texto: "MARTES: 0 VISITAS", icono: "hourglass-medium", color: "#6B7280", t0: "martes", t1: ["consejo", -0.05], size: 44 },
+  ],
+  tarjeta: {
+    x: 2940, y: 874, w: 1000, t0: "consejo", hasta: "dia", cierra: ["dia", -0.3], titulo: "CONSEJO", iconoTitulo: "lightbulb",
+    filas: [
+      { t: "comparte", icono: "users-three", color: "#1D6BFF", texto: "COMPARTE EL BANCO", size: 56 },
+      { t: "alterna", icono: "arrows-clockwise", color: "#16A34A", texto: "ALTERNA SERIES", size: 56 },
+    ],
+  },
+  cta: { t: ["dia", -0.15], siguenos: "comenta", x: 3440, y: 872, titulo: "¿TU DÍA DE PECHO?", icono: "calendar-check", boton: ["ENVIAR", "ENVIADO"], ejemplo: "¡el lunes, claro!" },
+
+  sfx: [
+    ["lunes", "pop-1", -12, "lunes"],
+    ["seis", "whoosh-3", -16, "corte a la cola"],
+    ["cola", "campanilla", -14, "turno"],
+    ["primero", "whoosh-3", -19, "corte"],
+    ["me1", "pop-2", -14, "me quedan dos series"],
+    ["lleva", "click-2", -12, "reloj"],
+    ["cuarenta", "boing", -14, "cuarenta minutos"],
+    ["segundo", "whoosh-3", -19, "corte"],
+    ["importa", "pop-3", -14, "¿voy contigo?"],
+    ["tercero", "whoosh-2", -15, "llega la tercera"],
+    ["mochila", "golpe-madera", -10, "mochila"],
+    ["va", "whoosh-1", -15, "se va"],
+    ["martes", "crujido", -14, "martes"],
+    ["consejo", "pop-1", -11, "consejo"],
+    ["alterna", "choque-manos", -12, "chocan"],
+    [["dia", -0.4], "whoosh-3", -13, "llamada"],
+    [["comenta", 0.1], "pop-1", -13, "la mano"],
+    [["comenta", 0.25], "click-1", -8, "ENVIAR"],
+  ],
+};

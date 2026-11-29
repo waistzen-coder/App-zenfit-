@@ -1,0 +1,53 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Soy el banco de press. Y hoy… es lunes.",
+   "inicio": 0.12,
+   "fin": 2.329
+  },
+  {
+   "n": 2,
+   "texto": "Seis de la tarde. Tengo más cola que la carnicería.",
+   "inicio": 2.569,
+   "fin": 5.399
+  },
+  {
+   "n": 3,
+   "texto": "El primero: «me quedan dos series». Lleva cuarenta minutos.",
+   "inicio": 5.639,
+   "fin": 8.807
+  },
+  {
+   "n": 4,
+   "texto": "El segundo: «¿te importa si voy contigo?»",
+   "inicio": 9.047,
+   "fin": 11.297
+  },
+  {
+   "n": 5,
+   "texto": "Y el tercero me deja la mochila encima… y se va.",
+   "inicio": 11.537,
+   "fin": 14.217
+  },
+  {
+   "n": 6,
+   "texto": "Martes: nadie. Ni una visita.",
+   "inicio": 14.457,
+   "fin": 16.187
+  },
+  {
+   "n": 7,
+   "texto": "Consejo: comparte el banco y alterna series.",
+   "inicio": 16.427,
+   "fin": 19.117
+  },
+  {
+   "n": 8,
+   "texto": "¿Qué día entrenas tú pecho? Comenta.",
+   "inicio": 19.357,
+   "fin": 21.321
+  }
+ ],
+ "duracion": 21.871
+}
