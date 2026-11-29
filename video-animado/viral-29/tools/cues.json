@@ -1,0 +1,103 @@
+{
+  "duracion": 17.8,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 2.17,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "tranquilo",
+      "dur": null
+    },
+    {
+      "t": 3.149,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "tarjeta",
+      "dur": null
+    },
+    {
+      "t": 5.588,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila no se vacía",
+      "dur": null
+    },
+    {
+      "t": 9.229,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila 3 g",
+      "dur": null
+    },
+    {
+      "t": 11.31,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila doble",
+      "dur": null
+    },
+    {
+      "t": 12.67,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "cada semana",
+      "dur": null
+    },
+    {
+      "t": 15.133,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila costumbre",
+      "dur": null
+    },
+    {
+      "t": 15.717,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 16.74,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 16.89,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "que1": 0.12,
+    "saltarte": 1.11,
+    "tranquilo": 2.17,
+    "musculos": 3.149,
+    "llenos": 3.854,
+    "vacian": 5.588,
+    "otro": 6.72,
+    "siguiente": 7.57,
+    "tres": 8.957,
+    "gramos": 9.229,
+    "no3": 9.904,
+    "falta": 10.38,
+    "doble": 11.31,
+    "eso": 11.969,
+    "saltas": 12.67,
+    "semana": 13.52,
+    "costumbre": 15.133,
+    "otra": 16.017,
+    "comenta": 16.64,
+    "fin": 17.245
+  }
+}

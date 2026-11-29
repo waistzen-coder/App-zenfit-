@@ -1,0 +1,332 @@
+[
+ {
+  "text": "¿Que",
+  "start": 0.12,
+  "end": 0.19,
+  "frase": 1
+ },
+ {
+  "text": "si",
+  "start": 0.2,
+  "end": 0.4,
+  "frase": 1
+ },
+ {
+  "text": "pasa",
+  "start": 0.41,
+  "end": 0.733,
+  "frase": 1
+ },
+ {
+  "text": "algo",
+  "start": 0.743,
+  "end": 0.98,
+  "frase": 1
+ },
+ {
+  "text": "por",
+  "start": 0.99,
+  "end": 1.1,
+  "frase": 1
+ },
+ {
+  "text": "saltarte",
+  "start": 1.11,
+  "end": 1.745,
+  "frase": 1
+ },
+ {
+  "text": "un",
+  "start": 1.755,
+  "end": 1.884,
+  "frase": 1
+ },
+ {
+  "text": "día?",
+  "start": 1.894,
+  "end": 2.16,
+  "frase": 1
+ },
+ {
+  "text": "Tranquilo.",
+  "start": 2.17,
+  "end": 2.734,
+  "frase": 1
+ },
+ {
+  "text": "Tus",
+  "start": 2.974,
+  "end": 3.139,
+  "frase": 2
+ },
+ {
+  "text": "músculos",
+  "start": 3.149,
+  "end": 3.644,
+  "frase": 2
+ },
+ {
+  "text": "van",
+  "start": 3.654,
+  "end": 3.844,
+  "frase": 2
+ },
+ {
+  "text": "llenos",
+  "start": 3.854,
+  "end": 4.329,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 4.339,
+  "end": 4.61,
+  "frase": 2
+ },
+ {
+  "text": "creatina:",
+  "start": 4.62,
+  "end": 5.286,
+  "frase": 2
+ },
+ {
+  "text": "no",
+  "start": 5.296,
+  "end": 5.4,
+  "frase": 2
+ },
+ {
+  "text": "se",
+  "start": 5.41,
+  "end": 5.578,
+  "frase": 2
+ },
+ {
+  "text": "vacían",
+  "start": 5.588,
+  "end": 5.974,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 5.984,
+  "end": 6.158,
+  "frase": 2
+ },
+ {
+  "text": "un",
+  "start": 6.168,
+  "end": 6.279,
+  "frase": 2
+ },
+ {
+  "text": "día",
+  "start": 6.289,
+  "end": 6.49,
+  "frase": 2
+ },
+ {
+  "text": "para",
+  "start": 6.5,
+  "end": 6.71,
+  "frase": 2
+ },
+ {
+  "text": "otro.",
+  "start": 6.72,
+  "end": 7.034,
+  "frase": 2
+ },
+ {
+  "text": "Al",
+  "start": 7.274,
+  "end": 7.389,
+  "frase": 3
+ },
+ {
+  "text": "día",
+  "start": 7.399,
+  "end": 7.56,
+  "frase": 3
+ },
+ {
+  "text": "siguiente,",
+  "start": 7.57,
+  "end": 8.16,
+  "frase": 3
+ },
+ {
+  "text": "sigue",
+  "start": 8.17,
+  "end": 8.56,
+  "frase": 3
+ },
+ {
+  "text": "con",
+  "start": 8.57,
+  "end": 8.76,
+  "frase": 3
+ },
+ {
+  "text": "tus",
+  "start": 8.77,
+  "end": 8.947,
+  "frase": 3
+ },
+ {
+  "text": "tres",
+  "start": 8.957,
+  "end": 9.219,
+  "frase": 3
+ },
+ {
+  "text": "gramos.",
+  "start": 9.229,
+  "end": 9.664,
+  "frase": 3
+ },
+ {
+  "text": "No",
+  "start": 9.904,
+  "end": 10.126,
+  "frase": 4
+ },
+ {
+  "text": "hace",
+  "start": 10.136,
+  "end": 10.37,
+  "frase": 4
+ },
+ {
+  "text": "falta",
+  "start": 10.38,
+  "end": 10.84,
+  "frase": 4
+ },
+ {
+  "text": "tomar",
+  "start": 10.85,
+  "end": 11.147,
+  "frase": 4
+ },
+ {
+  "text": "el",
+  "start": 11.157,
+  "end": 11.3,
+  "frase": 4
+ },
+ {
+  "text": "doble.",
+  "start": 11.31,
+  "end": 11.729,
+  "frase": 4
+ },
+ {
+  "text": "Eso",
+  "start": 11.969,
+  "end": 12.16,
+  "frase": 5
+ },
+ {
+  "text": "sí:",
+  "start": 12.17,
+  "end": 12.4,
+  "frase": 5
+ },
+ {
+  "text": "si",
+  "start": 12.41,
+  "end": 12.57,
+  "frase": 5
+ },
+ {
+  "text": "te",
+  "start": 12.58,
+  "end": 12.66,
+  "frase": 5
+ },
+ {
+  "text": "saltas",
+  "start": 12.67,
+  "end": 13.094,
+  "frase": 5
+ },
+ {
+  "text": "uno",
+  "start": 13.104,
+  "end": 13.28,
+  "frase": 5
+ },
+ {
+  "text": "cada",
+  "start": 13.29,
+  "end": 13.51,
+  "frase": 5
+ },
+ {
+  "text": "semana…",
+  "start": 13.52,
+  "end": 13.933,
+  "frase": 5
+ },
+ {
+  "text": "ya",
+  "start": 13.943,
+  "end": 14.071,
+  "frase": 5
+ },
+ {
+  "text": "no",
+  "start": 14.081,
+  "end": 14.277,
+  "frase": 5
+ },
+ {
+  "text": "es",
+  "start": 14.287,
+  "end": 14.435,
+  "frase": 5
+ },
+ {
+  "text": "un",
+  "start": 14.445,
+  "end": 14.564,
+  "frase": 5
+ },
+ {
+  "text": "día,",
+  "start": 14.574,
+  "end": 14.965,
+  "frase": 5
+ },
+ {
+  "text": "es",
+  "start": 14.975,
+  "end": 15.123,
+  "frase": 5
+ },
+ {
+  "text": "costumbre.",
+  "start": 15.133,
+  "end": 15.777,
+  "frase": 5
+ },
+ {
+  "text": "¿Otra",
+  "start": 16.017,
+  "end": 16.298,
+  "frase": 6
+ },
+ {
+  "text": "duda?",
+  "start": 16.308,
+  "end": 16.63,
+  "frase": 6
+ },
+ {
+  "text": "Comenta.",
+  "start": 16.64,
+  "end": 17.245,
+  "frase": 6
+ }
+]

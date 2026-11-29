@@ -36,12 +36,18 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 26 | viral-26 | Tipos de gente del gym · Nº 5: el que grita en cada repetición | tipos de gente + documental | hecho |
 | 27 | viral-27 | Expectativa vs realidad: tu primer día en el gym | expectativa/realidad | hecho |
 | 28 | viral-28 | La creatina responde: «¿Caduca?» | responder comentarios | hecho |
-| 29 | viral-29 | La creatina responde: «¿Y si me salto un día?» | responder comentarios (lo pidieron en el 28) | en curso |
+| 29 | viral-29 | La creatina responde: «¿Y si me salto un día?» | responder comentarios (lo pidieron en el 28) | hecho |
 | 30 | viral-30 | Tipos de gente del gym · Nº 6: el que pregunta «¿te queda mucho?» | tipos de gente + documental | en curso |
 | 31 | viral-31 | El Armario · cap. 7: el castigo del pre-entreno | microdrama (resuelve el cap. 6) | en curso |
 | 32 | viral-32 | «El lunes empiezo»: la dieta del flaco | meme de los propósitos | en curso |
 | 33 | viral-33 | La creatina responde: «¿Cuánto tarda en hacer efecto?» | responder comentarios | en curso |
 | 34 | viral-34 | Tipos de gente del gym · Nº 7: el que entrena en vaqueros | tipos de gente + documental | en curso |
+| 35 | viral-35 | El Armario · cap. 8: en la bolsa venía… un shaker nuevo | microdrama (resuelve el cap. 7) | en curso |
+| 36 | viral-36 | Tipos de gente del gym · Nº 8: el que no limpia la máquina | tipos de gente + documental | pendiente |
+| 37 | viral-37 | La creatina responde: «¿Puedo mezclarla con la proteína?» | responder comentarios (lo pidieron en el 33) | pendiente |
+| 38 | viral-38 | POV: eres la mochila del gym del flaco | objeto que habla + inventario | pendiente |
+| 39 | viral-39 | El calentamiento del flaco: 30 segundos y a por el récord | meme + consejo | pendiente |
+| 40 | viral-40 | La creatina responde: «¿Se toma en ayunas?» | responder comentarios | pendiente |
 
 ## Reglas que no cambian
 

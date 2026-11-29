@@ -1,0 +1,41 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Que si pasa algo por saltarte un día? Tranquilo.",
+   "inicio": 0.12,
+   "fin": 2.734
+  },
+  {
+   "n": 2,
+   "texto": "Tus músculos van llenos de creatina: no se vacían de un día para otro.",
+   "inicio": 2.974,
+   "fin": 7.034
+  },
+  {
+   "n": 3,
+   "texto": "Al día siguiente, sigue con tus tres gramos.",
+   "inicio": 7.274,
+   "fin": 9.664
+  },
+  {
+   "n": 4,
+   "texto": "No hace falta tomar el doble.",
+   "inicio": 9.904,
+   "fin": 11.729
+  },
+  {
+   "n": 5,
+   "texto": "Eso sí: si te saltas uno cada semana… ya no es un día, es costumbre.",
+   "inicio": 11.969,
+   "fin": 15.777
+  },
+  {
+   "n": 6,
+   "texto": "¿Otra duda? Comenta.",
+   "inicio": 16.017,
+   "fin": 17.245
+  }
+ ],
+ "duracion": 17.795
+}
