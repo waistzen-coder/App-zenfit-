@@ -1,0 +1,190 @@
+{
+  "duracion": 21.966666666666665,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.3,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -16,
+      "que": "rep",
+      "dur": null
+    },
+    {
+      "t": 1.4,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -16,
+      "que": "rep",
+      "dur": null
+    },
+    {
+      "t": 2.5,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -16,
+      "que": "rep",
+      "dur": null
+    },
+    {
+      "t": 1.795,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "el que no recoge",
+      "dur": null
+    },
+    {
+      "t": 6.07,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -11,
+      "que": "deja la barra",
+      "dur": null
+    },
+    {
+      "t": 6.245,
+      "archivo": "assets/sfx/punch.mp3",
+      "db": -15,
+      "que": "orgullo",
+      "dur": null
+    },
+    {
+      "t": 7.081,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -14,
+      "que": "se va",
+      "dur": null
+    },
+    {
+      "t": 8.81,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -13,
+      "que": "cargada",
+      "dur": null
+    },
+    {
+      "t": 10.11,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -13,
+      "que": "discos en el suelo",
+      "dur": null
+    },
+    {
+      "t": 14.84,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -14,
+      "que": "disco al suelo",
+      "dur": null
+    },
+    {
+      "t": 15.06,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -14,
+      "que": "disco al suelo",
+      "dur": null
+    },
+    {
+      "t": 15.28,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -14,
+      "que": "disco al suelo",
+      "dur": null
+    },
+    {
+      "t": 15.5,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -14,
+      "que": "disco al suelo",
+      "dur": null
+    },
+    {
+      "t": 15.72,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -14,
+      "que": "disco al suelo",
+      "dur": null
+    },
+    {
+      "t": 15.94,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -14,
+      "que": "disco al suelo",
+      "dur": null
+    },
+    {
+      "t": 14.87,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -12,
+      "que": "100 kg",
+      "dur": null
+    },
+    {
+      "t": 16.867,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 17.9,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila cargas",
+      "dur": null
+    },
+    {
+      "t": 18.505,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "fila descargas",
+      "dur": null
+    },
+    {
+      "t": 19.177,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 20.75,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 20.9,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "gym1": 1.142,
+    "dos": 1.795,
+    "recoge": 2.77,
+    "aqui": 4.107,
+    "terminar": 4.919,
+    "con": 6.07,
+    "orgullo": 6.245,
+    "y": 6.997,
+    "marcharse": 7.081,
+    "barra": 8.506,
+    "cargada": 8.81,
+    "los2": 9.587,
+    "discos2": 10.11,
+    "suelo": 12.11,
+    "siguiente": 12.95,
+    "quitar": 14.54,
+    "cien": 14.87,
+    "consejo": 16.867,
+    "cargas": 17.9,
+    "descargas": 18.505,
+    "conoces": 19.477,
+    "etiquetalo": 20.65,
+    "fin": 21.407
+  }
+}

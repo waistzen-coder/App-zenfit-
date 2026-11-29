@@ -257,6 +257,12 @@ export async function construir(RAIZ, EP) {
         const pl = (x, r, tumbado) => tumbado ? `<g transform="translate(${x} 1786)"><ellipse rx="${r}" ry="${r * 0.22}" fill="#4A515C" stroke="#7E8791" stroke-width="4"/><ellipse rx="${r * 0.35}" ry="${r * 0.08}" fill="#262B32"/></g>` : `<g transform="translate(${x} ${1800 - r}) rotate(-12)"><rect x="-16" y="${-r}" width="32" height="${2 * r}" rx="8" fill="#4A515C" stroke="#7E8791" stroke-width="4"/><rect x="-8" y="${-r + 12}" width="16" height="${2 * r - 24}" rx="5" fill="#262B32"/></g>`;
         return `<g id="o${o.i}" opacity="0">${(o.discos || [[3000, 90, 1], [3210, 80, 0], [3600, 104, 1], [3820, 92, 0], [3920, 70, 1]]).map(([x, r, t]) => pl(x, r, t)).join("")}</g>`;
       }
+      case "tripode": {
+        // trípode con el móvil encima, mirando hacia o.mira (1 a la derecha, -1 a la izquierda)
+        const x = o.x, d = o.mira || 1;
+        return `<g id="o${o.i}" opacity="0"><path d="M${x} 1330 L${x - 90} 1800 M${x} 1330 L${x + 90} 1800 M${x} 1330 L${x} 1800" stroke="#2A2E34" stroke-width="12" stroke-linecap="round"/>
+          <rect x="${x - 22}" y="1300" width="44" height="40" rx="8" fill="#3A3F47"/><g transform="translate(${x} 1250) scale(${d} 1)"><rect x="-40" y="-70" width="80" height="140" rx="14" fill="#111317"/><rect x="-32" y="-60" width="64" height="120" rx="8" fill="#5AB0FF"/><circle cx="24" cy="-52" r="7" fill="#EF4444"/></g></g>`;
+      }
       case "icono":
         return `<g id="o${o.i}" opacity="0"><g id="o${o.i}-in">${icono(o.icono, 0, 0, o.size || 160, o.color || C.rojo)}</g></g>`;
       case "corazones":

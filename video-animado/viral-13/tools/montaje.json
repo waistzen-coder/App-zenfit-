@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym. Número dos: el que no recoge los discos.",
+   "inicio": 0.12,
+   "fin": 3.867
+  },
+  {
+   "n": 2,
+   "texto": "Aquí lo vemos terminar su serie… con orgullo.",
+   "inicio": 4.107,
+   "fin": 6.757
+  },
+  {
+   "n": 3,
+   "texto": "Y marcharse. Dejando la barra… cargada.",
+   "inicio": 6.997,
+   "fin": 9.347
+  },
+  {
+   "n": 4,
+   "texto": "Los demás discos, en su hábitat natural: el suelo.",
+   "inicio": 9.587,
+   "fin": 12.587
+  },
+  {
+   "n": 5,
+   "texto": "La siguiente persona tiene que quitar cien kilos antes de empezar.",
+   "inicio": 12.827,
+   "fin": 16.627
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: lo que cargas, lo descargas.",
+   "inicio": 16.867,
+   "fin": 19.237
+  },
+  {
+   "n": 7,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 19.477,
+   "fin": 21.407
+  }
+ ],
+ "duracion": 21.957
+}

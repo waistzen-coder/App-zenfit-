@@ -1,0 +1,344 @@
+[
+ {
+  "text": "Tipos",
+  "start": 0.12,
+  "end": 0.464,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.474,
+  "end": 0.588,
+  "frase": 1
+ },
+ {
+  "text": "gente",
+  "start": 0.598,
+  "end": 0.924,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 0.934,
+  "end": 1.132,
+  "frase": 1
+ },
+ {
+  "text": "gym.",
+  "start": 1.142,
+  "end": 1.363,
+  "frase": 1
+ },
+ {
+  "text": "Número",
+  "start": 1.373,
+  "end": 1.785,
+  "frase": 1
+ },
+ {
+  "text": "dos:",
+  "start": 1.795,
+  "end": 2.274,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 2.284,
+  "end": 2.46,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 2.47,
+  "end": 2.595,
+  "frase": 1
+ },
+ {
+  "text": "no",
+  "start": 2.605,
+  "end": 2.76,
+  "frase": 1
+ },
+ {
+  "text": "recoge",
+  "start": 2.77,
+  "end": 3.154,
+  "frase": 1
+ },
+ {
+  "text": "los",
+  "start": 3.164,
+  "end": 3.372,
+  "frase": 1
+ },
+ {
+  "text": "discos.",
+  "start": 3.382,
+  "end": 3.867,
+  "frase": 1
+ },
+ {
+  "text": "Aquí",
+  "start": 4.107,
+  "end": 4.348,
+  "frase": 2
+ },
+ {
+  "text": "lo",
+  "start": 4.358,
+  "end": 4.505,
+  "frase": 2
+ },
+ {
+  "text": "vemos",
+  "start": 4.515,
+  "end": 4.909,
+  "frase": 2
+ },
+ {
+  "text": "terminar",
+  "start": 4.919,
+  "end": 5.4,
+  "frase": 2
+ },
+ {
+  "text": "su",
+  "start": 5.41,
+  "end": 5.57,
+  "frase": 2
+ },
+ {
+  "text": "serie…",
+  "start": 5.58,
+  "end": 6.06,
+  "frase": 2
+ },
+ {
+  "text": "con",
+  "start": 6.07,
+  "end": 6.235,
+  "frase": 2
+ },
+ {
+  "text": "orgullo.",
+  "start": 6.245,
+  "end": 6.757,
+  "frase": 2
+ },
+ {
+  "text": "Y",
+  "start": 6.997,
+  "end": 7.071,
+  "frase": 3
+ },
+ {
+  "text": "marcharse.",
+  "start": 7.081,
+  "end": 7.818,
+  "frase": 3
+ },
+ {
+  "text": "Dejando",
+  "start": 7.828,
+  "end": 8.355,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 8.365,
+  "end": 8.496,
+  "frase": 3
+ },
+ {
+  "text": "barra…",
+  "start": 8.506,
+  "end": 8.8,
+  "frase": 3
+ },
+ {
+  "text": "cargada.",
+  "start": 8.81,
+  "end": 9.347,
+  "frase": 3
+ },
+ {
+  "text": "Los",
+  "start": 9.587,
+  "end": 9.782,
+  "frase": 4
+ },
+ {
+  "text": "demás",
+  "start": 9.792,
+  "end": 10.1,
+  "frase": 4
+ },
+ {
+  "text": "discos,",
+  "start": 10.11,
+  "end": 10.698,
+  "frase": 4
+ },
+ {
+  "text": "en",
+  "start": 10.708,
+  "end": 10.768,
+  "frase": 4
+ },
+ {
+  "text": "su",
+  "start": 10.778,
+  "end": 10.97,
+  "frase": 4
+ },
+ {
+  "text": "hábitat",
+  "start": 10.98,
+  "end": 11.334,
+  "frase": 4
+ },
+ {
+  "text": "natural:",
+  "start": 11.344,
+  "end": 11.983,
+  "frase": 4
+ },
+ {
+  "text": "el",
+  "start": 11.993,
+  "end": 12.1,
+  "frase": 4
+ },
+ {
+  "text": "suelo.",
+  "start": 12.11,
+  "end": 12.587,
+  "frase": 4
+ },
+ {
+  "text": "La",
+  "start": 12.827,
+  "end": 12.94,
+  "frase": 5
+ },
+ {
+  "text": "siguiente",
+  "start": 12.95,
+  "end": 13.42,
+  "frase": 5
+ },
+ {
+  "text": "persona",
+  "start": 13.43,
+  "end": 14.02,
+  "frase": 5
+ },
+ {
+  "text": "tiene",
+  "start": 14.03,
+  "end": 14.38,
+  "frase": 5
+ },
+ {
+  "text": "que",
+  "start": 14.39,
+  "end": 14.53,
+  "frase": 5
+ },
+ {
+  "text": "quitar",
+  "start": 14.54,
+  "end": 14.86,
+  "frase": 5
+ },
+ {
+  "text": "cien",
+  "start": 14.87,
+  "end": 15.2,
+  "frase": 5
+ },
+ {
+  "text": "kilos",
+  "start": 15.21,
+  "end": 15.563,
+  "frase": 5
+ },
+ {
+  "text": "antes",
+  "start": 15.573,
+  "end": 15.839,
+  "frase": 5
+ },
+ {
+  "text": "de",
+  "start": 15.849,
+  "end": 16.053,
+  "frase": 5
+ },
+ {
+  "text": "empezar.",
+  "start": 16.063,
+  "end": 16.627,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 16.867,
+  "end": 17.561,
+  "frase": 6
+ },
+ {
+  "text": "lo",
+  "start": 17.571,
+  "end": 17.7,
+  "frase": 6
+ },
+ {
+  "text": "que",
+  "start": 17.71,
+  "end": 17.89,
+  "frase": 6
+ },
+ {
+  "text": "cargas,",
+  "start": 17.9,
+  "end": 18.376,
+  "frase": 6
+ },
+ {
+  "text": "lo",
+  "start": 18.386,
+  "end": 18.495,
+  "frase": 6
+ },
+ {
+  "text": "descargas.",
+  "start": 18.505,
+  "end": 19.237,
+  "frase": 6
+ },
+ {
+  "text": "¿Conoces",
+  "start": 19.477,
+  "end": 19.97,
+  "frase": 7
+ },
+ {
+  "text": "a",
+  "start": 19.98,
+  "end": 20.142,
+  "frase": 7
+ },
+ {
+  "text": "alguno?",
+  "start": 20.152,
+  "end": 20.64,
+  "frase": 7
+ },
+ {
+  "text": "Etiquétalo.",
+  "start": 20.65,
+  "end": 21.407,
+  "frase": 7
+ }
+]

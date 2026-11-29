@@ -481,7 +481,7 @@
           el.setAttribute("transform", `translate(${f2(lado * 260 * u)} ${f2(-260 * u + 1400 * u * u)})`);
           setOp(el, clamp(1 - (u - 0.35) / 0.2));
         });
-      } else if (o.tipo === "discosSuelo") {
+      } else if (o.tipo === "discosSuelo" || o.tipo === "tripode") {
         setOp(g.root, visible(o, t, 0.3, 0.2));
       } else if (o.tipo === "telarana") {
         setOp(g.root, visible(o, t, 0.8, 0.2));
