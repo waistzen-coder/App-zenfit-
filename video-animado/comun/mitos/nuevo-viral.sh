@@ -4,7 +4,7 @@ set -euo pipefail
 cd "$(dirname "$0")/../.."
 N=$1; D=viral-$N
 mkdir -p $D/tools $D/assets/audio $D/compositions
-for f in package.json hyperframes.json CLAUDE.md AGENTS.md .gitignore; do cp --update=none ironfuel-9/$f $D/ 2>/dev/null || true; done
+for f in package.json hyperframes.json CLAUDE.md AGENTS.md; do cp --update=none ironfuel-9/$f $D/ 2>/dev/null || true; done; cp viral-1/.gitignore $D/.gitignore
 printf '{\n  "id": "mitos-%s",\n  "name": "mitos-%s"\n}\n' $N $N > $D/meta.json
 for a in sfx music icons brand; do mkdir -p $D/assets/$a; cp -r --update=none ironfuel-9/assets/$a/. $D/assets/$a/; done
 cp --update=none ironfuel-9/assets/CREDITOS.md $D/assets/ 2>/dev/null || true
