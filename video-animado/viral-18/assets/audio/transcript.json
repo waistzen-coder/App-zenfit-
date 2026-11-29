@@ -1,0 +1,338 @@
+[
+ {
+  "text": "Soy",
+  "start": 0.12,
+  "end": 0.46,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 0.47,
+  "end": 0.598,
+  "frase": 1
+ },
+ {
+  "text": "shaker",
+  "start": 0.608,
+  "end": 0.934,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 0.944,
+  "end": 1.11,
+  "frase": 1
+ },
+ {
+  "text": "flaco.",
+  "start": 1.12,
+  "end": 1.667,
+  "frase": 1
+ },
+ {
+  "text": "Día",
+  "start": 1.907,
+  "end": 2.142,
+  "frase": 2
+ },
+ {
+  "text": "uno:",
+  "start": 2.152,
+  "end": 2.517,
+  "frase": 2
+ },
+ {
+  "text": "me",
+  "start": 2.527,
+  "end": 2.68,
+  "frase": 2
+ },
+ {
+  "text": "estrena.",
+  "start": 2.69,
+  "end": 3.13,
+  "frase": 2
+ },
+ {
+  "text": "Batido",
+  "start": 3.14,
+  "end": 3.469,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 3.479,
+  "end": 3.59,
+  "frase": 2
+ },
+ {
+  "text": "chocolate.",
+  "start": 3.6,
+  "end": 4.247,
+  "frase": 2
+ },
+ {
+  "text": "Día",
+  "start": 4.487,
+  "end": 4.648,
+  "frase": 3
+ },
+ {
+  "text": "dos:",
+  "start": 4.658,
+  "end": 5.02,
+  "frase": 3
+ },
+ {
+  "text": "me",
+  "start": 5.03,
+  "end": 5.136,
+  "frase": 3
+ },
+ {
+  "text": "mete",
+  "start": 5.146,
+  "end": 5.42,
+  "frase": 3
+ },
+ {
+  "text": "en",
+  "start": 5.43,
+  "end": 5.541,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 5.551,
+  "end": 5.646,
+  "frase": 3
+ },
+ {
+  "text": "mochila…",
+  "start": 5.656,
+  "end": 6.1,
+  "frase": 3
+ },
+ {
+  "text": "sin",
+  "start": 6.11,
+  "end": 6.325,
+  "frase": 3
+ },
+ {
+  "text": "lavar.",
+  "start": 6.335,
+  "end": 6.657,
+  "frase": 3
+ },
+ {
+  "text": "Día",
+  "start": 6.897,
+  "end": 7.13,
+  "frase": 4
+ },
+ {
+  "text": "tres:",
+  "start": 7.14,
+  "end": 7.36,
+  "frase": 4
+ },
+ {
+  "text": "sigo",
+  "start": 7.37,
+  "end": 7.789,
+  "frase": 4
+ },
+ {
+  "text": "en",
+  "start": 7.799,
+  "end": 7.924,
+  "frase": 4
+ },
+ {
+  "text": "la",
+  "start": 7.934,
+  "end": 8.058,
+  "frase": 4
+ },
+ {
+  "text": "mochila.",
+  "start": 8.068,
+  "end": 8.537,
+  "frase": 4
+ },
+ {
+  "text": "Día",
+  "start": 8.777,
+  "end": 8.92,
+  "frase": 5
+ },
+ {
+  "text": "cinco:",
+  "start": 8.93,
+  "end": 9.487,
+  "frase": 5
+ },
+ {
+  "text": "empiezo",
+  "start": 9.497,
+  "end": 10.024,
+  "frase": 5
+ },
+ {
+  "text": "a",
+  "start": 10.034,
+  "end": 10.11,
+  "frase": 5
+ },
+ {
+  "text": "tener",
+  "start": 10.12,
+  "end": 10.42,
+  "frase": 5
+ },
+ {
+  "text": "vida",
+  "start": 10.43,
+  "end": 10.75,
+  "frase": 5
+ },
+ {
+  "text": "propia.",
+  "start": 10.76,
+  "end": 11.221,
+  "frase": 5
+ },
+ {
+  "text": "Día",
+  "start": 11.461,
+  "end": 11.62,
+  "frase": 6
+ },
+ {
+  "text": "siete:",
+  "start": 11.63,
+  "end": 12.268,
+  "frase": 6
+ },
+ {
+  "text": "abre",
+  "start": 12.278,
+  "end": 12.514,
+  "frase": 6
+ },
+ {
+  "text": "la",
+  "start": 12.524,
+  "end": 12.658,
+  "frase": 6
+ },
+ {
+  "text": "mochila…",
+  "start": 12.668,
+  "end": 13.171,
+  "frase": 6
+ },
+ {
+  "text": "…y",
+  "start": 13.411,
+  "end": 13.53,
+  "frase": 7
+ },
+ {
+  "text": "se",
+  "start": 13.54,
+  "end": 13.741,
+  "frase": 7
+ },
+ {
+  "text": "desmaya.",
+  "start": 13.751,
+  "end": 14.511,
+  "frase": 7
+ },
+ {
+  "text": "Lávame",
+  "start": 14.751,
+  "end": 15.093,
+  "frase": 8
+ },
+ {
+  "text": "después",
+  "start": 15.103,
+  "end": 15.577,
+  "frase": 8
+ },
+ {
+  "text": "de",
+  "start": 15.587,
+  "end": 15.69,
+  "frase": 8
+ },
+ {
+  "text": "cada",
+  "start": 15.7,
+  "end": 15.92,
+  "frase": 8
+ },
+ {
+  "text": "batido.",
+  "start": 15.93,
+  "end": 16.47,
+  "frase": 8
+ },
+ {
+  "text": "Por",
+  "start": 16.48,
+  "end": 16.6,
+  "frase": 8
+ },
+ {
+  "text": "favor.",
+  "start": 16.61,
+  "end": 17.081,
+  "frase": 8
+ },
+ {
+  "text": "Etiqueta",
+  "start": 17.321,
+  "end": 17.9,
+  "frase": 9
+ },
+ {
+  "text": "a",
+  "start": 17.91,
+  "end": 18.0,
+  "frase": 9
+ },
+ {
+  "text": "quien",
+  "start": 18.01,
+  "end": 18.243,
+  "frase": 9
+ },
+ {
+  "text": "no",
+  "start": 18.253,
+  "end": 18.377,
+  "frase": 9
+ },
+ {
+  "text": "lava",
+  "start": 18.387,
+  "end": 18.713,
+  "frase": 9
+ },
+ {
+  "text": "el",
+  "start": 18.723,
+  "end": 18.847,
+  "frase": 9
+ },
+ {
+  "text": "shaker.",
+  "start": 18.857,
+  "end": 19.311,
+  "frase": 9
+ }
+]

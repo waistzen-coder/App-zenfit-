@@ -1,0 +1,59 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Soy el shaker del flaco.",
+   "inicio": 0.12,
+   "fin": 1.667
+  },
+  {
+   "n": 2,
+   "texto": "Día uno: me estrena. Batido de chocolate.",
+   "inicio": 1.907,
+   "fin": 4.247
+  },
+  {
+   "n": 3,
+   "texto": "Día dos: me mete en la mochila… sin lavar.",
+   "inicio": 4.487,
+   "fin": 6.657
+  },
+  {
+   "n": 4,
+   "texto": "Día tres: sigo en la mochila.",
+   "inicio": 6.897,
+   "fin": 8.537
+  },
+  {
+   "n": 5,
+   "texto": "Día cinco: empiezo a tener vida propia.",
+   "inicio": 8.777,
+   "fin": 11.221
+  },
+  {
+   "n": 6,
+   "texto": "Día siete: abre la mochila…",
+   "inicio": 11.461,
+   "fin": 13.171
+  },
+  {
+   "n": 7,
+   "texto": "…y se desmaya.",
+   "inicio": 13.411,
+   "fin": 14.511
+  },
+  {
+   "n": 8,
+   "texto": "Lávame después de cada batido. Por favor.",
+   "inicio": 14.751,
+   "fin": 17.081
+  },
+  {
+   "n": 9,
+   "texto": "Etiqueta a quien no lava el shaker.",
+   "inicio": 17.321,
+   "fin": 19.311
+  }
+ ],
+ "duracion": 19.861
+}

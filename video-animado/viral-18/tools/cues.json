@@ -1,0 +1,154 @@
+{
+  "duracion": 19.866666666666667,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.907,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -12,
+      "que": "día 1",
+      "dur": null
+    },
+    {
+      "t": 2.69,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -14,
+      "que": "lo estrena",
+      "dur": null
+    },
+    {
+      "t": 3.14,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "batido",
+      "dur": null
+    },
+    {
+      "t": 4.487,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -12,
+      "que": "día 2",
+      "dur": null
+    },
+    {
+      "t": 5.656,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -14,
+      "que": "a la mochila",
+      "dur": null
+    },
+    {
+      "t": 6.11,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "sin lavar",
+      "dur": null
+    },
+    {
+      "t": 6.897,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -12,
+      "que": "día 3",
+      "dur": null
+    },
+    {
+      "t": 8.777,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -12,
+      "que": "día 5",
+      "dur": null
+    },
+    {
+      "t": 10.43,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -16,
+      "que": "vida propia",
+      "dur": null
+    },
+    {
+      "t": 11.461,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -11,
+      "que": "día 7",
+      "dur": null
+    },
+    {
+      "t": 12.278,
+      "archivo": "assets/sfx/crujido.mp3",
+      "db": -12,
+      "que": "abre la mochila",
+      "dur": null
+    },
+    {
+      "t": 12.528,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -13,
+      "que": "el olor",
+      "dur": 1.4
+    },
+    {
+      "t": 13.751,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -11,
+      "que": "se desmaya",
+      "dur": null
+    },
+    {
+      "t": 14.751,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "lávame",
+      "dur": null
+    },
+    {
+      "t": 17.021,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 18.487,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 18.637,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "soy": 0.12,
+    "flaco": 1.12,
+    "dia1": 1.907,
+    "estrena": 2.69,
+    "batido1": 3.14,
+    "dia2": 4.487,
+    "mete": 5.146,
+    "mochila1": 5.656,
+    "sin": 6.11,
+    "dia3": 6.897,
+    "sigo": 7.37,
+    "dia5": 8.777,
+    "vida": 10.43,
+    "dia7": 11.461,
+    "abre": 12.278,
+    "y": 13.411,
+    "desmaya": 13.751,
+    "lavame": 14.751,
+    "favor": 16.61,
+    "etiqueta": 17.321,
+    "lava": 18.387,
+    "fin": 19.311
+  }
+}
