@@ -1,0 +1,59 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Anteriormente, en El Armario: el omega 3 habló por fin.",
+   "inicio": 0.12,
+   "fin": 3.5
+  },
+  {
+   "n": 2,
+   "texto": "¡Y me abrieron!",
+   "inicio": 3.74,
+   "fin": 4.88
+  },
+  {
+   "n": 3,
+   "texto": "Pero hoy llega alguien que lo tiene todo.",
+   "inicio": 5.12,
+   "fin": 7.286
+  },
+  {
+   "n": 4,
+   "texto": "Hola. Soy el multivitamínico. Tengo de la A a la zinc.",
+   "inicio": 7.526,
+   "fin": 10.176
+  },
+  {
+   "n": 5,
+   "texto": "¿Y eso para qué sirve?",
+   "inicio": 10.416,
+   "fin": 11.916
+  },
+  {
+   "n": 6,
+   "texto": "Para cuando no llegas con la comida. Pero no sustituyo una dieta variada.",
+   "inicio": 12.156,
+   "fin": 15.936
+  },
+  {
+   "n": 7,
+   "texto": "¡Qué listo! ¡Qué listo!",
+   "inicio": 16.176,
+   "fin": 17.316
+  },
+  {
+   "n": 8,
+   "texto": "Lo que nadie sabía… es que el flaco se iba de vacaciones.",
+   "inicio": 17.556,
+   "fin": 20.661
+  },
+  {
+   "n": 9,
+   "texto": "¿A quién se lleva en la maleta? Vota en comentarios.",
+   "inicio": 20.901,
+   "fin": 23.644
+  }
+ ],
+ "duracion": 24.194
+}

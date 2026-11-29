@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Que si hay que hacer fase de carga? Te lo explico.",
+   "inicio": 0.12,
+   "fin": 2.627
+  },
+  {
+   "n": 2,
+   "texto": "La carga son unos veinte gramos al día, durante una semana.",
+   "inicio": 2.867,
+   "fin": 6.297
+  },
+  {
+   "n": 3,
+   "texto": "Llenas el músculo antes, sí.",
+   "inicio": 6.537,
+   "fin": 8.137
+  },
+  {
+   "n": 4,
+   "texto": "Pero con tres gramos al día llegas al mismo sitio en unas cuatro semanas.",
+   "inicio": 8.377,
+   "fin": 12.487
+  },
+  {
+   "n": 5,
+   "texto": "Sin prisas y con menos cacitos.",
+   "inicio": 12.727,
+   "fin": 14.677
+  },
+  {
+   "n": 6,
+   "texto": "Lo importante es tomarla todos los días.",
+   "inicio": 14.917,
+   "fin": 17.287
+  },
+  {
+   "n": 7,
+   "texto": "¿Otra duda? Pregunta en comentarios.",
+   "inicio": 17.527,
+   "fin": 19.607
+  }
+ ],
+ "duracion": 20.157
+}

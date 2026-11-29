@@ -1,0 +1,392 @@
+[
+ {
+  "text": "Anteriormente,",
+  "start": 0.12,
+  "end": 1.118,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 1.128,
+  "end": 1.252,
+  "frase": 1
+ },
+ {
+  "text": "El",
+  "start": 1.262,
+  "end": 1.386,
+  "frase": 1
+ },
+ {
+  "text": "Armario:",
+  "start": 1.396,
+  "end": 2.04,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 2.05,
+  "end": 2.2,
+  "frase": 1
+ },
+ {
+  "text": "pre-entreno",
+  "start": 2.21,
+  "end": 2.735,
+  "frase": 1
+ },
+ {
+  "text": "no",
+  "start": 2.745,
+  "end": 2.872,
+  "frase": 1
+ },
+ {
+  "text": "dejó",
+  "start": 2.882,
+  "end": 3.168,
+  "frase": 1
+ },
+ {
+  "text": "dormir",
+  "start": 3.178,
+  "end": 3.497,
+  "frase": 1
+ },
+ {
+  "text": "a",
+  "start": 3.507,
+  "end": 3.574,
+  "frase": 1
+ },
+ {
+  "text": "nadie.",
+  "start": 3.584,
+  "end": 3.99,
+  "frase": 1
+ },
+ {
+  "text": "¡Yo",
+  "start": 4.23,
+  "end": 4.375,
+  "frase": 2
+ },
+ {
+  "text": "no",
+  "start": 4.385,
+  "end": 4.605,
+  "frase": 2
+ },
+ {
+  "text": "he",
+  "start": 4.615,
+  "end": 4.686,
+  "frase": 2
+ },
+ {
+  "text": "dormido",
+  "start": 4.696,
+  "end": 5.13,
+  "frase": 2
+ },
+ {
+  "text": "nada!",
+  "start": 5.14,
+  "end": 5.45,
+  "frase": 2
+ },
+ {
+  "text": "¡Qué",
+  "start": 5.46,
+  "end": 5.568,
+  "frase": 2
+ },
+ {
+  "text": "bien!",
+  "start": 5.578,
+  "end": 5.95,
+  "frase": 2
+ },
+ {
+  "text": "Pero",
+  "start": 6.19,
+  "end": 6.511,
+  "frase": 3
+ },
+ {
+  "text": "hoy…",
+  "start": 6.521,
+  "end": 6.76,
+  "frase": 3
+ },
+ {
+  "text": "alguien",
+  "start": 6.77,
+  "end": 7.14,
+  "frase": 3
+ },
+ {
+  "text": "va",
+  "start": 7.15,
+  "end": 7.345,
+  "frase": 3
+ },
+ {
+  "text": "a",
+  "start": 7.355,
+  "end": 7.5,
+  "frase": 3
+ },
+ {
+  "text": "hablar",
+  "start": 7.51,
+  "end": 7.84,
+  "frase": 3
+ },
+ {
+  "text": "por",
+  "start": 7.85,
+  "end": 8.02,
+  "frase": 3
+ },
+ {
+  "text": "primera",
+  "start": 8.03,
+  "end": 8.382,
+  "frase": 3
+ },
+ {
+  "text": "vez.",
+  "start": 8.392,
+  "end": 8.67,
+  "frase": 3
+ },
+ {
+  "text": "Hola…",
+  "start": 8.91,
+  "end": 9.171,
+  "frase": 4
+ },
+ {
+  "text": "soy",
+  "start": 9.181,
+  "end": 9.584,
+  "frase": 4
+ },
+ {
+  "text": "el",
+  "start": 9.594,
+  "end": 9.759,
+  "frase": 4
+ },
+ {
+  "text": "omega",
+  "start": 9.769,
+  "end": 10.26,
+  "frase": 4
+ },
+ {
+  "text": "3.",
+  "start": 10.27,
+  "end": 10.73,
+  "frase": 4
+ },
+ {
+  "text": "¿Tú",
+  "start": 10.97,
+  "end": 11.241,
+  "frase": 5
+ },
+ {
+  "text": "hablas?",
+  "start": 11.251,
+  "end": 11.75,
+  "frase": 5
+ },
+ {
+  "text": "Llevo",
+  "start": 11.99,
+  "end": 12.321,
+  "frase": 6
+ },
+ {
+  "text": "aquí",
+  "start": 12.331,
+  "end": 12.54,
+  "frase": 6
+ },
+ {
+  "text": "desde",
+  "start": 12.55,
+  "end": 13.046,
+  "frase": 6
+ },
+ {
+  "text": "el",
+  "start": 13.056,
+  "end": 13.211,
+  "frase": 6
+ },
+ {
+  "text": "año",
+  "start": 13.221,
+  "end": 13.468,
+  "frase": 6
+ },
+ {
+  "text": "pasado.",
+  "start": 13.478,
+  "end": 13.99,
+  "frase": 6
+ },
+ {
+  "text": "Sin",
+  "start": 14.0,
+  "end": 14.324,
+  "frase": 6
+ },
+ {
+  "text": "abrir.",
+  "start": 14.334,
+  "end": 14.79,
+  "frase": 6
+ },
+ {
+  "text": "Con",
+  "start": 14.8,
+  "end": 14.99,
+  "frase": 6
+ },
+ {
+  "text": "telarañas.",
+  "start": 15.0,
+  "end": 15.82,
+  "frase": 6
+ },
+ {
+  "text": "Y",
+  "start": 16.06,
+  "end": 16.171,
+  "frase": 7
+ },
+ {
+  "text": "entonces…",
+  "start": 16.181,
+  "end": 16.746,
+  "frase": 7
+ },
+ {
+  "text": "llega",
+  "start": 16.756,
+  "end": 17.107,
+  "frase": 7
+ },
+ {
+  "text": "el",
+  "start": 17.117,
+  "end": 17.21,
+  "frase": 7
+ },
+ {
+  "text": "flaco.",
+  "start": 17.22,
+  "end": 17.747,
+  "frase": 7
+ },
+ {
+  "text": "Y",
+  "start": 17.987,
+  "end": 18.14,
+  "frase": 8
+ },
+ {
+  "text": "coge…",
+  "start": 18.15,
+  "end": 18.491,
+  "frase": 8
+ },
+ {
+  "text": "¡el",
+  "start": 18.501,
+  "end": 18.646,
+  "frase": 8
+ },
+ {
+  "text": "omega",
+  "start": 18.656,
+  "end": 19.07,
+  "frase": 8
+ },
+ {
+  "text": "3!",
+  "start": 19.08,
+  "end": 19.491,
+  "frase": 8
+ },
+ {
+  "text": "¡Por",
+  "start": 19.731,
+  "end": 19.86,
+  "frase": 9
+ },
+ {
+  "text": "fin!",
+  "start": 19.87,
+  "end": 20.29,
+  "frase": 9
+ },
+ {
+  "text": "¡Por",
+  "start": 20.3,
+  "end": 20.43,
+  "frase": 9
+ },
+ {
+  "text": "fin!",
+  "start": 20.44,
+  "end": 20.971,
+  "frase": 9
+ },
+ {
+  "text": "¿Y",
+  "start": 21.211,
+  "end": 21.34,
+  "frase": 10
+ },
+ {
+  "text": "tú?",
+  "start": 21.35,
+  "end": 21.66,
+  "frase": 10
+ },
+ {
+  "text": "¿Qué",
+  "start": 21.67,
+  "end": 21.75,
+  "frase": 10
+ },
+ {
+  "text": "suplemento",
+  "start": 21.76,
+  "end": 22.32,
+  "frase": 10
+ },
+ {
+  "text": "tienes",
+  "start": 22.33,
+  "end": 22.623,
+  "frase": 10
+ },
+ {
+  "text": "olvidado?",
+  "start": 22.633,
+  "end": 23.21,
+  "frase": 10
+ },
+ {
+  "text": "Comenta.",
+  "start": 23.22,
+  "end": 23.783,
+  "frase": 10
+ }
+]

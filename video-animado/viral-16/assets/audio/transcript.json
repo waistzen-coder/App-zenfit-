@@ -1,0 +1,356 @@
+[
+ {
+  "text": "¿Que",
+  "start": 0.12,
+  "end": 0.19,
+  "frase": 1
+ },
+ {
+  "text": "si",
+  "start": 0.2,
+  "end": 0.403,
+  "frase": 1
+ },
+ {
+  "text": "hay",
+  "start": 0.413,
+  "end": 0.54,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 0.55,
+  "end": 0.652,
+  "frase": 1
+ },
+ {
+  "text": "hacer",
+  "start": 0.662,
+  "end": 0.89,
+  "frase": 1
+ },
+ {
+  "text": "fase",
+  "start": 0.9,
+  "end": 1.187,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 1.197,
+  "end": 1.3,
+  "frase": 1
+ },
+ {
+  "text": "carga?",
+  "start": 1.31,
+  "end": 1.528,
+  "frase": 1
+ },
+ {
+  "text": "Te",
+  "start": 1.538,
+  "end": 1.649,
+  "frase": 1
+ },
+ {
+  "text": "lo",
+  "start": 1.659,
+  "end": 1.83,
+  "frase": 1
+ },
+ {
+  "text": "explico.",
+  "start": 1.84,
+  "end": 2.627,
+  "frase": 1
+ },
+ {
+  "text": "La",
+  "start": 2.867,
+  "end": 2.99,
+  "frase": 2
+ },
+ {
+  "text": "carga",
+  "start": 3.0,
+  "end": 3.29,
+  "frase": 2
+ },
+ {
+  "text": "son",
+  "start": 3.3,
+  "end": 3.534,
+  "frase": 2
+ },
+ {
+  "text": "unos",
+  "start": 3.544,
+  "end": 3.818,
+  "frase": 2
+ },
+ {
+  "text": "veinte",
+  "start": 3.828,
+  "end": 4.174,
+  "frase": 2
+ },
+ {
+  "text": "gramos",
+  "start": 4.184,
+  "end": 4.565,
+  "frase": 2
+ },
+ {
+  "text": "al",
+  "start": 4.575,
+  "end": 4.7,
+  "frase": 2
+ },
+ {
+  "text": "día,",
+  "start": 4.71,
+  "end": 5.25,
+  "frase": 2
+ },
+ {
+  "text": "durante",
+  "start": 5.26,
+  "end": 5.6,
+  "frase": 2
+ },
+ {
+  "text": "una",
+  "start": 5.61,
+  "end": 5.82,
+  "frase": 2
+ },
+ {
+  "text": "semana.",
+  "start": 5.83,
+  "end": 6.297,
+  "frase": 2
+ },
+ {
+  "text": "Llenas",
+  "start": 6.537,
+  "end": 6.878,
+  "frase": 3
+ },
+ {
+  "text": "el",
+  "start": 6.888,
+  "end": 6.992,
+  "frase": 3
+ },
+ {
+  "text": "músculo",
+  "start": 7.002,
+  "end": 7.495,
+  "frase": 3
+ },
+ {
+  "text": "antes,",
+  "start": 7.505,
+  "end": 8.0,
+  "frase": 3
+ },
+ {
+  "text": "sí.",
+  "start": 8.01,
+  "end": 8.137,
+  "frase": 3
+ },
+ {
+  "text": "Pero",
+  "start": 8.377,
+  "end": 8.57,
+  "frase": 4
+ },
+ {
+  "text": "con",
+  "start": 8.58,
+  "end": 8.77,
+  "frase": 4
+ },
+ {
+  "text": "tres",
+  "start": 8.78,
+  "end": 9.041,
+  "frase": 4
+ },
+ {
+  "text": "gramos",
+  "start": 9.051,
+  "end": 9.513,
+  "frase": 4
+ },
+ {
+  "text": "al",
+  "start": 9.523,
+  "end": 9.67,
+  "frase": 4
+ },
+ {
+  "text": "día",
+  "start": 9.68,
+  "end": 9.904,
+  "frase": 4
+ },
+ {
+  "text": "llegas",
+  "start": 9.914,
+  "end": 10.371,
+  "frase": 4
+ },
+ {
+  "text": "al",
+  "start": 10.381,
+  "end": 10.492,
+  "frase": 4
+ },
+ {
+  "text": "mismo",
+  "start": 10.502,
+  "end": 10.81,
+  "frase": 4
+ },
+ {
+  "text": "sitio",
+  "start": 10.82,
+  "end": 11.33,
+  "frase": 4
+ },
+ {
+  "text": "en",
+  "start": 11.34,
+  "end": 11.46,
+  "frase": 4
+ },
+ {
+  "text": "unas",
+  "start": 11.47,
+  "end": 11.694,
+  "frase": 4
+ },
+ {
+  "text": "cuatro",
+  "start": 11.704,
+  "end": 11.98,
+  "frase": 4
+ },
+ {
+  "text": "semanas.",
+  "start": 11.99,
+  "end": 12.487,
+  "frase": 4
+ },
+ {
+  "text": "Sin",
+  "start": 12.727,
+  "end": 12.96,
+  "frase": 5
+ },
+ {
+  "text": "prisas",
+  "start": 12.97,
+  "end": 13.448,
+  "frase": 5
+ },
+ {
+  "text": "y",
+  "start": 13.458,
+  "end": 13.518,
+  "frase": 5
+ },
+ {
+  "text": "con",
+  "start": 13.528,
+  "end": 13.688,
+  "frase": 5
+ },
+ {
+  "text": "menos",
+  "start": 13.698,
+  "end": 14.079,
+  "frase": 5
+ },
+ {
+  "text": "cacitos.",
+  "start": 14.089,
+  "end": 14.677,
+  "frase": 5
+ },
+ {
+  "text": "Lo",
+  "start": 14.917,
+  "end": 15.07,
+  "frase": 6
+ },
+ {
+  "text": "importante",
+  "start": 15.08,
+  "end": 15.69,
+  "frase": 6
+ },
+ {
+  "text": "es",
+  "start": 15.7,
+  "end": 15.887,
+  "frase": 6
+ },
+ {
+  "text": "tomarla",
+  "start": 15.897,
+  "end": 16.38,
+  "frase": 6
+ },
+ {
+  "text": "todos",
+  "start": 16.39,
+  "end": 16.67,
+  "frase": 6
+ },
+ {
+  "text": "los",
+  "start": 16.68,
+  "end": 16.868,
+  "frase": 6
+ },
+ {
+  "text": "días.",
+  "start": 16.878,
+  "end": 17.287,
+  "frase": 6
+ },
+ {
+  "text": "¿Otra",
+  "start": 17.527,
+  "end": 17.784,
+  "frase": 7
+ },
+ {
+  "text": "duda?",
+  "start": 17.794,
+  "end": 18.058,
+  "frase": 7
+ },
+ {
+  "text": "Pregunta",
+  "start": 18.068,
+  "end": 18.65,
+  "frase": 7
+ },
+ {
+  "text": "en",
+  "start": 18.66,
+  "end": 18.792,
+  "frase": 7
+ },
+ {
+  "text": "comentarios.",
+  "start": 18.802,
+  "end": 19.607,
+  "frase": 7
+ }
+]

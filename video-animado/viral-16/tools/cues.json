@@ -1,0 +1,116 @@
+{
+  "duracion": 20.166666666666668,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 2.867,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "tarjeta",
+      "dur": null
+    },
+    {
+      "t": 3.828,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila carga",
+      "dur": null
+    },
+    {
+      "t": 3.828,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "cacito",
+      "dur": null
+    },
+    {
+      "t": 3.948,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "cacito",
+      "dur": null
+    },
+    {
+      "t": 4.068,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "cacito",
+      "dur": null
+    },
+    {
+      "t": 4.188,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "cacito",
+      "dur": null
+    },
+    {
+      "t": 8.78,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila 3 g",
+      "dur": null
+    },
+    {
+      "t": 14.089,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -16,
+      "que": "menos cacitos",
+      "dur": null
+    },
+    {
+      "t": 15.08,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "fila todos los días",
+      "dur": null
+    },
+    {
+      "t": 17.227,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 18.902,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 19.052,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "que1": 0.12,
+    "carga1": 1.31,
+    "te": 1.538,
+    "la": 2.867,
+    "veinte": 3.828,
+    "semana": 5.83,
+    "llenas": 6.537,
+    "pero": 8.377,
+    "tres": 8.78,
+    "llegas": 9.914,
+    "cuatro": 11.704,
+    "sin": 12.727,
+    "cacitos": 14.089,
+    "lo2": 14.917,
+    "importante": 15.08,
+    "todos": 16.39,
+    "otra": 17.527,
+    "comentarios": 18.802,
+    "fin": 19.607
+  }
+}

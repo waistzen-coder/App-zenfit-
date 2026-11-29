@@ -1,0 +1,178 @@
+{
+  "duracion": 24.2,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.12,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -14,
+      "que": "anteriormente",
+      "dur": null
+    },
+    {
+      "t": 3.74,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 5.12,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 7.526,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 10.416,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 12.156,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 11.14,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 6.512,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 4.143,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "¡abierto!",
+      "dur": null
+    },
+    {
+      "t": 6.05,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -11,
+      "que": "cae el multi",
+      "dur": null
+    },
+    {
+      "t": 6.35,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -10,
+      "que": "aterriza",
+      "dur": null
+    },
+    {
+      "t": 6.35,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -13,
+      "que": "llega el multi",
+      "dur": 1.4
+    },
+    {
+      "t": 8.109,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "el sabelotodo",
+      "dur": null
+    },
+    {
+      "t": 9.84,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -16,
+      "que": "zinc",
+      "dur": null
+    },
+    {
+      "t": 11.14,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "¡qué listo!",
+      "dur": null
+    },
+    {
+      "t": 19.17,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -14,
+      "que": "llega el flaco",
+      "dur": null
+    },
+    {
+      "t": 19.929,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -12,
+      "que": "vacaciones",
+      "dur": null
+    },
+    {
+      "t": 20.7,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 22.979,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 23.129,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "VOTAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "anteriormente": 0.12,
+    "porfin": 3.09,
+    "y1": 3.74,
+    "abrieron": 4.143,
+    "pero1": 5.12,
+    "alguien": 6.05,
+    "todo": 6.94,
+    "hola": 7.526,
+    "multi": 8.109,
+    "zinc": 9.84,
+    "y2": 10.416,
+    "sirve": 11.29,
+    "para2": 12.156,
+    "comida": 13.45,
+    "pero2": 14.05,
+    "variada": 15.486,
+    "ql": 11.14,
+    "lo": 6.512,
+    "nadie": 17.779,
+    "flaco": 19.17,
+    "vacaciones": 19.929,
+    "quien": 21,
+    "maleta": 22.105,
+    "comentarios": 22.879,
+    "fin": 23.644
+  }
+}

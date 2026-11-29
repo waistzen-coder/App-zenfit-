@@ -129,6 +129,7 @@
     if (o.tipo === "calendario") r.dias = resolver(o.dias);
     if (o.nivel) r.nivelK = resolver(o.nivel);
     if (o.alba) r.albaK = resolver(o.alba);
+    if (o.fuerza) r.fuerzaK = resolver(o.fuerza);
     if (r.t0 == null || Number.isNaN(r.t0) || Number.isNaN(r.t1)) throw new Error(`objeto ${i} (${o.tipo}): momento raro`);
     return r;
   });
@@ -481,7 +482,18 @@
           el.setAttribute("transform", `translate(${f2(lado * 260 * u)} ${f2(-260 * u + 1400 * u * u)})`);
           setOp(el, clamp(1 - (u - 0.35) / 0.2));
         });
-      } else if (o.tipo === "discosSuelo" || o.tipo === "tripode") {
+      } else if (o.tipo === "olor") {
+        let px = o.x ?? 0,
+          py = o.y ?? 0;
+        if (o.bote != null && BOTES[o.bote]) (px = BOTES[o.bote].x), (py = BOTES[o.bote].y - 300 * BOTES[o.bote].s);
+        setOp(g.root, visible(o, t, 0.5, 0.3) * (o.fuerza != null ? Kd(t, o.fuerzaK || [], 1) : 1));
+        g.root.setAttribute("transform", `translate(${f2(px + (o.dx ?? 0))} ${f2(py + (o.dy ?? 0))}) scale(${f2(o.escala ?? 1)})`);
+        g.items.forEach((el, k) => {
+          const u = ((t * 0.6 + k / 4) % 1 + 1) % 1;
+          el.setAttribute("transform", `translate(${f2([-90, -30, 30, 90][k] + 12 * Math.sin(t * 3 + k))} ${f2(-40 - 160 * u)})`);
+          setOp(el, Math.sin(Math.PI * u));
+        });
+      } else if (o.tipo === "discosSuelo" || o.tipo === "tripode" || o.tipo === "mochila") {
         setOp(g.root, visible(o, t, 0.3, 0.2));
       } else if (o.tipo === "telarana") {
         setOp(g.root, visible(o, t, 0.8, 0.2));

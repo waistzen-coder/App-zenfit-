@@ -1,0 +1,41 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym. Número tres: el que lo graba todo.",
+   "inicio": 0.12,
+   "fin": 3.52
+  },
+  {
+   "n": 2,
+   "texto": "Aquí lo vemos montando su trípode… en mitad del gimnasio.",
+   "inicio": 3.76,
+   "fin": 7.24
+  },
+  {
+   "n": 3,
+   "texto": "Una serie: tres ángulos, dos tomas y un filtro.",
+   "inicio": 7.48,
+   "fin": 10.51
+  },
+  {
+   "n": 4,
+   "texto": "Si pasas por delante… sales en su vídeo.",
+   "inicio": 10.75,
+   "fin": 13.38
+  },
+  {
+   "n": 5,
+   "texto": "Consejo: graba lo que quieras, pero sin cortar el paso.",
+   "inicio": 13.62,
+   "fin": 16.75
+  },
+  {
+   "n": 6,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 16.99,
+   "fin": 18.92
+  }
+ ],
+ "duracion": 19.47
+}

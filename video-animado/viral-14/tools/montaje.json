@@ -1,0 +1,65 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Anteriormente, en El Armario: el pre-entreno no dejó dormir a nadie.",
+   "inicio": 0.12,
+   "fin": 3.99
+  },
+  {
+   "n": 2,
+   "texto": "¡Yo no he dormido nada! ¡Qué bien!",
+   "inicio": 4.23,
+   "fin": 5.95
+  },
+  {
+   "n": 3,
+   "texto": "Pero hoy… alguien va a hablar por primera vez.",
+   "inicio": 6.19,
+   "fin": 8.67
+  },
+  {
+   "n": 4,
+   "texto": "Hola… soy el omega 3.",
+   "inicio": 8.91,
+   "fin": 10.73
+  },
+  {
+   "n": 5,
+   "texto": "¿Tú hablas?",
+   "inicio": 10.97,
+   "fin": 11.75
+  },
+  {
+   "n": 6,
+   "texto": "Llevo aquí desde el año pasado. Sin abrir. Con telarañas.",
+   "inicio": 11.99,
+   "fin": 15.82
+  },
+  {
+   "n": 7,
+   "texto": "Y entonces… llega el flaco.",
+   "inicio": 16.06,
+   "fin": 17.747
+  },
+  {
+   "n": 8,
+   "texto": "Y coge… ¡el omega 3!",
+   "inicio": 17.987,
+   "fin": 19.491
+  },
+  {
+   "n": 9,
+   "texto": "¡Por fin! ¡Por fin!",
+   "inicio": 19.731,
+   "fin": 20.971
+  },
+  {
+   "n": 10,
+   "texto": "¿Y tú? ¿Qué suplemento tienes olvidado? Comenta.",
+   "inicio": 21.211,
+   "fin": 23.783
+  }
+ ],
+ "duracion": 24.333
+}

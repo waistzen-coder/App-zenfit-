@@ -21,11 +21,11 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 11 | viral-11 | La creatina responde: «¿Sirve sin entrenar?» | mito del estudio viral de oct. 2026 | hecho |
 | 12 | viral-12 | La creatina responde: «¿Solo para hombres?» (con Marta) | +42 % de contenido de creatina entre mujeres | hecho |
 | 13 | viral-13 | Tipos de gente del gym: el que no recoge los discos | tipos de gente + documental | hecho |
-| 14 | viral-14 | El Armario · cap. 3: el omega 3 habla por fin | microdrama | en curso |
+| 14 | viral-14 | El Armario · cap. 3: el omega 3 habla por fin | microdrama | hecho |
 | 15 | viral-15 | Tipos de gente del gym · Nº 3: el que graba a todos | tipos de gente + documental | en curso |
 | 16 | viral-16 | La creatina responde: «¿Hay que hacer fase de carga?» | responder comentarios | en curso |
-| 17 | viral-17 | El Armario · cap. 4: llega el multivitamínico | microdrama | pendiente |
-| 18 | viral-18 | POV: eres la proteína del flaco (diario) | objeto que habla + diario | pendiente |
+| 17 | viral-17 | El Armario · cap. 4: llega el multivitamínico | microdrama | en curso |
+| 18 | viral-18 | POV: eres el shaker del flaco (el que nadie lava) | objeto que habla + diario | en curso |
 | 19 | viral-19 | El día de pierna (el flaco se lo salta… otra vez) | meme clásico del gym | pendiente |
 | 20 | viral-20 | La creatina responde: «¿Con qué la mezclo?» | responder comentarios | pendiente |
 | 21 | viral-21 | Tipos de gente del gym · Nº 4: el que da consejos sin que se los pidan | tipos de gente + documental | pendiente |

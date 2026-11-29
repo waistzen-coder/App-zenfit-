@@ -377,6 +377,7 @@ export async function construir(RAIZ, EP) {
           movil: `<rect x="-28" y="-54" width="56" height="104" rx="12" fill="#111"/><rect x="-22" y="-46" width="44" height="82" rx="6" fill="#3D7BD9"/><rect x="-16" y="-38" width="32" height="8" rx="4" fill="#fff" opacity="0.8"/><rect x="-16" y="-24" width="24" height="6" rx="3" fill="#fff" opacity="0.6"/>`,
           batido: `<rect x="-30" y="-120" width="60" height="120" rx="12" fill="${C.azul}"/><rect x="-34" y="-138" width="68" height="26" rx="8" fill="#111317"/><rect x="-6" y="-156" width="12" height="22" rx="4" fill="#111317"/>${txt(0, -48, "IF", 30, "#fff", 900, "middle", 'font-style="italic" data-layout-ignore')}`,
           bolsa: `<path d="M-30 0 Q-30 -40 0 -40 Q30 -40 30 0" stroke="#1A1C20" stroke-width="8" fill="none"/><rect x="-70" y="0" width="140" height="150" rx="10" fill="#121418"/><rect x="-70" y="0" width="140" height="14" fill="${C.azul}"/>${logo(0, 80, 54)}`,
+          maleta: `<path d="M-26 0 L-26 -26 L26 -26 L26 0" stroke="#1A1C20" stroke-width="10" fill="none"/><rect x="-110" y="0" width="220" height="250" rx="22" fill="#D97706"/><rect x="-110" y="40" width="220" height="14" fill="#9A5A06"/><rect x="-110" y="190" width="220" height="14" fill="#9A5A06"/><circle cx="-80" cy="250" r="14" fill="#1A1C20"/><circle cx="80" cy="250" r="14" fill="#1A1C20"/>`,
           toalla: `<path d="M-70 -30 Q0 30 70 -30 L82 40 Q70 70 56 40 L50 0 Q0 40 -50 0 L-56 40 Q-70 70 -82 40 Z" fill="#F4F6F8" stroke="#C9CED6" stroke-width="5"/><path d="M-62 30 h20 M42 30 h20" stroke="${C.azul}" stroke-width="8"/>`,
         }[o.que];
         return `<g id="o${o.i}" opacity="0">${que}</g>`;
@@ -496,6 +497,13 @@ export async function construir(RAIZ, EP) {
         return `<g id="o${o.i}" opacity="0"><path d="M${x} 1330 L${x - 90} 1800 M${x} 1330 L${x + 90} 1800 M${x} 1330 L${x} 1800" stroke="#2A2E34" stroke-width="12" stroke-linecap="round"/>
           <rect x="${x - 22}" y="1300" width="44" height="40" rx="8" fill="#3A3F47"/><g transform="translate(${x} 1250) scale(${d} 1)"><rect x="-40" y="-70" width="80" height="140" rx="14" fill="#111317"/><rect x="-32" y="-60" width="64" height="120" rx="8" fill="#5AB0FF"/><circle cx="24" cy="-52" r="7" fill="#EF4444"/></g></g>`;
       }
+      case "olor": {
+        // líneas onduladas de mal olor que suben (pegadas a un bote o a un sitio)
+        const ola = `<path d="M0 0 q14 -20 0 -40 q-14 -20 0 -40 q14 -20 0 -40" stroke="${o.color || "#7BC043"}" stroke-width="9" fill="none" stroke-linecap="round"/>`;
+        return `<g id="o${o.i}" opacity="0">${items([0, 1, 2, 3].map(() => ola))}</g>`;
+      }
+      case "mochila":
+        return `<g id="o${o.i}" opacity="0"><g transform="translate(${o.x} ${o.y})"><rect x="-230" y="-250" width="460" height="250" rx="60" fill="#1A1D23"/><rect x="-230" y="-250" width="460" height="40" rx="20" fill="#2A2F37"/><path d="M-200 -232 H200" stroke="#9AA2AD" stroke-width="6" stroke-dasharray="14 8"/><rect x="-170" y="-150" width="340" height="16" fill="${C.azul}"/>${logo(0, -80, 60)}<path d="M-120 -250 Q-120 -340 0 -340 Q120 -340 120 -250" stroke="#1A1D23" stroke-width="20" fill="none"/></g></g>`;
       case "icono":
         return `<g id="o${o.i}" opacity="0"><g id="o${o.i}-in">${icono(o.icono, 0, 0, o.size || 160, o.color || C.rojo)}</g></g>`;
       case "corazones":

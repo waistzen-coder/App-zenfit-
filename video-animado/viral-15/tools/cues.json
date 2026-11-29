@@ -1,0 +1,121 @@
+{
+  "duracion": 19.466666666666665,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 2.834,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "el que lo graba todo",
+      "dur": null
+    },
+    {
+      "t": 5.24,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -14,
+      "que": "trípode",
+      "dur": null
+    },
+    {
+      "t": 6.005,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -12,
+      "que": "REC",
+      "dur": null
+    },
+    {
+      "t": 8.448,
+      "archivo": "assets/sfx/camara.mp3",
+      "db": -11,
+      "que": "ángulo",
+      "dur": null
+    },
+    {
+      "t": 9.47,
+      "archivo": "assets/sfx/camara.mp3",
+      "db": -11,
+      "que": "toma",
+      "dur": null
+    },
+    {
+      "t": 9.99,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -13,
+      "que": "filtro",
+      "dur": null
+    },
+    {
+      "t": 10.94,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -15,
+      "que": "pasa el flaco",
+      "dur": null
+    },
+    {
+      "t": 12.11,
+      "archivo": "assets/sfx/camara.mp3",
+      "db": -8,
+      "que": "sales en su vídeo",
+      "dur": null
+    },
+    {
+      "t": 13.62,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 16.69,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 18.26,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 18.41,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "gym1": 1.162,
+    "tres1": 1.833,
+    "graba1": 2.834,
+    "graba": 14.328,
+    "aqui": 3.76,
+    "montando": 4.533,
+    "tripode": 5.24,
+    "mitad": 6.005,
+    "una": 7.48,
+    "serie": 7.63,
+    "angulos": 8.448,
+    "tomas": 9.47,
+    "filtro": 9.99,
+    "si": 10.75,
+    "pasas": 10.94,
+    "delante": 11.526,
+    "sales": 12.11,
+    "video": 12.923,
+    "consejo": 13.62,
+    "cortar": 15.81,
+    "paso": 16.34,
+    "conoces": 16.99,
+    "etiquetalo": 18.16,
+    "fin": 18.92
+  }
+}
