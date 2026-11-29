@@ -1,0 +1,35 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Que si tres gramos o cinco? Te lo aclaro.",
+   "inicio": 0.12,
+   "fin": 2.307
+  },
+  {
+   "n": 2,
+   "texto": "Con tres gramos al día ya se obtiene el efecto.",
+   "inicio": 2.547,
+   "fin": 5.311
+  },
+  {
+   "n": 3,
+   "texto": "Tomar más no te hace ir más rápido: lo que sobra, se elimina.",
+   "inicio": 5.551,
+   "fin": 9.031
+  },
+  {
+   "n": 4,
+   "texto": "Sigue la dosis que pone tu bote… y tómala cada día.",
+   "inicio": 9.271,
+   "fin": 12.231
+  },
+  {
+   "n": 5,
+   "texto": "¿Otra duda? Comenta.",
+   "inicio": 12.471,
+   "fin": 13.698
+  }
+ ],
+ "duracion": 14.248
+}

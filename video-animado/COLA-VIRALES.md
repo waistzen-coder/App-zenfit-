@@ -48,7 +48,7 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 38 | viral-38 | POV: eres la mochila del gym del flaco | objeto que habla + inventario | en curso |
 | 39 | viral-39 | El calentamiento del flaco: 30 segundos y a por el récord | meme + consejo | en curso |
 | 40 | viral-40 | La creatina responde: «¿Se toma en ayunas?» | responder comentarios | en curso |
-| 41 | viral-41 | La creatina responde: «¿3 g o 5 g?» | responder comentarios (lo pidieron en el 40) | pendiente |
+| 41 | viral-41 | La creatina responde: «¿3 g o 5 g?» | responder comentarios (lo pidieron en el 40) | en curso |
 | 42 | viral-42 | El Armario · cap. 9: duelo de shakers | microdrama (resuelve el cap. 8) | pendiente |
 | 43 | viral-43 | Tipos de gente del gym · Nº 9: el que reserva la máquina con la toalla | tipos de gente + documental | pendiente |
 | 44 | viral-44 | POV: eres el espejo del gimnasio | objeto que habla | pendiente |

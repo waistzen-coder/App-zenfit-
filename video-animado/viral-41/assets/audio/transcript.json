@@ -1,0 +1,278 @@
+[
+ {
+  "text": "¿Que",
+  "start": 0.12,
+  "end": 0.19,
+  "frase": 1
+ },
+ {
+  "text": "si",
+  "start": 0.2,
+  "end": 0.39,
+  "frase": 1
+ },
+ {
+  "text": "tres",
+  "start": 0.4,
+  "end": 0.635,
+  "frase": 1
+ },
+ {
+  "text": "gramos",
+  "start": 0.645,
+  "end": 1.048,
+  "frase": 1
+ },
+ {
+  "text": "o",
+  "start": 1.058,
+  "end": 1.118,
+  "frase": 1
+ },
+ {
+  "text": "cinco?",
+  "start": 1.128,
+  "end": 1.41,
+  "frase": 1
+ },
+ {
+  "text": "Te",
+  "start": 1.42,
+  "end": 1.548,
+  "frase": 1
+ },
+ {
+  "text": "lo",
+  "start": 1.558,
+  "end": 1.798,
+  "frase": 1
+ },
+ {
+  "text": "aclaro.",
+  "start": 1.808,
+  "end": 2.307,
+  "frase": 1
+ },
+ {
+  "text": "Con",
+  "start": 2.547,
+  "end": 2.71,
+  "frase": 2
+ },
+ {
+  "text": "tres",
+  "start": 2.72,
+  "end": 3.001,
+  "frase": 2
+ },
+ {
+  "text": "gramos",
+  "start": 3.011,
+  "end": 3.457,
+  "frase": 2
+ },
+ {
+  "text": "al",
+  "start": 3.467,
+  "end": 3.584,
+  "frase": 2
+ },
+ {
+  "text": "día",
+  "start": 3.594,
+  "end": 3.772,
+  "frase": 2
+ },
+ {
+  "text": "ya",
+  "start": 3.782,
+  "end": 3.908,
+  "frase": 2
+ },
+ {
+  "text": "se",
+  "start": 3.918,
+  "end": 4.139,
+  "frase": 2
+ },
+ {
+  "text": "obtiene",
+  "start": 4.149,
+  "end": 4.66,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 4.67,
+  "end": 4.787,
+  "frase": 2
+ },
+ {
+  "text": "efecto.",
+  "start": 4.797,
+  "end": 5.311,
+  "frase": 2
+ },
+ {
+  "text": "Tomar",
+  "start": 5.551,
+  "end": 5.864,
+  "frase": 3
+ },
+ {
+  "text": "más",
+  "start": 5.874,
+  "end": 6.104,
+  "frase": 3
+ },
+ {
+  "text": "no",
+  "start": 6.114,
+  "end": 6.3,
+  "frase": 3
+ },
+ {
+  "text": "te",
+  "start": 6.31,
+  "end": 6.454,
+  "frase": 3
+ },
+ {
+  "text": "hace",
+  "start": 6.464,
+  "end": 6.772,
+  "frase": 3
+ },
+ {
+  "text": "ir",
+  "start": 6.782,
+  "end": 6.884,
+  "frase": 3
+ },
+ {
+  "text": "más",
+  "start": 6.894,
+  "end": 7.126,
+  "frase": 3
+ },
+ {
+  "text": "rápido:",
+  "start": 7.136,
+  "end": 7.8,
+  "frase": 3
+ },
+ {
+  "text": "lo",
+  "start": 7.81,
+  "end": 7.95,
+  "frase": 3
+ },
+ {
+  "text": "que",
+  "start": 7.96,
+  "end": 8.05,
+  "frase": 3
+ },
+ {
+  "text": "sobra,",
+  "start": 8.06,
+  "end": 8.42,
+  "frase": 3
+ },
+ {
+  "text": "se",
+  "start": 8.43,
+  "end": 8.619,
+  "frase": 3
+ },
+ {
+  "text": "elimina.",
+  "start": 8.629,
+  "end": 9.031,
+  "frase": 3
+ },
+ {
+  "text": "Sigue",
+  "start": 9.271,
+  "end": 9.555,
+  "frase": 4
+ },
+ {
+  "text": "la",
+  "start": 9.565,
+  "end": 9.69,
+  "frase": 4
+ },
+ {
+  "text": "dosis",
+  "start": 9.7,
+  "end": 10.06,
+  "frase": 4
+ },
+ {
+  "text": "que",
+  "start": 10.07,
+  "end": 10.24,
+  "frase": 4
+ },
+ {
+  "text": "pone",
+  "start": 10.25,
+  "end": 10.51,
+  "frase": 4
+ },
+ {
+  "text": "tu",
+  "start": 10.52,
+  "end": 10.654,
+  "frase": 4
+ },
+ {
+  "text": "bote…",
+  "start": 10.664,
+  "end": 11.1,
+  "frase": 4
+ },
+ {
+  "text": "y",
+  "start": 11.11,
+  "end": 11.23,
+  "frase": 4
+ },
+ {
+  "text": "tómala",
+  "start": 11.24,
+  "end": 11.6,
+  "frase": 4
+ },
+ {
+  "text": "cada",
+  "start": 11.61,
+  "end": 11.892,
+  "frase": 4
+ },
+ {
+  "text": "día.",
+  "start": 11.902,
+  "end": 12.231,
+  "frase": 4
+ },
+ {
+  "text": "¿Otra",
+  "start": 12.471,
+  "end": 12.742,
+  "frase": 5
+ },
+ {
+  "text": "duda?",
+  "start": 12.752,
+  "end": 13.09,
+  "frase": 5
+ },
+ {
+  "text": "Comenta.",
+  "start": 13.1,
+  "end": 13.698,
+  "frase": 5
+ }
+]

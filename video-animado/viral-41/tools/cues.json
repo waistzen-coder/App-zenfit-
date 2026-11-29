@@ -1,0 +1,112 @@
+{
+  "duracion": 14.233333333333333,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.4,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "un cacito",
+      "dur": null
+    },
+    {
+      "t": 1.128,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "otro cacito",
+      "dur": null
+    },
+    {
+      "t": 2.547,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "tarjeta",
+      "dur": null
+    },
+    {
+      "t": 4.797,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila efecto",
+      "dur": null
+    },
+    {
+      "t": 7.136,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila más rápido",
+      "dur": null
+    },
+    {
+      "t": 8.629,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -16,
+      "que": "se elimina",
+      "dur": null
+    },
+    {
+      "t": 10.664,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila bote",
+      "dur": null
+    },
+    {
+      "t": 11.61,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "fila cada día",
+      "dur": null
+    },
+    {
+      "t": 12.171,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 13.2,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 13.35,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "que1": 0.12,
+    "tres1": 0.4,
+    "cinco": 1.128,
+    "aclaro": 1.808,
+    "con2": 2.547,
+    "tres2": 2.72,
+    "gramos2": 3.011,
+    "obtiene": 4.149,
+    "efecto": 4.797,
+    "tomar": 5.551,
+    "mas1": 5.874,
+    "rapido": 7.136,
+    "sobra": 8.06,
+    "elimina": 8.629,
+    "sigue": 9.271,
+    "dosis": 9.7,
+    "bote": 10.664,
+    "tomala": 11.24,
+    "cada": 11.61,
+    "otra": 12.471,
+    "comenta": 13.1,
+    "fin": 13.698
+  }
+}
