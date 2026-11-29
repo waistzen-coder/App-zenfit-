@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "2 de enero: el gimnasio, a reventar.",
+   "inicio": 0.12,
+   "fin": 2.25
+  },
+  {
+   "n": 2,
+   "texto": "Todo el mundo con su propósito de año nuevo.",
+   "inicio": 2.49,
+   "fin": 4.94
+  },
+  {
+   "n": 3,
+   "texto": "Cola para la cinta. Cola para la máquina. Cola para la foto.",
+   "inicio": 5.18,
+   "fin": 8.27
+  },
+  {
+   "n": 4,
+   "texto": "19 de enero…",
+   "inicio": 8.51,
+   "fin": 9.74
+  },
+  {
+   "n": 5,
+   "texto": "Solo quedan los de siempre.",
+   "inicio": 9.98,
+   "fin": 11.46
+  },
+  {
+   "n": 6,
+   "texto": "El secreto no es empezar fuerte. Es no parar.",
+   "inicio": 11.7,
+   "fin": 14.293
+  },
+  {
+   "n": 7,
+   "texto": "¿Cuánto aguantaste tú? Comenta.",
+   "inicio": 14.533,
+   "fin": 16.263
+  }
+ ],
+ "duracion": 16.813
+}

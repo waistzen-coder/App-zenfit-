@@ -1,0 +1,296 @@
+[
+ {
+  "text": "2",
+  "start": 0.12,
+  "end": 0.3,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.31,
+  "end": 0.483,
+  "frase": 1
+ },
+ {
+  "text": "enero:",
+  "start": 0.493,
+  "end": 0.959,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 0.969,
+  "end": 1.08,
+  "frase": 1
+ },
+ {
+  "text": "gimnasio,",
+  "start": 1.09,
+  "end": 1.748,
+  "frase": 1
+ },
+ {
+  "text": "a",
+  "start": 1.758,
+  "end": 1.818,
+  "frase": 1
+ },
+ {
+  "text": "reventar.",
+  "start": 1.828,
+  "end": 2.25,
+  "frase": 1
+ },
+ {
+  "text": "Todo",
+  "start": 2.49,
+  "end": 2.804,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 2.814,
+  "end": 2.931,
+  "frase": 2
+ },
+ {
+  "text": "mundo",
+  "start": 2.941,
+  "end": 3.28,
+  "frase": 2
+ },
+ {
+  "text": "con",
+  "start": 3.29,
+  "end": 3.42,
+  "frase": 2
+ },
+ {
+  "text": "su",
+  "start": 3.43,
+  "end": 3.63,
+  "frase": 2
+ },
+ {
+  "text": "propósito",
+  "start": 3.64,
+  "end": 4.208,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 4.218,
+  "end": 4.391,
+  "frase": 2
+ },
+ {
+  "text": "año",
+  "start": 4.401,
+  "end": 4.578,
+  "frase": 2
+ },
+ {
+  "text": "nuevo.",
+  "start": 4.588,
+  "end": 4.94,
+  "frase": 2
+ },
+ {
+  "text": "Cola",
+  "start": 5.18,
+  "end": 5.4,
+  "frase": 3
+ },
+ {
+  "text": "para",
+  "start": 5.41,
+  "end": 5.569,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 5.579,
+  "end": 5.64,
+  "frase": 3
+ },
+ {
+  "text": "cinta.",
+  "start": 5.65,
+  "end": 6.28,
+  "frase": 3
+ },
+ {
+  "text": "Cola",
+  "start": 6.29,
+  "end": 6.55,
+  "frase": 3
+ },
+ {
+  "text": "para",
+  "start": 6.56,
+  "end": 6.72,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 6.73,
+  "end": 6.83,
+  "frase": 3
+ },
+ {
+  "text": "máquina.",
+  "start": 6.84,
+  "end": 7.33,
+  "frase": 3
+ },
+ {
+  "text": "Cola",
+  "start": 7.34,
+  "end": 7.57,
+  "frase": 3
+ },
+ {
+  "text": "para",
+  "start": 7.58,
+  "end": 7.744,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 7.754,
+  "end": 7.83,
+  "frase": 3
+ },
+ {
+  "text": "foto.",
+  "start": 7.84,
+  "end": 8.27,
+  "frase": 3
+ },
+ {
+  "text": "19",
+  "start": 8.51,
+  "end": 9.133,
+  "frase": 4
+ },
+ {
+  "text": "de",
+  "start": 9.143,
+  "end": 9.344,
+  "frase": 4
+ },
+ {
+  "text": "enero…",
+  "start": 9.354,
+  "end": 9.74,
+  "frase": 4
+ },
+ {
+  "text": "Solo",
+  "start": 9.98,
+  "end": 10.29,
+  "frase": 5
+ },
+ {
+  "text": "quedan",
+  "start": 10.3,
+  "end": 10.554,
+  "frase": 5
+ },
+ {
+  "text": "los",
+  "start": 10.564,
+  "end": 10.762,
+  "frase": 5
+ },
+ {
+  "text": "de",
+  "start": 10.772,
+  "end": 10.86,
+  "frase": 5
+ },
+ {
+  "text": "siempre.",
+  "start": 10.87,
+  "end": 11.46,
+  "frase": 5
+ },
+ {
+  "text": "El",
+  "start": 11.7,
+  "end": 11.76,
+  "frase": 6
+ },
+ {
+  "text": "secreto",
+  "start": 11.77,
+  "end": 12.214,
+  "frase": 6
+ },
+ {
+  "text": "no",
+  "start": 12.224,
+  "end": 12.388,
+  "frase": 6
+ },
+ {
+  "text": "es",
+  "start": 12.398,
+  "end": 12.518,
+  "frase": 6
+ },
+ {
+  "text": "empezar",
+  "start": 12.528,
+  "end": 12.93,
+  "frase": 6
+ },
+ {
+  "text": "fuerte.",
+  "start": 12.94,
+  "end": 13.55,
+  "frase": 6
+ },
+ {
+  "text": "Es",
+  "start": 13.56,
+  "end": 13.741,
+  "frase": 6
+ },
+ {
+  "text": "no",
+  "start": 13.751,
+  "end": 13.89,
+  "frase": 6
+ },
+ {
+  "text": "parar.",
+  "start": 13.9,
+  "end": 14.293,
+  "frase": 6
+ },
+ {
+  "text": "¿Cuánto",
+  "start": 14.533,
+  "end": 14.907,
+  "frase": 7
+ },
+ {
+  "text": "aguantaste",
+  "start": 14.917,
+  "end": 15.47,
+  "frase": 7
+ },
+ {
+  "text": "tú?",
+  "start": 15.48,
+  "end": 15.66,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 15.67,
+  "end": 16.263,
+  "frase": 7
+ }
+]

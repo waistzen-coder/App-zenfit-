@@ -1,0 +1,123 @@
+{
+  "duracion": 16.8,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.828,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "a reventar",
+      "dur": null
+    },
+    {
+      "t": 3.64,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "este año sí",
+      "dur": null
+    },
+    {
+      "t": 5.18,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -13,
+      "que": "cola de la cinta",
+      "dur": null
+    },
+    {
+      "t": 6.29,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -13,
+      "que": "cola de la máquina",
+      "dur": null
+    },
+    {
+      "t": 7.34,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -13,
+      "que": "cola de la foto",
+      "dur": null
+    },
+    {
+      "t": 7.84,
+      "archivo": "assets/sfx/camara.mp3",
+      "db": -8,
+      "que": "foto",
+      "dur": null
+    },
+    {
+      "t": 8.51,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -11,
+      "que": "gimnasio vacío",
+      "dur": null
+    },
+    {
+      "t": 12.22,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -15,
+      "que": "rep",
+      "dur": null
+    },
+    {
+      "t": 13.32,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -15,
+      "que": "rep",
+      "dur": null
+    },
+    {
+      "t": 13.9,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -14,
+      "que": "no parar",
+      "dur": 1.4
+    },
+    {
+      "t": 14.233,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 15.77,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 15.92,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "d2": 0.12,
+    "reventar": 1.828,
+    "todo": 2.49,
+    "proposito": 3.64,
+    "cola1": 5.18,
+    "cinta": 5.65,
+    "cola2": 6.29,
+    "maquina": 6.84,
+    "cola3": 7.34,
+    "foto": 7.84,
+    "d19": 8.51,
+    "solo": 9.98,
+    "siempre": 10.87,
+    "secreto": 11.77,
+    "fuerte": 12.94,
+    "parar": 13.9,
+    "cuanto": 14.533,
+    "comenta": 15.67,
+    "fin": 16.263
+  }
+}
