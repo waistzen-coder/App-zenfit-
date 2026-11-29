@@ -1,0 +1,239 @@
+{
+  "duracion": 29.4,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.686,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "título",
+      "dur": null
+    },
+    {
+      "t": 1.954,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -14,
+      "que": "foco vacío",
+      "dur": 1.4
+    },
+    {
+      "t": 3.028,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -16,
+      "que": "no a todos",
+      "dur": null
+    },
+    {
+      "t": 3.66,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 6.66,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 8.83,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 9.762,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 12.18,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 13.861,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 16.651,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 20.715,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 22.735,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 24.925,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 18.395,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -11,
+      "que": "confesionario",
+      "dur": null
+    },
+    {
+      "t": 7.67,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "¡hola!",
+      "dur": null
+    },
+    {
+      "t": 8.108,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "salto",
+      "dur": null
+    },
+    {
+      "t": 10.338,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "sin abrir",
+      "dur": null
+    },
+    {
+      "t": 12.951,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -10,
+      "que": "cae del cielo",
+      "dur": null
+    },
+    {
+      "t": 13.251,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -9,
+      "que": "aterriza",
+      "dur": null
+    },
+    {
+      "t": 13.251,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -12,
+      "que": "llega Whey",
+      "dur": 1.6
+    },
+    {
+      "t": 13.861,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -14,
+      "que": "el nuevo",
+      "dur": null
+    },
+    {
+      "t": 16.97,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "qué fuerte",
+      "dur": null
+    },
+    {
+      "t": 24.257,
+      "archivo": "assets/sfx/punch.mp3",
+      "db": -13,
+      "que": "todos los días",
+      "dur": null
+    },
+    {
+      "t": 24.925,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -12,
+      "que": "¿quién ganará?",
+      "dur": null
+    },
+    {
+      "t": 26.55,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 28.137,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 28.287,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "VOTAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "armario": 0.686,
+    "nuevo": 1.954,
+    "gusta": 3.028,
+    "yo1": 3.66,
+    "vivo": 4.656,
+    "uno": 6.127,
+    "y2": 6.66,
+    "hola1": 7.67,
+    "energia": 8.108,
+    "ese": 8.83,
+    "omega": 9.762,
+    "nadie": 10.338,
+    "abierto": 11.068,
+    "y3": 12.18,
+    "entonces": 12.311,
+    "llego": 12.951,
+    "hola2": 13.861,
+    "whey": 14.796,
+    "proteina": 15.2,
+    "chocolate": 15.776,
+    "ay": 16.651,
+    "fuerte": 16.97,
+    "no": 18.395,
+    "fio": 18.62,
+    "viene": 18.905,
+    "sitio": 19.964,
+    "tranquila": 20.715,
+    "batido": 21.978,
+    "y4": 22.735,
+    "dias": 24.257,
+    "manana": 24.925,
+    "flaco": 25.62,
+    "elige": 26.096,
+    "quien": 26.85,
+    "vota": 27.549,
+    "comentarios": 28.037,
+    "fin": 28.834
+  }
+}

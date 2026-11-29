@@ -258,6 +258,7 @@ export async function construir(RAIZ, EP) {
     vec: { piel: "#8D5A3B", ropa: "#8E5BD9", pantalon: "#8E5BD9", tibia: "pantalon", zapato: "#EEE", pelo: "#1C1412", m0: 0.15, seed: 5.9, mangaLarga: true, genero: "f", coleta: true, peinado: "coleta" },
     gym: { piel: "#D9A27A", ropa: "#8C939C", pantalon: "#202327", tibia: "piel", zapato: "#E74C3C", pelo: "#2B1E16", m0: 0.5, seed: 8.8, sinMangas: true, peinado: "cinta", cinta: "#34C759" },
   };
+  for (const [id, r] of Object.entries(EP.ropa || {})) PJS[id] = { ...PJS[id], ...r };
   const PJ = {};
   for (const id of Object.keys(EP.actores)) PJ[id] = PJS[EP.actores[id].base || id];
   for (const o of EP.objetos) if (o.tipo === "nube") PJ[o.mini] = PJS[EP.actores[o.quien].base || o.quien];
@@ -450,6 +451,20 @@ export async function construir(RAIZ, EP) {
       }
       case "foco":
         return `<g id="o${o.i}" opacity="0"><path d="M${o.x - 70} ${o.y - (o.alto || 1500)} L${o.x + 70} ${o.y - (o.alto || 1500)} L${o.x + (o.ancho || 230)} ${o.y} L${o.x - (o.ancho || 230)} ${o.y} Z" fill="url(#cono)"/><ellipse cx="${o.x}" cy="${o.y}" rx="${o.ancho || 230}" ry="34" fill="#FFF6D8" opacity="0.35"/></g>`;
+      case "oscuro":
+        return `<rect id="o${o.i}" x="${o.x}" y="-900" width="${o.w || 1800}" height="3600" fill="${o.color || "#081228"}" opacity="0"/>`;
+      case "ventana": {
+        const w = o.w || 320, h = o.h || 270, x0 = o.x - w / 2, y0 = o.y - h / 2;
+        let copos = "";
+        for (let k = 0; k < 34; k++) copos += `<circle class="copo" r="${3 + (k % 3) * 2.2}" fill="#fff" opacity="0.9"/>`;
+        return `<g id="o${o.i}"><defs><clipPath id="o${o.i}-clip"><rect x="${x0}" y="${y0}" width="${w}" height="${h}"/></clipPath>
+          <linearGradient id="o${o.i}-noche" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B1430"/><stop offset="1" stop-color="#2C3E6B"/></linearGradient>
+          <linearGradient id="o${o.i}-alba" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6FA8DC"/><stop offset="1" stop-color="#F7C59F"/></linearGradient></defs>
+          <rect x="${x0 - 16}" y="${y0 - 16}" width="${w + 32}" height="${h + 32}" rx="12" fill="#E8ECF1"/>
+          <rect x="${x0}" y="${y0}" width="${w}" height="${h}" fill="url(#o${o.i}-noche)"/><rect id="o${o.i}-in" x="${x0}" y="${y0}" width="${w}" height="${h}" fill="url(#o${o.i}-alba)" opacity="0"/>
+          <g clip-path="url(#o${o.i}-clip)"><g id="o${o.i}-fx">${copos}</g><rect x="${x0}" y="${y0 + h - 34}" width="${w}" height="40" rx="14" fill="#F4F7FB"/></g>
+          <rect x="${o.x - 6}" y="${y0}" width="12" height="${h}" fill="#E8ECF1"/><rect x="${x0}" y="${o.y - 6}" width="${w}" height="12" fill="#E8ECF1"/></g>`;
+      }
       case "icono":
         return `<g id="o${o.i}" opacity="0"><g id="o${o.i}-in">${icono(o.icono, 0, 0, o.size || 160, o.color || C.rojo)}</g></g>`;
       case "corazones":
@@ -550,7 +565,7 @@ export async function construir(RAIZ, EP) {
   ${calle()}
   ${tienda()}
   ${gimnasio()}
-  ${E_.filter((o) => ["cinta", "noche", "cocina", "calendario", "confesionario"].includes(o.tipo)).map(objetoSVG).join("")}
+  ${E_.filter((o) => ["cinta", "noche", "cocina", "calendario", "confesionario", "ventana"].includes(o.tipo)).map(objetoSVG).join("")}
   ${Object.keys(EP.actores).filter((id) => EP.actores[id].detras).map(personaje).join("")}
   ${mostrador()}
   ${productoSVG()}
@@ -559,7 +574,7 @@ export async function construir(RAIZ, EP) {
   <rect x="300" y="1760" width="4200" height="60" fill="url(#brillo-suelo)"/>
   ${E_.filter((o) => o.tipo === "estelas").map(objetoSVG).join("")}
   ${Object.keys(EP.actores).filter((id) => !EP.actores[id].detras).map(personaje).join("")}
-  ${E_.filter((o) => !["cinta", "noche", "estelas", "cocina", "calendario", "confesionario"].includes(o.tipo)).map(objetoSVG).join("")}
+  ${E_.filter((o) => !["cinta", "noche", "estelas", "cocina", "calendario", "confesionario", "ventana"].includes(o.tipo)).map(objetoSVG).join("")}
   ${validarTarjetas(CARDS).map(tarjetaSVG).join("")}
   ${EP.veredicto ? veredictoSVG() : ""}
   ${ctaSVG()}

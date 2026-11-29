@@ -86,7 +86,7 @@
   };
   const BRAZOS = {
     abajo: { L: 14, R: -14 }, triste: { L: 4, R: -4 }, arriba: { L: 150, R: -150 }, saludo: { L: 14, R: -150 },
-    senala: { L: 14, R: -98 }, dedo: { L: 14, R: -165 }, posa: { L: 122, R: -122 }, jarras: { L: 42, R: -42 }, abiertos: { L: 100, R: -100 },
+    senala: { L: 14, R: -98 }, izq: { L: 98, R: -14 }, dedo: { L: 14, R: -165 }, posa: { L: 122, R: -122 }, jarras: { L: 42, R: -42 }, abiertos: { L: 100, R: -100 },
   };
   const escalones = (keys, tabla, d, e) => {
     if (!keys.length) return [];
@@ -126,6 +126,8 @@
       if (r.saltos.some((v) => v == null || Number.isNaN(v))) throw new Error("bote: salto raro");
     }
     if (o.tipo === "calendario") r.dias = resolver(o.dias);
+    if (o.nivel) r.nivelK = resolver(o.nivel);
+    if (o.alba) r.albaK = resolver(o.alba);
     if (r.t0 == null || Number.isNaN(r.t0) || Number.isNaN(r.t1)) throw new Error(`objeto ${i} (${o.tipo}): momento raro`);
     return r;
   });
@@ -436,7 +438,8 @@
           const p = pop(t, o.t0, 0.32);
           setOp(g.root, p.o * popOut(t, o.t1, 0.2));
           const lat = o.late ? 1 + 0.08 * Math.max(0, Math.sin(t * 9)) : 1;
-          g.root.setAttribute("transform", `translate(${f2(px)} ${f2(py + Math.sin(t * 3) * 6)}) rotate(${f2(o.rot ?? 0)}) scale(${f2(p.s * lat)})`);
+          const vibra = o.tiembla && t >= o.t0 && t < o.t1 ? Math.sin(t * 46) * 12 : 0;
+          g.root.setAttribute("transform", `translate(${f2(px)} ${f2(py + Math.sin(t * 3) * 6)}) rotate(${f2((o.rot ?? 0) + vibra)}) scale(${f2(p.s * lat)})`);
         } else {
           setOp(g.root, vis);
           g.root.setAttribute("transform", `translate(${f2(px)} ${f2(py)})`);
@@ -446,6 +449,21 @@
             setOp(el, Math.sin(Math.PI * u));
           });
         }
+      } else if (o.tipo === "oscuro") {
+        setOp(g.root, Kd(t, o.nivelK || [], 0));
+      } else if (o.tipo === "ventana") {
+        // nieve que cae dentro de la ventana y el cielo que pasa de noche a amanecer
+        setOp(g.root, 1);
+        if (g.in) setOp(g.in, Kd(t, o.albaK || [], 0));
+        const w = o.w || 320, h = o.h || 270, x0 = o.x - w / 2, y0 = o.y - h / 2;
+        const copos = g.copos || (g.copos = [...g.root.querySelectorAll(".copo")]);
+        copos.forEach((el, k) => {
+          const v = 60 + (k % 5) * 22;
+          const y = y0 - 10 + ((((k * 37) % (h + 20)) + t * v) % (h + 20));
+          const x = x0 + ((k * 53) % w) + Math.sin(t * 1.3 + k) * 10;
+          el.setAttribute("cx", f2(x));
+          el.setAttribute("cy", f2(y));
+        });
       } else if (o.tipo === "foco") {
         setOp(g.root, visible(o, t, 0.25, 0.3) * (0.85 + 0.15 * Math.sin(t * 7)));
       } else if (o.tipo === "telarana") {

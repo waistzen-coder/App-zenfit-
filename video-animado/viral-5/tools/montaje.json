@@ -1,0 +1,77 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Hoy, en El Armario: llega alguien nuevo… y no a todos les gusta.",
+   "inicio": 0.12,
+   "fin": 3.42
+  },
+  {
+   "n": 2,
+   "texto": "Yo soy la creatina. Vivo aquí desde el día uno.",
+   "inicio": 3.66,
+   "fin": 6.42
+  },
+  {
+   "n": 3,
+   "texto": "¡Y yo el pre-entreno! ¡Hola! ¡Qué energía!",
+   "inicio": 6.66,
+   "fin": 8.59
+  },
+  {
+   "n": 4,
+   "texto": "Ese de ahí es el omega 3. Nadie lo ha abierto nunca.",
+   "inicio": 8.83,
+   "fin": 11.94
+  },
+  {
+   "n": 5,
+   "texto": "Y entonces… llegó él.",
+   "inicio": 12.18,
+   "fin": 13.621
+  },
+  {
+   "n": 6,
+   "texto": "Hola, peña. Soy Whey. Proteína de chocolate.",
+   "inicio": 13.861,
+   "fin": 16.411
+  },
+  {
+   "n": 7,
+   "texto": "¡Ay, qué fuerte, qué fuerte!",
+   "inicio": 16.651,
+   "fin": 18.155
+  },
+  {
+   "n": 8,
+   "texto": "No me fío. Viene a quitarme el sitio.",
+   "inicio": 18.395,
+   "fin": 20.475
+  },
+  {
+   "n": 9,
+   "texto": "Tranquila. Yo voy en el batido.",
+   "inicio": 20.715,
+   "fin": 22.495
+  },
+  {
+   "n": 10,
+   "texto": "¿Y yo qué? ¡Yo voy todos los días!",
+   "inicio": 22.735,
+   "fin": 24.685
+  },
+  {
+   "n": 11,
+   "texto": "Mañana, el flaco elige.",
+   "inicio": 24.925,
+   "fin": 26.494
+  },
+  {
+   "n": 12,
+   "texto": "¿A quién se toma? Vota en comentarios.",
+   "inicio": 26.734,
+   "fin": 28.834
+  }
+ ],
+ "duracion": 29.384
+}
