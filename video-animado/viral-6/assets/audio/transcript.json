@@ -1,0 +1,350 @@
+[
+ {
+  "text": "El",
+  "start": 0.12,
+  "end": 0.21,
+  "frase": 1
+ },
+ {
+  "text": "flaco",
+  "start": 0.22,
+  "end": 0.661,
+  "frase": 1
+ },
+ {
+  "text": "ha",
+  "start": 0.671,
+  "end": 0.784,
+  "frase": 1
+ },
+ {
+  "text": "empezado",
+  "start": 0.794,
+  "end": 1.3,
+  "frase": 1
+ },
+ {
+  "text": "su",
+  "start": 1.31,
+  "end": 1.53,
+  "frase": 1
+ },
+ {
+  "text": "winter",
+  "start": 1.54,
+  "end": 1.906,
+  "frase": 1
+ },
+ {
+  "text": "arc.",
+  "start": 1.916,
+  "end": 2.11,
+  "frase": 1
+ },
+ {
+  "text": "Día",
+  "start": 2.35,
+  "end": 2.57,
+  "frase": 2
+ },
+ {
+  "text": "uno:",
+  "start": 2.58,
+  "end": 2.89,
+  "frase": 2
+ },
+ {
+  "text": "seis",
+  "start": 2.9,
+  "end": 3.238,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 3.248,
+  "end": 3.328,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 3.338,
+  "end": 3.426,
+  "frase": 2
+ },
+ {
+  "text": "mañana,",
+  "start": 3.436,
+  "end": 3.88,
+  "frase": 2
+ },
+ {
+  "text": "motivadísimo.",
+  "start": 3.89,
+  "end": 4.68,
+  "frase": 2
+ },
+ {
+  "text": "Día",
+  "start": 4.92,
+  "end": 5.12,
+  "frase": 3
+ },
+ {
+  "text": "tres:",
+  "start": 5.13,
+  "end": 5.629,
+  "frase": 3
+ },
+ {
+  "text": "hace",
+  "start": 5.639,
+  "end": 5.857,
+  "frase": 3
+ },
+ {
+  "text": "frío.",
+  "start": 5.867,
+  "end": 6.119,
+  "frase": 3
+ },
+ {
+  "text": "Mucho",
+  "start": 6.129,
+  "end": 6.42,
+  "frase": 3
+ },
+ {
+  "text": "frío.",
+  "start": 6.43,
+  "end": 6.87,
+  "frase": 3
+ },
+ {
+  "text": "Día",
+  "start": 7.11,
+  "end": 7.25,
+  "frase": 4
+ },
+ {
+  "text": "siete:",
+  "start": 7.26,
+  "end": 7.73,
+  "frase": 4
+ },
+ {
+  "text": "suena",
+  "start": 7.74,
+  "end": 8.123,
+  "frase": 4
+ },
+ {
+  "text": "la",
+  "start": 8.133,
+  "end": 8.327,
+  "frase": 4
+ },
+ {
+  "text": "alarma…",
+  "start": 8.337,
+  "end": 8.75,
+  "frase": 4
+ },
+ {
+  "text": "y",
+  "start": 8.76,
+  "end": 8.82,
+  "frase": 4
+ },
+ {
+  "text": "se",
+  "start": 8.83,
+  "end": 8.985,
+  "frase": 4
+ },
+ {
+  "text": "levanta",
+  "start": 8.995,
+  "end": 9.459,
+  "frase": 4
+ },
+ {
+  "text": "igual.",
+  "start": 9.469,
+  "end": 9.79,
+  "frase": 4
+ },
+ {
+  "text": "Día",
+  "start": 10.03,
+  "end": 10.19,
+  "frase": 5
+ },
+ {
+  "text": "catorce:",
+  "start": 10.2,
+  "end": 10.885,
+  "frase": 5
+ },
+ {
+  "text": "ya",
+  "start": 10.895,
+  "end": 11.024,
+  "frase": 5
+ },
+ {
+  "text": "no",
+  "start": 11.034,
+  "end": 11.153,
+  "frase": 5
+ },
+ {
+  "text": "lo",
+  "start": 11.163,
+  "end": 11.282,
+  "frase": 5
+ },
+ {
+  "text": "piensa.",
+  "start": 11.292,
+  "end": 11.703,
+  "frase": 5
+ },
+ {
+  "text": "Va.",
+  "start": 11.713,
+  "end": 11.89,
+  "frase": 5
+ },
+ {
+  "text": "Su",
+  "start": 12.13,
+  "end": 12.238,
+  "frase": 6
+ },
+ {
+  "text": "cacito",
+  "start": 12.248,
+  "end": 12.585,
+  "frase": 6
+ },
+ {
+  "text": "de",
+  "start": 12.595,
+  "end": 12.688,
+  "frase": 6
+ },
+ {
+  "text": "creatina,",
+  "start": 12.698,
+  "end": 13.36,
+  "frase": 6
+ },
+ {
+  "text": "todos",
+  "start": 13.37,
+  "end": 13.665,
+  "frase": 6
+ },
+ {
+  "text": "los",
+  "start": 13.675,
+  "end": 13.907,
+  "frase": 6
+ },
+ {
+  "text": "días.",
+  "start": 13.917,
+  "end": 14.27,
+  "frase": 6
+ },
+ {
+  "text": "Sin",
+  "start": 14.28,
+  "end": 14.451,
+  "frase": 6
+ },
+ {
+  "text": "excusas.",
+  "start": 14.461,
+  "end": 15.085,
+  "frase": 6
+ },
+ {
+  "text": "Día",
+  "start": 15.325,
+  "end": 15.52,
+  "frase": 7
+ },
+ {
+  "text": "treinta:",
+  "start": 15.53,
+  "end": 16.104,
+  "frase": 7
+ },
+ {
+  "text": "el",
+  "start": 16.114,
+  "end": 16.19,
+  "frase": 7
+ },
+ {
+  "text": "frío",
+  "start": 16.2,
+  "end": 16.46,
+  "frase": 7
+ },
+ {
+  "text": "sigue.",
+  "start": 16.47,
+  "end": 16.82,
+  "frase": 7
+ },
+ {
+  "text": "Él",
+  "start": 16.83,
+  "end": 16.97,
+  "frase": 7
+ },
+ {
+  "text": "también.",
+  "start": 16.98,
+  "end": 17.45,
+  "frase": 7
+ },
+ {
+  "text": "¿Empiezas",
+  "start": 17.69,
+  "end": 18.184,
+  "frase": 8
+ },
+ {
+  "text": "el",
+  "start": 18.194,
+  "end": 18.36,
+  "frase": 8
+ },
+ {
+  "text": "tuyo?",
+  "start": 18.37,
+  "end": 18.84,
+  "frase": 8
+ },
+ {
+  "text": "Comenta",
+  "start": 18.85,
+  "end": 19.261,
+  "frase": 8
+ },
+ {
+  "text": "«día",
+  "start": 19.271,
+  "end": 19.581,
+  "frase": 8
+ },
+ {
+  "text": "uno».",
+  "start": 19.591,
+  "end": 19.899,
+  "frase": 8
+ }
+]

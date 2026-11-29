@@ -83,6 +83,7 @@
     sorpresa: { cy: -20, cr: 0, c: 0, a: 26, w: 26, ojo: 1.2, pu: 0.7 },
     aburrida: { cy: 6, cr: 0, c: -4, a: 0, w: 32, ojo: 0.45, pu: 1 },
     seria: { cy: 4, cr: 8, c: 0, a: 0, w: 38, ojo: 1, pu: 1 },
+    dormida: { cy: 8, cr: 0, c: 3, a: 0, w: 26, ojo: 0.06, pu: 1 },
   };
   const BRAZOS = {
     abajo: { L: 14, R: -14 }, triste: { L: 4, R: -4 }, arriba: { L: 150, R: -150 }, saludo: { L: 14, R: -150 },
@@ -271,7 +272,8 @@
       } else if (o.tipo === "noche") {
         setOp(g.root, vis);
       } else if (o.tipo === "zzz" || o.tipo === "gotas" || o.tipo === "rayos" || o.tipo === "brillos") {
-        const h = cabeza(o.quien);
+        // pegado a un personaje (quien) o a un bote (bote: índice del objeto)
+        const h = o.bote != null && BOTES[o.bote] ? { x: BOTES[o.bote].x, y: BOTES[o.bote].y - 300 * BOTES[o.bote].s } : cabeza(o.quien);
         setOp(g.root, vis);
         g.root.setAttribute("transform", `translate(${f2(h.x + (o.dx ?? 0))} ${f2(h.y + (o.dy ?? 0))})`);
         g.items.forEach((el, k) => {

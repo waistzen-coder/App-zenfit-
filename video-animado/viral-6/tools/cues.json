@@ -1,0 +1,175 @@
+{
+  "duracion": 20.433333333333334,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.54,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -14,
+      "que": "winter arc",
+      "dur": null
+    },
+    {
+      "t": 2.35,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -12,
+      "que": "día 1",
+      "dur": null
+    },
+    {
+      "t": 2.9,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "las seis",
+      "dur": null
+    },
+    {
+      "t": 3.89,
+      "archivo": "assets/sfx/punch.mp3",
+      "db": -13,
+      "que": "motivadísimo",
+      "dur": null
+    },
+    {
+      "t": 4.92,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -12,
+      "que": "día 3",
+      "dur": null
+    },
+    {
+      "t": 5.867,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -15,
+      "que": "frío",
+      "dur": null
+    },
+    {
+      "t": 7.11,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -12,
+      "que": "día 7",
+      "dur": null
+    },
+    {
+      "t": 7.74,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -12,
+      "que": "alarma",
+      "dur": null
+    },
+    {
+      "t": 8.09,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -13,
+      "que": "alarma",
+      "dur": null
+    },
+    {
+      "t": 8.995,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -14,
+      "que": "se levanta",
+      "dur": null
+    },
+    {
+      "t": 10.03,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -12,
+      "que": "día 14",
+      "dur": null
+    },
+    {
+      "t": 11.713,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -12,
+      "que": "se va",
+      "dur": null
+    },
+    {
+      "t": 11.68,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -14,
+      "que": "vuelve",
+      "dur": null
+    },
+    {
+      "t": 12.248,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "cacito",
+      "dur": null
+    },
+    {
+      "t": 13.37,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "batido",
+      "dur": null
+    },
+    {
+      "t": 15.325,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -11,
+      "que": "día 30",
+      "dur": null
+    },
+    {
+      "t": 15.525,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -14,
+      "que": "amanece",
+      "dur": 1.4
+    },
+    {
+      "t": 17.39,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 18.95,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 19.1,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "flaco": 0.22,
+    "winter": 1.54,
+    "dia1": 2.35,
+    "seis": 2.9,
+    "motivadisimo": 3.89,
+    "dia3": 4.92,
+    "frio1": 5.867,
+    "dia7": 7.11,
+    "suena": 7.74,
+    "alarma": 8.337,
+    "levanta": 8.995,
+    "dia14": 10.03,
+    "va": 11.713,
+    "su2": 12.13,
+    "cacito": 12.248,
+    "todos": 13.37,
+    "sin": 14.28,
+    "dia30": 15.325,
+    "tambien": 16.98,
+    "empiezas": 17.69,
+    "comenta": 18.85,
+    "fin": 19.899
+  }
+}

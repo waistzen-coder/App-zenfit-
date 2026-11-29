@@ -1,0 +1,53 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "El flaco ha empezado su winter arc.",
+   "inicio": 0.12,
+   "fin": 2.11
+  },
+  {
+   "n": 2,
+   "texto": "Día uno: seis de la mañana, motivadísimo.",
+   "inicio": 2.35,
+   "fin": 4.68
+  },
+  {
+   "n": 3,
+   "texto": "Día tres: hace frío. Mucho frío.",
+   "inicio": 4.92,
+   "fin": 6.87
+  },
+  {
+   "n": 4,
+   "texto": "Día siete: suena la alarma… y se levanta igual.",
+   "inicio": 7.11,
+   "fin": 9.79
+  },
+  {
+   "n": 5,
+   "texto": "Día catorce: ya no lo piensa. Va.",
+   "inicio": 10.03,
+   "fin": 11.89
+  },
+  {
+   "n": 6,
+   "texto": "Su cacito de creatina, todos los días. Sin excusas.",
+   "inicio": 12.13,
+   "fin": 15.085
+  },
+  {
+   "n": 7,
+   "texto": "Día treinta: el frío sigue. Él también.",
+   "inicio": 15.325,
+   "fin": 17.45
+  },
+  {
+   "n": 8,
+   "texto": "¿Empiezas el tuyo? Comenta «día uno».",
+   "inicio": 17.69,
+   "fin": 19.899
+  }
+ ],
+ "duracion": 20.449
+}
