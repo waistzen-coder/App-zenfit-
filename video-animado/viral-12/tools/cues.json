@@ -1,0 +1,109 @@
+{
+  "duracion": 20.533333333333335,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.567,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "¡pero bueno!",
+      "dur": null
+    },
+    {
+      "t": 5.091,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "tarjeta",
+      "dur": null
+    },
+    {
+      "t": 9.12,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila rendimiento",
+      "dur": null
+    },
+    {
+      "t": 9.27,
+      "archivo": "assets/sfx/punch.mp3",
+      "db": -15,
+      "que": "bíceps",
+      "dur": null
+    },
+    {
+      "t": 12.253,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -12,
+      "que": "se imagina enorme",
+      "dur": null
+    },
+    {
+      "t": 12.703,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -13,
+      "que": "gigante",
+      "dur": null
+    },
+    {
+      "t": 13.421,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "años",
+      "dur": null
+    },
+    {
+      "t": 15.847,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "cada vez más chicas",
+      "dur": null
+    },
+    {
+      "t": 17.605,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 19.279,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 19.429,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "que1": 0.12,
+    "hombres": 1.217,
+    "pero": 1.567,
+    "tu": 2.47,
+    "musculo": 2.59,
+    "chica": 4.52,
+    "dosis": 5.091,
+    "tres": 6.23,
+    "y": 7.6,
+    "rendimiento": 9.12,
+    "ponerte": 11.755,
+    "enorme": 12.253,
+    "anos": 13.421,
+    "cacito": 14.483,
+    "cada": 15.155,
+    "chicas": 15.847,
+    "otra": 17.905,
+    "comentarios": 19.179,
+    "fin": 19.985
+  }
+}

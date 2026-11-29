@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Que si soy solo para hombres? ¡Pero bueno!",
+   "inicio": 0.12,
+   "fin": 2.23
+  },
+  {
+   "n": 2,
+   "texto": "Tu músculo no sabe si eres chico o chica.",
+   "inicio": 2.47,
+   "fin": 4.72
+  },
+  {
+   "n": 3,
+   "texto": "La dosis es la misma: tres gramos al día.",
+   "inicio": 4.96,
+   "fin": 7.36
+  },
+  {
+   "n": 4,
+   "texto": "Y lo que hago, también: más rendimiento en esfuerzos cortos e intensos.",
+   "inicio": 7.6,
+   "fin": 11.515
+  },
+  {
+   "n": 5,
+   "texto": "¿Ponerte enorme? Eso cuesta años de entreno, no un cacito.",
+   "inicio": 11.755,
+   "fin": 14.915
+  },
+  {
+   "n": 6,
+   "texto": "Cada vez más chicas me toman. Por algo será.",
+   "inicio": 15.155,
+   "fin": 17.665
+  },
+  {
+   "n": 7,
+   "texto": "¿Otra duda? Pregunta en comentarios.",
+   "inicio": 17.905,
+   "fin": 19.985
+  }
+ ],
+ "duracion": 20.535
+}

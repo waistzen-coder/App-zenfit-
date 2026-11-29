@@ -1,0 +1,374 @@
+[
+ {
+  "text": "¿Que",
+  "start": 0.12,
+  "end": 0.2,
+  "frase": 1
+ },
+ {
+  "text": "si",
+  "start": 0.21,
+  "end": 0.34,
+  "frase": 1
+ },
+ {
+  "text": "soy",
+  "start": 0.35,
+  "end": 0.58,
+  "frase": 1
+ },
+ {
+  "text": "solo",
+  "start": 0.59,
+  "end": 0.94,
+  "frase": 1
+ },
+ {
+  "text": "para",
+  "start": 0.95,
+  "end": 1.207,
+  "frase": 1
+ },
+ {
+  "text": "hombres?",
+  "start": 1.217,
+  "end": 1.557,
+  "frase": 1
+ },
+ {
+  "text": "¡Pero",
+  "start": 1.567,
+  "end": 1.811,
+  "frase": 1
+ },
+ {
+  "text": "bueno!",
+  "start": 1.821,
+  "end": 2.23,
+  "frase": 1
+ },
+ {
+  "text": "Tu",
+  "start": 2.47,
+  "end": 2.58,
+  "frase": 2
+ },
+ {
+  "text": "músculo",
+  "start": 2.59,
+  "end": 3.039,
+  "frase": 2
+ },
+ {
+  "text": "no",
+  "start": 3.049,
+  "end": 3.15,
+  "frase": 2
+ },
+ {
+  "text": "sabe",
+  "start": 3.16,
+  "end": 3.48,
+  "frase": 2
+ },
+ {
+  "text": "si",
+  "start": 3.49,
+  "end": 3.714,
+  "frase": 2
+ },
+ {
+  "text": "eres",
+  "start": 3.724,
+  "end": 3.95,
+  "frase": 2
+ },
+ {
+  "text": "chico",
+  "start": 3.96,
+  "end": 4.28,
+  "frase": 2
+ },
+ {
+  "text": "o",
+  "start": 4.29,
+  "end": 4.51,
+  "frase": 2
+ },
+ {
+  "text": "chica.",
+  "start": 4.52,
+  "end": 4.72,
+  "frase": 2
+ },
+ {
+  "text": "La",
+  "start": 4.96,
+  "end": 5.081,
+  "frase": 3
+ },
+ {
+  "text": "dosis",
+  "start": 5.091,
+  "end": 5.443,
+  "frase": 3
+ },
+ {
+  "text": "es",
+  "start": 5.453,
+  "end": 5.582,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 5.592,
+  "end": 5.695,
+  "frase": 3
+ },
+ {
+  "text": "misma:",
+  "start": 5.705,
+  "end": 6.22,
+  "frase": 3
+ },
+ {
+  "text": "tres",
+  "start": 6.23,
+  "end": 6.466,
+  "frase": 3
+ },
+ {
+  "text": "gramos",
+  "start": 6.476,
+  "end": 6.865,
+  "frase": 3
+ },
+ {
+  "text": "al",
+  "start": 6.875,
+  "end": 7.031,
+  "frase": 3
+ },
+ {
+  "text": "día.",
+  "start": 7.041,
+  "end": 7.36,
+  "frase": 3
+ },
+ {
+  "text": "Y",
+  "start": 7.6,
+  "end": 7.66,
+  "frase": 4
+ },
+ {
+  "text": "lo",
+  "start": 7.67,
+  "end": 7.8,
+  "frase": 4
+ },
+ {
+  "text": "que",
+  "start": 7.81,
+  "end": 7.948,
+  "frase": 4
+ },
+ {
+  "text": "hago,",
+  "start": 7.958,
+  "end": 8.33,
+  "frase": 4
+ },
+ {
+  "text": "también:",
+  "start": 8.34,
+  "end": 9.04,
+  "frase": 4
+ },
+ {
+  "text": "más",
+  "start": 9.05,
+  "end": 9.11,
+  "frase": 4
+ },
+ {
+  "text": "rendimiento",
+  "start": 9.12,
+  "end": 9.69,
+  "frase": 4
+ },
+ {
+  "text": "en",
+  "start": 9.7,
+  "end": 9.841,
+  "frase": 4
+ },
+ {
+  "text": "esfuerzos",
+  "start": 9.851,
+  "end": 10.366,
+  "frase": 4
+ },
+ {
+  "text": "cortos",
+  "start": 10.376,
+  "end": 10.788,
+  "frase": 4
+ },
+ {
+  "text": "e",
+  "start": 10.798,
+  "end": 10.903,
+  "frase": 4
+ },
+ {
+  "text": "intensos.",
+  "start": 10.913,
+  "end": 11.515,
+  "frase": 4
+ },
+ {
+  "text": "¿Ponerte",
+  "start": 11.755,
+  "end": 12.243,
+  "frase": 5
+ },
+ {
+  "text": "enorme?",
+  "start": 12.253,
+  "end": 12.74,
+  "frase": 5
+ },
+ {
+  "text": "Eso",
+  "start": 12.75,
+  "end": 13.03,
+  "frase": 5
+ },
+ {
+  "text": "cuesta",
+  "start": 13.04,
+  "end": 13.411,
+  "frase": 5
+ },
+ {
+  "text": "años",
+  "start": 13.421,
+  "end": 13.629,
+  "frase": 5
+ },
+ {
+  "text": "de",
+  "start": 13.639,
+  "end": 13.741,
+  "frase": 5
+ },
+ {
+  "text": "entreno,",
+  "start": 13.751,
+  "end": 14.251,
+  "frase": 5
+ },
+ {
+  "text": "no",
+  "start": 14.261,
+  "end": 14.4,
+  "frase": 5
+ },
+ {
+  "text": "un",
+  "start": 14.41,
+  "end": 14.473,
+  "frase": 5
+ },
+ {
+  "text": "cacito.",
+  "start": 14.483,
+  "end": 14.915,
+  "frase": 5
+ },
+ {
+  "text": "Cada",
+  "start": 15.155,
+  "end": 15.376,
+  "frase": 6
+ },
+ {
+  "text": "vez",
+  "start": 15.386,
+  "end": 15.576,
+  "frase": 6
+ },
+ {
+  "text": "más",
+  "start": 15.586,
+  "end": 15.837,
+  "frase": 6
+ },
+ {
+  "text": "chicas",
+  "start": 15.847,
+  "end": 16.233,
+  "frase": 6
+ },
+ {
+  "text": "me",
+  "start": 16.243,
+  "end": 16.4,
+  "frase": 6
+ },
+ {
+  "text": "toman.",
+  "start": 16.41,
+  "end": 16.85,
+  "frase": 6
+ },
+ {
+  "text": "Por",
+  "start": 16.86,
+  "end": 16.978,
+  "frase": 6
+ },
+ {
+  "text": "algo",
+  "start": 16.988,
+  "end": 17.24,
+  "frase": 6
+ },
+ {
+  "text": "será.",
+  "start": 17.25,
+  "end": 17.665,
+  "frase": 6
+ },
+ {
+  "text": "¿Otra",
+  "start": 17.905,
+  "end": 18.159,
+  "frase": 7
+ },
+ {
+  "text": "duda?",
+  "start": 18.169,
+  "end": 18.433,
+  "frase": 7
+ },
+ {
+  "text": "Pregunta",
+  "start": 18.443,
+  "end": 19.02,
+  "frase": 7
+ },
+ {
+  "text": "en",
+  "start": 19.03,
+  "end": 19.169,
+  "frase": 7
+ },
+ {
+  "text": "comentarios.",
+  "start": 19.179,
+  "end": 19.985,
+  "frase": 7
+ }
+]
