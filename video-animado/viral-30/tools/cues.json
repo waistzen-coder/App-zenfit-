@@ -1,0 +1,121 @@
+{
+  "duracion": 21.6,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 2.69,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "el que pregunta",
+      "dur": null
+    },
+    {
+      "t": 5.89,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -16,
+      "que": "vueltas",
+      "dur": null
+    },
+    {
+      "t": 7.88,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -12,
+      "que": "¿te queda mucho?",
+      "dur": null
+    },
+    {
+      "t": 10.13,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -13,
+      "que": "repetición 1",
+      "dur": null
+    },
+    {
+      "t": 10.971,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -12,
+      "que": "¿y ahora?",
+      "dur": null
+    },
+    {
+      "t": 12.651,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -16,
+      "que": "otra vuelta",
+      "dur": null
+    },
+    {
+      "t": 14.237,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -13,
+      "que": "tercera vuelta",
+      "dur": null
+    },
+    {
+      "t": 15.551,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 18.46,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "haz otra cosa",
+      "dur": null
+    },
+    {
+      "t": 18.821,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 20.4,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 20.55,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "gym1": 1.109,
+    "seis": 1.706,
+    "pregunta1": 2.69,
+    "aqui": 4.49,
+    "vueltas": 5.89,
+    "presa": 7.23,
+    "te2": 7.88,
+    "queda2": 8.08,
+    "ella": 9.231,
+    "empezar": 10.13,
+    "y5": 10.971,
+    "ahora": 11.152,
+    "queda3": 11.64,
+    "treinta": 12.651,
+    "tercera": 14.237,
+    "vuelta": 14.763,
+    "consejo": 15.551,
+    "pregunta2": 16.19,
+    "vez": 16.939,
+    "mientras": 17.26,
+    "cosa": 18.46,
+    "conoces": 19.121,
+    "etiquetalo": 20.3,
+    "fin": 21.051
+  }
+}

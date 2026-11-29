@@ -1,0 +1,320 @@
+[
+ {
+  "text": "Tipos",
+  "start": 0.12,
+  "end": 0.468,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.478,
+  "end": 0.588,
+  "frase": 1
+ },
+ {
+  "text": "gente",
+  "start": 0.598,
+  "end": 0.908,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 0.918,
+  "end": 1.099,
+  "frase": 1
+ },
+ {
+  "text": "gym.",
+  "start": 1.109,
+  "end": 1.31,
+  "frase": 1
+ },
+ {
+  "text": "Número",
+  "start": 1.32,
+  "end": 1.696,
+  "frase": 1
+ },
+ {
+  "text": "seis:",
+  "start": 1.706,
+  "end": 2.31,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 2.32,
+  "end": 2.51,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 2.52,
+  "end": 2.68,
+  "frase": 1
+ },
+ {
+  "text": "pregunta",
+  "start": 2.69,
+  "end": 3.16,
+  "frase": 1
+ },
+ {
+  "text": "si",
+  "start": 3.17,
+  "end": 3.36,
+  "frase": 1
+ },
+ {
+  "text": "te",
+  "start": 3.37,
+  "end": 3.52,
+  "frase": 1
+ },
+ {
+  "text": "queda",
+  "start": 3.53,
+  "end": 3.781,
+  "frase": 1
+ },
+ {
+  "text": "mucho.",
+  "start": 3.791,
+  "end": 4.25,
+  "frase": 1
+ },
+ {
+  "text": "Aquí",
+  "start": 4.49,
+  "end": 4.725,
+  "frase": 2
+ },
+ {
+  "text": "lo",
+  "start": 4.735,
+  "end": 4.879,
+  "frase": 2
+ },
+ {
+  "text": "vemos,",
+  "start": 4.889,
+  "end": 5.527,
+  "frase": 2
+ },
+ {
+  "text": "dando",
+  "start": 5.537,
+  "end": 5.88,
+  "frase": 2
+ },
+ {
+  "text": "vueltas",
+  "start": 5.89,
+  "end": 6.407,
+  "frase": 2
+ },
+ {
+  "text": "alrededor",
+  "start": 6.417,
+  "end": 6.895,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 6.905,
+  "end": 7.0,
+  "frase": 2
+ },
+ {
+  "text": "su",
+  "start": 7.01,
+  "end": 7.22,
+  "frase": 2
+ },
+ {
+  "text": "presa.",
+  "start": 7.23,
+  "end": 7.64,
+  "frase": 2
+ },
+ {
+  "text": "¿Te",
+  "start": 7.88,
+  "end": 8.07,
+  "frase": 3
+ },
+ {
+  "text": "queda",
+  "start": 8.08,
+  "end": 8.376,
+  "frase": 3
+ },
+ {
+  "text": "mucho?",
+  "start": 8.386,
+  "end": 8.991,
+  "frase": 3
+ },
+ {
+  "text": "Ella",
+  "start": 9.231,
+  "end": 9.624,
+  "frase": 4
+ },
+ {
+  "text": "acaba",
+  "start": 9.634,
+  "end": 9.945,
+  "frase": 4
+ },
+ {
+  "text": "de",
+  "start": 9.955,
+  "end": 10.12,
+  "frase": 4
+ },
+ {
+  "text": "empezar.",
+  "start": 10.13,
+  "end": 10.731,
+  "frase": 4
+ },
+ {
+  "text": "¿Y",
+  "start": 10.971,
+  "end": 11.142,
+  "frase": 5
+ },
+ {
+  "text": "ahora?",
+  "start": 11.152,
+  "end": 11.48,
+  "frase": 5
+ },
+ {
+  "text": "¿Te",
+  "start": 11.49,
+  "end": 11.63,
+  "frase": 5
+ },
+ {
+  "text": "queda",
+  "start": 11.64,
+  "end": 11.904,
+  "frase": 5
+ },
+ {
+  "text": "mucho?",
+  "start": 11.914,
+  "end": 12.411,
+  "frase": 5
+ },
+ {
+  "text": "Treinta",
+  "start": 12.651,
+  "end": 13.08,
+  "frase": 6
+ },
+ {
+  "text": "segundos",
+  "start": 13.09,
+  "end": 13.676,
+  "frase": 6
+ },
+ {
+  "text": "después.",
+  "start": 13.686,
+  "end": 14.227,
+  "frase": 6
+ },
+ {
+  "text": "Tercera",
+  "start": 14.237,
+  "end": 14.753,
+  "frase": 6
+ },
+ {
+  "text": "vuelta.",
+  "start": 14.763,
+  "end": 15.311,
+  "frase": 6
+ },
+ {
+  "text": "Consejo:",
+  "start": 15.551,
+  "end": 16.18,
+  "frase": 7
+ },
+ {
+  "text": "pregunta",
+  "start": 16.19,
+  "end": 16.73,
+  "frase": 7
+ },
+ {
+  "text": "una",
+  "start": 16.74,
+  "end": 16.929,
+  "frase": 7
+ },
+ {
+  "text": "vez…",
+  "start": 16.939,
+  "end": 17.15,
+  "frase": 7
+ },
+ {
+  "text": "y",
+  "start": 17.16,
+  "end": 17.25,
+  "frase": 7
+ },
+ {
+  "text": "mientras,",
+  "start": 17.26,
+  "end": 18.047,
+  "frase": 7
+ },
+ {
+  "text": "haz",
+  "start": 18.057,
+  "end": 18.165,
+  "frase": 7
+ },
+ {
+  "text": "otra",
+  "start": 18.175,
+  "end": 18.45,
+  "frase": 7
+ },
+ {
+  "text": "cosa.",
+  "start": 18.46,
+  "end": 18.881,
+  "frase": 7
+ },
+ {
+  "text": "¿Conoces",
+  "start": 19.121,
+  "end": 19.615,
+  "frase": 8
+ },
+ {
+  "text": "a",
+  "start": 19.625,
+  "end": 19.789,
+  "frase": 8
+ },
+ {
+  "text": "alguno?",
+  "start": 19.799,
+  "end": 20.29,
+  "frase": 8
+ },
+ {
+  "text": "Etiquétalo.",
+  "start": 20.3,
+  "end": 21.051,
+  "frase": 8
+ }
+]

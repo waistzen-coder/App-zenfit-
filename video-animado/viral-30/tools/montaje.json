@@ -1,0 +1,53 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym. Número seis: el que pregunta si te queda mucho.",
+   "inicio": 0.12,
+   "fin": 4.25
+  },
+  {
+   "n": 2,
+   "texto": "Aquí lo vemos, dando vueltas alrededor de su presa.",
+   "inicio": 4.49,
+   "fin": 7.64
+  },
+  {
+   "n": 3,
+   "texto": "¿Te queda mucho?",
+   "inicio": 7.88,
+   "fin": 8.991
+  },
+  {
+   "n": 4,
+   "texto": "Ella acaba de empezar.",
+   "inicio": 9.231,
+   "fin": 10.731
+  },
+  {
+   "n": 5,
+   "texto": "¿Y ahora? ¿Te queda mucho?",
+   "inicio": 10.971,
+   "fin": 12.411
+  },
+  {
+   "n": 6,
+   "texto": "Treinta segundos después. Tercera vuelta.",
+   "inicio": 12.651,
+   "fin": 15.311
+  },
+  {
+   "n": 7,
+   "texto": "Consejo: pregunta una vez… y mientras, haz otra cosa.",
+   "inicio": 15.551,
+   "fin": 18.881
+  },
+  {
+   "n": 8,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 19.121,
+   "fin": 21.051
+  }
+ ],
+ "duracion": 21.601
+}
