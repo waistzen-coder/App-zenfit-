@@ -1,0 +1,131 @@
+{
+  "duracion": 20.366666666666667,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.37,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "¿yo?",
+      "dur": null
+    },
+    {
+      "t": 1.94,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "tarjeta de los estudios",
+      "dur": null
+    },
+    {
+      "t": 4.38,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila rugby",
+      "dur": null
+    },
+    {
+      "t": 6.965,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "fila DHT",
+      "dur": null
+    },
+    {
+      "t": 7.63,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila pelo",
+      "dur": null
+    },
+    {
+      "t": 10.276,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "fila 2025",
+      "dur": null
+    },
+    {
+      "t": 12.378,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -12,
+      "que": "fila resultado",
+      "dur": null
+    },
+    {
+      "t": 12.478,
+      "archivo": "assets/sfx/choque-manos.mp3",
+      "db": -14,
+      "que": "¡bien!",
+      "dur": null
+    },
+    {
+      "t": 15.68,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -13,
+      "que": "es genética",
+      "dur": null
+    },
+    {
+      "t": 15.972,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -16,
+      "que": "llega el abuelo",
+      "dur": null
+    },
+    {
+      "t": 16.722,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "el abuelo",
+      "dur": null
+    },
+    {
+      "t": 17.039,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 19.147,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 19.297,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "que1": 0.12,
+    "calvo": 0.9,
+    "yo": 1.37,
+    "todo": 1.94,
+    "estudio": 2.856,
+    "jugadores": 4.38,
+    "rugby": 5.07,
+    "subio": 5.66,
+    "dht": 6.965,
+    "nadie": 7.63,
+    "midieron": 10.276,
+    "doce": 11.308,
+    "ni1": 12.378,
+    "menos": 13.559,
+    "si2": 14.443,
+    "genetica": 15.68,
+    "abuelo": 16.672,
+    "que2": 17.339,
+    "comentarios": 19.047,
+    "fin": 19.825
+  }
+}

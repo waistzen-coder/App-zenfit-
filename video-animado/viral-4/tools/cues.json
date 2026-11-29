@@ -1,0 +1,123 @@
+{
+  "duracion": 21.4,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.626,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "a ver",
+      "dur": null
+    },
+    {
+      "t": 2.217,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "tarjeta de los estudios",
+      "dur": null
+    },
+    {
+      "t": 3.769,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila creatinina",
+      "dur": null
+    },
+    {
+      "t": 5.392,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "fila análisis",
+      "dur": null
+    },
+    {
+      "t": 7.194,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -13,
+      "que": "creatinina alta",
+      "dur": null
+    },
+    {
+      "t": 7.668,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -14,
+      "que": "susto",
+      "dur": null
+    },
+    {
+      "t": 10.105,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -12,
+      "que": "fila gente sana",
+      "dur": null
+    },
+    {
+      "t": 10.205,
+      "archivo": "assets/sfx/choque-manos.mp3",
+      "db": -14,
+      "que": "¡bien!",
+      "dur": null
+    },
+    {
+      "t": 14.12,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "fila médico",
+      "dur": null
+    },
+    {
+      "t": 17.02,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila riñón",
+      "dur": null
+    },
+    {
+      "t": 18.469,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 20.147,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 20.297,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "que1": 0.12,
+    "rinones": 0.951,
+    "ver": 1.626,
+    "la": 2.217,
+    "creatinina": 3.769,
+    "analisis1": 5.392,
+    "alta": 7.194,
+    "asustarte": 7.668,
+    "pero": 8.607,
+    "estudios": 9.03,
+    "sana": 10.105,
+    "eso": 4.852,
+    "avisa": 14.12,
+    "medico": 14.595,
+    "y2": 15.299,
+    "preguntale": 17.02,
+    "otra": 18.769,
+    "comentarios": 20.047,
+    "fin": 20.849
+  }
+}

@@ -400,10 +400,12 @@ export async function construir(RAIZ, EP) {
       case "calendario":
         return `<g id="o${o.i}"><g transform="translate(${o.x} ${o.y})"><rect x="-115" y="-140" width="230" height="290" rx="16" fill="#F4F6F8" filter="url(#sombra)"/><rect x="-115" y="-140" width="230" height="78" rx="16" fill="${C.rojo}"/><rect x="-115" y="-90" width="230" height="28" fill="${C.rojo}"/>${txt(0, -84, "DÍA", 50, "#fff", 900)}<circle cx="-60" cy="-140" r="10" fill="#555"/><circle cx="60" cy="-140" r="10" fill="#555"/><g id="o${o.i}-hoja"><text id="o${o.i}-num" x="0" y="100" text-anchor="middle" font-family="Inter" font-weight="900" font-size="130" fill="${C.tinta}">1</text></g></g></g>`;
       case "botevivo": {
+        const D = { cuerpo: "#F4F5F7", borde: "#D5D9DE", tapa: C.azul, raya: "#1550D8", marca: "IRON FUEL", banda: "#111317", texto: "CREATINA", sub: "MONOHIDRATO", subColor: C.azulClaro, ...(o.diseno || {}) };
+        const fsT = Math.min(54, 285 / (D.texto.length * 0.62)), fsS = Math.min(26, 280 / (D.sub.length * 0.72));
         const cap = (L, w) => `M${-w / 2} 0 Q${-w / 2} ${L / 2} ${-w / 2} ${L} A${w / 2} ${w / 2} 0 0 0 ${w / 2} ${L} Q${w / 2} ${L / 2} ${w / 2} 0 A${w / 2} ${w / 2} 0 0 0 ${-w / 2} 0 Z`;
         const ojo = (l, x) => `<g transform="translate(${x} -262)"><g id="o${o.i}-ojo${l}"><ellipse rx="38" ry="44" fill="#fff" stroke="#1B1E24" stroke-width="5"/><g id="o${o.i}-p${l}"><circle r="18" fill="#1B1E24"/><circle cx="7" cy="-9" r="6" fill="#fff"/></g></g></g>`;
         const ceja = (l, x) => `<g transform="translate(${x} -322)"><g id="o${o.i}-ceja${l}"><rect x="-32" y="-7" width="64" height="14" rx="7" fill="#1B1E24"/></g></g>`;
-        const brazo = (l, x) => `<g transform="translate(${x} -170)"><g id="o${o.i}-brazo${l}"><path d="${cap(120, 40)}" fill="#F4F5F7" stroke="#C9CDD3" stroke-width="5"/><circle cy="122" r="26" fill="#F4F5F7" stroke="#C9CDD3" stroke-width="5"/></g></g>`;
+        const brazo = (l, x) => `<g transform="translate(${x} -170)"><g id="o${o.i}-brazo${l}"><path d="${cap(120, 40)}" fill="${D.cuerpo}" stroke="${D.borde}" stroke-width="5"/><circle cy="122" r="26" fill="${D.cuerpo}" stroke="${D.borde}" stroke-width="5"/></g></g>`;
         const tela = (x, y, a0, r = 95) => {
           let d = "";
           for (let k = 0; k <= 3; k++) { const a = a0 + (k / 3) * (Math.PI / 2); d += `M${x} ${y} L${f2(x + Math.cos(a) * r)} ${f2(y + Math.sin(a) * r)} `; }
@@ -415,11 +417,12 @@ export async function construir(RAIZ, EP) {
         polvo += `<path d="M-150 -380 Q-60 -400 20 -372 Q90 -400 160 -380 L160 -350 Q60 -368 -10 -348 Q-90 -366 -150 -350 Z" fill="#9AA0A8" opacity="0.6"/>`;
         return `<g id="o${o.i}"><ellipse id="o${o.i}-sombra" cx="0" cy="4" rx="190" ry="22" fill="#000" opacity="0.35"/><g id="o${o.i}-cuerpo">
           ${brazo("L", -150)}${brazo("R", 150)}
-          <rect x="-152" y="-348" width="304" height="348" rx="36" fill="#F4F5F7" stroke="#D5D9DE" stroke-width="6"/>
-          <rect x="-164" y="-412" width="328" height="74" rx="20" fill="${C.azul}"/><rect x="-164" y="-350" width="328" height="6" fill="#1550D8"/>${txt(0, -362, "IRON FUEL", 34, "#fff", 900, "middle", 'letter-spacing="3" data-layout-ignore')}
-          <rect x="-152" y="-170" width="304" height="124" fill="#111317"/>${txt(0, -110, "CREATINA", 54, "#fff", 900, "middle", "data-layout-ignore")}${txt(0, -68, "MONOHIDRATO", 26, C.azulClaro, 900, "middle", 'letter-spacing="3" data-layout-ignore')}
+          <rect x="-152" y="-348" width="304" height="348" rx="36" fill="${D.cuerpo}" stroke="${D.borde}" stroke-width="6"/>
+          <rect x="-164" y="-412" width="328" height="74" rx="20" fill="${D.tapa}"/><rect x="-164" y="-350" width="328" height="6" fill="${D.raya}"/>${txt(0, -362, D.marca, 34, "#fff", 900, "middle", 'letter-spacing="3" data-layout-ignore')}
+          <rect x="-152" y="-170" width="304" height="124" fill="${D.banda}"/>${txt(0, -110, D.texto, f2(fsT), "#fff", 900, "middle", "data-layout-ignore")}${txt(0, -68, D.sub, f2(fsS), D.subColor, 900, "middle", 'letter-spacing="3" data-layout-ignore')}
           <ellipse cx="-104" cy="-208" rx="26" ry="15" fill="#FF8FA3" opacity="0.6"/><ellipse cx="104" cy="-208" rx="26" ry="15" fill="#FF8FA3" opacity="0.6"/>
           ${ojo("L", -62)}${ojo("R", 62)}${ceja("L", -62)}${ceja("R", 62)}
+          ${o.gafas ? `<g><rect x="-112" y="-300" width="100" height="70" rx="22" fill="#111317"/><rect x="12" y="-300" width="100" height="70" rx="22" fill="#111317"/><rect x="-14" y="-282" width="28" height="10" fill="#111317"/><rect x="-96" y="-292" width="34" height="12" rx="6" fill="#fff" opacity="0.35"/><rect x="28" y="-292" width="34" height="12" rx="6" fill="#fff" opacity="0.35"/></g>` : ""}
           <path id="o${o.i}-boca" d="" fill="#4A1E1E" stroke="#1B1E24" stroke-width="5" stroke-linejoin="round" transform="translate(0 -205)"/>
           <rect x="-134" y="-330" width="20" height="290" rx="10" fill="#fff" opacity="0.55"/>
           <g id="o${o.i}-telas" opacity="0">${tela(-164, -412, 0)}${tela(164, -412, Math.PI / 2)}<path d="M-150 -400 Q-80 -350 -40 -412 M150 -400 Q90 -345 50 -412 M-20 -412 Q0 -372 25 -412" stroke="#E5E7EB" stroke-width="3" fill="none" opacity="0.75"/></g><g id="o${o.i}-polvo" opacity="0"><rect x="-164" y="-412" width="328" height="412" rx="30" fill="#6F757E" opacity="0.4"/>${polvo}</g></g></g>`;
@@ -437,6 +440,16 @@ export async function construir(RAIZ, EP) {
           ${txt(-w / 2 + 104, -h / 2 + 64, o.cabecera || "Respuesta a @usuario", 32, "#4B5563", 700, "start")}
           ${L.map((l, k) => txt(-w / 2 + 40, -h / 2 + 104 + fs * 0.82 + k * (fs + 10), l, fs, C.tinta, 900, "start")).join("")}</g></g>`;
       }
+      case "confesionario": {
+        const x0 = o.x;
+        return `<g id="o${o.i}"><rect x="${x0 - 800}" y="-600" width="1600" height="3300" fill="#24102F"/>
+          <ellipse cx="${x0}" cy="1250" rx="520" ry="620" fill="#5B2A7A" opacity="0.55"/><ellipse cx="${x0}" cy="1300" rx="330" ry="420" fill="#8A4BB3" opacity="0.35"/>
+          <g transform="translate(${x0} 980)"><rect x="-300" y="-58" width="600" height="116" rx="58" fill="#EF4444"/>${icono("microphone", -235, 0, 64, "#fff")}${txt(30, 18, "CONFESIONARIO", 50, "#fff", 900)}</g>
+          <ellipse cx="${x0}" cy="1508" rx="190" ry="26" fill="#3A1A4A"/><rect x="${x0 - 170}" y="1500" width="340" height="34" rx="12" fill="#C0392B"/><rect x="${x0 - 140}" y="1534" width="22" height="330" fill="#7A1E14"/><rect x="${x0 + 118}" y="1534" width="22" height="330" fill="#7A1E14"/>
+          <rect x="${x0 - 800}" y="1860" width="1600" height="840" fill="#160A1D"/></g>`;
+      }
+      case "foco":
+        return `<g id="o${o.i}" opacity="0"><path d="M${o.x - 70} ${o.y - (o.alto || 1500)} L${o.x + 70} ${o.y - (o.alto || 1500)} L${o.x + (o.ancho || 230)} ${o.y} L${o.x - (o.ancho || 230)} ${o.y} Z" fill="url(#cono)"/><ellipse cx="${o.x}" cy="${o.y}" rx="${o.ancho || 230}" ry="34" fill="#FFF6D8" opacity="0.35"/></g>`;
       case "icono":
         return `<g id="o${o.i}" opacity="0"><g id="o${o.i}-in">${icono(o.icono, 0, 0, o.size || 160, o.color || C.rojo)}</g></g>`;
       case "corazones":
@@ -537,7 +550,7 @@ export async function construir(RAIZ, EP) {
   ${calle()}
   ${tienda()}
   ${gimnasio()}
-  ${E_.filter((o) => ["cinta", "noche", "cocina", "calendario"].includes(o.tipo)).map(objetoSVG).join("")}
+  ${E_.filter((o) => ["cinta", "noche", "cocina", "calendario", "confesionario"].includes(o.tipo)).map(objetoSVG).join("")}
   ${Object.keys(EP.actores).filter((id) => EP.actores[id].detras).map(personaje).join("")}
   ${mostrador()}
   ${productoSVG()}
@@ -546,7 +559,7 @@ export async function construir(RAIZ, EP) {
   <rect x="300" y="1760" width="4200" height="60" fill="url(#brillo-suelo)"/>
   ${E_.filter((o) => o.tipo === "estelas").map(objetoSVG).join("")}
   ${Object.keys(EP.actores).filter((id) => !EP.actores[id].detras).map(personaje).join("")}
-  ${E_.filter((o) => !["cinta", "noche", "estelas", "cocina", "calendario"].includes(o.tipo)).map(objetoSVG).join("")}
+  ${E_.filter((o) => !["cinta", "noche", "estelas", "cocina", "calendario", "confesionario"].includes(o.tipo)).map(objetoSVG).join("")}
   ${validarTarjetas(CARDS).map(tarjetaSVG).join("")}
   ${EP.veredicto ? veredictoSVG() : ""}
   ${ctaSVG()}
@@ -556,7 +569,7 @@ export async function construir(RAIZ, EP) {
 
   const VER = EP.veredicto ? { x: 1350, y: -850, ...EP.veredicto } : null;
   const CTAd = { x: 1350, y: 450, ejemplo: "tu mito aquí…", ...EP.cta };
-  const IF = { T, D, PJ, CARDS: CARDS.map(sinSVG), EP: { ...EP, veredicto: VER, cta: CTAd }, W: V.palabras.filter((w) => Number.isFinite(w.start)).map((w) => [+w.start.toFixed(3), +w.end.toFixed(3)]) };
+  const IF = { T, D, PJ, F: V.fraseIni.map((a, k) => [+a.toFixed(3), +V.fraseFin[k].toFixed(3)]), CARDS: CARDS.map(sinSVG), EP: { ...EP, veredicto: VER, cta: CTAd }, W: V.palabras.filter((w) => Number.isFinite(w.start)).map((w) => [+w.start.toFixed(3), +w.end.toFixed(3)]) };
   const motor = ["_util.js", "_rig.js", "_obj.js", "serie.js"].map(rdC).join("\n");
   const mundoHtml = `<template>
 <style>

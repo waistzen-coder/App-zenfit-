@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Que te rompo los riñones? A ver…",
+   "inicio": 0.12,
+   "fin": 1.977
+  },
+  {
+   "n": 2,
+   "texto": "La creatina se convierte en creatinina.",
+   "inicio": 2.217,
+   "fin": 4.467
+  },
+  {
+   "n": 3,
+   "texto": "Por eso en un análisis puede salir un poco más alta… y asustarte.",
+   "inicio": 4.707,
+   "fin": 8.367
+  },
+  {
+   "n": 4,
+   "texto": "Pero los estudios en gente sana no ven daño en el riñón.",
+   "inicio": 8.607,
+   "fin": 11.757
+  },
+  {
+   "n": 5,
+   "texto": "Eso sí: si vas a hacerte un análisis, avisa a tu médico.",
+   "inicio": 11.997,
+   "fin": 15.059
+  },
+  {
+   "n": 6,
+   "texto": "Y si ya tienes algo de riñón, pregúntale antes de tomarme.",
+   "inicio": 15.299,
+   "fin": 18.529
+  },
+  {
+   "n": 7,
+   "texto": "¿Otra duda? Pregunta en comentarios.",
+   "inicio": 18.769,
+   "fin": 20.849
+  }
+ ],
+ "duracion": 21.399
+}

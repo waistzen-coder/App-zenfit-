@@ -119,7 +119,8 @@
     if (o.tipo === "botevivo") {
       Object.assign(r, {
         xk: resolver(o.xk), yk: resolver(o.yk), polvoK: resolver(o.polvo), temblorK: resolver(o.temblor), rotK: resolver(o.rot),
-        miraK: resolver(o.mira), telasK: resolver(o.telas), grosorK: resolver(o.grosor), saltos: (o.saltos || []).map(tkx), hablaR: rangos(o.habla), saludaR: rangos(o.saluda),
+        miraK: resolver(o.mira), telasK: resolver(o.telas), grosorK: resolver(o.grosor), saltos: (o.saltos || []).map(tkx),
+        hablaR: o.lineas ? o.lineas.map((n) => IF.F[n - 1]) : rangos(o.habla), saludaR: rangos(o.saluda),
         emoK: escalones(resolver(o.emo || [[0, "alegre"]]), EMO, 0.16, "o"), brazosK: escalones(resolver(o.brazos || [[0, "abajo"]]), BRAZOS, 0.24, "backS"),
       });
       if (r.saltos.some((v) => v == null || Number.isNaN(v))) throw new Error("bote: salto raro");
@@ -170,7 +171,7 @@
     R.fondo.setAttribute("transform", `translate(${f2(CX - c.x * 0.3 * zf)} ${f2(CY - (c.y - 400) * 0.3 * zf - 600 * zf)}) scale(${f2(zf)})`);
     const c2 = camara(t - 1 / 30);
     const desp = Math.hypot((c.x - c2.x) * c.z, (c.y - c2.y) * c.z);
-    const blur = clamp((desp - 26) / 10, 0, 4);
+    const blur = desp > 300 ? 0 : clamp((desp - 26) / 10, 0, 4);
     R.svg.style.filter = blur > 0.25 ? `blur(${blur.toFixed(2)}px)` : "none";
     R.neonTienda.setAttribute("opacity", f2(0.85 + 0.15 * Math.sin(t * 2.1)));
     R.neonGym.setAttribute("opacity", f2(0.9 + 0.1 * Math.sin(t * 2.7 + 1)));
@@ -336,7 +337,7 @@
             g.root.setAttribute("transform", `translate(${f2(m.x)} ${f2(m.y)}) scale(${f2(h.st.s)})`);
           }
         }
-      } else if (o.tipo === "cocina") {
+      } else if (o.tipo === "cocina" || o.tipo === "confesionario") {
         setOp(g.root, 1);
       } else if (o.tipo === "calendario") {
         setOp(g.root, vis);
@@ -445,6 +446,8 @@
             setOp(el, Math.sin(Math.PI * u));
           });
         }
+      } else if (o.tipo === "foco") {
+        setOp(g.root, visible(o, t, 0.25, 0.3) * (0.85 + 0.15 * Math.sin(t * 7)));
       } else if (o.tipo === "telarana") {
         setOp(g.root, visible(o, t, 0.8, 0.2));
       } else if (o.tipo === "estelas") {

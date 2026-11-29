@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Que si te dejo calvo? ¿Yo?",
+   "inicio": 0.12,
+   "fin": 1.7
+  },
+  {
+   "n": 2,
+   "texto": "Todo viene de un estudio de 2009 con jugadores de rugby.",
+   "inicio": 1.94,
+   "fin": 5.42
+  },
+  {
+   "n": 3,
+   "texto": "Subió una hormona, la DHT… pero nadie miró el pelo.",
+   "inicio": 5.66,
+   "fin": 8.58
+  },
+  {
+   "n": 4,
+   "texto": "En 2025 lo midieron durante doce semanas.",
+   "inicio": 8.82,
+   "fin": 12.138
+  },
+  {
+   "n": 5,
+   "texto": "Ni más DHT, ni menos pelo.",
+   "inicio": 12.378,
+   "fin": 14.203
+  },
+  {
+   "n": 6,
+   "texto": "Si se te cae, culpa a la genética… o a tu abuelo.",
+   "inicio": 14.443,
+   "fin": 17.099
+  },
+  {
+   "n": 7,
+   "texto": "¿Qué más quieres saber? Pregunta en comentarios.",
+   "inicio": 17.339,
+   "fin": 19.825
+  }
+ ],
+ "duracion": 20.375
+}
