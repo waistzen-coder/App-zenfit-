@@ -1,0 +1,41 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Que con qué me mezclas? Facilísimo.",
+   "inicio": 0.12,
+   "fin": 2.127
+  },
+  {
+   "n": 2,
+   "texto": "Con agua, con zumo o en tu batido.",
+   "inicio": 2.367,
+   "fin": 4.373
+  },
+  {
+   "n": 3,
+   "texto": "Eso sí: mézclame y bébeme al momento.",
+   "inicio": 4.613,
+   "fin": 6.723
+  },
+  {
+   "n": 4,
+   "texto": "Disuelta, con las horas, me voy estropeando.",
+   "inicio": 6.963,
+   "fin": 9.383
+  },
+  {
+   "n": 5,
+   "texto": "¿Y la hora? Lo importante es tomarme cada día.",
+   "inicio": 9.623,
+   "fin": 12.203
+  },
+  {
+   "n": 6,
+   "texto": "¿Otra duda? Pregunta en comentarios.",
+   "inicio": 12.443,
+   "fin": 14.523
+  }
+ ],
+ "duracion": 15.073
+}

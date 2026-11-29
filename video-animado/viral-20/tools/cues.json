@@ -1,0 +1,93 @@
+{
+  "duracion": 15.066666666666666,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 2.367,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "tarjeta",
+      "dur": null
+    },
+    {
+      "t": 2.502,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila agua",
+      "dur": null
+    },
+    {
+      "t": 3.861,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "el batido",
+      "dur": null
+    },
+    {
+      "t": 5.1,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila mézclala",
+      "dur": null
+    },
+    {
+      "t": 8.77,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "se estropea",
+      "dur": null
+    },
+    {
+      "t": 11.58,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "fila cada día",
+      "dur": null
+    },
+    {
+      "t": 12.143,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 13.819,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 13.969,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "que1": 0.12,
+    "mezclas": 0.704,
+    "con2": 2.367,
+    "agua": 2.502,
+    "zumo": 3.02,
+    "batido": 3.861,
+    "eso": 4.613,
+    "mezclame": 5.1,
+    "momento": 6.218,
+    "disuelta": 6.963,
+    "estropeando": 8.77,
+    "y2": 9.623,
+    "importante": 10.26,
+    "cada": 11.58,
+    "otra": 12.443,
+    "comentarios": 13.719,
+    "fin": 14.523
+  }
+}
