@@ -1,0 +1,380 @@
+[
+ {
+  "text": "Anteriormente,",
+  "start": 0.12,
+  "end": 0.979,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 0.989,
+  "end": 1.1,
+  "frase": 1
+ },
+ {
+  "text": "El",
+  "start": 1.11,
+  "end": 1.22,
+  "frase": 1
+ },
+ {
+  "text": "Armario:",
+  "start": 1.23,
+  "end": 1.86,
+  "frase": 1
+ },
+ {
+  "text": "llegó",
+  "start": 1.87,
+  "end": 2.146,
+  "frase": 1
+ },
+ {
+  "text": "un",
+  "start": 2.156,
+  "end": 2.267,
+  "frase": 1
+ },
+ {
+  "text": "shaker",
+  "start": 2.277,
+  "end": 2.63,
+  "frase": 1
+ },
+ {
+  "text": "nuevo.",
+  "start": 2.64,
+  "end": 3.05,
+  "frase": 1
+ },
+ {
+  "text": "Hoy,",
+  "start": 3.29,
+  "end": 3.603,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 3.613,
+  "end": 3.721,
+  "frase": 2
+ },
+ {
+  "text": "gran",
+  "start": 3.731,
+  "end": 3.909,
+  "frase": 2
+ },
+ {
+  "text": "duelo:",
+  "start": 3.919,
+  "end": 4.47,
+  "frase": 2
+ },
+ {
+  "text": "shaker",
+  "start": 4.48,
+  "end": 4.826,
+  "frase": 2
+ },
+ {
+  "text": "nuevo",
+  "start": 4.836,
+  "end": 5.2,
+  "frase": 2
+ },
+ {
+  "text": "contra",
+  "start": 5.21,
+  "end": 5.52,
+  "frase": 2
+ },
+ {
+  "text": "shaker",
+  "start": 5.53,
+  "end": 5.897,
+  "frase": 2
+ },
+ {
+  "text": "viejo.",
+  "start": 5.907,
+  "end": 6.34,
+  "frase": 2
+ },
+ {
+  "text": "Yo",
+  "start": 6.58,
+  "end": 6.71,
+  "frase": 3
+ },
+ {
+  "text": "soy",
+  "start": 6.72,
+  "end": 7.007,
+  "frase": 3
+ },
+ {
+  "text": "nuevo.",
+  "start": 7.017,
+  "end": 7.44,
+  "frase": 3
+ },
+ {
+  "text": "Y",
+  "start": 7.45,
+  "end": 7.574,
+  "frase": 3
+ },
+ {
+  "text": "brillo.",
+  "start": 7.584,
+  "end": 8.08,
+  "frase": 3
+ },
+ {
+  "text": "Y",
+  "start": 8.32,
+  "end": 8.406,
+  "frase": 4
+ },
+ {
+  "text": "yo",
+  "start": 8.416,
+  "end": 8.65,
+  "frase": 4
+ },
+ {
+  "text": "tengo",
+  "start": 8.66,
+  "end": 8.985,
+  "frase": 4
+ },
+ {
+  "text": "experiencia…",
+  "start": 8.995,
+  "end": 9.751,
+  "frase": 4
+ },
+ {
+  "text": "y",
+  "start": 9.761,
+  "end": 9.9,
+  "frase": 4
+ },
+ {
+  "text": "olor.",
+  "start": 9.91,
+  "end": 10.2,
+  "frase": 4
+ },
+ {
+  "text": "Pero",
+  "start": 10.44,
+  "end": 10.73,
+  "frase": 5
+ },
+ {
+  "text": "entonces…",
+  "start": 10.74,
+  "end": 11.345,
+  "frase": 5
+ },
+ {
+  "text": "el",
+  "start": 11.355,
+  "end": 11.43,
+  "frase": 5
+ },
+ {
+  "text": "flaco",
+  "start": 11.44,
+  "end": 11.86,
+  "frase": 5
+ },
+ {
+  "text": "hizo",
+  "start": 11.87,
+  "end": 12.156,
+  "frase": 5
+ },
+ {
+  "text": "algo",
+  "start": 12.166,
+  "end": 12.42,
+  "frase": 5
+ },
+ {
+  "text": "que",
+  "start": 12.43,
+  "end": 12.52,
+  "frase": 5
+ },
+ {
+  "text": "nadie",
+  "start": 12.53,
+  "end": 12.877,
+  "frase": 5
+ },
+ {
+  "text": "esperaba.",
+  "start": 12.887,
+  "end": 13.4,
+  "frase": 5
+ },
+ {
+  "text": "¡Lavó",
+  "start": 13.64,
+  "end": 13.946,
+  "frase": 6
+ },
+ {
+  "text": "el",
+  "start": 13.956,
+  "end": 14.09,
+  "frase": 6
+ },
+ {
+  "text": "shaker",
+  "start": 14.1,
+  "end": 14.555,
+  "frase": 6
+ },
+ {
+  "text": "viejo!",
+  "start": 14.565,
+  "end": 15.05,
+  "frase": 6
+ },
+ {
+  "text": "¡Vuelvo",
+  "start": 15.29,
+  "end": 15.741,
+  "frase": 7
+ },
+ {
+  "text": "a",
+  "start": 15.751,
+  "end": 15.895,
+  "frase": 7
+ },
+ {
+  "text": "oler",
+  "start": 15.905,
+  "end": 16.133,
+  "frase": 7
+ },
+ {
+  "text": "a",
+  "start": 16.143,
+  "end": 16.207,
+  "frase": 7
+ },
+ {
+  "text": "limpio!",
+  "start": 16.217,
+  "end": 16.69,
+  "frase": 7
+ },
+ {
+  "text": "Ahora",
+  "start": 16.93,
+  "end": 17.22,
+  "frase": 8
+ },
+ {
+  "text": "tiene",
+  "start": 17.23,
+  "end": 17.532,
+  "frase": 8
+ },
+ {
+  "text": "dos:",
+  "start": 17.542,
+  "end": 17.952,
+  "frase": 8
+ },
+ {
+  "text": "uno",
+  "start": 17.962,
+  "end": 18.2,
+  "frase": 8
+ },
+ {
+  "text": "en",
+  "start": 18.21,
+  "end": 18.297,
+  "frase": 8
+ },
+ {
+  "text": "casa",
+  "start": 18.307,
+  "end": 18.562,
+  "frase": 8
+ },
+ {
+  "text": "y",
+  "start": 18.572,
+  "end": 18.68,
+  "frase": 8
+ },
+ {
+  "text": "otro",
+  "start": 18.69,
+  "end": 18.992,
+  "frase": 8
+ },
+ {
+  "text": "en",
+  "start": 19.002,
+  "end": 19.134,
+  "frase": 8
+ },
+ {
+  "text": "la",
+  "start": 19.144,
+  "end": 19.276,
+  "frase": 8
+ },
+ {
+  "text": "mochila.",
+  "start": 19.286,
+  "end": 19.91,
+  "frase": 8
+ },
+ {
+  "text": "¿Cuál",
+  "start": 19.92,
+  "end": 20.035,
+  "frase": 8
+ },
+ {
+  "text": "es",
+  "start": 20.045,
+  "end": 20.221,
+  "frase": 8
+ },
+ {
+  "text": "tu",
+  "start": 20.231,
+  "end": 20.37,
+  "frase": 8
+ },
+ {
+  "text": "shaker",
+  "start": 20.38,
+  "end": 20.78,
+  "frase": 8
+ },
+ {
+  "text": "favorito?",
+  "start": 20.79,
+  "end": 21.41,
+  "frase": 8
+ },
+ {
+  "text": "Comenta.",
+  "start": 21.42,
+  "end": 21.95,
+  "frase": 8
+ }
+]

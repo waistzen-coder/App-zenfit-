@@ -1,0 +1,53 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Anteriormente, en El Armario: llegó un shaker nuevo.",
+   "inicio": 0.12,
+   "fin": 3.05
+  },
+  {
+   "n": 2,
+   "texto": "Hoy, el gran duelo: shaker nuevo contra shaker viejo.",
+   "inicio": 3.29,
+   "fin": 6.34
+  },
+  {
+   "n": 3,
+   "texto": "Yo soy nuevo. Y brillo.",
+   "inicio": 6.58,
+   "fin": 8.08
+  },
+  {
+   "n": 4,
+   "texto": "Y yo tengo experiencia… y olor.",
+   "inicio": 8.32,
+   "fin": 10.2
+  },
+  {
+   "n": 5,
+   "texto": "Pero entonces… el flaco hizo algo que nadie esperaba.",
+   "inicio": 10.44,
+   "fin": 13.4
+  },
+  {
+   "n": 6,
+   "texto": "¡Lavó el shaker viejo!",
+   "inicio": 13.64,
+   "fin": 15.05
+  },
+  {
+   "n": 7,
+   "texto": "¡Vuelvo a oler a limpio!",
+   "inicio": 15.29,
+   "fin": 16.69
+  },
+  {
+   "n": 8,
+   "texto": "Ahora tiene dos: uno en casa y otro en la mochila. ¿Cuál es tu shaker favorito? Comenta.",
+   "inicio": 16.93,
+   "fin": 21.95
+  }
+ ],
+ "duracion": 22.5
+}
