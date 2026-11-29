@@ -1,0 +1,71 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Anteriormente, en El Armario: llegó Whey… y hubo votación.",
+   "inicio": 0.12,
+   "fin": 3.42
+  },
+  {
+   "n": 2,
+   "texto": "Y el resultado es… ¡las dos! Creatina y proteína pueden ir juntas.",
+   "inicio": 3.66,
+   "fin": 7.447
+  },
+  {
+   "n": 3,
+   "texto": "Te lo dije, compañera.",
+   "inicio": 7.687,
+   "fin": 9.197
+  },
+  {
+   "n": 4,
+   "texto": "Pero esa noche… pasó algo peor.",
+   "inicio": 9.437,
+   "fin": 11.387
+  },
+  {
+   "n": 5,
+   "texto": "Once de la noche. El flaco se toma el pre-entreno.",
+   "inicio": 11.627,
+   "fin": 14.369
+  },
+  {
+   "n": 6,
+   "texto": "¡Sííí! ¡Por fin! ¡A tope!",
+   "inicio": 14.609,
+   "fin": 15.943
+  },
+  {
+   "n": 7,
+   "texto": "Una de la mañana. El flaco, mirando el techo.",
+   "inicio": 16.183,
+   "fin": 18.648
+  },
+  {
+   "n": 8,
+   "texto": "¿Alguien quiere entrenar? ¿No? ¿Nadie?",
+   "inicio": 18.888,
+   "fin": 20.658
+  },
+  {
+   "n": 9,
+   "texto": "Casi todos los pre-entrenos llevan cafeína. Por la noche, ojo con el sueño.",
+   "inicio": 20.898,
+   "fin": 25.198
+  },
+  {
+   "n": 10,
+   "texto": "Y yo… sigo sin abrir.",
+   "inicio": 25.438,
+   "fin": 27.238
+  },
+  {
+   "n": 11,
+   "texto": "¿Qué pasará mañana? Comenta y te lo contamos.",
+   "inicio": 27.478,
+   "fin": 29.858
+  }
+ ],
+ "duracion": 30.408
+}

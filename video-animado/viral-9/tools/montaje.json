@@ -1,0 +1,53 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym. Número uno: el ocupamáquinas.",
+   "inicio": 0.12,
+   "fin": 3.51
+  },
+  {
+   "n": 2,
+   "texto": "Aquí lo vemos, en su hábitat natural: en la máquina…",
+   "inicio": 3.75,
+   "fin": 6.75
+  },
+  {
+   "n": 3,
+   "texto": "…mirando el móvil.",
+   "inicio": 6.99,
+   "fin": 8.27
+  },
+  {
+   "n": 4,
+   "texto": "Una serie. Doce minutos de descanso. Otra serie… de vídeos.",
+   "inicio": 8.51,
+   "fin": 12.169
+  },
+  {
+   "n": 5,
+   "texto": "Mientras, la manada espera.",
+   "inicio": 12.409,
+   "fin": 14.149
+  },
+  {
+   "n": 6,
+   "texto": "Cuarenta minutos después… sigue ahí.",
+   "inicio": 14.389,
+   "fin": 16.709
+  },
+  {
+   "n": 7,
+   "texto": "Consejo: mientras descansas, deja que otro meta su serie.",
+   "inicio": 16.949,
+   "fin": 20.559
+  },
+  {
+   "n": 8,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 20.799,
+   "fin": 22.729
+  }
+ ],
+ "duracion": 23.279
+}

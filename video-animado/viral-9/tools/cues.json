@@ -1,0 +1,147 @@
+{
+  "duracion": 23.266666666666666,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 2.527,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "el ocupamáquinas",
+      "dur": null
+    },
+    {
+      "t": 7.793,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -15,
+      "que": "móvil",
+      "dur": null
+    },
+    {
+      "t": 8.63,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -14,
+      "que": "una serie",
+      "dur": null
+    },
+    {
+      "t": 9.149,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "12 minutos",
+      "dur": null
+    },
+    {
+      "t": 11.665,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "serie de vídeos",
+      "dur": null
+    },
+    {
+      "t": 12.509,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -15,
+      "que": "la manada",
+      "dur": null
+    },
+    {
+      "t": 14.389,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -13,
+      "que": "40 minutos",
+      "dur": null
+    },
+    {
+      "t": 15.9,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "sigue ahí",
+      "dur": null
+    },
+    {
+      "t": 16.949,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 18.155,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila descanso",
+      "dur": null
+    },
+    {
+      "t": 18.98,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "fila deja",
+      "dur": null
+    },
+    {
+      "t": 19.98,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -15,
+      "que": "serie del flaco",
+      "dur": null
+    },
+    {
+      "t": 20.98,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -16,
+      "que": "serie del flaco",
+      "dur": null
+    },
+    {
+      "t": 20.499,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 22.07,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 22.22,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "gym1": 1.151,
+    "uno": 1.893,
+    "ocupamaquinas": 2.527,
+    "aqui": 3.75,
+    "maquina": 6.25,
+    "mirando": 6.99,
+    "movil": 7.793,
+    "una": 8.51,
+    "serie1": 8.68,
+    "doce": 9.149,
+    "otra": 10.88,
+    "videos": 11.665,
+    "mientras1": 12.409,
+    "manada": 13.354,
+    "cuarenta": 14.389,
+    "sigue": 15.9,
+    "consejo": 16.949,
+    "descansas": 18.155,
+    "deja": 18.98,
+    "conoces": 20.799,
+    "etiquetalo": 21.97,
+    "fin": 22.729
+  }
+}

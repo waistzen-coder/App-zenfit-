@@ -1,0 +1,232 @@
+{
+  "duracion": 30.4,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.12,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -14,
+      "que": "anteriormente",
+      "dur": null
+    },
+    {
+      "t": 3.66,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 7.687,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 9.437,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 11.627,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 14.609,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 16.183,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 18.888,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 20.107,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 20.898,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 25.611,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 4.886,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -14,
+      "que": "¡las dos!",
+      "dur": 1.4
+    },
+    {
+      "t": 4.936,
+      "archivo": "assets/sfx/choque-manos.mp3",
+      "db": -13,
+      "que": "aplausos",
+      "dur": null
+    },
+    {
+      "t": 8.023,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -15,
+      "que": "te lo dije",
+      "dur": null
+    },
+    {
+      "t": 10.062,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -11,
+      "que": "se apaga la luz",
+      "dur": null
+    },
+    {
+      "t": 11.627,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "23:00",
+      "dur": null
+    },
+    {
+      "t": 13.71,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -13,
+      "que": "cacito de pre-entreno",
+      "dur": null
+    },
+    {
+      "t": 14.609,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -13,
+      "que": "¡sííí!",
+      "dur": null
+    },
+    {
+      "t": 15.58,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -14,
+      "que": "¡a tope!",
+      "dur": null
+    },
+    {
+      "t": 16.183,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "1:00",
+      "dur": null
+    },
+    {
+      "t": 20.248,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -16,
+      "que": "nadie",
+      "dur": null
+    },
+    {
+      "t": 22.786,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "lleva cafeína",
+      "dur": null
+    },
+    {
+      "t": 24.72,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "ojo con el sueño",
+      "dur": null
+    },
+    {
+      "t": 26.772,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "sin abrir",
+      "dur": null
+    },
+    {
+      "t": 27.178,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 28.65,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 28.8,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "anteriormente": 0.12,
+    "whey": 2.162,
+    "votacion": 2.808,
+    "y2": 3.66,
+    "resultado": 3.877,
+    "dos": 4.886,
+    "juntas": 6.924,
+    "te": 7.687,
+    "dije": 8.023,
+    "pero": 9.437,
+    "noche1": 10.062,
+    "peor": 10.99,
+    "once": 11.627,
+    "toma": 13.38,
+    "pre": 13.71,
+    "si": 14.609,
+    "tope": 15.58,
+    "una": 16.183,
+    "techo": 18.38,
+    "alguien": 18.888,
+    "no": 20.107,
+    "nadie": 20.248,
+    "casi": 20.898,
+    "cafeina": 22.786,
+    "sueno": 24.72,
+    "yo": 25.611,
+    "abrir": 26.772,
+    "que": 27.478,
+    "comenta": 28.55,
+    "fin": 29.858
+  }
+}
