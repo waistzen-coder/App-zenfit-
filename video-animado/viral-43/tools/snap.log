@@ -1,0 +1,35 @@
+◆  Capturing 10 frames at [1.5s, 4.5s, 6.5s, 7.6s, 9.5s, 12s, 15s, 16s, 18.8s, 22.4s] from viral-43
+[INFO] [Compiler] Fetched 11 font face(s) for "Inter" from Google Fonts (cached to /root/.cache/hyperframes/fonts/inter)
+[INFO] [Compiler] Injected deterministic @font-face rules for 1 requested font families
+[hyperframes] browserGpuMode probe → software (WebGL unavailable)
+
+   Fonts: 8 loaded
+   Note: added an end-of-timeline frame at 22.32s. Short beats between your --at times may still be skipped — pass them explicitly.
+[hyperframes] snapshot: frame 1/11 at 1.5s
+[hyperframes] snapshot: frame 2/11 at 4.5s
+[hyperframes] snapshot: frame 3/11 at 6.5s
+[hyperframes] snapshot: frame 4/11 at 7.6s
+[hyperframes] snapshot: frame 5/11 at 9.5s
+[hyperframes] snapshot: frame 6/11 at 12s
+[hyperframes] snapshot: frame 7/11 at 15s
+[hyperframes] snapshot: frame 8/11 at 16s
+[hyperframes] snapshot: frame 9/11 at 18.8s
+[hyperframes] snapshot: frame 10/11 at 22.4s
+[hyperframes] snapshot: frame 11/11 at 22.317s
+   Revision: none (inputs-changed)
+   State: /home/user/App-zenfit-/video-animado/viral-43/.hyperframes/video-state.json
+
+◇  11 snapshots saved to /home/user/App-zenfit-/video-animado/viral-43/.hyperframes/artifacts/snapshots/7003a1b8-30d2-4970-a685-414e029dd7b3
+   /home/user/App-zenfit-/video-animado/viral-43/.hyperframes/artifacts/snapshots/7003a1b8-30d2-4970-a685-414e029dd7b3/frame-00-at-1.5s.png
+   /home/user/App-zenfit-/video-animado/viral-43/.hyperframes/artifacts/snapshots/7003a1b8-30d2-4970-a685-414e029dd7b3/frame-01-at-4.5s.png
+   /home/user/App-zenfit-/video-animado/viral-43/.hyperframes/artifacts/snapshots/7003a1b8-30d2-4970-a685-414e029dd7b3/frame-02-at-6.5s.png
+   /home/user/App-zenfit-/video-animado/viral-43/.hyperframes/artifacts/snapshots/7003a1b8-30d2-4970-a685-414e029dd7b3/frame-03-at-7.6s.png
+   /home/user/App-zenfit-/video-animado/viral-43/.hyperframes/artifacts/snapshots/7003a1b8-30d2-4970-a685-414e029dd7b3/frame-04-at-9.5s.png
+   /home/user/App-zenfit-/video-animado/viral-43/.hyperframes/artifacts/snapshots/7003a1b8-30d2-4970-a685-414e029dd7b3/frame-05-at-12s.png
+   /home/user/App-zenfit-/video-animado/viral-43/.hyperframes/artifacts/snapshots/7003a1b8-30d2-4970-a685-414e029dd7b3/frame-06-at-15s.png
+   /home/user/App-zenfit-/video-animado/viral-43/.hyperframes/artifacts/snapshots/7003a1b8-30d2-4970-a685-414e029dd7b3/frame-07-at-16s.png
+   /home/user/App-zenfit-/video-animado/viral-43/.hyperframes/artifacts/snapshots/7003a1b8-30d2-4970-a685-414e029dd7b3/frame-08-at-18.8s.png
+   /home/user/App-zenfit-/video-animado/viral-43/.hyperframes/artifacts/snapshots/7003a1b8-30d2-4970-a685-414e029dd7b3/frame-09-at-22.4s.png
+   /home/user/App-zenfit-/video-animado/viral-43/.hyperframes/artifacts/snapshots/7003a1b8-30d2-4970-a685-414e029dd7b3/frame-10-at-22.317s.png
+   /home/user/App-zenfit-/video-animado/viral-43/.hyperframes/artifacts/snapshots/7003a1b8-30d2-4970-a685-414e029dd7b3/contact-sheet-1.jpg (grid view for AI review)
+   /home/user/App-zenfit-/video-animado/viral-43/.hyperframes/artifacts/snapshots/7003a1b8-30d2-4970-a685-414e029dd7b3/contact-sheet-2.jpg (grid view for AI review)

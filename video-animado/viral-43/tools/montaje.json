@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym. Número nueve: el que reserva la máquina con la toalla.",
+   "inicio": 0.12,
+   "fin": 4.77
+  },
+  {
+   "n": 2,
+   "texto": "Aquí lo vemos, dejando su toalla en la polea…",
+   "inicio": 5.01,
+   "fin": 7.61
+  },
+  {
+   "n": 3,
+   "texto": "…y marchándose a hacer otra cosa. Muy lejos.",
+   "inicio": 7.85,
+   "fin": 10.784
+  },
+  {
+   "n": 4,
+   "texto": "Veinte minutos después, la toalla sigue ahí. Él no.",
+   "inicio": 11.024,
+   "fin": 14.104
+  },
+  {
+   "n": 5,
+   "texto": "Y nadie se atreve a tocarla.",
+   "inicio": 14.344,
+   "fin": 16.244
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: si no la estás usando, deja la máquina libre.",
+   "inicio": 16.484,
+   "fin": 19.844
+  },
+  {
+   "n": 7,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 20.084,
+   "fin": 22.014
+  }
+ ],
+ "duracion": 22.564
+}

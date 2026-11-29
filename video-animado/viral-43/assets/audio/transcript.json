@@ -1,0 +1,368 @@
+[
+ {
+  "text": "Tipos",
+  "start": 0.12,
+  "end": 0.61,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.62,
+  "end": 0.749,
+  "frase": 1
+ },
+ {
+  "text": "gente",
+  "start": 0.759,
+  "end": 1.11,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 1.12,
+  "end": 1.316,
+  "frase": 1
+ },
+ {
+  "text": "gym.",
+  "start": 1.326,
+  "end": 1.543,
+  "frase": 1
+ },
+ {
+  "text": "Número",
+  "start": 1.553,
+  "end": 1.96,
+  "frase": 1
+ },
+ {
+  "text": "nueve:",
+  "start": 1.97,
+  "end": 2.61,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 2.62,
+  "end": 2.76,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 2.77,
+  "end": 2.891,
+  "frase": 1
+ },
+ {
+  "text": "reserva",
+  "start": 2.901,
+  "end": 3.364,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 3.374,
+  "end": 3.509,
+  "frase": 1
+ },
+ {
+  "text": "máquina",
+  "start": 3.519,
+  "end": 3.96,
+  "frase": 1
+ },
+ {
+  "text": "con",
+  "start": 3.97,
+  "end": 4.105,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 4.115,
+  "end": 4.26,
+  "frase": 1
+ },
+ {
+  "text": "toalla.",
+  "start": 4.27,
+  "end": 4.77,
+  "frase": 1
+ },
+ {
+  "text": "Aquí",
+  "start": 5.01,
+  "end": 5.228,
+  "frase": 2
+ },
+ {
+  "text": "lo",
+  "start": 5.238,
+  "end": 5.359,
+  "frase": 2
+ },
+ {
+  "text": "vemos,",
+  "start": 5.369,
+  "end": 5.917,
+  "frase": 2
+ },
+ {
+  "text": "dejando",
+  "start": 5.927,
+  "end": 6.37,
+  "frase": 2
+ },
+ {
+  "text": "su",
+  "start": 6.38,
+  "end": 6.57,
+  "frase": 2
+ },
+ {
+  "text": "toalla",
+  "start": 6.58,
+  "end": 6.94,
+  "frase": 2
+ },
+ {
+  "text": "en",
+  "start": 6.95,
+  "end": 7.05,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 7.06,
+  "end": 7.2,
+  "frase": 2
+ },
+ {
+  "text": "polea…",
+  "start": 7.21,
+  "end": 7.61,
+  "frase": 2
+ },
+ {
+  "text": "…y",
+  "start": 7.85,
+  "end": 7.932,
+  "frase": 3
+ },
+ {
+  "text": "marchándose",
+  "start": 7.942,
+  "end": 8.835,
+  "frase": 3
+ },
+ {
+  "text": "a",
+  "start": 8.845,
+  "end": 9.022,
+  "frase": 3
+ },
+ {
+  "text": "hacer",
+  "start": 9.032,
+  "end": 9.346,
+  "frase": 3
+ },
+ {
+  "text": "otra",
+  "start": 9.356,
+  "end": 9.641,
+  "frase": 3
+ },
+ {
+  "text": "cosa.",
+  "start": 9.651,
+  "end": 10.008,
+  "frase": 3
+ },
+ {
+  "text": "Muy",
+  "start": 10.018,
+  "end": 10.26,
+  "frase": 3
+ },
+ {
+  "text": "lejos.",
+  "start": 10.27,
+  "end": 10.784,
+  "frase": 3
+ },
+ {
+  "text": "Veinte",
+  "start": 11.024,
+  "end": 11.434,
+  "frase": 4
+ },
+ {
+  "text": "minutos",
+  "start": 11.444,
+  "end": 11.9,
+  "frase": 4
+ },
+ {
+  "text": "después,",
+  "start": 11.91,
+  "end": 12.495,
+  "frase": 4
+ },
+ {
+  "text": "la",
+  "start": 12.505,
+  "end": 12.64,
+  "frase": 4
+ },
+ {
+  "text": "toalla",
+  "start": 12.65,
+  "end": 12.95,
+  "frase": 4
+ },
+ {
+  "text": "sigue",
+  "start": 12.96,
+  "end": 13.389,
+  "frase": 4
+ },
+ {
+  "text": "ahí.",
+  "start": 13.399,
+  "end": 13.68,
+  "frase": 4
+ },
+ {
+  "text": "Él",
+  "start": 13.69,
+  "end": 13.836,
+  "frase": 4
+ },
+ {
+  "text": "no.",
+  "start": 13.846,
+  "end": 14.104,
+  "frase": 4
+ },
+ {
+  "text": "Y",
+  "start": 14.344,
+  "end": 14.419,
+  "frase": 5
+ },
+ {
+  "text": "nadie",
+  "start": 14.429,
+  "end": 14.801,
+  "frase": 5
+ },
+ {
+  "text": "se",
+  "start": 14.811,
+  "end": 15.08,
+  "frase": 5
+ },
+ {
+  "text": "atreve",
+  "start": 15.09,
+  "end": 15.545,
+  "frase": 5
+ },
+ {
+  "text": "a",
+  "start": 15.555,
+  "end": 15.66,
+  "frase": 5
+ },
+ {
+  "text": "tocarla.",
+  "start": 15.67,
+  "end": 16.244,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 16.484,
+  "end": 17.09,
+  "frase": 6
+ },
+ {
+  "text": "si",
+  "start": 17.1,
+  "end": 17.278,
+  "frase": 6
+ },
+ {
+  "text": "no",
+  "start": 17.288,
+  "end": 17.416,
+  "frase": 6
+ },
+ {
+  "text": "la",
+  "start": 17.426,
+  "end": 17.61,
+  "frase": 6
+ },
+ {
+  "text": "estás",
+  "start": 17.62,
+  "end": 17.973,
+  "frase": 6
+ },
+ {
+  "text": "usando,",
+  "start": 17.983,
+  "end": 18.593,
+  "frase": 6
+ },
+ {
+  "text": "deja",
+  "start": 18.603,
+  "end": 18.872,
+  "frase": 6
+ },
+ {
+  "text": "la",
+  "start": 18.882,
+  "end": 19.001,
+  "frase": 6
+ },
+ {
+  "text": "máquina",
+  "start": 19.011,
+  "end": 19.438,
+  "frase": 6
+ },
+ {
+  "text": "libre.",
+  "start": 19.448,
+  "end": 19.844,
+  "frase": 6
+ },
+ {
+  "text": "¿Conoces",
+  "start": 20.084,
+  "end": 20.575,
+  "frase": 7
+ },
+ {
+  "text": "a",
+  "start": 20.585,
+  "end": 20.749,
+  "frase": 7
+ },
+ {
+  "text": "alguno?",
+  "start": 20.759,
+  "end": 21.25,
+  "frase": 7
+ },
+ {
+  "text": "Etiquétalo.",
+  "start": 21.26,
+  "end": 22.014,
+  "frase": 7
+ }
+]

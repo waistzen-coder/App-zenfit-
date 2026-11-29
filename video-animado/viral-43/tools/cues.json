@@ -1,0 +1,121 @@
+{
+  "duracion": 22.566666666666666,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 2.901,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "el de la toalla",
+      "dur": null
+    },
+    {
+      "t": 7.21,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -13,
+      "que": "deja la toalla",
+      "dur": null
+    },
+    {
+      "t": 7.942,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -15,
+      "que": "se va",
+      "dur": null
+    },
+    {
+      "t": 10.27,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -17,
+      "que": "muy lejos",
+      "dur": null
+    },
+    {
+      "t": 11.024,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -15,
+      "que": "veinte minutos",
+      "dur": null
+    },
+    {
+      "t": 14.429,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "llegan",
+      "dur": null
+    },
+    {
+      "t": 15.67,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -13,
+      "que": "nadie se atreve",
+      "dur": null
+    },
+    {
+      "t": 16.484,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 19.448,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "libre",
+      "dur": null
+    },
+    {
+      "t": 19.784,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 21.36,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 21.51,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "gym1": 1.326,
+    "nueve": 1.97,
+    "reserva": 2.901,
+    "toalla1": 4.27,
+    "aqui": 5.01,
+    "dejando": 5.927,
+    "toalla2": 6.58,
+    "polea": 7.21,
+    "marchandose": 7.942,
+    "cosa": 9.651,
+    "lejos": 10.27,
+    "veinte": 11.024,
+    "despues": 11.91,
+    "toalla3": 12.65,
+    "ahi": 13.399,
+    "nadie": 14.429,
+    "atreve": 15.09,
+    "tocarla": 15.67,
+    "consejo": 16.484,
+    "usando": 17.983,
+    "libre": 19.448,
+    "conoces": 20.084,
+    "etiquetalo": 21.26,
+    "fin": 22.014
+  }
+}
