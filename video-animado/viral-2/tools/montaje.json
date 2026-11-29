@@ -1,0 +1,41 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Todo el gimnasio haciendo el bicep heart.",
+   "inicio": 0.12,
+   "fin": 2.32
+  },
+  {
+   "n": 2,
+   "texto": "Y yo, con estos bracitos…",
+   "inicio": 2.56,
+   "fin": 4.07
+  },
+  {
+   "n": 3,
+   "texto": "Vale. Toca entrenar, todos los días.",
+   "inicio": 4.31,
+   "fin": 6.34
+  },
+  {
+   "n": 4,
+   "texto": "Día uno. Día diez. Día treinta.",
+   "inicio": 6.58,
+   "fin": 8.47
+  },
+  {
+   "n": 5,
+   "texto": "¡Ahora sí!",
+   "inicio": 8.71,
+   "fin": 9.38
+  },
+  {
+   "n": 6,
+   "texto": "Etiqueta a tu compañero de gym.",
+   "inicio": 9.62,
+   "fin": 11.57
+  }
+ ],
+ "duracion": 12.12
+}

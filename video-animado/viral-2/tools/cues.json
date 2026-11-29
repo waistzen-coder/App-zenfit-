@@ -1,0 +1,158 @@
+{
+  "duracion": 12.133333333333333,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 2.033,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "corazón",
+      "dur": null
+    },
+    {
+      "t": 2.63,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -14,
+      "que": "lo intenta",
+      "dur": null
+    },
+    {
+      "t": 3,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -16,
+      "que": "lo intenta otra vez",
+      "dur": null
+    },
+    {
+      "t": 3.464,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -12,
+      "que": "brazos de T-rex",
+      "dur": null
+    },
+    {
+      "t": 4.31,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -15,
+      "que": "a entrenar",
+      "dur": null
+    },
+    {
+      "t": 5.27,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -19,
+      "que": "salto",
+      "dur": null
+    },
+    {
+      "t": 5.99,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -19,
+      "que": "salto",
+      "dur": null
+    },
+    {
+      "t": 6.71,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -19,
+      "que": "salto",
+      "dur": null
+    },
+    {
+      "t": 7.43,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -19,
+      "que": "salto",
+      "dur": null
+    },
+    {
+      "t": 8.15,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -19,
+      "que": "salto",
+      "dur": null
+    },
+    {
+      "t": 6.58,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -12,
+      "que": "día 1",
+      "dur": null
+    },
+    {
+      "t": 7.12,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -12,
+      "que": "día 10",
+      "dur": null
+    },
+    {
+      "t": 7.665,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -11,
+      "que": "día 30",
+      "dur": null
+    },
+    {
+      "t": 8.71,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -9,
+      "que": "¡ahora sí!",
+      "dur": 1.4
+    },
+    {
+      "t": 8.76,
+      "archivo": "assets/sfx/choque-manos.mp3",
+      "db": -12,
+      "que": "corazón",
+      "dur": null
+    },
+    {
+      "t": 9.32,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 11.213,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 11.363,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "todo": 0.12,
+    "bicep": 1.713,
+    "heart": 2.033,
+    "yo": 2.63,
+    "con": 3,
+    "bracitos": 3.464,
+    "vale": 4.31,
+    "toca": 4.528,
+    "entrenar": 4.83,
+    "todos": 5.47,
+    "dia1": 6.58,
+    "dia10": 7.12,
+    "dia30": 7.665,
+    "ahora": 8.71,
+    "si": 9.03,
+    "etiqueta": 9.62,
+    "companero": 10.48,
+    "de": 11.113,
+    "fin": 11.57
+  }
+}

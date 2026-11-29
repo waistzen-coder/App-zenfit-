@@ -1,0 +1,34 @@
+# Cola de vídeos virales
+
+Orden de producción (de más a menos urgente). Cada vídeo vive en su carpeta `viral-N/` con
+`video-FINAL.mp4`, `video-SIN-SUBTITULOS.mp4` y `COMO-REHACERLO.md`. Se rehace con
+`bash comun/mitos/rehacer.sh viral-N` (desde `video-animado/`).
+
+Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y enviárselo.
+
+| # | Carpeta | Vídeo | Formato que copia | Estado |
+| --- | --- | --- | --- | --- |
+| 1 | viral-1 | POV: eres su creatina (Día 1… Día 30) | objeto que habla + diario | hecho |
+| 2 | viral-2 | Bicep heart: el bote no llega con sus bracitos | tendencia #BicepHeart (nov. 2026) | hecho |
+| 3 | viral-3 | La creatina responde: «¿Deja calvo?» | responder comentarios + mito | en curso |
+| 4 | viral-4 | La creatina responde: «¿Daña los riñones?» | responder comentarios + mito | pendiente |
+| 5 | viral-5 | El Armario · cap. 1: llega la proteína | microdrama de objetos con votación | pendiente |
+| 6 | viral-6 | El winter arc del flaco | #winterarc (temporada nov–dic) | pendiente |
+| 7 | viral-7 | La creatina responde: «¿Es un esteroide?» | responder comentarios + mito | pendiente |
+| 8 | viral-8 | El Armario · cap. 2: el pre-entreno a las 23:00 | microdrama | pendiente |
+| 9 | viral-9 | Tipos de gente del gym: el que no suelta la máquina | tipos de gente | pendiente |
+| 10 | viral-10 | El gimnasio el 2 de enero vs el 19 de enero | memes de enero (publicar en enero) | pendiente |
+| 11 | viral-11 | La creatina responde: «¿Sirve sin entrenar?» | mito del estudio viral de oct. 2026 | pendiente |
+| 12 | viral-12 | La creatina también es para ellas | +42 % de contenido de creatina entre mujeres | pendiente |
+| 13 | viral-13 | Tipos de gente del gym: el que no recoge los discos | tipos de gente | pendiente |
+| 14 | viral-14 | El Armario · cap. 3: el omega 3 que nadie abre | microdrama | pendiente |
+
+## Reglas que no cambian
+
+- Vertical 1080×1920, 30 fps, voz Kokoro (la creatina habla con `ef_dora` a 1,05).
+- Todo aparece cuando EMPIEZA la palabra que lo nombra; subtítulos arriba de 2–4 palabras.
+- Zonas seguras: nada importante en los 220 px de arriba, los 420 de abajo ni a 60 px de los lados.
+- Salud: solo lo que permite la declaración autorizada de la UE para la creatina (rendimiento en
+  esfuerzos cortos e intensos con 3 g al día). Nada de promesas de músculo, adelgazar o curar.
+  Ante dudas de salud: «pregunta a tu médico».
+- Sin nombres, logotipos ni personajes de programas o marcas ajenas.

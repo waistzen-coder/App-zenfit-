@@ -1,0 +1,25 @@
+== viral-2
+Voz 12.120 s → vídeo 12.133 s (364 fotogramas a 30 fps)
+13 grupos de subtítulos · 18 efectos · 19 momentos clave
+18 efectos colocados · duración 12.133 s
+check ok: True {'lint': 0, 'runtime': 0, 'layout': 0, 'contrast': 0, 'craft': 0, 'audio': 0}
+✗ calendario: día 10 «dia10» 7.12 s  -10 fot. (-0.33 s)
+✗ calendario: día 30 «dia30» 7.67 s  -11 fot. (-0.37 s)
+8/10 en su palabra · 3/3 dentro de la zona segura
+   6.9 MB · 12.1s video · rendered in 38.1s
+   6.7 MB · 12.1s video · rendered in 36.3s
+Voz: 12.120042 s
+== renders/video-FINAL.mp4
+   codec_name=h264|width=1080|height=1920|r_frame_rate=30/1
+   codec_name=aac|r_frame_rate=0/0
+   duration=12.133333
+   tramos en negro: 0
+      I:         -14.4 LUFS
+== renders/video-SIN-SUBTITULOS.mp4
+   codec_name=h264|width=1080|height=1920|r_frame_rate=30/1
+   codec_name=aac|r_frame_rate=0/0
+   duration=12.133333
+   tramos en negro: 0
+      I:         -14.4 LUFS
+Capturas: renders/capturas/hoja.png
+== viral-2 terminado

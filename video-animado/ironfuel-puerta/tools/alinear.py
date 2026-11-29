@@ -100,6 +100,18 @@ def tramos(cond, i0, i1, minimo):
 
 
 guion = [l.strip() for l in open(os.path.join(RAIZ, "guion.txt")) if l.strip()]
+# cómo suena cada palabra escrita con cifras o siglas (tools/pronuncia.json, el mismo que usa la voz)
+_fp = os.path.join(RAIZ, "tools/pronuncia.json")
+PRON = {}
+for _a, _b in (json.load(open(_fp)).items() if os.path.exists(_fp) else []):
+    _wa, _wb = _a.split(), _b.split()
+    if len(_wa) == 1:
+        PRON[_wa[0].lower()] = "".join(_wb)
+    elif len(_wa) == len(_wb):
+        PRON.update({x.lower(): y for x, y in zip(_wa, _wb)})
+def suena(w):
+    limpia = re.sub(r"[^\wáéíóúüñ-]", "", w.lower())
+    return PRON.get(limpia, w)
 M = json.load(open(os.path.join(RAIZ, "tools/montaje.json")))
 res, DEPURAR = [], "--depurar" in sys.argv
 for f, linea in zip(M["frases"], guion):
@@ -109,7 +121,7 @@ for f, linea in zip(M["frases"], guion):
     t, ini_pal, ev = 0.0, [], []
     anterior = None
     for k, w in enumerate(ws):
-        son = sonidos(w)
+        son = sonidos(suena(w))
         if anterior == "V" and son and son[0][0] == "V":
             # vocal + vocal entre palabras («puerta hay»): la voz deja un respiro corto
             ev.append({"tipo": "K", "t": t + 0.04, "pal": k, "primero": False, "salto": 0.08})

@@ -63,6 +63,7 @@
     cruzados: { aL: 46, eL: -128, aR: 46, eR: -128 },
     pecho: { aL: 40, eL: 126, aR: 40, eR: 126 },
     toalla: { aL: 30, eL: 150, aR: 30, eR: 150 },
+    bicep: { aL: 64, eL: -112, aR: 92, eR: 118 },
   };
   const GESTOS = {
     neutro: { mw: 26, mc: 6, mo: 4, cy: 0, cr: 0 },

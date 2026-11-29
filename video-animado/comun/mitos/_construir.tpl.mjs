@@ -29,7 +29,7 @@ export async function construir(RAIZ, EP) {
   const tk = (k) => (k == null ? null : typeof k === "number" ? k : Array.isArray(k) ? (typeof k[0] === "number" ? k[0] : T[k[0]]) + (k[1] || 0) : T[k]);
   // comprueba que todo lo que usa el episodio existe en T
   const usadas = JSON.stringify([EP.cam, EP.actores, EP.objetos, EP.tarjeta, EP.producto, EP.veredicto || null, EP.cta, EP.sfx, EP.sacudidas]);
-  for (const m of usadas.matchAll(/\["([a-zA-Z0-9]+)"(?=[,\]])/g)) if (!(m[1] in T) && !/^[A-Z]/.test(m[1]) && !["dep", "rep"].includes(m[1]) && EP.actores[m[1]] === undefined && !/^(reposo|brazos|flex|flexR|senala|dedo|explica|suplica|manos|cargar|arriba|choca|pagar|bolsa|baston|bastonArriba|telefono|batido|alto|miedo|cruzados|pecho|toalla|neutro|sonrisa|esfuerzo|wow|serio|ceja|pena|orgullo|dormido|cansado|s|io|io3|o|o3|i|i3|back|backS|expo|lin|step)$/.test(m[1])) console.log(`  ⚠ ¿«${m[1]}» es una palabra del bloque T?`);
+  for (const m of usadas.matchAll(/\["([a-zA-Z0-9]+)"(?=[,\]])/g)) if (!(m[1] in T) && !/^[A-Z]/.test(m[1]) && !["dep", "rep"].includes(m[1]) && EP.actores[m[1]] === undefined && !/^(reposo|brazos|flex|flexR|senala|dedo|explica|suplica|manos|cargar|arriba|choca|pagar|bolsa|baston|bastonArriba|telefono|batido|alto|miedo|cruzados|pecho|toalla|bicep|neutro|sonrisa|esfuerzo|wow|serio|ceja|pena|orgullo|dormido|cansado|s|io|io3|o|o3|i|i3|back|backS|expo|lin|step)$/.test(m[1])) console.log(`  ⚠ ¿«${m[1]}» es una palabra del bloque T?`);
 
 /*@base*/
 
@@ -195,6 +195,19 @@ export async function construir(RAIZ, EP) {
         const caja = (x, h, c1, c2, tx, r) => `<g id="o${o.i}-k${r}"><rect x="${x - 85}" y="${-h}" width="170" height="${h}" rx="8" fill="${c1}" stroke="#00000022" stroke-width="4"/><rect x="${x - 85}" y="${-h + 30}" width="170" height="70" fill="${c2}"/>${txt(x, -h + 78, tx, 34, "#fff", 900, "middle", "data-layout-ignore")}<circle cx="${x}" cy="${-h * 0.42}" r="48" fill="#F7C948"/><circle cx="${x - 14}" cy="${-h * 0.45}" r="10" fill="#B9771E"/><circle cx="${x + 16}" cy="${-h * 0.38}" r="8" fill="#B9771E"/></g>`;
         return `<g id="o${o.i}" opacity="0"><g transform="translate(${o.x} ${o.y}) scale(${o.s || 1})">${caja(-170, 300, "#E4572E", "#B83A1A", "CHOCO", 0)}${caja(0, 336, "#F2A93B", "#C47A12", "CRUNCH", 1)}${caja(170, 290, "#2FB36C", "#1E7A48", "FIBRA", 2)}</g></g>`;
       }
+      case "comentario": {
+        // pegatina de «responder al comentario» de TikTok: cabecera pequeña y la pregunta en grande
+        const fs = o.size || 56, w = o.w || 700, L = o.lineas || [o.texto];
+        const h = 104 + L.length * (fs + 10);
+        return `<g id="o${o.i}" opacity="0"><g transform="rotate(${o.rot ?? -2})"><rect x="${-w / 2}" y="${-h / 2}" width="${w}" height="${h}" rx="30" fill="#fff" filter="url(#sombra)"/>
+          <circle cx="${-w / 2 + 58}" cy="${-h / 2 + 52}" r="30" fill="#E5E7EB"/>${icono("user-circle", -w / 2 + 58, -h / 2 + 52, 52, "#9CA3AF")}
+          ${txt(-w / 2 + 104, -h / 2 + 64, o.cabecera || "Respuesta a @usuario", 32, "#4B5563", 700, "start")}
+          ${L.map((l, k) => txt(-w / 2 + 40, -h / 2 + 104 + fs * 0.82 + k * (fs + 10), l, fs, C.tinta, 900, "start")).join("")}</g></g>`;
+      }
+      case "icono":
+        return `<g id="o${o.i}" opacity="0"><g id="o${o.i}-in">${icono(o.icono, 0, 0, o.size || 160, o.color || C.rojo)}</g></g>`;
+      case "corazones":
+        return `<g id="o${o.i}" opacity="0">${items([0, 1, 2, 3].map((k) => icono(o.icono || "heart", 0, 0, [70, 54, 62, 46][k], o.color || "#FF4D8D")))}</g>`;
       case "flash":
         return `<g id="o${o.i}" opacity="0"><rect id="o${o.i}-in" x="-4000" y="-4000" width="8000" height="8000" fill="#fff" opacity="0"/><circle r="90" fill="url(#o${o.i}-g)"/><radialGradient id="o${o.i}-g"><stop offset="0" stop-color="#fff"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.8"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></g>`;
       case "telarana": {

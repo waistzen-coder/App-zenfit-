@@ -119,7 +119,7 @@
     if (o.tipo === "botevivo") {
       Object.assign(r, {
         xk: resolver(o.xk), yk: resolver(o.yk), polvoK: resolver(o.polvo), temblorK: resolver(o.temblor), rotK: resolver(o.rot),
-        miraK: resolver(o.mira), telasK: resolver(o.telas), saltos: (o.saltos || []).map(tkx), hablaR: rangos(o.habla), saludaR: rangos(o.saluda),
+        miraK: resolver(o.mira), telasK: resolver(o.telas), grosorK: resolver(o.grosor), saltos: (o.saltos || []).map(tkx), hablaR: rangos(o.habla), saludaR: rangos(o.saluda),
         emoK: escalones(resolver(o.emo || [[0, "alegre"]]), EMO, 0.16, "o"), brazosK: escalones(resolver(o.brazos || [[0, "abajo"]]), BRAZOS, 0.24, "backS"),
       });
       if (r.saltos.some((v) => v == null || Number.isNaN(v))) throw new Error("bote: salto raro");
@@ -159,7 +159,8 @@
       cta: $("cta"), ctaTxt: $("cta-escribe"), ctaCursor: $("cta-cursor"), boton: $("boton-fondo"), botonSeguir: $("boton-seguir-txt"), botonSiguiendo: $("boton-siguiendo"), dedo: $("dedo-tap"),
     };
   }
-  const MINI = {}; // estado de los personajes pequeños de las nubes (los pinta la nube)
+  const MINI = {};
+  const BOTES = {}; // estado de los personajes pequeños de las nubes (los pinta la nube)
 
   function render(t) {
     if (!R) init();
@@ -247,7 +248,7 @@
           setOp(g.fx, o.gag === "globo" ? 0 : clamp((u - 0.6) / 0.3) * p.o * sal);
           g.fx.setAttribute("transform", `translate(${f2(cx)} ${f2(cy)})`);
         }
-      } else if (o.tipo === "pildora") {
+      } else if (o.tipo === "pildora" || o.tipo === "comentario") {
         const p = pop(t, o.t0, 0.32);
         setOp(g.root, p.o * popOut(t, o.t1, 0.2));
         let x = o.x,
@@ -369,6 +370,7 @@
           sx = 1 - resp * 0.6 - 0.03 * hop + 0.11 * sq;
         const rot = Kd(t, o.rotK, 0) + Math.sin(t * 5.3) * 1.8 * talk;
         g.root.setAttribute("transform", `translate(${f2(x + Math.sin(t * 71) * tb * 7)} ${f2(y)}) scale(${o.s ?? 1})`);
+        BOTES[o.i] = { x, y: y - hop * (o.alto ?? 110) * (o.s ?? 1), s: o.s ?? 1 };
         b.sombra.setAttribute("transform", `scale(${f2(1 - 0.35 * hop)} 1)`);
         b.cuerpo.setAttribute("transform", `translate(0 ${f2(-hop * (o.alto ?? 110))}) rotate(${f2(rot)}) scale(${f2(sx)} ${f2(sy)})`);
         const e = K(t, o.emoK);
@@ -388,8 +390,9 @@
         b.boca.setAttribute("d", `M${f2(-w)} 0Q0 ${f2(e.c * 0.5 - a * 0.35)} ${f2(w)} 0Q0 ${f2(e.c + 6 + a * 1.7)} ${f2(-w)} 0Z`);
         const br = K(t, o.brazosK);
         const ola = dentro(o.saludaR, t) ? Math.sin(t * 13) * 18 : 0;
-        b.brazoL.setAttribute("transform", `rotate(${f2(br.L)})`);
-        b.brazoR.setAttribute("transform", `rotate(${f2(br.R + ola)})`);
+        const gr = Kd(t, o.grosorK, 1);
+        b.brazoL.setAttribute("transform", `rotate(${f2(br.L)}) scale(${f2(gr)} 1)`);
+        b.brazoR.setAttribute("transform", `rotate(${f2(br.R + ola)}) scale(${f2(gr)} 1)`);
         setOp(b.polvo, Kd(t, o.polvoK, 0));
         setOp(b.telas, Kd(t, o.telasK, 0));
       } else if (o.tipo === "cereales") {
@@ -417,6 +420,30 @@
           const m = o.quien ? H[o.quien].manoR : { x: o.x, y: o.y };
           g.root.setAttribute("transform", `translate(${f2(m.x + (o.dx ?? 0))} ${f2(m.y + (o.dy ?? -60))}) scale(${f2(1 + 3 * EZ.o(u))})`);
           setOp(g.in, 0.5 * (1 - u) * (1 - u));
+        }
+      } else if (o.tipo === "icono" || o.tipo === "corazones") {
+        // pegado a un personaje (quien), a un bote (bote: índice del objeto) o en un sitio fijo (x, y)
+        let px = o.x ?? 0,
+          py = o.y ?? 0;
+        if (o.quien) (px = cabeza(o.quien).x), (py = cabeza(o.quien).y);
+        if (o.quien && o.mano && H[o.quien]) (px = H[o.quien]["mano" + o.mano].x), (py = H[o.quien]["mano" + o.mano].y);
+        if (o.quien && o.manos && H[o.quien]) (px = (H[o.quien].manoL.x + H[o.quien].manoR.x) / 2), (py = (H[o.quien].manoL.y + H[o.quien].manoR.y) / 2);
+        if (o.bote != null && BOTES[o.bote]) (px = BOTES[o.bote].x), (py = BOTES[o.bote].y);
+        px += o.dx ?? 0;
+        py += o.dy ?? 0;
+        if (o.tipo === "icono") {
+          const p = pop(t, o.t0, 0.32);
+          setOp(g.root, p.o * popOut(t, o.t1, 0.2));
+          const lat = o.late ? 1 + 0.08 * Math.max(0, Math.sin(t * 9)) : 1;
+          g.root.setAttribute("transform", `translate(${f2(px)} ${f2(py + Math.sin(t * 3) * 6)}) rotate(${f2(o.rot ?? 0)}) scale(${f2(p.s * lat)})`);
+        } else {
+          setOp(g.root, vis);
+          g.root.setAttribute("transform", `translate(${f2(px)} ${f2(py)})`);
+          g.items.forEach((el, k) => {
+            const u = ((t * 0.8 + k / 4) % 1 + 1) % 1;
+            el.setAttribute("transform", `translate(${f2([-60, 70, -20, 40][k] + 18 * Math.sin(t * 3 + k))} ${f2(-40 - 260 * u)}) scale(${f2(0.6 + 0.6 * u)})`);
+            setOp(el, Math.sin(Math.PI * u));
+          });
         }
       } else if (o.tipo === "telarana") {
         setOp(g.root, visible(o, t, 0.8, 0.2));

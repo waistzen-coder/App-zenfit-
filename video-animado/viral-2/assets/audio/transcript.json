@@ -1,0 +1,194 @@
+[
+ {
+  "text": "Todo",
+  "start": 0.12,
+  "end": 0.418,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 0.428,
+  "end": 0.539,
+  "frase": 1
+ },
+ {
+  "text": "gimnasio",
+  "start": 0.549,
+  "end": 1.091,
+  "frase": 1
+ },
+ {
+  "text": "haciendo",
+  "start": 1.101,
+  "end": 1.587,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 1.597,
+  "end": 1.703,
+  "frase": 1
+ },
+ {
+  "text": "bicep",
+  "start": 1.713,
+  "end": 2.023,
+  "frase": 1
+ },
+ {
+  "text": "heart.",
+  "start": 2.033,
+  "end": 2.32,
+  "frase": 1
+ },
+ {
+  "text": "Y",
+  "start": 2.56,
+  "end": 2.62,
+  "frase": 2
+ },
+ {
+  "text": "yo,",
+  "start": 2.63,
+  "end": 2.99,
+  "frase": 2
+ },
+ {
+  "text": "con",
+  "start": 3.0,
+  "end": 3.134,
+  "frase": 2
+ },
+ {
+  "text": "estos",
+  "start": 3.144,
+  "end": 3.454,
+  "frase": 2
+ },
+ {
+  "text": "bracitos…",
+  "start": 3.464,
+  "end": 4.07,
+  "frase": 2
+ },
+ {
+  "text": "Vale.",
+  "start": 4.31,
+  "end": 4.518,
+  "frase": 3
+ },
+ {
+  "text": "Toca",
+  "start": 4.528,
+  "end": 4.82,
+  "frase": 3
+ },
+ {
+  "text": "entrenar,",
+  "start": 4.83,
+  "end": 5.46,
+  "frase": 3
+ },
+ {
+  "text": "todos",
+  "start": 5.47,
+  "end": 5.729,
+  "frase": 3
+ },
+ {
+  "text": "los",
+  "start": 5.739,
+  "end": 5.922,
+  "frase": 3
+ },
+ {
+  "text": "días.",
+  "start": 5.932,
+  "end": 6.34,
+  "frase": 3
+ },
+ {
+  "text": "Día",
+  "start": 6.58,
+  "end": 6.878,
+  "frase": 4
+ },
+ {
+  "text": "uno.",
+  "start": 6.888,
+  "end": 7.11,
+  "frase": 4
+ },
+ {
+  "text": "Día",
+  "start": 7.12,
+  "end": 7.33,
+  "frase": 4
+ },
+ {
+  "text": "diez.",
+  "start": 7.34,
+  "end": 7.655,
+  "frase": 4
+ },
+ {
+  "text": "Día",
+  "start": 7.665,
+  "end": 7.94,
+  "frase": 4
+ },
+ {
+  "text": "treinta.",
+  "start": 7.95,
+  "end": 8.47,
+  "frase": 4
+ },
+ {
+  "text": "¡Ahora",
+  "start": 8.71,
+  "end": 9.02,
+  "frase": 5
+ },
+ {
+  "text": "sí!",
+  "start": 9.03,
+  "end": 9.38,
+  "frase": 5
+ },
+ {
+  "text": "Etiqueta",
+  "start": 9.62,
+  "end": 10.211,
+  "frase": 6
+ },
+ {
+  "text": "a",
+  "start": 10.221,
+  "end": 10.33,
+  "frase": 6
+ },
+ {
+  "text": "tu",
+  "start": 10.34,
+  "end": 10.47,
+  "frase": 6
+ },
+ {
+  "text": "compañero",
+  "start": 10.48,
+  "end": 11.103,
+  "frase": 6
+ },
+ {
+  "text": "de",
+  "start": 11.113,
+  "end": 11.26,
+  "frase": 6
+ },
+ {
+  "text": "gym.",
+  "start": 11.27,
+  "end": 11.57,
+  "frase": 6
+ }
+]

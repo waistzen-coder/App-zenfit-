@@ -1,0 +1,78 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    #root .grupo { position: absolute; left: 0; top: 236px; width: 1080px; padding: 0 70px; box-sizing: border-box; text-align: center;
+      font-family: Inter; font-weight: 900; line-height: 1.18; color: #fff; overflow: visible;
+      text-shadow: 0 4px 0 rgba(0,0,0,0.55), 0 0 18px rgba(0,0,0,0.65); letter-spacing: 0.5px; }
+    #root .caja { display: inline-block; max-width: 960px; background: rgba(10,11,15,0.92); border-radius: 30px; padding: 12px 20px 16px; }
+    #root .pal { display: inline-block; padding: 2px 6px; }
+    #root .clave { background: #1D6BFF; color: #fff; border-radius: 16px; padding: 2px 18px; text-shadow: none; box-shadow: 0 6px 0 rgba(0,0,0,0.35); }
+  </style>
+  <div id="root" data-composition-id="subtitulos" data-width="1080" data-height="1920">
+  <div id="s0" class="grupo clip" data-start="0.100" data-duration="1.457" data-track-index="0" style="font-size:58px"><div id="s0i" class="caja"><span id="s0w0" class="pal">TODO</span> <span id="s0w1" class="pal">EL</span> <span id="s0w2" class="pal clave">GIMNASIO</span> <span id="s0w3" class="pal">HACIENDO</span></div></div>
+<div id="s1" class="grupo clip" data-start="1.557" data-duration="0.963" data-track-index="0" style="font-size:84px"><div id="s1i" class="caja"><span id="s1w0" class="pal">EL</span> <span id="s1w1" class="pal clave">BICEP</span> <span id="s1w2" class="pal">HEART</span></div></div>
+<div id="s2" class="grupo clip" data-start="2.520" data-duration="0.440" data-track-index="0" style="font-size:84px"><div id="s2i" class="caja"><span id="s2w0" class="pal">Y</span> <span id="s2w1" class="pal">YO</span></div></div>
+<div id="s3" class="grupo clip" data-start="2.960" data-duration="1.310" data-track-index="0" style="font-size:71px"><div id="s3i" class="caja"><span id="s3w0" class="pal">CON</span> <span id="s3w1" class="pal">ESTOS</span> <span id="s3w2" class="pal clave">BRACITOS…</span></div></div>
+<div id="s4" class="grupo clip" data-start="4.270" data-duration="0.300" data-track-index="0" style="font-size:84px"><div id="s4i" class="caja"><span id="s4w0" class="pal clave">VALE</span></div></div>
+<div id="s5" class="grupo clip" data-start="4.488" data-duration="0.942" data-track-index="0" style="font-size:84px"><div id="s5i" class="caja"><span id="s5w0" class="pal">TOCA</span> <span id="s5w1" class="pal clave">ENTRENAR</span></div></div>
+<div id="s6" class="grupo clip" data-start="5.430" data-duration="1.110" data-track-index="0" style="font-size:84px"><div id="s6i" class="caja"><span id="s6w0" class="pal">TODOS</span> <span id="s6w1" class="pal">LOS</span> <span id="s6w2" class="pal clave">DÍAS</span></div></div>
+<div id="s7" class="grupo clip" data-start="6.540" data-duration="0.540" data-track-index="0" style="font-size:84px"><div id="s7i" class="caja"><span id="s7w0" class="pal">DÍA</span> <span id="s7w1" class="pal">UNO</span></div></div>
+<div id="s8" class="grupo clip" data-start="7.080" data-duration="0.545" data-track-index="0" style="font-size:84px"><div id="s8i" class="caja"><span id="s8w0" class="pal">DÍA</span> <span id="s8w1" class="pal clave">DIEZ</span></div></div>
+<div id="s9" class="grupo clip" data-start="7.625" data-duration="1.045" data-track-index="0" style="font-size:84px"><div id="s9i" class="caja"><span id="s9w0" class="pal">DÍA</span> <span id="s9w1" class="pal clave">TREINTA</span></div></div>
+<div id="s10" class="grupo clip" data-start="8.670" data-duration="0.910" data-track-index="0" style="font-size:84px"><div id="s10i" class="caja"><span id="s10w0" class="pal clave">¡AHORA</span> <span id="s10w1" class="pal">SÍ!</span></div></div>
+<div id="s11" class="grupo clip" data-start="9.580" data-duration="1.493" data-track-index="0" style="font-size:59px"><div id="s11i" class="caja"><span id="s11w0" class="pal clave">ETIQUETA</span> <span id="s11w1" class="pal">A</span> <span id="s11w2" class="pal">TU</span> <span id="s11w3" class="pal">COMPAÑERO</span></div></div>
+<div id="s12" class="grupo clip" data-start="11.073" data-duration="1.040" data-track-index="0" style="font-size:84px"><div id="s12i" class="caja"><span id="s12w0" class="pal">DE</span> <span id="s12w1" class="pal clave">GYM</span></div></div>
+</div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#s0w0", { opacity: 1, y: 8, scale: 0.92 }, { opacity: 1, y: 0, scale: 1, duration: 0.14, ease: "back.out(2)" }, 0.100);
+tl.fromTo("#s0w1", { opacity: 0, y: 18, scale: 0.86 }, { opacity: 1, y: 0, scale: 1, duration: 0.14, ease: "back.out(2)" }, 0.408);
+tl.fromTo("#s0w2", { opacity: 0, y: 18, scale: 0.86 }, { opacity: 1, y: 0, scale: 1, duration: 0.14, ease: "back.out(2)" }, 0.529);
+tl.fromTo("#s0w3", { opacity: 0, y: 18, scale: 0.86 }, { opacity: 1, y: 0, scale: 1, duration: 0.14, ease: "back.out(2)" }, 1.081);
+tl.fromTo("#s0i", { opacity: 1 }, { opacity: 0, duration: 0.08, ease: "power2.in", immediateRender: false }, 1.477);
+tl.fromTo("#s1w0", { opacity: 1, y: 8, scale: 0.92 }, { opacity: 1, y: 0, scale: 1, duration: 0.14, ease: "back.out(2)" }, 1.557);
+tl.fromTo("#s1w1", { opacity: 0, y: 18, scale: 0.86 }, { opacity: 1, y: 0, scale: 1, duration: 0.14, ease: "back.out(2)" }, 1.693);
+tl.fromTo("#s1w2", { opacity: 0, y: 18, scale: 0.86 }, { opacity: 1, y: 0, scale: 1, duration: 0.14, ease: "back.out(2)" }, 2.013);
+tl.fromTo("#s1i", { opacity: 1 }, { opacity: 0, duration: 0.08, ease: "power2.in", immediateRender: false }, 2.440);
+tl.fromTo("#s2w0", { opacity: 1, y: 8, scale: 0.92 }, { opacity: 1, y: 0, scale: 1, duration: 0.14, ease: "back.out(2)" }, 2.520);
+tl.fromTo("#s2w1", { opacity: 0, y: 18, scale: 0.86 }, { opacity: 1, y: 0, scale: 1, duration: 0.14, ease: "back.out(2)" }, 2.610);
+tl.fromTo("#s2i", { opacity: 1 }, { opacity: 0, duration: 0.08, ease: "power2.in", immediateRender: false }, 2.880);
+tl.fromTo("#s3w0", { opacity: 1, y: 8, scale: 0.92 }, { opacity: 1, y: 0, scale: 1, duration: 0.14, ease: "back.out(2)" }, 2.960);
+tl.fromTo("#s3w1", { opacity: 0, y: 18, scale: 0.86 }, { opacity: 1, y: 0, scale: 1, duration: 0.14, ease: "back.out(2)" }, 3.124);
+tl.fromTo("#s3w2", { opacity: 0, y: 18, scale: 0.86 }, { opacity: 1, y: 0, scale: 1, duration: 0.14, ease: "back.out(2)" }, 3.444);
+tl.fromTo("#s3i", { opacity: 1 }, { opacity: 0, duration: 0.08, ease: "power2.in", immediateRender: false }, 4.190);
+tl.fromTo("#s4w0", { opacity: 1, y: 8, scale: 0.92 }, { opacity: 1, y: 0, scale: 1, duration: 0.14, ease: "back.out(2)" }, 4.270);
+tl.fromTo("#s4i", { opacity: 1 }, { opacity: 0, duration: 0.08, ease: "power2.in", immediateRender: false }, 4.490);
+tl.fromTo("#s5w0", { opacity: 1, y: 8, scale: 0.92 }, { opacity: 1, y: 0, scale: 1, duration: 0.14, ease: "back.out(2)" }, 4.488);
+tl.fromTo("#s5w1", { opacity: 0, y: 18, scale: 0.86 }, { opacity: 1, y: 0, scale: 1, duration: 0.14, ease: "back.out(2)" }, 4.810);
+tl.fromTo("#s5i", { opacity: 1 }, { opacity: 0, duration: 0.08, ease: "power2.in", immediateRender: false }, 5.350);
+tl.fromTo("#s6w0", { opacity: 1, y: 8, scale: 0.92 }, { opacity: 1, y: 0, scale: 1, duration: 0.14, ease: "back.out(2)" }, 5.430);
+tl.fromTo("#s6w1", { opacity: 0, y: 18, scale: 0.86 }, { opacity: 1, y: 0, scale: 1, duration: 0.14, ease: "back.out(2)" }, 5.719);
+tl.fromTo("#s6w2", { opacity: 0, y: 18, scale: 0.86 }, { opacity: 1, y: 0, scale: 1, duration: 0.14, ease: "back.out(2)" }, 5.912);
+tl.fromTo("#s6i", { opacity: 1 }, { opacity: 0, duration: 0.08, ease: "power2.in", immediateRender: false }, 6.460);
+tl.fromTo("#s7w0", { opacity: 1, y: 8, scale: 0.92 }, { opacity: 1, y: 0, scale: 1, duration: 0.14, ease: "back.out(2)" }, 6.540);
+tl.fromTo("#s7w1", { opacity: 0, y: 18, scale: 0.86 }, { opacity: 1, y: 0, scale: 1, duration: 0.14, ease: "back.out(2)" }, 6.868);
+tl.fromTo("#s7i", { opacity: 1 }, { opacity: 0, duration: 0.08, ease: "power2.in", immediateRender: false }, 7.000);
+tl.fromTo("#s8w0", { opacity: 1, y: 8, scale: 0.92 }, { opacity: 1, y: 0, scale: 1, duration: 0.14, ease: "back.out(2)" }, 7.080);
+tl.fromTo("#s8w1", { opacity: 0, y: 18, scale: 0.86 }, { opacity: 1, y: 0, scale: 1, duration: 0.14, ease: "back.out(2)" }, 7.320);
+tl.fromTo("#s8i", { opacity: 1 }, { opacity: 0, duration: 0.08, ease: "power2.in", immediateRender: false }, 7.545);
+tl.fromTo("#s9w0", { opacity: 1, y: 8, scale: 0.92 }, { opacity: 1, y: 0, scale: 1, duration: 0.14, ease: "back.out(2)" }, 7.625);
+tl.fromTo("#s9w1", { opacity: 0, y: 18, scale: 0.86 }, { opacity: 1, y: 0, scale: 1, duration: 0.14, ease: "back.out(2)" }, 7.930);
+tl.fromTo("#s9i", { opacity: 1 }, { opacity: 0, duration: 0.08, ease: "power2.in", immediateRender: false }, 8.590);
+tl.fromTo("#s10w0", { opacity: 1, y: 8, scale: 0.92 }, { opacity: 1, y: 0, scale: 1, duration: 0.14, ease: "back.out(2)" }, 8.670);
+tl.fromTo("#s10w1", { opacity: 0, y: 18, scale: 0.86 }, { opacity: 1, y: 0, scale: 1, duration: 0.14, ease: "back.out(2)" }, 9.010);
+tl.fromTo("#s10i", { opacity: 1 }, { opacity: 0, duration: 0.08, ease: "power2.in", immediateRender: false }, 9.500);
+tl.fromTo("#s11w0", { opacity: 1, y: 8, scale: 0.92 }, { opacity: 1, y: 0, scale: 1, duration: 0.14, ease: "back.out(2)" }, 9.580);
+tl.fromTo("#s11w1", { opacity: 0, y: 18, scale: 0.86 }, { opacity: 1, y: 0, scale: 1, duration: 0.14, ease: "back.out(2)" }, 10.201);
+tl.fromTo("#s11w2", { opacity: 0, y: 18, scale: 0.86 }, { opacity: 1, y: 0, scale: 1, duration: 0.14, ease: "back.out(2)" }, 10.320);
+tl.fromTo("#s11w3", { opacity: 0, y: 18, scale: 0.86 }, { opacity: 1, y: 0, scale: 1, duration: 0.14, ease: "back.out(2)" }, 10.460);
+tl.fromTo("#s11i", { opacity: 1 }, { opacity: 0, duration: 0.08, ease: "power2.in", immediateRender: false }, 10.993);
+tl.fromTo("#s12w0", { opacity: 1, y: 8, scale: 0.92 }, { opacity: 1, y: 0, scale: 1, duration: 0.14, ease: "back.out(2)" }, 11.073);
+tl.fromTo("#s12w1", { opacity: 0, y: 18, scale: 0.86 }, { opacity: 1, y: 0, scale: 1, duration: 0.14, ease: "back.out(2)" }, 11.250);
+tl.fromTo("#s12i", { opacity: 1 }, { opacity: 0, duration: 0.08, ease: "power2.in", immediateRender: false }, 12.033);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["subtitulos"] = tl;
+  </script>
+  </template>
+  

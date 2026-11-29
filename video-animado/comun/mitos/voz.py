@@ -27,20 +27,31 @@ def recortar(x):
 
 
 lineas = [l.strip() for l in open(os.path.join(RAIZ, "guion.txt")) if l.strip()]
+# opcionales: tools/voces.json {"3": ["em_alex", 1.0]} (otra voz para esa línea) y
+# tools/pronuncia.json {"bicep heart": "báisep jart"} (cómo debe sonar; el subtítulo sigue el guion)
+def leer(nombre):
+    f = os.path.join(RAIZ, "tools", nombre)
+    return json.load(open(f)) if os.path.exists(f) else {}
+VOCES, PRONUNCIA = leer("voces.json"), leer("pronuncia.json")
 os.makedirs(os.path.join(RAIZ, "tools/frases"), exist_ok=True)
 kokoro = None
 clips = []
 for n, texto in enumerate(lineas, 1):
     ftxt = os.path.join(RAIZ, f"tools/frases/{n:02d}.txt")
     fwav = os.path.join(RAIZ, f"tools/frases/{n:02d}.wav")
-    if not (os.path.exists(fwav) and os.path.exists(ftxt) and open(ftxt).read().strip() == texto):
+    voz, vel = VOCES.get(str(n), [VOZ, VEL])
+    dicho = texto
+    for a, b in PRONUNCIA.items():
+        dicho = dicho.replace(a, b)
+    clave = texto if (voz, vel, dicho) == (VOZ, VEL, texto) else f"{texto} || {voz} {vel} || {dicho}"
+    if not (os.path.exists(fwav) and os.path.exists(ftxt) and open(ftxt).read().strip() == clave):
         if kokoro is None:
             from kokoro_onnx import Kokoro
             kokoro = Kokoro(os.path.join(CACHE, "models/kokoro-v1.0.onnx"), os.path.join(CACHE, "voices/voices-v1.0.bin"))
-        audio, sr = kokoro.create(texto, voice=VOZ, speed=VEL, lang="es")
+        audio, sr = kokoro.create(dicho, voice=voz, speed=vel, lang="es")
         assert sr == SR
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-c:a", "pcm_s16le", fwav], input=np.asarray(audio, dtype=np.float32).tobytes(), check=True)
-        open(ftxt, "w").write(texto + "\n")
+        open(ftxt, "w").write(clave + "\n")
         print(f"  generada {n:02d}: {texto}")
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", fwav, "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True).stdout
     clips.append(recortar(np.frombuffer(raw, dtype=np.float32).copy()))
