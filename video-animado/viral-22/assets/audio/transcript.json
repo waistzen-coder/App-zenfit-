@@ -1,0 +1,440 @@
+[
+ {
+  "text": "Anteriormente,",
+  "start": 0.12,
+  "end": 1.145,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 1.155,
+  "end": 1.278,
+  "frase": 1
+ },
+ {
+  "text": "El",
+  "start": 1.288,
+  "end": 1.412,
+  "frase": 1
+ },
+ {
+  "text": "Armario:",
+  "start": 1.422,
+  "end": 2.043,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 2.053,
+  "end": 2.16,
+  "frase": 1
+ },
+ {
+  "text": "flaco",
+  "start": 2.17,
+  "end": 2.51,
+  "frase": 1
+ },
+ {
+  "text": "se",
+  "start": 2.52,
+  "end": 2.715,
+  "frase": 1
+ },
+ {
+  "text": "iba",
+  "start": 2.725,
+  "end": 2.865,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 2.875,
+  "end": 2.959,
+  "frase": 1
+ },
+ {
+  "text": "vacaciones.",
+  "start": 2.969,
+  "end": 3.71,
+  "frase": 1
+ },
+ {
+  "text": "Me",
+  "start": 3.95,
+  "end": 4.083,
+  "frase": 2
+ },
+ {
+  "text": "llevará",
+  "start": 4.093,
+  "end": 4.619,
+  "frase": 2
+ },
+ {
+  "text": "a",
+  "start": 4.629,
+  "end": 4.699,
+  "frase": 2
+ },
+ {
+  "text": "mí.",
+  "start": 4.709,
+  "end": 4.8,
+  "frase": 2
+ },
+ {
+  "text": "Soy",
+  "start": 4.81,
+  "end": 5.11,
+  "frase": 2
+ },
+ {
+  "text": "su",
+  "start": 5.12,
+  "end": 5.27,
+  "frase": 2
+ },
+ {
+  "text": "favorito.",
+  "start": 5.28,
+  "end": 5.98,
+  "frase": 2
+ },
+ {
+  "text": "Abre",
+  "start": 6.22,
+  "end": 6.424,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 6.434,
+  "end": 6.55,
+  "frase": 3
+ },
+ {
+  "text": "maleta…",
+  "start": 6.56,
+  "end": 7.022,
+  "frase": 3
+ },
+ {
+  "text": "y",
+  "start": 7.032,
+  "end": 7.098,
+  "frase": 3
+ },
+ {
+  "text": "me",
+  "start": 7.108,
+  "end": 7.316,
+  "frase": 3
+ },
+ {
+  "text": "elige",
+  "start": 7.326,
+  "end": 7.737,
+  "frase": 3
+ },
+ {
+  "text": "a",
+  "start": 7.747,
+  "end": 7.812,
+  "frase": 3
+ },
+ {
+  "text": "mí.",
+  "start": 7.822,
+  "end": 8.02,
+  "frase": 3
+ },
+ {
+  "text": "¿Por",
+  "start": 8.26,
+  "end": 8.44,
+  "frase": 4
+ },
+ {
+  "text": "qué",
+  "start": 8.45,
+  "end": 8.663,
+  "frase": 4
+ },
+ {
+  "text": "ella?",
+  "start": 8.673,
+  "end": 9.07,
+  "frase": 4
+ },
+ {
+  "text": "Porque",
+  "start": 9.31,
+  "end": 9.541,
+  "frase": 5
+ },
+ {
+  "text": "lo",
+  "start": 9.551,
+  "end": 9.71,
+  "frase": 5
+ },
+ {
+  "text": "importante",
+  "start": 9.72,
+  "end": 10.4,
+  "frase": 5
+ },
+ {
+  "text": "es",
+  "start": 10.41,
+  "end": 10.502,
+  "frase": 5
+ },
+ {
+  "text": "no",
+  "start": 10.512,
+  "end": 10.62,
+  "frase": 5
+ },
+ {
+  "text": "saltarse",
+  "start": 10.63,
+  "end": 11.211,
+  "frase": 5
+ },
+ {
+  "text": "ni",
+  "start": 11.221,
+  "end": 11.429,
+  "frase": 5
+ },
+ {
+  "text": "un",
+  "start": 11.439,
+  "end": 11.566,
+  "frase": 5
+ },
+ {
+  "text": "día.",
+  "start": 11.576,
+  "end": 11.768,
+  "frase": 5
+ },
+ {
+  "text": "Ni",
+  "start": 11.778,
+  "end": 12.09,
+  "frase": 5
+ },
+ {
+  "text": "en",
+  "start": 12.1,
+  "end": 12.221,
+  "frase": 5
+ },
+ {
+  "text": "vacaciones.",
+  "start": 12.231,
+  "end": 13.097,
+  "frase": 5
+ },
+ {
+  "text": "Lo",
+  "start": 13.337,
+  "end": 13.44,
+  "frase": 6
+ },
+ {
+  "text": "que",
+  "start": 13.45,
+  "end": 13.549,
+  "frase": 6
+ },
+ {
+  "text": "nadie",
+  "start": 13.559,
+  "end": 13.86,
+  "frase": 6
+ },
+ {
+  "text": "sabía…",
+  "start": 13.87,
+  "end": 14.387,
+  "frase": 6
+ },
+ {
+  "text": "es",
+  "start": 14.397,
+  "end": 14.577,
+  "frase": 6
+ },
+ {
+  "text": "que",
+  "start": 14.587,
+  "end": 14.8,
+  "frase": 6
+ },
+ {
+  "text": "el",
+  "start": 14.81,
+  "end": 14.958,
+  "frase": 6
+ },
+ {
+  "text": "omega",
+  "start": 14.968,
+  "end": 15.33,
+  "frase": 6
+ },
+ {
+  "text": "3",
+  "start": 15.34,
+  "end": 15.55,
+  "frase": 6
+ },
+ {
+  "text": "se",
+  "start": 15.56,
+  "end": 15.797,
+  "frase": 6
+ },
+ {
+  "text": "había",
+  "start": 15.807,
+  "end": 16.05,
+  "frase": 6
+ },
+ {
+  "text": "colado",
+  "start": 16.06,
+  "end": 16.457,
+  "frase": 6
+ },
+ {
+  "text": "en",
+  "start": 16.468,
+  "end": 16.581,
+  "frase": 6
+ },
+ {
+  "text": "la",
+  "start": 16.591,
+  "end": 16.705,
+  "frase": 6
+ },
+ {
+  "text": "maleta.",
+  "start": 16.715,
+  "end": 17.007,
+  "frase": 6
+ },
+ {
+  "text": "¡Yo",
+  "start": 17.247,
+  "end": 17.56,
+  "frase": 7
+ },
+ {
+  "text": "también",
+  "start": 17.57,
+  "end": 18.12,
+  "frase": 7
+ },
+ {
+  "text": "me",
+  "start": 18.13,
+  "end": 18.303,
+  "frase": 7
+ },
+ {
+  "text": "voy!",
+  "start": 18.313,
+  "end": 18.667,
+  "frase": 7
+ },
+ {
+  "text": "Y",
+  "start": 18.907,
+  "end": 18.983,
+  "frase": 8
+ },
+ {
+  "text": "el",
+  "start": 18.993,
+  "end": 19.08,
+  "frase": 8
+ },
+ {
+  "text": "pre-entreno",
+  "start": 19.09,
+  "end": 19.64,
+  "frase": 8
+ },
+ {
+  "text": "se",
+  "start": 19.65,
+  "end": 19.84,
+  "frase": 8
+ },
+ {
+  "text": "queda",
+  "start": 19.85,
+  "end": 20.081,
+  "frase": 8
+ },
+ {
+  "text": "en",
+  "start": 20.091,
+  "end": 20.21,
+  "frase": 8
+ },
+ {
+  "text": "casa…",
+  "start": 20.22,
+  "end": 20.59,
+  "frase": 8
+ },
+ {
+  "text": "sin",
+  "start": 20.6,
+  "end": 20.822,
+  "frase": 8
+ },
+ {
+  "text": "vigilancia.",
+  "start": 20.832,
+  "end": 21.81,
+  "frase": 8
+ },
+ {
+  "text": "¿Qué",
+  "start": 21.82,
+  "end": 21.95,
+  "frase": 8
+ },
+ {
+  "text": "crees",
+  "start": 21.96,
+  "end": 22.265,
+  "frase": 8
+ },
+ {
+  "text": "que",
+  "start": 22.275,
+  "end": 22.462,
+  "frase": 8
+ },
+ {
+  "text": "hará?",
+  "start": 22.472,
+  "end": 22.66,
+  "frase": 8
+ },
+ {
+  "text": "Comenta.",
+  "start": 22.67,
+  "end": 23.217,
+  "frase": 8
+ }
+]

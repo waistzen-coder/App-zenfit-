@@ -1,0 +1,209 @@
+{
+  "duracion": 23.766666666666666,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.12,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -14,
+      "que": "anteriormente",
+      "dur": null
+    },
+    {
+      "t": 3.95,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 6.22,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 8.26,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 9.31,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 13.337,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 14.968,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 18.907,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 2.969,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -12,
+      "que": "vacaciones",
+      "dur": null
+    },
+    {
+      "t": 5.28,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "¿el favorito?",
+      "dur": null
+    },
+    {
+      "t": 6.37,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -10,
+      "que": "abre la maleta",
+      "dur": null
+    },
+    {
+      "t": 7.326,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -12,
+      "que": "salta la creatina",
+      "dur": null
+    },
+    {
+      "t": 8.126,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -11,
+      "que": "cae en la maleta",
+      "dur": null
+    },
+    {
+      "t": 8.26,
+      "archivo": "assets/sfx/punch.mp3",
+      "db": -14,
+      "que": "¿por qué ella?",
+      "dur": null
+    },
+    {
+      "t": 10.63,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "ni un día",
+      "dur": null
+    },
+    {
+      "t": 12.231,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -13,
+      "que": "ni en vacaciones",
+      "dur": null
+    },
+    {
+      "t": 13.559,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "¿y el omega?",
+      "dur": null
+    },
+    {
+      "t": 16.06,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -12,
+      "que": "polizón",
+      "dur": null
+    },
+    {
+      "t": 18.313,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -12,
+      "que": "me voy",
+      "dur": null
+    },
+    {
+      "t": 20.22,
+      "archivo": "assets/sfx/portazo.mp3",
+      "db": -9,
+      "que": "se van",
+      "dur": null
+    },
+    {
+      "t": 20.832,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -14,
+      "que": "el pre se viene arriba",
+      "dur": null
+    },
+    {
+      "t": 21.46,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 22.77,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 22.92,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "anteriormente": 0.12,
+    "flaco": 2.17,
+    "vacaciones1": 2.969,
+    "me1": 3.95,
+    "favorito": 5.28,
+    "abre": 6.22,
+    "maleta1": 6.56,
+    "elige": 7.326,
+    "por": 8.26,
+    "ella": 8.673,
+    "porque": 9.31,
+    "importante": 9.72,
+    "saltarse": 10.63,
+    "dia": 11.576,
+    "vacaciones2": 12.231,
+    "lo2": 13.337,
+    "nadie": 13.559,
+    "omega": 14.968,
+    "colado": 16.06,
+    "yo": 17.247,
+    "voy": 18.313,
+    "y8": 18.907,
+    "pre": 19.09,
+    "casa": 20.22,
+    "vigilancia": 20.832,
+    "crees": 21.96,
+    "comenta": 22.67,
+    "fin": 23.217
+  }
+}

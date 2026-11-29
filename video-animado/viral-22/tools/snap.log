@@ -1,0 +1,19 @@
+◆  Capturing 4 frames at [11s, 14s, 20.4s, 23.5s] from viral-22
+[INFO] [Compiler] Fetched 11 font face(s) for "Inter" from Google Fonts (cached to /root/.cache/hyperframes/fonts/inter)
+[INFO] [Compiler] Injected deterministic @font-face rules for 1 requested font families
+[hyperframes] browserGpuMode probe → software (WebGL unavailable)
+
+   Fonts: 8 loaded
+[hyperframes] snapshot: frame 1/4 at 11s
+[hyperframes] snapshot: frame 2/4 at 14s
+[hyperframes] snapshot: frame 3/4 at 20.4s
+[hyperframes] snapshot: frame 4/4 at 23.5s
+   Revision: none (inputs-changed)
+   State: /home/user/App-zenfit-/video-animado/viral-22/.hyperframes/video-state.json
+
+◇  4 snapshots saved to /home/user/App-zenfit-/video-animado/viral-22/.hyperframes/artifacts/snapshots/749c802a-3c10-4a32-b791-1d4d39c4220d
+   /home/user/App-zenfit-/video-animado/viral-22/.hyperframes/artifacts/snapshots/749c802a-3c10-4a32-b791-1d4d39c4220d/frame-00-at-11s.png
+   /home/user/App-zenfit-/video-animado/viral-22/.hyperframes/artifacts/snapshots/749c802a-3c10-4a32-b791-1d4d39c4220d/frame-01-at-14s.png
+   /home/user/App-zenfit-/video-animado/viral-22/.hyperframes/artifacts/snapshots/749c802a-3c10-4a32-b791-1d4d39c4220d/frame-02-at-20.4s.png
+   /home/user/App-zenfit-/video-animado/viral-22/.hyperframes/artifacts/snapshots/749c802a-3c10-4a32-b791-1d4d39c4220d/frame-03-at-23.5s.png
+   /home/user/App-zenfit-/video-animado/viral-22/.hyperframes/artifacts/snapshots/749c802a-3c10-4a32-b791-1d4d39c4220d/contact-sheet.jpg (grid view for AI review)
