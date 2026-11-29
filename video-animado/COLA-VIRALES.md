@@ -42,7 +42,7 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 32 | viral-32 | «El lunes empiezo»: la dieta del flaco | meme de los propósitos | hecho |
 | 33 | viral-33 | La creatina responde: «¿Cuánto tarda en hacer efecto?» | responder comentarios | hecho |
 | 34 | viral-34 | Tipos de gente del gym · Nº 7: el que entrena en vaqueros | tipos de gente + documental | hecho |
-| 35 | viral-35 | El Armario · cap. 8: en la bolsa venía… un shaker nuevo | microdrama (resuelve el cap. 7) | en curso |
+| 35 | viral-35 | El Armario · cap. 8: en la bolsa venía… un shaker nuevo | microdrama (resuelve el cap. 7) | hecho |
 | 36 | viral-36 | Tipos de gente del gym · Nº 8: el que no limpia la máquina | tipos de gente + documental | en curso |
 | 37 | viral-37 | La creatina responde: «¿Puedo mezclarla con la proteína?» | responder comentarios (lo pidieron en el 33) | en curso |
 | 38 | viral-38 | POV: eres la mochila del gym del flaco | objeto que habla + inventario | en curso |
