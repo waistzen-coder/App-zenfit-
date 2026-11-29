@@ -39,7 +39,7 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 29 | viral-29 | La creatina responde: «¿Y si me salto un día?» | responder comentarios (lo pidieron en el 28) | hecho |
 | 30 | viral-30 | Tipos de gente del gym · Nº 6: el que pregunta «¿te queda mucho?» | tipos de gente + documental | hecho |
 | 31 | viral-31 | El Armario · cap. 7: el castigo del pre-entreno | microdrama (resuelve el cap. 6) | hecho |
-| 32 | viral-32 | «El lunes empiezo»: la dieta del flaco | meme de los propósitos | en curso |
+| 32 | viral-32 | «El lunes empiezo»: la dieta del flaco | meme de los propósitos | hecho |
 | 33 | viral-33 | La creatina responde: «¿Cuánto tarda en hacer efecto?» | responder comentarios | en curso |
 | 34 | viral-34 | Tipos de gente del gym · Nº 7: el que entrena en vaqueros | tipos de gente + documental | en curso |
 | 35 | viral-35 | El Armario · cap. 8: en la bolsa venía… un shaker nuevo | microdrama (resuelve el cap. 7) | en curso |
