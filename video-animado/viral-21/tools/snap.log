@@ -1,0 +1,24 @@
+◆  Capturing 5 frames at [1s, 3.4s, 6.9s, 8.4s, 9.3s] from viral-21
+[INFO] [Compiler] Fetched 11 font face(s) for "Inter" from Google Fonts (cached to /root/.cache/hyperframes/fonts/inter)
+[INFO] [Compiler] Injected deterministic @font-face rules for 1 requested font families
+[hyperframes] browserGpuMode probe → software (WebGL unavailable)
+
+   Fonts: 8 loaded
+   Note: added an end-of-timeline frame at 22.95s. Short beats between your --at times may still be skipped — pass them explicitly.
+[hyperframes] snapshot: frame 1/6 at 1s
+[hyperframes] snapshot: frame 2/6 at 3.4s
+[hyperframes] snapshot: frame 3/6 at 6.9s
+[hyperframes] snapshot: frame 4/6 at 8.4s
+[hyperframes] snapshot: frame 5/6 at 9.3s
+[hyperframes] snapshot: frame 6/6 at 22.95s
+   Revision: none (inputs-changed)
+   State: /home/user/App-zenfit-/video-animado/viral-21/.hyperframes/video-state.json
+
+◇  6 snapshots saved to /home/user/App-zenfit-/video-animado/viral-21/.hyperframes/artifacts/snapshots/bba3590d-9df0-46dd-bc34-6e44a59dda1e
+   /home/user/App-zenfit-/video-animado/viral-21/.hyperframes/artifacts/snapshots/bba3590d-9df0-46dd-bc34-6e44a59dda1e/frame-00-at-1s.png
+   /home/user/App-zenfit-/video-animado/viral-21/.hyperframes/artifacts/snapshots/bba3590d-9df0-46dd-bc34-6e44a59dda1e/frame-01-at-3.4s.png
+   /home/user/App-zenfit-/video-animado/viral-21/.hyperframes/artifacts/snapshots/bba3590d-9df0-46dd-bc34-6e44a59dda1e/frame-02-at-6.9s.png
+   /home/user/App-zenfit-/video-animado/viral-21/.hyperframes/artifacts/snapshots/bba3590d-9df0-46dd-bc34-6e44a59dda1e/frame-03-at-8.4s.png
+   /home/user/App-zenfit-/video-animado/viral-21/.hyperframes/artifacts/snapshots/bba3590d-9df0-46dd-bc34-6e44a59dda1e/frame-04-at-9.3s.png
+   /home/user/App-zenfit-/video-animado/viral-21/.hyperframes/artifacts/snapshots/bba3590d-9df0-46dd-bc34-6e44a59dda1e/frame-05-at-22.95s.png
+   /home/user/App-zenfit-/video-animado/viral-21/.hyperframes/artifacts/snapshots/bba3590d-9df0-46dd-bc34-6e44a59dda1e/contact-sheet.jpg (grid view for AI review)

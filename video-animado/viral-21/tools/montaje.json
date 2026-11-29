@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym. Número cuatro: el que da consejos sin que se los pidan.",
+   "inicio": 0.12,
+   "fin": 4.78
+  },
+  {
+   "n": 2,
+   "texto": "Aquí lo vemos acechando a su presa: alguien con los cascos puestos.",
+   "inicio": 5.02,
+   "fin": 9.21
+  },
+  {
+   "n": 3,
+   "texto": "Bro, ¿te doy un consejo?",
+   "inicio": 9.45,
+   "fin": 10.85
+  },
+  {
+   "n": 4,
+   "texto": "Nadie ha dicho que sí. Él ya está explicando.",
+   "inicio": 11.09,
+   "fin": 13.9
+  },
+  {
+   "n": 5,
+   "texto": "Diez minutos después… la serie sigue sin empezar.",
+   "inicio": 14.14,
+   "fin": 17.24
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: si alguien lleva cascos, déjale entrenar.",
+   "inicio": 17.48,
+   "fin": 20.49
+  },
+  {
+   "n": 7,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 20.73,
+   "fin": 22.66
+  }
+ ],
+ "duracion": 23.21
+}

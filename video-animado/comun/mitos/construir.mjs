@@ -284,6 +284,8 @@ export async function construir(RAIZ, EP) {
     } else if (p.peinado === "cinta") {
       delante += `<path d="M-64 -16 Q-62 -80 2 -82 Q66 -80 64 -18 Q34 -50 -2 -52 Q-36 -50 -64 -16 Z" fill="${p.pelo}"/><rect x="-66" y="-40" width="132" height="18" rx="9" fill="${p.cinta || "#34C759"}"/>`;
     }
+    // cascos (EP.ropa: { quien: { cascos: "#color" } }): diadema y dos orejeras
+    if (p.cascos) delante += `<path d="M-68 0 Q-74 -104 0 -106 Q74 -104 68 0" stroke="${p.cascos}" stroke-width="13" fill="none" stroke-linecap="round"/><rect x="-90" y="-26" width="34" height="60" rx="14" fill="#111317"/><rect x="56" y="-26" width="34" height="60" rx="14" fill="#111317"/><rect x="-84" y="-14" width="8" height="36" rx="4" fill="${p.cascos}"/><rect x="76" y="-14" width="8" height="36" rx="4" fill="${p.cascos}"/>`;
     return { atras, delante };
   }
   function oscurece(hex, k) {
@@ -378,6 +380,10 @@ export async function construir(RAIZ, EP) {
           batido: `<rect x="-30" y="-120" width="60" height="120" rx="12" fill="${C.azul}"/><rect x="-34" y="-138" width="68" height="26" rx="8" fill="#111317"/><rect x="-6" y="-156" width="12" height="22" rx="4" fill="#111317"/>${txt(0, -48, "IF", 30, "#fff", 900, "middle", 'font-style="italic" data-layout-ignore')}`,
           bolsa: `<path d="M-30 0 Q-30 -40 0 -40 Q30 -40 30 0" stroke="#1A1C20" stroke-width="8" fill="none"/><rect x="-70" y="0" width="140" height="150" rx="10" fill="#121418"/><rect x="-70" y="0" width="140" height="14" fill="${C.azul}"/>${logo(0, 80, 54)}`,
           maleta: `<path d="M-26 0 L-26 -26 L26 -26 L26 0" stroke="#1A1C20" stroke-width="10" fill="none"/><rect x="-110" y="0" width="220" height="250" rx="22" fill="#D97706"/><rect x="-110" y="40" width="220" height="14" fill="#9A5A06"/><rect x="-110" y="190" width="220" height="14" fill="#9A5A06"/><circle cx="-80" cy="250" r="14" fill="#1A1C20"/><circle cx="80" cy="250" r="14" fill="#1A1C20"/>`,
+          taza: `<path d="M30 -52 Q62 -50 60 -26 Q58 -6 30 -12" stroke="#F4F5F7" stroke-width="11" fill="none"/><rect x="-36" y="-72" width="72" height="80" rx="14" fill="#F4F5F7"/><rect x="-36" y="-72" width="72" height="14" rx="7" fill="#5B3A29"/><rect x="-24" y="-40" width="48" height="10" rx="5" fill="${C.azul}"/><path d="M-12 -86 Q-22 -104 -10 -120 M8 -86 Q-2 -104 10 -122" stroke="#C9CED6" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.8"/>`,
+          // maleta abierta en dos piezas: la tapa (detrás de lo que se mete) y la caja (delante)
+          maletaTapa: `<g transform="skewX(-6)"><rect x="-110" y="-150" width="220" height="200" rx="22" fill="#B86305"/><rect x="-94" y="-134" width="188" height="168" rx="14" fill="#8A4A04"/><rect x="-94" y="-70" width="188" height="10" fill="#6E3B03"/></g><rect x="-104" y="40" width="208" height="40" rx="10" fill="#3A2206"/>`,
+          maletaCaja: `<rect x="-110" y="60" width="220" height="190" rx="22" fill="#D97706"/><path d="M-96 66 Q-66 36 -36 66 Z" fill="#1D6BFF"/><path d="M34 66 Q64 40 96 66 Z" fill="#E85D75"/><rect x="-110" y="190" width="220" height="14" fill="#9A5A06"/><circle cx="-80" cy="250" r="14" fill="#1A1C20"/><circle cx="80" cy="250" r="14" fill="#1A1C20"/>`,
           toalla: `<path d="M-70 -30 Q0 30 70 -30 L82 40 Q70 70 56 40 L50 0 Q0 40 -50 0 L-56 40 Q-70 70 -82 40 Z" fill="#F4F6F8" stroke="#C9CED6" stroke-width="5"/><path d="M-62 30 h20 M42 30 h20" stroke="${C.azul}" stroke-width="8"/>`,
         }[o.que];
         return `<g id="o${o.i}" opacity="0">${que}</g>`;

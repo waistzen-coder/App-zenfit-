@@ -266,7 +266,9 @@
         setOp(g.root, p.o * popOut(t, o.t1, 0.2));
         const h = cabeza(o.quien);
         g.root.setAttribute("transform", `translate(${f2(h.x + (o.dx ?? 0))} ${f2(h.y + (o.dy ?? -230))}) scale(${f2(p.s)})`);
-        const resto = Math.max(0, o.desde - Math.max(0, t - o.t0) * o.velocidad);
+        // cuenta atrás desde «desde»; con «sube», cuenta hacia arriba hasta «hasta»
+        const pasa = Math.max(0, t - o.t0) * o.velocidad;
+        const resto = o.sube ? Math.min(o.hasta ?? 5999, o.desde + pasa) : Math.max(0, o.desde - pasa);
         const mm = Math.floor(resto / 60),
           ss = Math.floor(resto % 60);
         const v = `${String(mm).padStart(2, "0")}:${String(ss).padStart(2, "0")}`;
@@ -330,6 +332,10 @@
           setOp(el, pk.o * popOut(t, o.t1, 0.2));
           el.setAttribute("transform", `translate(${x} ${f2(y + Math.sin(t * 4 + k) * 6)}) scale(${f2(pk.s)})`);
         });
+      } else if (o.tipo === "prop" && !o.quien) {
+        // prop suelto en el mundo (x, y, s), p. ej. la maleta en el suelo
+        setOp(g.root, t >= o.t0 && t < o.t1 ? 1 : 0);
+        g.root.setAttribute("transform", `translate(${o.x} ${o.y}) scale(${o.s ?? 1})`);
       } else if (o.tipo === "prop") {
         const h = H[o.quien];
         const on = t >= o.t0 && t < o.t1 && !h.st.oculto;
@@ -357,7 +363,7 @@
         g.root.setAttribute("transform", `rotate(${f2(Math.sin(u * Math.PI * 3) * (1 - u) * 6)} ${o.x} ${o.y - 140})`);
       } else if (o.tipo === "botevivo") {
         const b = g.b;
-        setOp(g.root, 1);
+        setOp(g.root, t >= o.t0 && t < o.t1 ? 1 : 0);
         const x = Kd(t, o.xk, o.x),
           y = Kd(t, o.yk, o.y);
         let hop = 0,

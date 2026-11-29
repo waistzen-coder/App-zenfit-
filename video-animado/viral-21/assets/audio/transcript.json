@@ -1,0 +1,368 @@
+[
+ {
+  "text": "Tipos",
+  "start": 0.12,
+  "end": 0.469,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.479,
+  "end": 0.591,
+  "frase": 1
+ },
+ {
+  "text": "gente",
+  "start": 0.601,
+  "end": 0.925,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 0.935,
+  "end": 1.135,
+  "frase": 1
+ },
+ {
+  "text": "gym.",
+  "start": 1.145,
+  "end": 1.367,
+  "frase": 1
+ },
+ {
+  "text": "Número",
+  "start": 1.377,
+  "end": 1.792,
+  "frase": 1
+ },
+ {
+  "text": "cuatro:",
+  "start": 1.802,
+  "end": 2.64,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 2.65,
+  "end": 2.78,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 2.79,
+  "end": 2.897,
+  "frase": 1
+ },
+ {
+  "text": "da",
+  "start": 2.907,
+  "end": 3.06,
+  "frase": 1
+ },
+ {
+  "text": "consejos",
+  "start": 3.07,
+  "end": 3.63,
+  "frase": 1
+ },
+ {
+  "text": "sin",
+  "start": 3.64,
+  "end": 3.91,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 3.92,
+  "end": 4.02,
+  "frase": 1
+ },
+ {
+  "text": "se",
+  "start": 4.03,
+  "end": 4.158,
+  "frase": 1
+ },
+ {
+  "text": "los",
+  "start": 4.168,
+  "end": 4.34,
+  "frase": 1
+ },
+ {
+  "text": "pidan.",
+  "start": 4.35,
+  "end": 4.78,
+  "frase": 1
+ },
+ {
+  "text": "Aquí",
+  "start": 5.02,
+  "end": 5.266,
+  "frase": 2
+ },
+ {
+  "text": "lo",
+  "start": 5.276,
+  "end": 5.427,
+  "frase": 2
+ },
+ {
+  "text": "vemos",
+  "start": 5.437,
+  "end": 5.831,
+  "frase": 2
+ },
+ {
+  "text": "acechando",
+  "start": 5.841,
+  "end": 6.41,
+  "frase": 2
+ },
+ {
+  "text": "a",
+  "start": 6.42,
+  "end": 6.48,
+  "frase": 2
+ },
+ {
+  "text": "su",
+  "start": 6.49,
+  "end": 6.67,
+  "frase": 2
+ },
+ {
+  "text": "presa:",
+  "start": 6.68,
+  "end": 7.33,
+  "frase": 2
+ },
+ {
+  "text": "alguien",
+  "start": 7.34,
+  "end": 7.663,
+  "frase": 2
+ },
+ {
+  "text": "con",
+  "start": 7.673,
+  "end": 7.872,
+  "frase": 2
+ },
+ {
+  "text": "los",
+  "start": 7.882,
+  "end": 8.109,
+  "frase": 2
+ },
+ {
+  "text": "cascos",
+  "start": 8.119,
+  "end": 8.563,
+  "frase": 2
+ },
+ {
+  "text": "puestos.",
+  "start": 8.573,
+  "end": 9.21,
+  "frase": 2
+ },
+ {
+  "text": "Bro,",
+  "start": 9.45,
+  "end": 9.75,
+  "frase": 3
+ },
+ {
+  "text": "¿te",
+  "start": 9.76,
+  "end": 9.839,
+  "frase": 3
+ },
+ {
+  "text": "doy",
+  "start": 9.849,
+  "end": 10.077,
+  "frase": 3
+ },
+ {
+  "text": "un",
+  "start": 10.087,
+  "end": 10.192,
+  "frase": 3
+ },
+ {
+  "text": "consejo?",
+  "start": 10.202,
+  "end": 10.85,
+  "frase": 3
+ },
+ {
+  "text": "Nadie",
+  "start": 11.09,
+  "end": 11.495,
+  "frase": 4
+ },
+ {
+  "text": "ha",
+  "start": 11.505,
+  "end": 11.57,
+  "frase": 4
+ },
+ {
+  "text": "dicho",
+  "start": 11.58,
+  "end": 11.92,
+  "frase": 4
+ },
+ {
+  "text": "que",
+  "start": 11.93,
+  "end": 12.02,
+  "frase": 4
+ },
+ {
+  "text": "sí.",
+  "start": 12.03,
+  "end": 12.294,
+  "frase": 4
+ },
+ {
+  "text": "Él",
+  "start": 12.304,
+  "end": 12.428,
+  "frase": 4
+ },
+ {
+  "text": "ya",
+  "start": 12.438,
+  "end": 12.652,
+  "frase": 4
+ },
+ {
+  "text": "está",
+  "start": 12.662,
+  "end": 13.01,
+  "frase": 4
+ },
+ {
+  "text": "explicando.",
+  "start": 13.02,
+  "end": 13.9,
+  "frase": 4
+ },
+ {
+  "text": "Diez",
+  "start": 14.14,
+  "end": 14.425,
+  "frase": 5
+ },
+ {
+  "text": "minutos",
+  "start": 14.435,
+  "end": 14.908,
+  "frase": 5
+ },
+ {
+  "text": "después…",
+  "start": 14.918,
+  "end": 15.537,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 15.547,
+  "end": 15.77,
+  "frase": 5
+ },
+ {
+  "text": "serie",
+  "start": 15.78,
+  "end": 16.12,
+  "frase": 5
+ },
+ {
+  "text": "sigue",
+  "start": 16.13,
+  "end": 16.47,
+  "frase": 5
+ },
+ {
+  "text": "sin",
+  "start": 16.48,
+  "end": 16.671,
+  "frase": 5
+ },
+ {
+  "text": "empezar.",
+  "start": 16.681,
+  "end": 17.24,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 17.48,
+  "end": 18.08,
+  "frase": 6
+ },
+ {
+  "text": "si",
+  "start": 18.09,
+  "end": 18.319,
+  "frase": 6
+ },
+ {
+  "text": "alguien",
+  "start": 18.329,
+  "end": 18.661,
+  "frase": 6
+ },
+ {
+  "text": "lleva",
+  "start": 18.671,
+  "end": 18.98,
+  "frase": 6
+ },
+ {
+  "text": "cascos,",
+  "start": 18.99,
+  "end": 19.604,
+  "frase": 6
+ },
+ {
+  "text": "déjale",
+  "start": 19.614,
+  "end": 20.031,
+  "frase": 6
+ },
+ {
+  "text": "entrenar.",
+  "start": 20.041,
+  "end": 20.49,
+  "frase": 6
+ },
+ {
+  "text": "¿Conoces",
+  "start": 20.73,
+  "end": 21.225,
+  "frase": 7
+ },
+ {
+  "text": "a",
+  "start": 21.235,
+  "end": 21.397,
+  "frase": 7
+ },
+ {
+  "text": "alguno?",
+  "start": 21.407,
+  "end": 21.89,
+  "frase": 7
+ },
+ {
+  "text": "Etiquétalo.",
+  "start": 21.9,
+  "end": 22.66,
+  "frase": 7
+ }
+]

@@ -1,0 +1,135 @@
+{
+  "duracion": 23.2,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 3.07,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "el que da consejos",
+      "dur": null
+    },
+    {
+      "t": 5.841,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -16,
+      "que": "acecha",
+      "dur": null
+    },
+    {
+      "t": 6.68,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -13,
+      "que": "presa detectada",
+      "dur": null
+    },
+    {
+      "t": 8.119,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -13,
+      "que": "cascos puestos",
+      "dur": null
+    },
+    {
+      "t": 9.45,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -12,
+      "que": "bro",
+      "dur": null
+    },
+    {
+      "t": 11.09,
+      "archivo": "assets/sfx/punch.mp3",
+      "db": -14,
+      "que": "nadie ha dicho que sí",
+      "dur": null
+    },
+    {
+      "t": 13.02,
+      "archivo": "assets/sfx/teclado-1.mp3",
+      "db": -20,
+      "que": "bla bla",
+      "dur": null
+    },
+    {
+      "t": 14.14,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -14,
+      "que": "diez minutos después",
+      "dur": null
+    },
+    {
+      "t": 17.48,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 19.614,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -15,
+      "que": "vuelve a entrenar",
+      "dur": null
+    },
+    {
+      "t": 20.43,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 22,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 22.15,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "gym1": 1.145,
+    "cuatro": 1.802,
+    "consejos": 3.07,
+    "pidan": 4.35,
+    "aqui": 5.02,
+    "acechando": 5.841,
+    "presa": 6.68,
+    "alguien1": 7.34,
+    "cascos1": 8.119,
+    "puestos": 8.573,
+    "bro": 9.45,
+    "doy": 9.849,
+    "consejo1": 10.202,
+    "nadie": 11.09,
+    "dicho": 11.58,
+    "ya": 12.438,
+    "explicando": 13.02,
+    "diez": 14.14,
+    "minutos": 14.435,
+    "despues": 14.918,
+    "serie": 15.78,
+    "sigue": 16.13,
+    "empezar": 16.681,
+    "consejo2": 17.48,
+    "lleva": 18.671,
+    "cascos2": 18.99,
+    "dejale": 19.614,
+    "entrenar": 20.041,
+    "conoces": 20.73,
+    "etiquetalo": 21.9,
+    "fin": 22.66
+  }
+}
