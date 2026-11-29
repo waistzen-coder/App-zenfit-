@@ -1,0 +1,284 @@
+[
+ {
+  "text": "Lunes:",
+  "start": 0.12,
+  "end": 0.738,
+  "frase": 1
+ },
+ {
+  "text": "pecho.",
+  "start": 0.748,
+  "end": 1.11,
+  "frase": 1
+ },
+ {
+  "text": "Martes:",
+  "start": 1.35,
+  "end": 1.977,
+  "frase": 2
+ },
+ {
+  "text": "brazos.",
+  "start": 1.987,
+  "end": 2.48,
+  "frase": 2
+ },
+ {
+  "text": "Miércoles:",
+  "start": 2.72,
+  "end": 3.518,
+  "frase": 3
+ },
+ {
+  "text": "pecho",
+  "start": 3.528,
+  "end": 3.842,
+  "frase": 3
+ },
+ {
+  "text": "otra",
+  "start": 3.852,
+  "end": 4.062,
+  "frase": 3
+ },
+ {
+  "text": "vez.",
+  "start": 4.072,
+  "end": 4.33,
+  "frase": 3
+ },
+ {
+  "text": "Jueves:",
+  "start": 4.57,
+  "end": 5.174,
+  "frase": 4
+ },
+ {
+  "text": "día",
+  "start": 5.184,
+  "end": 5.359,
+  "frase": 4
+ },
+ {
+  "text": "de",
+  "start": 5.369,
+  "end": 5.474,
+  "frase": 4
+ },
+ {
+  "text": "pierna…",
+  "start": 5.484,
+  "end": 5.89,
+  "frase": 4
+ },
+ {
+  "text": "…y",
+  "start": 6.13,
+  "end": 6.252,
+  "frase": 5
+ },
+ {
+  "text": "al",
+  "start": 6.262,
+  "end": 6.33,
+  "frase": 5
+ },
+ {
+  "text": "flaco,",
+  "start": 6.34,
+  "end": 6.913,
+  "frase": 5
+ },
+ {
+  "text": "de",
+  "start": 6.923,
+  "end": 7.005,
+  "frase": 5
+ },
+ {
+  "text": "repente,",
+  "start": 7.015,
+  "end": 7.665,
+  "frase": 5
+ },
+ {
+  "text": "le",
+  "start": 7.675,
+  "end": 7.795,
+  "frase": 5
+ },
+ {
+  "text": "duele",
+  "start": 7.805,
+  "end": 8.12,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 8.13,
+  "end": 8.25,
+  "frase": 5
+ },
+ {
+  "text": "rodilla.",
+  "start": 8.26,
+  "end": 8.73,
+  "frase": 5
+ },
+ {
+  "text": "Viernes:",
+  "start": 8.97,
+  "end": 9.624,
+  "frase": 6
+ },
+ {
+  "text": "hace",
+  "start": 9.634,
+  "end": 9.834,
+  "frase": 6
+ },
+ {
+  "text": "frío.",
+  "start": 9.844,
+  "end": 10.067,
+  "frase": 6
+ },
+ {
+  "text": "Sábado:",
+  "start": 10.077,
+  "end": 10.616,
+  "frase": 6
+ },
+ {
+  "text": "está",
+  "start": 10.626,
+  "end": 10.91,
+  "frase": 6
+ },
+ {
+  "text": "cansado.",
+  "start": 10.92,
+  "end": 11.51,
+  "frase": 6
+ },
+ {
+  "text": "Resultado:",
+  "start": 11.75,
+  "end": 12.45,
+  "frase": 7
+ },
+ {
+  "text": "arriba,",
+  "start": 12.46,
+  "end": 12.937,
+  "frase": 7
+ },
+ {
+  "text": "un",
+  "start": 12.947,
+  "end": 13.056,
+  "frase": 7
+ },
+ {
+  "text": "armario.",
+  "start": 13.066,
+  "end": 13.5,
+  "frase": 7
+ },
+ {
+  "text": "Abajo,",
+  "start": 13.51,
+  "end": 13.955,
+  "frase": 7
+ },
+ {
+  "text": "dos",
+  "start": 13.965,
+  "end": 14.134,
+  "frase": 7
+ },
+ {
+  "text": "palillos.",
+  "start": 14.144,
+  "end": 14.748,
+  "frase": 7
+ },
+ {
+  "text": "No",
+  "start": 14.988,
+  "end": 15.17,
+  "frase": 8
+ },
+ {
+  "text": "te",
+  "start": 15.18,
+  "end": 15.27,
+  "frase": 8
+ },
+ {
+  "text": "saltes",
+  "start": 15.28,
+  "end": 15.821,
+  "frase": 8
+ },
+ {
+  "text": "el",
+  "start": 15.831,
+  "end": 15.974,
+  "frase": 8
+ },
+ {
+  "text": "día",
+  "start": 15.984,
+  "end": 16.2,
+  "frase": 8
+ },
+ {
+  "text": "de",
+  "start": 16.21,
+  "end": 16.38,
+  "frase": 8
+ },
+ {
+  "text": "pierna.",
+  "start": 16.39,
+  "end": 16.888,
+  "frase": 8
+ },
+ {
+  "text": "Etiqueta",
+  "start": 17.128,
+  "end": 17.803,
+  "frase": 9
+ },
+ {
+  "text": "a",
+  "start": 17.813,
+  "end": 17.91,
+  "frase": 9
+ },
+ {
+  "text": "quien",
+  "start": 17.92,
+  "end": 18.12,
+  "frase": 9
+ },
+ {
+  "text": "se",
+  "start": 18.13,
+  "end": 18.265,
+  "frase": 9
+ },
+ {
+  "text": "lo",
+  "start": 18.275,
+  "end": 18.36,
+  "frase": 9
+ },
+ {
+  "text": "salta.",
+  "start": 18.37,
+  "end": 18.928,
+  "frase": 9
+ }
+]

@@ -1,0 +1,126 @@
+{
+  "duracion": 19.466666666666665,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.3,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -16,
+      "que": "rep",
+      "dur": null
+    },
+    {
+      "t": 1.35,
+      "archivo": "assets/sfx/punch.mp3",
+      "db": -15,
+      "que": "brazos",
+      "dur": null
+    },
+    {
+      "t": 3.02,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -16,
+      "que": "rep",
+      "dur": null
+    },
+    {
+      "t": 4.57,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -14,
+      "que": "día de pierna",
+      "dur": null
+    },
+    {
+      "t": 6.13,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -12,
+      "que": "huye",
+      "dur": null
+    },
+    {
+      "t": 7.805,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -13,
+      "que": "¡ay, mi rodilla!",
+      "dur": null
+    },
+    {
+      "t": 8.97,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -15,
+      "que": "frío",
+      "dur": null
+    },
+    {
+      "t": 10.077,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "cansado",
+      "dur": null
+    },
+    {
+      "t": 12.46,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -13,
+      "que": "crece",
+      "dur": 1.4
+    },
+    {
+      "t": 14.144,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -14,
+      "que": "palillos",
+      "dur": null
+    },
+    {
+      "t": 16.828,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 18.47,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 18.62,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "lunes": 0.12,
+    "martes": 1.35,
+    "miercoles": 2.72,
+    "jueves": 4.57,
+    "pierna1": 5.484,
+    "y": 6.13,
+    "duele": 7.805,
+    "rodilla": 8.26,
+    "viernes": 8.97,
+    "frio": 9.844,
+    "sabado": 10.077,
+    "cansado": 10.92,
+    "resultado": 11.75,
+    "arriba": 12.46,
+    "armario": 13.066,
+    "abajo": 13.51,
+    "palillos": 14.144,
+    "no": 14.988,
+    "saltes": 15.28,
+    "etiqueta": 17.128,
+    "salta": 18.37,
+    "fin": 18.928
+  }
+}

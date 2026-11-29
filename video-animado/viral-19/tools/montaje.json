@@ -1,0 +1,59 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Lunes: pecho.",
+   "inicio": 0.12,
+   "fin": 1.11
+  },
+  {
+   "n": 2,
+   "texto": "Martes: brazos.",
+   "inicio": 1.35,
+   "fin": 2.48
+  },
+  {
+   "n": 3,
+   "texto": "Miércoles: pecho otra vez.",
+   "inicio": 2.72,
+   "fin": 4.33
+  },
+  {
+   "n": 4,
+   "texto": "Jueves: día de pierna…",
+   "inicio": 4.57,
+   "fin": 5.89
+  },
+  {
+   "n": 5,
+   "texto": "…y al flaco, de repente, le duele la rodilla.",
+   "inicio": 6.13,
+   "fin": 8.73
+  },
+  {
+   "n": 6,
+   "texto": "Viernes: hace frío. Sábado: está cansado.",
+   "inicio": 8.97,
+   "fin": 11.51
+  },
+  {
+   "n": 7,
+   "texto": "Resultado: arriba, un armario. Abajo, dos palillos.",
+   "inicio": 11.75,
+   "fin": 14.748
+  },
+  {
+   "n": 8,
+   "texto": "No te saltes el día de pierna.",
+   "inicio": 14.988,
+   "fin": 16.888
+  },
+  {
+   "n": 9,
+   "texto": "Etiqueta a quien se lo salta.",
+   "inicio": 17.128,
+   "fin": 18.928
+  }
+ ],
+ "duracion": 19.478
+}

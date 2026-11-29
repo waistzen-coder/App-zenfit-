@@ -8,7 +8,7 @@ a la mochila sin lavar; día 3, sigue en la mochila; día 5 «empieza a tener vi
 flaco abre la mochila… y se desmaya. «Lávame después de cada batido. Por favor.» Cierra con «etiqueta a quien no
 lava el shaker». Sin declaraciones de salud.
 
-Voz: shaker `em_alex` a 1,05 (`tools/voces.json`), «shaker» se pronuncia «chéiker» (`tools/pronuncia.json`).
+Voz: shaker `em_alex` a 1,05; «shaker» se pronuncia «chéiker» (`tools/pronuncia.json`).
 Motor común: `../comun/mitos`.
 
 ```bash
