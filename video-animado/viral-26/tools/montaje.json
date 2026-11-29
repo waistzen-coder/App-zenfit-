@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym. Número cinco: el que grita en cada repetición.",
+   "inicio": 0.12,
+   "fin": 4.38
+  },
+  {
+   "n": 2,
+   "texto": "Aquí lo vemos, preparándose para levantar… una mancuerna de cinco kilos.",
+   "inicio": 4.62,
+   "fin": 8.877
+  },
+  {
+   "n": 3,
+   "texto": "¡Vamos! ¡Vamos! ¡VAMOS!",
+   "inicio": 9.117,
+   "fin": 10.397
+  },
+  {
+   "n": 4,
+   "texto": "Todo el gimnasio se gira a mirar.",
+   "inicio": 10.637,
+   "fin": 12.617
+  },
+  {
+   "n": 5,
+   "texto": "Una repetición. Una.",
+   "inicio": 12.857,
+   "fin": 14.367
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: motivarse está bien… pero sin dejar sordo a nadie.",
+   "inicio": 14.607,
+   "fin": 18.167
+  },
+  {
+   "n": 7,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 18.407,
+   "fin": 20.337
+  }
+ ],
+ "duracion": 20.887
+}

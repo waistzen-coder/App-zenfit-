@@ -33,9 +33,15 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 23 | viral-23 | La creatina responde: «¿Puedo tomarla con el café?» | responder comentarios (lo pidieron en el 20) | hecho |
 | 24 | viral-24 | POV: eres el banco de press un lunes | objeto que habla + meme del «lunes de pecho» | hecho |
 | 25 | viral-25 | El Armario · cap. 6: el pre-entreno solo en casa | microdrama (resuelve el cap. 5) | hecho |
-| 26 | viral-26 | Tipos de gente del gym · Nº 5: el que grita en cada repetición | tipos de gente + documental | en curso |
+| 26 | viral-26 | Tipos de gente del gym · Nº 5: el que grita en cada repetición | tipos de gente + documental | hecho |
 | 27 | viral-27 | Expectativa vs realidad: tu primer día en el gym | expectativa/realidad | en curso |
-| 28 | viral-28 | La creatina responde: «¿Caduca?» | responder comentarios | pendiente |
+| 28 | viral-28 | La creatina responde: «¿Caduca?» | responder comentarios | en curso |
+| 29 | viral-29 | La creatina responde: «¿Y si me salto un día?» | responder comentarios (lo pidieron en el 28) | en curso |
+| 30 | viral-30 | Tipos de gente del gym · Nº 6: el que pregunta «¿te queda mucho?» | tipos de gente + documental | en curso |
+| 31 | viral-31 | El Armario · cap. 7: el castigo del pre-entreno | microdrama (resuelve el cap. 6) | pendiente |
+| 32 | viral-32 | «El lunes empiezo»: la dieta del flaco | meme de los propósitos | pendiente |
+| 33 | viral-33 | La creatina responde: «¿Cuánto tarda en hacer efecto?» | responder comentarios | pendiente |
+| 34 | viral-34 | Tipos de gente del gym · Nº 7: el que entrena en vaqueros | tipos de gente + documental | pendiente |
 
 ## Reglas que no cambian
 
