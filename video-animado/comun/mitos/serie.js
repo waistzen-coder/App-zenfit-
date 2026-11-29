@@ -341,7 +341,7 @@
             g.root.setAttribute("transform", `translate(${f2(m.x)} ${f2(m.y)}) scale(${f2(h.st.s)})`);
           }
         }
-      } else if (o.tipo === "cocina" || o.tipo === "confesionario") {
+      } else if (o.tipo === "cocina" || o.tipo === "confesionario" || o.tipo === "polea" || o.tipo === "pared") {
         setOp(g.root, 1);
       } else if (o.tipo === "calendario") {
         setOp(g.root, vis);

@@ -14,9 +14,9 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 4 | viral-4 | La creatina responde: «¿Daña los riñones?» | responder comentarios + mito | hecho |
 | 5 | viral-5 | El Armario · cap. 1: llega la proteína | microdrama de objetos con votación | hecho |
 | 6 | viral-6 | El winter arc del flaco | #winterarc (temporada nov–dic) | hecho |
-| 7 | viral-7 | La creatina responde: «¿Es un esteroide?» | responder comentarios + mito | en curso |
+| 7 | viral-7 | La creatina responde: «¿Es un esteroide?» | responder comentarios + mito | hecho |
 | 8 | viral-8 | El Armario · cap. 2: el pre-entreno a las 23:00 | microdrama | en curso |
-| 9 | viral-9 | Tipos de gente del gym: el que no suelta la máquina | tipos de gente | pendiente |
+| 9 | viral-9 | Tipos de gente del gym: el que no suelta la máquina | tipos de gente + narración de documental | en curso |
 | 10 | viral-10 | El gimnasio el 2 de enero vs el 19 de enero | memes de enero (publicar en enero) | pendiente |
 | 11 | viral-11 | La creatina responde: «¿Sirve sin entrenar?» | mito del estudio viral de oct. 2026 | pendiente |
 | 12 | viral-12 | La creatina también es para ellas | +42 % de contenido de creatina entre mujeres | pendiente |

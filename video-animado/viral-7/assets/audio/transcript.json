@@ -1,0 +1,362 @@
+[
+ {
+  "text": "¿Que",
+  "start": 0.12,
+  "end": 0.21,
+  "frase": 1
+ },
+ {
+  "text": "soy",
+  "start": 0.22,
+  "end": 0.48,
+  "frase": 1
+ },
+ {
+  "text": "un",
+  "start": 0.49,
+  "end": 0.578,
+  "frase": 1
+ },
+ {
+  "text": "esteroide?",
+  "start": 0.588,
+  "end": 1.24,
+  "frase": 1
+ },
+ {
+  "text": "¿Perdona?",
+  "start": 1.25,
+  "end": 1.817,
+  "frase": 1
+ },
+ {
+  "text": "Tu",
+  "start": 2.057,
+  "end": 2.18,
+  "frase": 2
+ },
+ {
+  "text": "cuerpo",
+  "start": 2.19,
+  "end": 2.506,
+  "frase": 2
+ },
+ {
+  "text": "ya",
+  "start": 2.516,
+  "end": 2.653,
+  "frase": 2
+ },
+ {
+  "text": "me",
+  "start": 2.663,
+  "end": 2.79,
+  "frase": 2
+ },
+ {
+  "text": "fabrica:",
+  "start": 2.8,
+  "end": 3.525,
+  "frase": 2
+ },
+ {
+  "text": "más",
+  "start": 3.535,
+  "end": 3.782,
+  "frase": 2
+ },
+ {
+  "text": "o",
+  "start": 3.792,
+  "end": 3.859,
+  "frase": 2
+ },
+ {
+  "text": "menos",
+  "start": 3.869,
+  "end": 4.23,
+  "frase": 2
+ },
+ {
+  "text": "un",
+  "start": 4.24,
+  "end": 4.364,
+  "frase": 2
+ },
+ {
+  "text": "gramo",
+  "start": 4.374,
+  "end": 4.733,
+  "frase": 2
+ },
+ {
+  "text": "al",
+  "start": 4.743,
+  "end": 4.868,
+  "frase": 2
+ },
+ {
+  "text": "día.",
+  "start": 4.878,
+  "end": 5.137,
+  "frase": 2
+ },
+ {
+  "text": "Y",
+  "start": 5.377,
+  "end": 5.467,
+  "frase": 3
+ },
+ {
+  "text": "estoy",
+  "start": 5.477,
+  "end": 5.789,
+  "frase": 3
+ },
+ {
+  "text": "en",
+  "start": 5.799,
+  "end": 5.886,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 5.896,
+  "end": 6.02,
+  "frase": 3
+ },
+ {
+  "text": "carne",
+  "start": 6.03,
+  "end": 6.34,
+  "frase": 3
+ },
+ {
+  "text": "y",
+  "start": 6.35,
+  "end": 6.487,
+  "frase": 3
+ },
+ {
+  "text": "en",
+  "start": 6.497,
+  "end": 6.614,
+  "frase": 3
+ },
+ {
+  "text": "el",
+  "start": 6.624,
+  "end": 6.77,
+  "frase": 3
+ },
+ {
+  "text": "pescado.",
+  "start": 6.78,
+  "end": 7.352,
+  "frase": 3
+ },
+ {
+  "text": "No",
+  "start": 7.592,
+  "end": 7.74,
+  "frase": 4
+ },
+ {
+  "text": "soy",
+  "start": 7.75,
+  "end": 8.067,
+  "frase": 4
+ },
+ {
+  "text": "una",
+  "start": 8.077,
+  "end": 8.343,
+  "frase": 4
+ },
+ {
+  "text": "hormona.",
+  "start": 8.353,
+  "end": 8.699,
+  "frase": 4
+ },
+ {
+  "text": "Ni",
+  "start": 8.709,
+  "end": 8.828,
+  "frase": 4
+ },
+ {
+  "text": "de",
+  "start": 8.838,
+  "end": 8.947,
+  "frase": 4
+ },
+ {
+  "text": "lejos.",
+  "start": 8.957,
+  "end": 9.392,
+  "frase": 4
+ },
+ {
+  "text": "Y",
+  "start": 9.632,
+  "end": 9.692,
+  "frase": 5
+ },
+ {
+  "text": "no",
+  "start": 9.702,
+  "end": 9.854,
+  "frase": 5
+ },
+ {
+  "text": "estoy",
+  "start": 9.864,
+  "end": 10.25,
+  "frase": 5
+ },
+ {
+  "text": "prohibida",
+  "start": 10.26,
+  "end": 10.74,
+  "frase": 5
+ },
+ {
+  "text": "en",
+  "start": 10.75,
+  "end": 10.864,
+  "frase": 5
+ },
+ {
+  "text": "el",
+  "start": 10.874,
+  "end": 10.988,
+  "frase": 5
+ },
+ {
+  "text": "deporte.",
+  "start": 10.998,
+  "end": 11.562,
+  "frase": 5
+ },
+ {
+  "text": "Con",
+  "start": 11.802,
+  "end": 11.97,
+  "frase": 6
+ },
+ {
+  "text": "tres",
+  "start": 11.98,
+  "end": 12.233,
+  "frase": 6
+ },
+ {
+  "text": "gramos",
+  "start": 12.243,
+  "end": 12.595,
+  "frase": 6
+ },
+ {
+  "text": "al",
+  "start": 12.605,
+  "end": 12.728,
+  "frase": 6
+ },
+ {
+  "text": "día,",
+  "start": 12.738,
+  "end": 13.3,
+  "frase": 6
+ },
+ {
+  "text": "ayudo",
+  "start": 13.31,
+  "end": 13.566,
+  "frase": 6
+ },
+ {
+  "text": "a",
+  "start": 13.576,
+  "end": 13.641,
+  "frase": 6
+ },
+ {
+  "text": "rendir",
+  "start": 13.651,
+  "end": 13.958,
+  "frase": 6
+ },
+ {
+  "text": "en",
+  "start": 13.968,
+  "end": 14.092,
+  "frase": 6
+ },
+ {
+  "text": "esfuerzos",
+  "start": 14.102,
+  "end": 14.716,
+  "frase": 6
+ },
+ {
+  "text": "cortos",
+  "start": 14.726,
+  "end": 15.163,
+  "frase": 6
+ },
+ {
+  "text": "e",
+  "start": 15.173,
+  "end": 15.278,
+  "frase": 6
+ },
+ {
+  "text": "intensos.",
+  "start": 15.288,
+  "end": 15.888,
+  "frase": 6
+ },
+ {
+  "text": "¿Qué",
+  "start": 16.128,
+  "end": 16.252,
+  "frase": 7
+ },
+ {
+  "text": "más",
+  "start": 16.262,
+  "end": 16.463,
+  "frase": 7
+ },
+ {
+  "text": "quieres",
+  "start": 16.473,
+  "end": 16.83,
+  "frase": 7
+ },
+ {
+  "text": "saber?",
+  "start": 16.84,
+  "end": 17.3,
+  "frase": 7
+ },
+ {
+  "text": "Pregunta",
+  "start": 17.31,
+  "end": 17.68,
+  "frase": 7
+ },
+ {
+  "text": "en",
+  "start": 17.69,
+  "end": 17.822,
+  "frase": 7
+ },
+ {
+  "text": "comentarios.",
+  "start": 17.832,
+  "end": 18.614,
+  "frase": 7
+ }
+]

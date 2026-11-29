@@ -465,6 +465,20 @@ export async function construir(RAIZ, EP) {
           <g clip-path="url(#o${o.i}-clip)"><g id="o${o.i}-fx">${copos}</g><rect x="${x0}" y="${y0 + h - 34}" width="${w}" height="40" rx="14" fill="#F4F7FB"/></g>
           <rect x="${o.x - 6}" y="${y0}" width="12" height="${h}" fill="#E8ECF1"/><rect x="${x0}" y="${o.y - 6}" width="${w}" height="12" fill="#E8ECF1"/></g>`;
       }
+      case "polea": {
+        // máquina de poleas del gimnasio: dos postes, travesaño, pila de discos y el cable con su agarre
+        const x = o.x;
+        let pila = "";
+        for (let k = 0; k < 13; k++) pila += `<rect x="${x - 58}" y="${1400 + k * 26}" width="116" height="22" rx="4" fill="#1B1E24"/><rect x="${x - 50}" y="${1404 + k * 26}" width="100" height="4" fill="#3A3F47"/>`;
+        return `<g id="o${o.i}"><rect x="${x - 163}" y="1000" width="26" height="800" fill="#7E8791"/><rect x="${x + 137}" y="1000" width="26" height="800" fill="#7E8791"/>
+          <rect x="${x - 180}" y="985" width="360" height="34" rx="8" fill="#9AA3AD"/><circle cx="${x}" cy="1050" r="26" fill="#2A2E34" stroke="#9AA3AD" stroke-width="6"/>
+          <rect x="${x - 70}" y="1060" width="6" height="340" fill="#C4CBD2"/><rect x="${x + 64}" y="1060" width="6" height="340" fill="#C4CBD2"/>${pila}
+          <path d="M${x} 1076 L${x} 1380 M${x + 26} 1050 Q${x + 120} 1200 ${x + 120} 1420" stroke="#111317" stroke-width="5" fill="none"/><rect x="${x + 96}" y="1418" width="48" height="16" rx="8" fill="#111317"/>
+          <rect x="${x - 190}" y="1780" width="380" height="20" rx="6" fill="#5B636D"/></g>`;
+      }
+      case "pared":
+        // tapa la fachada y el cielo por encima del interior (planos de dentro del gimnasio)
+        return `<g id="o${o.i}"><rect x="${o.x}" y="-900" width="${o.w || 1800}" height="${(o.hasta || 840) + 905}" fill="#283240"/><rect x="${o.x}" y="${(o.hasta || 840) - 20}" width="${o.w || 1800}" height="26" fill="#1B2028"/></g>`;
       case "icono":
         return `<g id="o${o.i}" opacity="0"><g id="o${o.i}-in">${icono(o.icono, 0, 0, o.size || 160, o.color || C.rojo)}</g></g>`;
       case "corazones":
@@ -565,7 +579,7 @@ export async function construir(RAIZ, EP) {
   ${calle()}
   ${tienda()}
   ${gimnasio()}
-  ${E_.filter((o) => ["cinta", "noche", "cocina", "calendario", "confesionario", "ventana"].includes(o.tipo)).map(objetoSVG).join("")}
+  ${E_.filter((o) => ["cinta", "noche", "cocina", "calendario", "confesionario", "ventana", "polea"].includes(o.tipo)).map(objetoSVG).join("")}
   ${Object.keys(EP.actores).filter((id) => EP.actores[id].detras).map(personaje).join("")}
   ${mostrador()}
   ${productoSVG()}
@@ -574,7 +588,7 @@ export async function construir(RAIZ, EP) {
   <rect x="300" y="1760" width="4200" height="60" fill="url(#brillo-suelo)"/>
   ${E_.filter((o) => o.tipo === "estelas").map(objetoSVG).join("")}
   ${Object.keys(EP.actores).filter((id) => !EP.actores[id].detras).map(personaje).join("")}
-  ${E_.filter((o) => !["cinta", "noche", "estelas", "cocina", "calendario", "confesionario", "ventana"].includes(o.tipo)).map(objetoSVG).join("")}
+  ${E_.filter((o) => !["cinta", "noche", "estelas", "cocina", "calendario", "confesionario", "ventana", "polea"].includes(o.tipo)).map(objetoSVG).join("")}
   ${validarTarjetas(CARDS).map(tarjetaSVG).join("")}
   ${EP.veredicto ? veredictoSVG() : ""}
   ${ctaSVG()}

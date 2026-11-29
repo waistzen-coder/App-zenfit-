@@ -1,0 +1,117 @@
+{
+  "duracion": 19.166666666666668,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.25,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "¿perdona?",
+      "dur": null
+    },
+    {
+      "t": 2.057,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "tarjeta",
+      "dur": null
+    },
+    {
+      "t": 2.8,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila cuerpo",
+      "dur": null
+    },
+    {
+      "t": 6.03,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "fila carne",
+      "dur": null
+    },
+    {
+      "t": 8.353,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila hormona",
+      "dur": null
+    },
+    {
+      "t": 10.26,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "fila deporte",
+      "dur": null
+    },
+    {
+      "t": 10.36,
+      "archivo": "assets/sfx/choque-manos.mp3",
+      "db": -14,
+      "que": "¡bien!",
+      "dur": null
+    },
+    {
+      "t": 11.98,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -12,
+      "que": "fila 3 g",
+      "dur": null
+    },
+    {
+      "t": 13.651,
+      "archivo": "assets/sfx/punch.mp3",
+      "db": -14,
+      "que": "saca bíceps",
+      "dur": null
+    },
+    {
+      "t": 15.828,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 17.932,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 18.082,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "que1": 0.12,
+    "esteroide": 0.588,
+    "perdona": 1.25,
+    "tu": 2.057,
+    "fabrica": 2.8,
+    "gramo": 4.374,
+    "y1": 5.377,
+    "carne": 6.03,
+    "no1": 7.592,
+    "hormona": 8.353,
+    "ni": 8.709,
+    "y3": 9.632,
+    "prohibida": 10.26,
+    "con": 11.802,
+    "tres": 11.98,
+    "rendir": 13.651,
+    "esfuerzos": 14.102,
+    "que2": 16.128,
+    "comentarios": 17.832,
+    "fin": 18.614
+  }
+}
