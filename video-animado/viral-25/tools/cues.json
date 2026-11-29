@@ -1,0 +1,167 @@
+{
+  "duracion": 19.566666666666666,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.12,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -14,
+      "que": "anteriormente",
+      "dur": null
+    },
+    {
+      "t": 4.16,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 5.66,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 7.49,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 8.56,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 10.96,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 15.009,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 4.87,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -12,
+      "que": "¡fiesta!",
+      "dur": 1.2
+    },
+    {
+      "t": 4.87,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -12,
+      "que": "pastilla fiesta",
+      "dur": null
+    },
+    {
+      "t": 6.151,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "03:00",
+      "dur": null
+    },
+    {
+      "t": 7.49,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -13,
+      "que": "¡más música!",
+      "dur": null
+    },
+    {
+      "t": 7.734,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -13,
+      "que": "volumen",
+      "dur": 1
+    },
+    {
+      "t": 10.024,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "mala idea",
+      "dur": null
+    },
+    {
+      "t": 12.59,
+      "archivo": "assets/sfx/portazo.mp3",
+      "db": -9,
+      "que": "vuelve el flaco",
+      "dur": null
+    },
+    {
+      "t": 12.94,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -8,
+      "que": "luz",
+      "dur": null
+    },
+    {
+      "t": 15.059,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -14,
+      "que": "sale la creatina",
+      "dur": null
+    },
+    {
+      "t": 16.091,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 18.287,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 18.437,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "VOTAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "anteriormente": 0.12,
+    "casa": 3.54,
+    "por": 4.16,
+    "fiesta": 4.87,
+    "son": 5.66,
+    "tres": 6.151,
+    "mas": 7.49,
+    "musica": 7.734,
+    "tecnicamente": 8.56,
+    "mala": 10.024,
+    "lo": 10.96,
+    "nadie": 11.184,
+    "flaco": 12.59,
+    "volvia": 12.94,
+    "vacaciones": 14.009,
+    "q7": 15.009,
+    "pasado": 15.28,
+    "castigamos": 16.391,
+    "vota": 17.703,
+    "comentarios": 18.187,
+    "fin": 19.026
+  }
+}

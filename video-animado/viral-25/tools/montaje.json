@@ -1,0 +1,53 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Anteriormente, en El Armario: el pre-entreno se quedó solo en casa.",
+   "inicio": 0.12,
+   "fin": 3.92
+  },
+  {
+   "n": 2,
+   "texto": "¡Por fin solo! ¡Fiesta!",
+   "inicio": 4.16,
+   "fin": 5.42
+  },
+  {
+   "n": 3,
+   "texto": "Son las tres de la mañana.",
+   "inicio": 5.66,
+   "fin": 7.25
+  },
+  {
+   "n": 4,
+   "texto": "¡Más música!",
+   "inicio": 7.49,
+   "fin": 8.32
+  },
+  {
+   "n": 5,
+   "texto": "Técnicamente, esto es una mala idea.",
+   "inicio": 8.56,
+   "fin": 10.72
+  },
+  {
+   "n": 6,
+   "texto": "Lo que nadie sabía… es que el flaco volvía antes de las vacaciones.",
+   "inicio": 10.96,
+   "fin": 14.769
+  },
+  {
+   "n": 7,
+   "texto": "¿Qué ha pasado aquí?",
+   "inicio": 15.009,
+   "fin": 16.151
+  },
+  {
+   "n": 8,
+   "texto": "¿Castigamos al pre-entreno? Vota en comentarios.",
+   "inicio": 16.391,
+   "fin": 19.026
+  }
+ ],
+ "duracion": 19.576
+}
