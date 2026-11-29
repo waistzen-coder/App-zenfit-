@@ -1,0 +1,25 @@
+◆  Capturing 7 frames at [1s, 3.2s, 7s, 10s, 11.5s, 14s, 17.2s] from viral-28
+[INFO] [Compiler] Fetched 11 font face(s) for "Inter" from Google Fonts (cached to /root/.cache/hyperframes/fonts/inter)
+[INFO] [Compiler] Injected deterministic @font-face rules for 1 requested font families
+[hyperframes] browserGpuMode probe → software (WebGL unavailable)
+
+   Fonts: 8 loaded
+[hyperframes] snapshot: frame 1/7 at 1s
+[hyperframes] snapshot: frame 2/7 at 3.2s
+[hyperframes] snapshot: frame 3/7 at 7s
+[hyperframes] snapshot: frame 4/7 at 10s
+[hyperframes] snapshot: frame 5/7 at 11.5s
+[hyperframes] snapshot: frame 6/7 at 14s
+[hyperframes] snapshot: frame 7/7 at 17.2s
+   Revision: none (inputs-changed)
+   State: /home/user/App-zenfit-/video-animado/viral-28/.hyperframes/video-state.json
+
+◇  7 snapshots saved to /home/user/App-zenfit-/video-animado/viral-28/.hyperframes/artifacts/snapshots/3924dcd5-29e0-4dc3-a83c-941f8728e2e3
+   /home/user/App-zenfit-/video-animado/viral-28/.hyperframes/artifacts/snapshots/3924dcd5-29e0-4dc3-a83c-941f8728e2e3/frame-00-at-1s.png
+   /home/user/App-zenfit-/video-animado/viral-28/.hyperframes/artifacts/snapshots/3924dcd5-29e0-4dc3-a83c-941f8728e2e3/frame-01-at-3.2s.png
+   /home/user/App-zenfit-/video-animado/viral-28/.hyperframes/artifacts/snapshots/3924dcd5-29e0-4dc3-a83c-941f8728e2e3/frame-02-at-7s.png
+   /home/user/App-zenfit-/video-animado/viral-28/.hyperframes/artifacts/snapshots/3924dcd5-29e0-4dc3-a83c-941f8728e2e3/frame-03-at-10s.png
+   /home/user/App-zenfit-/video-animado/viral-28/.hyperframes/artifacts/snapshots/3924dcd5-29e0-4dc3-a83c-941f8728e2e3/frame-04-at-11.5s.png
+   /home/user/App-zenfit-/video-animado/viral-28/.hyperframes/artifacts/snapshots/3924dcd5-29e0-4dc3-a83c-941f8728e2e3/frame-05-at-14s.png
+   /home/user/App-zenfit-/video-animado/viral-28/.hyperframes/artifacts/snapshots/3924dcd5-29e0-4dc3-a83c-941f8728e2e3/frame-06-at-17.2s.png
+   /home/user/App-zenfit-/video-animado/viral-28/.hyperframes/artifacts/snapshots/3924dcd5-29e0-4dc3-a83c-941f8728e2e3/contact-sheet.jpg (grid view for AI review)

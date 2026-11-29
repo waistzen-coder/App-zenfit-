@@ -1,0 +1,104 @@
+{
+  "duracion": 17.433333333333334,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 2.15,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "tarjeta",
+      "dur": null
+    },
+    {
+      "t": 2.49,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila fecha",
+      "dur": null
+    },
+    {
+      "t": 6.767,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "fila estable",
+      "dur": null
+    },
+    {
+      "t": 7.94,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila cerrada",
+      "dur": null
+    },
+    {
+      "t": 10.669,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila bultos",
+      "dur": null
+    },
+    {
+      "t": 11.488,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -16,
+      "que": "humedad",
+      "dur": null
+    },
+    {
+      "t": 13.24,
+      "archivo": "assets/sfx/crujido.mp3",
+      "db": -15,
+      "que": "te sobra",
+      "dur": null
+    },
+    {
+      "t": 15.44,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 16.44,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 16.59,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "que1": 0.12,
+    "caduco": 0.38,
+    "buena": 0.842,
+    "mira": 2.15,
+    "fecha": 2.49,
+    "manda": 4.062,
+    "polvo": 4.88,
+    "estable": 6.767,
+    "guardame": 7.54,
+    "cerrada": 7.94,
+    "seco": 9.65,
+    "bultos": 10.669,
+    "humedad": 11.488,
+    "cierrame": 11.994,
+    "y6": 5.21,
+    "sobra": 13.24,
+    "tomas": 14.63,
+    "cada": 14.942,
+    "otra": 15.74,
+    "comenta": 16.34,
+    "fin": 16.886
+  }
+}

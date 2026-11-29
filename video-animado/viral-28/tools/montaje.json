@@ -1,0 +1,41 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Que si caduco? Buena pregunta.",
+   "inicio": 0.12,
+   "fin": 1.91
+  },
+  {
+   "n": 2,
+   "texto": "Mira la fecha del bote: esa es la que manda.",
+   "inicio": 2.15,
+   "fin": 4.5
+  },
+  {
+   "n": 3,
+   "texto": "En polvo y bien guardada, soy de lo más estable.",
+   "inicio": 4.74,
+   "fin": 7.3
+  },
+  {
+   "n": 4,
+   "texto": "Guárdame cerrada, en un sitio fresco y seco.",
+   "inicio": 7.54,
+   "fin": 10.09
+  },
+  {
+   "n": 5,
+   "texto": "Si ves bultos, es la humedad: ciérrame bien.",
+   "inicio": 10.33,
+   "fin": 12.688
+  },
+  {
+   "n": 6,
+   "texto": "Y si te sobra mucho… es que no me tomas cada día. ¿Otra duda? Comenta.",
+   "inicio": 12.928,
+   "fin": 16.886
+  }
+ ],
+ "duracion": 17.436
+}

@@ -1,0 +1,338 @@
+[
+ {
+  "text": "¿Que",
+  "start": 0.12,
+  "end": 0.19,
+  "frase": 1
+ },
+ {
+  "text": "si",
+  "start": 0.2,
+  "end": 0.37,
+  "frase": 1
+ },
+ {
+  "text": "caduco?",
+  "start": 0.38,
+  "end": 0.832,
+  "frase": 1
+ },
+ {
+  "text": "Buena",
+  "start": 0.842,
+  "end": 1.27,
+  "frase": 1
+ },
+ {
+  "text": "pregunta.",
+  "start": 1.28,
+  "end": 1.91,
+  "frase": 1
+ },
+ {
+  "text": "Mira",
+  "start": 2.15,
+  "end": 2.366,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 2.376,
+  "end": 2.48,
+  "frase": 2
+ },
+ {
+  "text": "fecha",
+  "start": 2.49,
+  "end": 2.799,
+  "frase": 2
+ },
+ {
+  "text": "del",
+  "start": 2.809,
+  "end": 2.99,
+  "frase": 2
+ },
+ {
+  "text": "bote:",
+  "start": 3.0,
+  "end": 3.454,
+  "frase": 2
+ },
+ {
+  "text": "esa",
+  "start": 3.464,
+  "end": 3.703,
+  "frase": 2
+ },
+ {
+  "text": "es",
+  "start": 3.713,
+  "end": 3.815,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 3.825,
+  "end": 3.92,
+  "frase": 2
+ },
+ {
+  "text": "que",
+  "start": 3.93,
+  "end": 4.052,
+  "frase": 2
+ },
+ {
+  "text": "manda.",
+  "start": 4.062,
+  "end": 4.5,
+  "frase": 2
+ },
+ {
+  "text": "En",
+  "start": 4.74,
+  "end": 4.87,
+  "frase": 3
+ },
+ {
+  "text": "polvo",
+  "start": 4.88,
+  "end": 5.2,
+  "frase": 3
+ },
+ {
+  "text": "y",
+  "start": 5.21,
+  "end": 5.27,
+  "frase": 3
+ },
+ {
+  "text": "bien",
+  "start": 5.28,
+  "end": 5.504,
+  "frase": 3
+ },
+ {
+  "text": "guardada,",
+  "start": 5.514,
+  "end": 6.11,
+  "frase": 3
+ },
+ {
+  "text": "soy",
+  "start": 6.12,
+  "end": 6.346,
+  "frase": 3
+ },
+ {
+  "text": "de",
+  "start": 6.356,
+  "end": 6.452,
+  "frase": 3
+ },
+ {
+  "text": "lo",
+  "start": 6.462,
+  "end": 6.567,
+  "frase": 3
+ },
+ {
+  "text": "más",
+  "start": 6.577,
+  "end": 6.757,
+  "frase": 3
+ },
+ {
+  "text": "estable.",
+  "start": 6.767,
+  "end": 7.3,
+  "frase": 3
+ },
+ {
+  "text": "Guárdame",
+  "start": 7.54,
+  "end": 7.93,
+  "frase": 4
+ },
+ {
+  "text": "cerrada,",
+  "start": 7.94,
+  "end": 8.6,
+  "frase": 4
+ },
+ {
+  "text": "en",
+  "start": 8.61,
+  "end": 8.728,
+  "frase": 4
+ },
+ {
+  "text": "un",
+  "start": 8.738,
+  "end": 8.85,
+  "frase": 4
+ },
+ {
+  "text": "sitio",
+  "start": 8.86,
+  "end": 9.18,
+  "frase": 4
+ },
+ {
+  "text": "fresco",
+  "start": 9.19,
+  "end": 9.52,
+  "frase": 4
+ },
+ {
+  "text": "y",
+  "start": 9.53,
+  "end": 9.64,
+  "frase": 4
+ },
+ {
+  "text": "seco.",
+  "start": 9.65,
+  "end": 10.09,
+  "frase": 4
+ },
+ {
+  "text": "Si",
+  "start": 10.33,
+  "end": 10.469,
+  "frase": 5
+ },
+ {
+  "text": "ves",
+  "start": 10.479,
+  "end": 10.659,
+  "frase": 5
+ },
+ {
+  "text": "bultos,",
+  "start": 10.669,
+  "end": 11.179,
+  "frase": 5
+ },
+ {
+  "text": "es",
+  "start": 11.189,
+  "end": 11.298,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 11.308,
+  "end": 11.478,
+  "frase": 5
+ },
+ {
+  "text": "humedad:",
+  "start": 11.488,
+  "end": 11.984,
+  "frase": 5
+ },
+ {
+  "text": "ciérrame",
+  "start": 11.994,
+  "end": 12.41,
+  "frase": 5
+ },
+ {
+  "text": "bien.",
+  "start": 12.42,
+  "end": 12.688,
+  "frase": 5
+ },
+ {
+  "text": "Y",
+  "start": 12.928,
+  "end": 12.988,
+  "frase": 6
+ },
+ {
+  "text": "si",
+  "start": 12.998,
+  "end": 13.14,
+  "frase": 6
+ },
+ {
+  "text": "te",
+  "start": 13.15,
+  "end": 13.23,
+  "frase": 6
+ },
+ {
+  "text": "sobra",
+  "start": 13.24,
+  "end": 13.576,
+  "frase": 6
+ },
+ {
+  "text": "mucho…",
+  "start": 13.586,
+  "end": 13.956,
+  "frase": 6
+ },
+ {
+  "text": "es",
+  "start": 13.966,
+  "end": 14.134,
+  "frase": 6
+ },
+ {
+  "text": "que",
+  "start": 14.144,
+  "end": 14.285,
+  "frase": 6
+ },
+ {
+  "text": "no",
+  "start": 14.295,
+  "end": 14.432,
+  "frase": 6
+ },
+ {
+  "text": "me",
+  "start": 14.442,
+  "end": 14.62,
+  "frase": 6
+ },
+ {
+  "text": "tomas",
+  "start": 14.63,
+  "end": 14.932,
+  "frase": 6
+ },
+ {
+  "text": "cada",
+  "start": 14.942,
+  "end": 15.296,
+  "frase": 6
+ },
+ {
+  "text": "día.",
+  "start": 15.306,
+  "end": 15.73,
+  "frase": 6
+ },
+ {
+  "text": "¿Otra",
+  "start": 15.74,
+  "end": 15.995,
+  "frase": 6
+ },
+ {
+  "text": "duda?",
+  "start": 16.005,
+  "end": 16.33,
+  "frase": 6
+ },
+ {
+  "text": "Comenta.",
+  "start": 16.34,
+  "end": 16.886,
+  "frase": 6
+ }
+]
