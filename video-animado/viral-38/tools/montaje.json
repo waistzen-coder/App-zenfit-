@@ -1,0 +1,53 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Soy la mochila del gym del flaco. Y esto es lo que llevo dentro.",
+   "inicio": 0.12,
+   "fin": 3.88
+  },
+  {
+   "n": 2,
+   "texto": "Una toalla… que nunca se ha usado.",
+   "inicio": 4.12,
+   "fin": 6.12
+  },
+  {
+   "n": 3,
+   "texto": "El shaker… del día siete.",
+   "inicio": 6.36,
+   "fin": 8.08
+  },
+  {
+   "n": 4,
+   "texto": "Tres calcetines. Ninguno es pareja.",
+   "inicio": 8.32,
+   "fin": 10.58
+  },
+  {
+   "n": 5,
+   "texto": "Unos cascos hechos un nudo.",
+   "inicio": 10.82,
+   "fin": 12.79
+  },
+  {
+   "n": 6,
+   "texto": "¿Y la creatina? En casa. Otra vez.",
+   "inicio": 13.03,
+   "fin": 15.15
+  },
+  {
+   "n": 7,
+   "texto": "¡Que me lleves!",
+   "inicio": 15.39,
+   "fin": 16.21
+  },
+  {
+   "n": 8,
+   "texto": "¿Qué llevas tú en la mochila? Comenta.",
+   "inicio": 16.45,
+   "fin": 18.42
+  }
+ ],
+ "duracion": 18.97
+}

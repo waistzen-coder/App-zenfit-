@@ -1,0 +1,41 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Que si me puedes tomar en ayunas? Puedes.",
+   "inicio": 0.12,
+   "fin": 2.25
+  },
+  {
+   "n": 2,
+   "texto": "Conmigo no hace falta comer antes ni después.",
+   "inicio": 2.49,
+   "fin": 5.125
+  },
+  {
+   "n": 3,
+   "texto": "Si te sienta mejor con algo en el estómago… tómame con el desayuno.",
+   "inicio": 5.365,
+   "fin": 8.835
+  },
+  {
+   "n": 4,
+   "texto": "El momento importa menos que la constancia.",
+   "inicio": 9.075,
+   "fin": 11.475
+  },
+  {
+   "n": 5,
+   "texto": "Lo que de verdad cuenta: tres gramos, cada día.",
+   "inicio": 11.715,
+   "fin": 14.351
+  },
+  {
+   "n": 6,
+   "texto": "¿Otra duda? Comenta.",
+   "inicio": 14.591,
+   "fin": 15.818
+  }
+ ],
+ "duracion": 16.368
+}

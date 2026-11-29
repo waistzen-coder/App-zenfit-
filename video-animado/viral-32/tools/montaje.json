@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "El flaco y su frase favorita: «el lunes empiezo».",
+   "inicio": 0.12,
+   "fin": 2.94
+  },
+  {
+   "n": 2,
+   "texto": "Domingo: pizza, helado y una hamburguesa.",
+   "inicio": 3.18,
+   "fin": 5.46
+  },
+  {
+   "n": 3,
+   "texto": "Lunes: ensalada… hasta las once de la mañana.",
+   "inicio": 5.7,
+   "fin": 8.16
+  },
+  {
+   "n": 4,
+   "texto": "Martes: «bueno, empiezo el lunes que viene».",
+   "inicio": 8.4,
+   "fin": 10.73
+  },
+  {
+   "n": 5,
+   "texto": "Y así… desde enero.",
+   "inicio": 10.97,
+   "fin": 12.219
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: no esperes al lunes. Empieza hoy con algo pequeño.",
+   "inicio": 12.459,
+   "fin": 15.879
+  },
+  {
+   "n": 7,
+   "texto": "¿Tú también empiezas el lunes? Comenta.",
+   "inicio": 16.119,
+   "fin": 18.232
+  }
+ ],
+ "duracion": 18.782
+}

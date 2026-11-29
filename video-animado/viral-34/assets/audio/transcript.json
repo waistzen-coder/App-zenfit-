@@ -1,0 +1,290 @@
+[
+ {
+  "text": "Tipos",
+  "start": 0.12,
+  "end": 0.474,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.484,
+  "end": 0.598,
+  "frase": 1
+ },
+ {
+  "text": "gente",
+  "start": 0.608,
+  "end": 0.922,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 0.932,
+  "end": 1.109,
+  "frase": 1
+ },
+ {
+  "text": "gym.",
+  "start": 1.119,
+  "end": 1.318,
+  "frase": 1
+ },
+ {
+  "text": "Número",
+  "start": 1.328,
+  "end": 1.698,
+  "frase": 1
+ },
+ {
+  "text": "siete:",
+  "start": 1.708,
+  "end": 2.307,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 2.317,
+  "end": 2.49,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 2.5,
+  "end": 2.66,
+  "frase": 1
+ },
+ {
+  "text": "entrena",
+  "start": 2.67,
+  "end": 3.179,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 3.189,
+  "end": 3.291,
+  "frase": 1
+ },
+ {
+  "text": "vaqueros.",
+  "start": 3.301,
+  "end": 3.877,
+  "frase": 1
+ },
+ {
+  "text": "Aquí",
+  "start": 4.117,
+  "end": 4.298,
+  "frase": 2
+ },
+ {
+  "text": "lo",
+  "start": 4.308,
+  "end": 4.407,
+  "frase": 2
+ },
+ {
+  "text": "vemos,",
+  "start": 4.417,
+  "end": 4.865,
+  "frase": 2
+ },
+ {
+  "text": "en",
+  "start": 4.875,
+  "end": 4.96,
+  "frase": 2
+ },
+ {
+  "text": "su",
+  "start": 4.97,
+  "end": 5.175,
+  "frase": 2
+ },
+ {
+  "text": "hábitat:",
+  "start": 5.185,
+  "end": 5.813,
+  "frase": 2
+ },
+ {
+  "text": "vaqueros,",
+  "start": 5.823,
+  "end": 6.37,
+  "frase": 2
+ },
+ {
+  "text": "camisa…",
+  "start": 6.38,
+  "end": 6.88,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 6.89,
+  "end": 6.95,
+  "frase": 2
+ },
+ {
+  "text": "mocasines.",
+  "start": 6.96,
+  "end": 7.707,
+  "frase": 2
+ },
+ {
+  "text": "Intenta",
+  "start": 7.947,
+  "end": 8.545,
+  "frase": 3
+ },
+ {
+  "text": "hacer",
+  "start": 8.555,
+  "end": 8.862,
+  "frase": 3
+ },
+ {
+  "text": "una",
+  "start": 8.872,
+  "end": 9.16,
+  "frase": 3
+ },
+ {
+  "text": "sentadilla.",
+  "start": 9.17,
+  "end": 9.987,
+  "frase": 3
+ },
+ {
+  "text": "Y",
+  "start": 10.227,
+  "end": 10.3,
+  "frase": 4
+ },
+ {
+  "text": "se",
+  "start": 10.31,
+  "end": 10.597,
+  "frase": 4
+ },
+ {
+  "text": "oye",
+  "start": 10.607,
+  "end": 10.944,
+  "frase": 4
+ },
+ {
+  "text": "un…",
+  "start": 10.954,
+  "end": 11.15,
+  "frase": 4
+ },
+ {
+  "text": "¡crac!",
+  "start": 11.16,
+  "end": 11.487,
+  "frase": 4
+ },
+ {
+  "text": "Mañana",
+  "start": 11.727,
+  "end": 12.204,
+  "frase": 5
+ },
+ {
+  "text": "vendrá…",
+  "start": 12.214,
+  "end": 12.613,
+  "frase": 5
+ },
+ {
+  "text": "con",
+  "start": 12.623,
+  "end": 12.854,
+  "frase": 5
+ },
+ {
+  "text": "los",
+  "start": 12.864,
+  "end": 13.116,
+  "frase": 5
+ },
+ {
+  "text": "mismos",
+  "start": 13.126,
+  "end": 13.536,
+  "frase": 5
+ },
+ {
+  "text": "vaqueros.",
+  "start": 13.546,
+  "end": 14.192,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 14.432,
+  "end": 15.159,
+  "frase": 6
+ },
+ {
+  "text": "ropa",
+  "start": 15.169,
+  "end": 15.46,
+  "frase": 6
+ },
+ {
+  "text": "cómoda,",
+  "start": 15.47,
+  "end": 16.04,
+  "frase": 6
+ },
+ {
+  "text": "que",
+  "start": 16.05,
+  "end": 16.18,
+  "frase": 6
+ },
+ {
+  "text": "te",
+  "start": 16.19,
+  "end": 16.317,
+  "frase": 6
+ },
+ {
+  "text": "deje",
+  "start": 16.328,
+  "end": 16.673,
+  "frase": 6
+ },
+ {
+  "text": "moverte.",
+  "start": 16.683,
+  "end": 17.272,
+  "frase": 6
+ },
+ {
+  "text": "¿Conoces",
+  "start": 17.512,
+  "end": 18.005,
+  "frase": 7
+ },
+ {
+  "text": "a",
+  "start": 18.015,
+  "end": 18.179,
+  "frase": 7
+ },
+ {
+  "text": "alguno?",
+  "start": 18.189,
+  "end": 18.68,
+  "frase": 7
+ },
+ {
+  "text": "Etiquétalo.",
+  "start": 18.69,
+  "end": 19.442,
+  "frase": 7
+ }
+]

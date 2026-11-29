@@ -1,0 +1,148 @@
+{
+  "duracion": 20,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 3.301,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "el de los vaqueros",
+      "dur": null
+    },
+    {
+      "t": 4.117,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 5.823,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "vaqueros",
+      "dur": null
+    },
+    {
+      "t": 6.38,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "camisa",
+      "dur": null
+    },
+    {
+      "t": 6.96,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "mocasines",
+      "dur": null
+    },
+    {
+      "t": 7.947,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 9.17,
+      "archivo": "assets/sfx/crujido.mp3",
+      "db": -16,
+      "que": "baja",
+      "dur": null
+    },
+    {
+      "t": 11.16,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -10,
+      "que": "¡crac!",
+      "dur": 1.2
+    },
+    {
+      "t": 11.16,
+      "archivo": "assets/sfx/crujido.mp3",
+      "db": -9,
+      "que": "costura",
+      "dur": null
+    },
+    {
+      "t": 11.727,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 13.126,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -14,
+      "que": "los mismos vaqueros",
+      "dur": null
+    },
+    {
+      "t": 14.432,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 16.683,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "moverte",
+      "dur": null
+    },
+    {
+      "t": 17.212,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 18.79,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 18.94,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "gym1": 1.119,
+    "siete": 1.708,
+    "vaqueros1": 3.301,
+    "aqui": 4.117,
+    "habitat": 5.185,
+    "vaqueros2": 5.823,
+    "camisa": 6.38,
+    "mocasines": 6.96,
+    "intenta": 7.947,
+    "sentadilla": 9.17,
+    "y4": 10.227,
+    "oye": 10.607,
+    "crac": 11.16,
+    "manana": 11.727,
+    "mismos": 13.126,
+    "vaqueros3": 13.546,
+    "consejo": 14.432,
+    "ropa": 15.169,
+    "comoda": 15.47,
+    "moverte": 16.683,
+    "conoces": 17.512,
+    "etiquetalo": 18.69,
+    "fin": 19.442
+  }
+}

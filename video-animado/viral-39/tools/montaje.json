@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "El calentamiento del flaco, en tiempo real.",
+   "inicio": 0.12,
+   "fin": 2.6
+  },
+  {
+   "n": 2,
+   "texto": "Un estiramiento… dos… listo.",
+   "inicio": 2.84,
+   "fin": 4.67
+  },
+  {
+   "n": 3,
+   "texto": "Treinta segundos después: a por su récord.",
+   "inicio": 4.91,
+   "fin": 7.46
+  },
+  {
+   "n": 4,
+   "texto": "Primera repetición… y la barra ni se mueve.",
+   "inicio": 7.7,
+   "fin": 10.15
+  },
+  {
+   "n": 5,
+   "texto": "Su espalda, en cambio, sí.",
+   "inicio": 10.39,
+   "fin": 12.023
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: calienta unos minutos y sube el peso poco a poco.",
+   "inicio": 12.263,
+   "fin": 15.593
+  },
+  {
+   "n": 7,
+   "texto": "¿Tú calientas o vas directo? Comenta.",
+   "inicio": 15.833,
+   "fin": 18.073
+  }
+ ],
+ "duracion": 18.623
+}

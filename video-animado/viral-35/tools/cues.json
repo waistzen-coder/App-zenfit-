@@ -1,0 +1,164 @@
+{
+  "duracion": 22.233333333333334,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.12,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -14,
+      "que": "anteriormente",
+      "dur": null
+    },
+    {
+      "t": 4.31,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 8.12,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 10.59,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 12.48,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 5.63,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -13,
+      "que": "sale el shaker nuevo",
+      "dur": 1.2
+    },
+    {
+      "t": 5.63,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -12,
+      "que": "¡hola!",
+      "dur": null
+    },
+    {
+      "t": 7.492,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -14,
+      "que": "recién lavado",
+      "dur": null
+    },
+    {
+      "t": 8.711,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -15,
+      "que": "se giran",
+      "dur": null
+    },
+    {
+      "t": 11.23,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "día 7",
+      "dur": null
+    },
+    {
+      "t": 12.822,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "hueles",
+      "dur": null
+    },
+    {
+      "t": 14.39,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 15.413,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila limpio",
+      "dur": null
+    },
+    {
+      "t": 16.69,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila feliz",
+      "dur": null
+    },
+    {
+      "t": 18.252,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "fila lávalo",
+      "dur": null
+    },
+    {
+      "t": 18.672,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 21.21,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 21.36,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "VOTAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "anteriormente": 0.12,
+    "bolsa": 3.067,
+    "y2": 4.31,
+    "dentro": 4.413,
+    "venia": 4.888,
+    "hola": 5.63,
+    "nuevo1": 6.825,
+    "lavado": 7.492,
+    "todos": 8.12,
+    "giran": 8.711,
+    "viejo1": 9.895,
+    "me5": 10.59,
+    "cambiar": 11.23,
+    "ese": 11.847,
+    "tio": 12.48,
+    "hueles": 12.822,
+    "siete": 13.62,
+    "consejo": 14.39,
+    "limpio": 15.413,
+    "feliz": 16.69,
+    "lavalo": 17.1,
+    "batido": 18.252,
+    "equipo": 18.972,
+    "comenta": 21.11,
+    "fin": 21.671
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "duracion": 18.766666666666666,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 2.035,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "el lunes empiezo",
+      "dur": null
+    },
+    {
+      "t": 3.18,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 3.79,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -13,
+      "que": "pizza",
+      "dur": null
+    },
+    {
+      "t": 4.259,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -13,
+      "que": "helado",
+      "dur": null
+    },
+    {
+      "t": 4.901,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -12,
+      "que": "hamburguesa",
+      "dur": null
+    },
+    {
+      "t": 5.7,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 6.274,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "ensalada",
+      "dur": null
+    },
+    {
+      "t": 7.284,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -12,
+      "que": "las once",
+      "dur": null
+    },
+    {
+      "t": 7.775,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -14,
+      "que": "galleta",
+      "dur": null
+    },
+    {
+      "t": 8.4,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 10.359,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -13,
+      "que": "pizza otra vez",
+      "dur": null
+    },
+    {
+      "t": 11.866,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -15,
+      "que": "lunes 47",
+      "dur": 1
+    },
+    {
+      "t": 12.459,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 14.772,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "empieza hoy",
+      "dur": null
+    },
+    {
+      "t": 15.36,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "algo pequeño",
+      "dur": null
+    },
+    {
+      "t": 15.819,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 17.725,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 17.875,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "frase": 0.81,
+    "lunes1": 2.035,
+    "domingo": 3.18,
+    "pizza": 3.79,
+    "helado": 4.259,
+    "hamburguesa": 4.901,
+    "lunes2": 5.7,
+    "ensalada": 6.274,
+    "once": 7.284,
+    "manana": 7.775,
+    "martes": 8.4,
+    "bueno": 8.979,
+    "viene": 10.359,
+    "y3": 10.97,
+    "asi": 11.105,
+    "enero": 11.866,
+    "consejo": 12.459,
+    "esperes": 13.27,
+    "empieza": 14.256,
+    "hoy": 14.772,
+    "pequeno": 15.36,
+    "tu": 16.119,
+    "comenta": 17.625,
+    "fin": 18.232
+  }
+}

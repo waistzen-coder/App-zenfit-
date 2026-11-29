@@ -1,0 +1,290 @@
+[
+ {
+  "text": "El",
+  "start": 0.12,
+  "end": 0.22,
+  "frase": 1
+ },
+ {
+  "text": "calentamiento",
+  "start": 0.23,
+  "end": 0.911,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 0.921,
+  "end": 1.03,
+  "frase": 1
+ },
+ {
+  "text": "flaco,",
+  "start": 1.04,
+  "end": 1.647,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 1.657,
+  "end": 1.8,
+  "frase": 1
+ },
+ {
+  "text": "tiempo",
+  "start": 1.81,
+  "end": 2.206,
+  "frase": 1
+ },
+ {
+  "text": "real.",
+  "start": 2.216,
+  "end": 2.6,
+  "frase": 1
+ },
+ {
+  "text": "Un",
+  "start": 2.84,
+  "end": 2.957,
+  "frase": 2
+ },
+ {
+  "text": "estiramiento…",
+  "start": 2.967,
+  "end": 3.842,
+  "frase": 2
+ },
+ {
+  "text": "dos…",
+  "start": 3.852,
+  "end": 4.097,
+  "frase": 2
+ },
+ {
+  "text": "listo.",
+  "start": 4.107,
+  "end": 4.67,
+  "frase": 2
+ },
+ {
+  "text": "Treinta",
+  "start": 4.91,
+  "end": 5.31,
+  "frase": 3
+ },
+ {
+  "text": "segundos",
+  "start": 5.32,
+  "end": 5.82,
+  "frase": 3
+ },
+ {
+  "text": "después:",
+  "start": 5.83,
+  "end": 6.538,
+  "frase": 3
+ },
+ {
+  "text": "a",
+  "start": 6.548,
+  "end": 6.62,
+  "frase": 3
+ },
+ {
+  "text": "por",
+  "start": 6.63,
+  "end": 6.76,
+  "frase": 3
+ },
+ {
+  "text": "su",
+  "start": 6.77,
+  "end": 6.982,
+  "frase": 3
+ },
+ {
+  "text": "récord.",
+  "start": 6.992,
+  "end": 7.46,
+  "frase": 3
+ },
+ {
+  "text": "Primera",
+  "start": 7.7,
+  "end": 8.104,
+  "frase": 4
+ },
+ {
+  "text": "repetición…",
+  "start": 8.114,
+  "end": 8.782,
+  "frase": 4
+ },
+ {
+  "text": "y",
+  "start": 8.792,
+  "end": 8.87,
+  "frase": 4
+ },
+ {
+  "text": "la",
+  "start": 8.88,
+  "end": 9.027,
+  "frase": 4
+ },
+ {
+  "text": "barra",
+  "start": 9.037,
+  "end": 9.33,
+  "frase": 4
+ },
+ {
+  "text": "ni",
+  "start": 9.34,
+  "end": 9.487,
+  "frase": 4
+ },
+ {
+  "text": "se",
+  "start": 9.497,
+  "end": 9.68,
+  "frase": 4
+ },
+ {
+  "text": "mueve.",
+  "start": 9.69,
+  "end": 10.15,
+  "frase": 4
+ },
+ {
+  "text": "Su",
+  "start": 10.39,
+  "end": 10.528,
+  "frase": 5
+ },
+ {
+  "text": "espalda,",
+  "start": 10.538,
+  "end": 11.09,
+  "frase": 5
+ },
+ {
+  "text": "en",
+  "start": 11.1,
+  "end": 11.24,
+  "frase": 5
+ },
+ {
+  "text": "cambio,",
+  "start": 11.25,
+  "end": 11.65,
+  "frase": 5
+ },
+ {
+  "text": "sí.",
+  "start": 11.66,
+  "end": 12.023,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 12.263,
+  "end": 12.89,
+  "frase": 6
+ },
+ {
+  "text": "calienta",
+  "start": 12.9,
+  "end": 13.361,
+  "frase": 6
+ },
+ {
+  "text": "unos",
+  "start": 13.371,
+  "end": 13.61,
+  "frase": 6
+ },
+ {
+  "text": "minutos",
+  "start": 13.62,
+  "end": 14.156,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 14.166,
+  "end": 14.24,
+  "frase": 6
+ },
+ {
+  "text": "sube",
+  "start": 14.25,
+  "end": 14.54,
+  "frase": 6
+ },
+ {
+  "text": "el",
+  "start": 14.55,
+  "end": 14.67,
+  "frase": 6
+ },
+ {
+  "text": "peso",
+  "start": 14.68,
+  "end": 14.96,
+  "frase": 6
+ },
+ {
+  "text": "poco",
+  "start": 14.97,
+  "end": 15.199,
+  "frase": 6
+ },
+ {
+  "text": "a",
+  "start": 15.209,
+  "end": 15.27,
+  "frase": 6
+ },
+ {
+  "text": "poco.",
+  "start": 15.28,
+  "end": 15.593,
+  "frase": 6
+ },
+ {
+  "text": "¿Tú",
+  "start": 15.833,
+  "end": 15.95,
+  "frase": 7
+ },
+ {
+  "text": "calientas",
+  "start": 15.96,
+  "end": 16.593,
+  "frase": 7
+ },
+ {
+  "text": "o",
+  "start": 16.603,
+  "end": 16.69,
+  "frase": 7
+ },
+ {
+  "text": "vas",
+  "start": 16.7,
+  "end": 16.96,
+  "frase": 7
+ },
+ {
+  "text": "directo?",
+  "start": 16.97,
+  "end": 17.48,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 17.49,
+  "end": 18.073,
+  "frase": 7
+ }
+]

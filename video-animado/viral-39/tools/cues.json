@@ -1,0 +1,135 @@
+{
+  "duracion": 18.633333333333333,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.23,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "calentamiento",
+      "dur": null
+    },
+    {
+      "t": 2.967,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -16,
+      "que": "estira",
+      "dur": null
+    },
+    {
+      "t": 3.852,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -16,
+      "que": "estira",
+      "dur": null
+    },
+    {
+      "t": 4.107,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -14,
+      "que": "listo",
+      "dur": null
+    },
+    {
+      "t": 6.992,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -13,
+      "que": "a por el récord",
+      "dur": null
+    },
+    {
+      "t": 7.7,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 9.69,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -14,
+      "que": "ni se mueve",
+      "dur": null
+    },
+    {
+      "t": 10.538,
+      "archivo": "assets/sfx/crujido.mp3",
+      "db": -9,
+      "que": "la espalda",
+      "dur": null
+    },
+    {
+      "t": 10.638,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -12,
+      "que": "suelta la barra",
+      "dur": null
+    },
+    {
+      "t": 12.263,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 14.97,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "poco a poco",
+      "dur": null
+    },
+    {
+      "t": 15.533,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 17.59,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 17.74,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "calentamiento": 0.23,
+    "real": 2.216,
+    "un": 2.84,
+    "estiramiento": 2.967,
+    "dos": 3.852,
+    "listo": 4.107,
+    "treinta": 4.91,
+    "record": 6.992,
+    "primera": 7.7,
+    "barra": 9.037,
+    "mueve": 9.69,
+    "su5": 10.39,
+    "espalda": 10.538,
+    "si": 11.66,
+    "consejo": 12.263,
+    "calienta": 12.9,
+    "minutos": 13.62,
+    "sube": 14.25,
+    "poco1": 14.97,
+    "tu": 15.833,
+    "calientas": 15.96,
+    "directo": 16.97,
+    "comenta": 17.49,
+    "fin": 18.073
+  }
+}

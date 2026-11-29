@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym. Número ocho: el que no limpia la máquina.",
+   "inicio": 0.12,
+   "fin": 3.97
+  },
+  {
+   "n": 2,
+   "texto": "Aquí lo vemos, terminando su serie… empapado.",
+   "inicio": 4.21,
+   "fin": 6.91
+  },
+  {
+   "n": 3,
+   "texto": "Se levanta. Y se va.",
+   "inicio": 7.15,
+   "fin": 8.56
+  },
+  {
+   "n": 4,
+   "texto": "Sin toalla. Sin papel. Sin remordimientos.",
+   "inicio": 8.8,
+   "fin": 11.34
+  },
+  {
+   "n": 5,
+   "texto": "Y la siguiente en usarla… lo descubre.",
+   "inicio": 11.58,
+   "fin": 13.91
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: pasa la toalla. Tu compañero te lo agradecerá.",
+   "inicio": 14.15,
+   "fin": 17.68
+  },
+  {
+   "n": 7,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 17.92,
+   "fin": 19.85
+  }
+ ],
+ "duracion": 20.4
+}

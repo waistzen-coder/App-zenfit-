@@ -1,0 +1,96 @@
+// Vídeo viral 36: «Tipos de gente del gym · Nº 8: el que no limpia la máquina». Narración de documental.
+// Rubén termina su serie empapado junto al banco (el banco con cara del vídeo 24), se levanta y se va: sin toalla,
+// sin papel, sin remordimientos. Laura llega y lo descubre. Consejo: pasa la toalla; tu compañero te lo agradecerá.
+export default {
+  numero: 36,
+  sinMarcador: true,
+  palabras: {
+    gym1: ["gym"], ocho: ["ocho"], limpia: ["limpia"], aqui: ["Aquí"], terminando: ["terminando"], serie: ["serie"], empapado: ["empapado"],
+    levanta: ["levanta"], va: ["va"], toalla1: ["toalla", 1], papel: ["papel"], remordimientos: ["remordimientos"], y5: ["Y", 2],
+    siguiente: ["siguiente"], usarla: ["usarla"], descubre: ["descubre"], consejo: ["Consejo"], pasa: ["pasa"], toalla2: ["toalla", 2],
+    companero: ["compañero"], agradecera: ["agradecerá"], conoces: ["Conoces"], etiquetalo: ["Etiquétalo"], fin: ["Etiquétalo", 1, "fin"],
+  },
+  clave: ["gym", "limpia", "maquina", "empapado", "toalla", "papel", "remordimientos", "descubre", "consejo", "companero", "etiquetalo"],
+
+  cam: [
+    [0, 3440, 1450, 1.3],
+    [["aqui", -0.02], 3440, 1446, 1.34, "s"],
+    [["aqui", 0], 3350, 1430, 1.45, "step"],
+    [["levanta", -0.02], 3352, 1428, 1.48, "s"],
+    [["levanta", 0], 3550, 1440, 1.1, "step"],
+    [["descubre", -0.02], 3550, 1438, 1.14, "s"],
+    [["descubre", 0], 3570, 1430, 1.4, "step"],
+    [["consejo", -0.25], 3570, 1428, 1.43, "s"],
+    [["consejo", 0.2], 3440, 1390, 0.95, "io3"],
+    [["conoces", -0.25], 3440, 1390, 0.96, "s"],
+    [["conoces", 0.15], 3440, 1150, 0.97, "io3"],
+    [["fin", 0.5], 3440, 1149, 0.99, "s"],
+  ],
+  sacudidas: [["descubre", 0.05, 6]],
+
+  actores: {
+    ruben: {
+      m: 0.45,
+      x: [[0, 3180], [["va", -0.2], 3180], [["remordimientos", 0.8], 4700, "lin"], [["consejo", 0], 4700], [["consejo", 0.1], 3060]],
+      face: [[0, 1], [["va", -0.2], 1], ["consejo", 1]],
+      trota: [[["va", -0.2], ["remordimientos", 0.8]]],
+      pose: [[0, "reposo"], ...[0, 1, 2, 3].flatMap((k) => [[["terminando", k * 0.5], "flexR", "back"], [["terminando", k * 0.5 + 0.25], "reposo", "io"]]),
+        [["levanta", 0], "reposo"], [["consejo", 0.2], "senala", "back"]],
+      gesto: [[0, "esfuerzo"], ["empapado", "cansado"], ["levanta", "sonrisa"], ["consejo", "pena"]],
+      mira: [[0, 0.4, 0.3], ["levanta", 0.9, 0], ["consejo", 0.9, 0]],
+    },
+    laura: {
+      m: 0.1,
+      x: [[0, 4800], [["y5", -0.1], 4800], [["usarla", 0.3], 3720, "o"]],
+      face: [[0, -1]],
+      trota: [[["y5", -0.1], ["usarla", 0.3]]],
+      pose: [[0, "reposo"], [["descubre", -0.05], "reposo"], [["descubre", 0.15], "miedo", "back"], [["consejo", 0.4], "miedo"], [["consejo", 0.7], "brazos", "io"]],
+      gesto: [[0, "sonrisa"], ["descubre", "miedo"], ["consejo", "ceja"], ["conoces", "sonrisa"]],
+      mira: [[0, 0.9, 0], ["descubre", 0.6, 0.6], ["consejo", 0.9, 0]],
+    },
+  },
+
+  objetos: [
+    { tipo: "pared", x: 2700, w: 1900, t0: -1 },
+    { tipo: "polea", x: 4280, t0: -1 },
+    {
+      tipo: "banco", x: 3440, y: 1548, t0: -1,
+      cejas: [[0, 0], ["empapado", -1], ["va", 1], ["toalla1", 1], ["descubre", -1], ["consejo", 0], ["conoces", 0.2]],
+      mira: [[0, -1], ["va", 1], ["y5", 1], ["consejo", 0]],
+    },
+    { tipo: "prop", que: "mancuerna", quien: "ruben", t0: -1, t1: "levanta" },
+    { tipo: "gotas", quien: "ruben", t0: "empapado", t1: ["consejo", 0] },
+    { tipo: "icono", x: 3330, y: 1530, icono: "drop", color: "#60A5FA", size: 80, t0: "levanta", t1: ["consejo", 0.3] },
+    { tipo: "icono", x: 3540, y: 1528, icono: "drop", color: "#60A5FA", size: 64, t0: "levanta", t1: ["consejo", 0.3] },
+    { tipo: "pildora", x: 3440, y: 1080, texto: "TIPOS DE GENTE DEL GYM", icono: "binoculars", color: "#1D6BFF", t0: -1, t1: ["limpia", -0.05], size: 38 },
+    { tipo: "pildora", x: 3440, y: 1080, texto: "EL QUE NO LIMPIA", icono: "drop", color: "#3B82F6", t0: "limpia", t1: ["aqui", -0.05], size: 44 },
+    { tipo: "pildora", x: 3550, y: 1000, texto: "SIN TOALLA", icono: "x-circle", color: "#EF4444", t0: "toalla1", t1: ["papel", -0.05], size: 50 },
+    { tipo: "pildora", x: 3550, y: 1000, texto: "SIN PAPEL", icono: "x-circle", color: "#EF4444", t0: "papel", t1: ["remordimientos", -0.05], size: 50 },
+    { tipo: "pildora", x: 3550, y: 1000, texto: "SIN REMORDIMIENTOS", icono: "x-circle", color: "#EF4444", t0: "remordimientos", t1: ["y5", -0.05], size: 44 },
+  ],
+  tarjeta: {
+    x: 2940, y: 874, w: 1000, t0: "consejo", hasta: "conoces", cierra: ["conoces", -0.3], titulo: "CONSEJO", iconoTitulo: "lightbulb",
+    filas: [
+      { t: "toalla2", icono: "drop", color: "#3B82F6", texto: "PASA LA TOALLA…", size: 56 },
+      { t: "agradecera", icono: "handshake", color: "#16A34A", texto: "…TU COMPI TE LO AGRADECE", size: 48 },
+    ],
+  },
+  cta: { t: ["conoces", -0.05], siguenos: "etiquetalo", x: 3440, y: 872, titulo: "¿CONOCES A ALGUNO?", icono: "at", boton: ["ENVIAR", "ENVIADO"], ejemplo: "@el_de_la_maquina_mojada" },
+
+  sfx: [
+    ["limpia", "pop-1", -13, "el que no limpia"],
+    ["aqui", "whoosh-3", -19, "corte"],
+    ["empapado", "pop-3", -14, "empapado"],
+    ["levanta", "whoosh-3", -19, "corte"],
+    ["va", "whoosh-2", -15, "se va"],
+    ["toalla1", "pop-2", -13, "sin toalla"],
+    ["papel", "pop-2", -13, "sin papel"],
+    ["remordimientos", "pop-3", -12, "sin remordimientos"],
+    ["descubre", "boing", -12, "lo descubre"],
+    ["consejo", "pop-1", -11, "consejo"],
+    ["agradecera", "pop-2", -14, "te lo agradecerá"],
+    [["conoces", -0.3], "whoosh-3", -13, "llamada"],
+    [["etiquetalo", 0.1], "pop-1", -13, "la mano"],
+    [["etiquetalo", 0.25], "click-1", -8, "ENVIAR"],
+  ],
+};

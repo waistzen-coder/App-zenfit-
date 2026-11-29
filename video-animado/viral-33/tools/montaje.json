@@ -1,0 +1,41 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Que cuánto tardo en hacer efecto? Te lo cuento.",
+   "inicio": 0.12,
+   "fin": 2.532
+  },
+  {
+   "n": 2,
+   "texto": "Con tres gramos al día, tus músculos se van llenando de creatina.",
+   "inicio": 2.772,
+   "fin": 6.452
+  },
+  {
+   "n": 3,
+   "texto": "En unas cuatro semanas, están a tope.",
+   "inicio": 6.692,
+   "fin": 8.73
+  },
+  {
+   "n": 4,
+   "texto": "¿Y qué hago? Aumento el rendimiento en series sucesivas, cortas e intensas.",
+   "inicio": 8.97,
+   "fin": 13.03
+  },
+  {
+   "n": 5,
+   "texto": "No es magia: entrena, lleva una dieta variada y tómame cada día.",
+   "inicio": 13.27,
+   "fin": 17.03
+  },
+  {
+   "n": 6,
+   "texto": "¿Otra duda? Comenta.",
+   "inicio": 17.27,
+   "fin": 18.497
+  }
+ ],
+ "duracion": 19.047
+}

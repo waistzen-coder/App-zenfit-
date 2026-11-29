@@ -1,0 +1,26 @@
+◆  Capturing 6 frames at [1s, 4.8s, 7.6s, 10.6s, 12.8s, 16.4s] from viral-37
+[INFO] [Compiler] Fetched 11 font face(s) for "Inter" from Google Fonts (cached to /root/.cache/hyperframes/fonts/inter)
+[INFO] [Compiler] Injected deterministic @font-face rules for 1 requested font families
+[hyperframes] browserGpuMode probe → software (WebGL unavailable)
+
+   Fonts: 8 loaded
+   Note: added an end-of-timeline frame at 16.22s. Short beats between your --at times may still be skipped — pass them explicitly.
+[hyperframes] snapshot: frame 1/7 at 1s
+[hyperframes] snapshot: frame 2/7 at 4.8s
+[hyperframes] snapshot: frame 3/7 at 7.6s
+[hyperframes] snapshot: frame 4/7 at 10.6s
+[hyperframes] snapshot: frame 5/7 at 12.8s
+[hyperframes] snapshot: frame 6/7 at 16.4s
+[hyperframes] snapshot: frame 7/7 at 16.217s
+   Revision: none (inputs-changed)
+   State: /home/user/App-zenfit-/video-animado/viral-37/.hyperframes/video-state.json
+
+◇  7 snapshots saved to /home/user/App-zenfit-/video-animado/viral-37/.hyperframes/artifacts/snapshots/a5c81eca-131e-4fd1-a725-db2ce3b9b460
+   /home/user/App-zenfit-/video-animado/viral-37/.hyperframes/artifacts/snapshots/a5c81eca-131e-4fd1-a725-db2ce3b9b460/frame-00-at-1s.png
+   /home/user/App-zenfit-/video-animado/viral-37/.hyperframes/artifacts/snapshots/a5c81eca-131e-4fd1-a725-db2ce3b9b460/frame-01-at-4.8s.png
+   /home/user/App-zenfit-/video-animado/viral-37/.hyperframes/artifacts/snapshots/a5c81eca-131e-4fd1-a725-db2ce3b9b460/frame-02-at-7.6s.png
+   /home/user/App-zenfit-/video-animado/viral-37/.hyperframes/artifacts/snapshots/a5c81eca-131e-4fd1-a725-db2ce3b9b460/frame-03-at-10.6s.png
+   /home/user/App-zenfit-/video-animado/viral-37/.hyperframes/artifacts/snapshots/a5c81eca-131e-4fd1-a725-db2ce3b9b460/frame-04-at-12.8s.png
+   /home/user/App-zenfit-/video-animado/viral-37/.hyperframes/artifacts/snapshots/a5c81eca-131e-4fd1-a725-db2ce3b9b460/frame-05-at-16.4s.png
+   /home/user/App-zenfit-/video-animado/viral-37/.hyperframes/artifacts/snapshots/a5c81eca-131e-4fd1-a725-db2ce3b9b460/frame-06-at-16.217s.png
+   /home/user/App-zenfit-/video-animado/viral-37/.hyperframes/artifacts/snapshots/a5c81eca-131e-4fd1-a725-db2ce3b9b460/contact-sheet.jpg (grid view for AI review)

@@ -1,0 +1,41 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Que si puedes mezclarme con la proteína? Claro que sí.",
+   "inicio": 0.12,
+   "fin": 3.033
+  },
+  {
+   "n": 2,
+   "texto": "En el mismo batido: tres gramos de creatina y tu proteína.",
+   "inicio": 3.273,
+   "fin": 6.583
+  },
+  {
+   "n": 3,
+   "texto": "Somos el dúo perfecto.",
+   "inicio": 6.823,
+   "fin": 8.413
+  },
+  {
+   "n": 4,
+   "texto": "No nos anulamos ni nos peleamos… bueno, a veces.",
+   "inicio": 8.653,
+   "fin": 11.343
+  },
+  {
+   "n": 5,
+   "texto": "Eso sí: bébelo al momento, que disuelta me estropeo.",
+   "inicio": 11.583,
+   "fin": 14.453
+  },
+  {
+   "n": 6,
+   "texto": "¿Otra duda? Comenta.",
+   "inicio": 14.693,
+   "fin": 15.92
+  }
+ ],
+ "duracion": 16.47
+}

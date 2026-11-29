@@ -1,0 +1,53 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Anteriormente, en El Armario: el flaco trajo una bolsa de la tienda.",
+   "inicio": 0.12,
+   "fin": 4.07
+  },
+  {
+   "n": 2,
+   "texto": "Y dentro venía…",
+   "inicio": 4.31,
+   "fin": 5.39
+  },
+  {
+   "n": 3,
+   "texto": "¡Hola! Soy el shaker nuevo. Recién lavado.",
+   "inicio": 5.63,
+   "fin": 7.88
+  },
+  {
+   "n": 4,
+   "texto": "Todos se giran… hacia el shaker viejo.",
+   "inicio": 8.12,
+   "fin": 10.35
+  },
+  {
+   "n": 5,
+   "texto": "¿Me vais a cambiar por ese?",
+   "inicio": 10.59,
+   "fin": 12.24
+  },
+  {
+   "n": 6,
+   "texto": "Tío… hueles a día siete.",
+   "inicio": 12.48,
+   "fin": 14.15
+  },
+  {
+   "n": 7,
+   "texto": "Consejo: un shaker limpio es un shaker feliz. Lávalo después de cada batido.",
+   "inicio": 14.39,
+   "fin": 18.732
+  },
+  {
+   "n": 8,
+   "texto": "¿Equipo shaker nuevo o shaker viejo? Comenta.",
+   "inicio": 18.972,
+   "fin": 21.671
+  }
+ ],
+ "duracion": 22.221
+}

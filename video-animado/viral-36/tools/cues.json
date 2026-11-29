@@ -1,0 +1,135 @@
+{
+  "duracion": 20.4,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 2.944,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "el que no limpia",
+      "dur": null
+    },
+    {
+      "t": 4.21,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 6.3,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "empapado",
+      "dur": null
+    },
+    {
+      "t": 7.35,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 8.281,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -15,
+      "que": "se va",
+      "dur": null
+    },
+    {
+      "t": 9.02,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -13,
+      "que": "sin toalla",
+      "dur": null
+    },
+    {
+      "t": 9.7,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -13,
+      "que": "sin papel",
+      "dur": null
+    },
+    {
+      "t": 10.29,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -12,
+      "que": "sin remordimientos",
+      "dur": null
+    },
+    {
+      "t": 13.213,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -12,
+      "que": "lo descubre",
+      "dur": null
+    },
+    {
+      "t": 14.15,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 16.82,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "te lo agradecerá",
+      "dur": null
+    },
+    {
+      "t": 17.62,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 19.19,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 19.34,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "gym1": 1.314,
+    "ocho": 2.022,
+    "limpia": 2.944,
+    "aqui": 4.21,
+    "terminando": 5.22,
+    "serie": 5.93,
+    "empapado": 6.3,
+    "levanta": 7.35,
+    "va": 8.281,
+    "toalla1": 9.02,
+    "papel": 9.7,
+    "remordimientos": 10.29,
+    "y5": 11.58,
+    "siguiente": 11.78,
+    "usarla": 12.598,
+    "descubre": 13.213,
+    "consejo": 14.15,
+    "pasa": 14.81,
+    "toalla2": 15.26,
+    "companero": 16.01,
+    "agradecera": 16.82,
+    "conoces": 17.92,
+    "etiquetalo": 19.09,
+    "fin": 19.85
+  }
+}

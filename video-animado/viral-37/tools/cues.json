@@ -1,0 +1,112 @@
+{
+  "duracion": 16.466666666666665,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 2.27,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -13,
+      "que": "claro que sí",
+      "dur": null
+    },
+    {
+      "t": 3.478,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "tarjeta",
+      "dur": null
+    },
+    {
+      "t": 3.771,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila batido",
+      "dur": null
+    },
+    {
+      "t": 4.47,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila 3 g",
+      "dur": null
+    },
+    {
+      "t": 7.415,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -14,
+      "que": "dúo",
+      "dur": null
+    },
+    {
+      "t": 8.918,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila no se anulan",
+      "dur": null
+    },
+    {
+      "t": 10.908,
+      "archivo": "assets/sfx/punch.mp3",
+      "db": -15,
+      "que": "a veces",
+      "dur": null
+    },
+    {
+      "t": 12.627,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "fila al momento",
+      "dur": null
+    },
+    {
+      "t": 14.393,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 15.42,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 15.57,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "que1": 0.12,
+    "mezclarme": 0.707,
+    "proteina1": 1.69,
+    "claro": 2.27,
+    "mismo": 3.478,
+    "batido": 3.771,
+    "tres": 4.47,
+    "proteina2": 6.01,
+    "somos": 6.823,
+    "duo": 7.415,
+    "perfecto": 7.69,
+    "anulamos": 8.918,
+    "peleamos": 9.818,
+    "bueno": 10.368,
+    "veces": 10.908,
+    "eso": 11.583,
+    "bebelo": 12.121,
+    "momento": 12.627,
+    "estropeo": 13.885,
+    "otra": 14.693,
+    "comenta": 15.32,
+    "fin": 15.92
+  }
+}

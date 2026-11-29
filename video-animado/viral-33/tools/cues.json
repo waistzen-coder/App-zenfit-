@@ -1,0 +1,127 @@
+{
+  "duracion": 19.033333333333335,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 2.95,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -12,
+      "que": "3 g",
+      "dur": null
+    },
+    {
+      "t": 3.211,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "calendario",
+      "dur": null
+    },
+    {
+      "t": 5.281,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -13,
+      "que": "día 7",
+      "dur": null
+    },
+    {
+      "t": 7.33,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -12,
+      "que": "día 28",
+      "dur": null
+    },
+    {
+      "t": 8.36,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -12,
+      "que": "a tope",
+      "dur": null
+    },
+    {
+      "t": 8.97,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "tarjeta",
+      "dur": null
+    },
+    {
+      "t": 10.039,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila rendimiento",
+      "dur": null
+    },
+    {
+      "t": 12.419,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila series",
+      "dur": null
+    },
+    {
+      "t": 13.494,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "no es magia",
+      "dur": null
+    },
+    {
+      "t": 15.504,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "fila dieta",
+      "dur": null
+    },
+    {
+      "t": 16.97,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 18,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 18.15,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "que1": 0.12,
+    "tardo": 0.61,
+    "efecto": 1.227,
+    "cuento": 2.05,
+    "tres": 2.95,
+    "gramos": 3.211,
+    "musculos": 4.495,
+    "llenando": 5.281,
+    "cuatro": 7.028,
+    "semanas": 7.33,
+    "tope": 8.36,
+    "y4": 8.97,
+    "hago": 9.223,
+    "rendimiento": 10.039,
+    "series": 10.82,
+    "intensas": 12.419,
+    "magia": 13.494,
+    "entrena": 14.042,
+    "variada": 15.504,
+    "cada": 16.43,
+    "otra": 17.27,
+    "comenta": 17.9,
+    "fin": 18.497
+  }
+}

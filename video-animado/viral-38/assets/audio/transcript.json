@@ -1,0 +1,320 @@
+[
+ {
+  "text": "Soy",
+  "start": 0.12,
+  "end": 0.311,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 0.321,
+  "end": 0.418,
+  "frase": 1
+ },
+ {
+  "text": "mochila",
+  "start": 0.428,
+  "end": 0.833,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 0.843,
+  "end": 1.047,
+  "frase": 1
+ },
+ {
+  "text": "gym",
+  "start": 1.057,
+  "end": 1.284,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 1.294,
+  "end": 1.48,
+  "frase": 1
+ },
+ {
+  "text": "flaco.",
+  "start": 1.49,
+  "end": 2.01,
+  "frase": 1
+ },
+ {
+  "text": "Y",
+  "start": 2.02,
+  "end": 2.12,
+  "frase": 1
+ },
+ {
+  "text": "esto",
+  "start": 2.13,
+  "end": 2.53,
+  "frase": 1
+ },
+ {
+  "text": "es",
+  "start": 2.54,
+  "end": 2.784,
+  "frase": 1
+ },
+ {
+  "text": "lo",
+  "start": 2.794,
+  "end": 2.92,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 2.93,
+  "end": 3.047,
+  "frase": 1
+ },
+ {
+  "text": "llevo",
+  "start": 3.057,
+  "end": 3.402,
+  "frase": 1
+ },
+ {
+  "text": "dentro.",
+  "start": 3.412,
+  "end": 3.88,
+  "frase": 1
+ },
+ {
+  "text": "Una",
+  "start": 4.12,
+  "end": 4.34,
+  "frase": 2
+ },
+ {
+  "text": "toalla…",
+  "start": 4.35,
+  "end": 4.88,
+  "frase": 2
+ },
+ {
+  "text": "que",
+  "start": 4.89,
+  "end": 4.99,
+  "frase": 2
+ },
+ {
+  "text": "nunca",
+  "start": 5.0,
+  "end": 5.36,
+  "frase": 2
+ },
+ {
+  "text": "se",
+  "start": 5.37,
+  "end": 5.593,
+  "frase": 2
+ },
+ {
+  "text": "ha",
+  "start": 5.603,
+  "end": 5.731,
+  "frase": 2
+ },
+ {
+  "text": "usado.",
+  "start": 5.741,
+  "end": 6.12,
+  "frase": 2
+ },
+ {
+  "text": "El",
+  "start": 6.36,
+  "end": 6.522,
+  "frase": 3
+ },
+ {
+  "text": "shaker…",
+  "start": 6.532,
+  "end": 7.02,
+  "frase": 3
+ },
+ {
+  "text": "del",
+  "start": 7.03,
+  "end": 7.265,
+  "frase": 3
+ },
+ {
+  "text": "día",
+  "start": 7.275,
+  "end": 7.52,
+  "frase": 3
+ },
+ {
+  "text": "siete.",
+  "start": 7.53,
+  "end": 8.08,
+  "frase": 3
+ },
+ {
+  "text": "Tres",
+  "start": 8.32,
+  "end": 8.562,
+  "frase": 4
+ },
+ {
+  "text": "calcetines.",
+  "start": 8.572,
+  "end": 9.352,
+  "frase": 4
+ },
+ {
+  "text": "Ninguno",
+  "start": 9.362,
+  "end": 9.857,
+  "frase": 4
+ },
+ {
+  "text": "es",
+  "start": 9.867,
+  "end": 10.022,
+  "frase": 4
+ },
+ {
+  "text": "pareja.",
+  "start": 10.032,
+  "end": 10.58,
+  "frase": 4
+ },
+ {
+  "text": "Unos",
+  "start": 10.82,
+  "end": 11.141,
+  "frase": 5
+ },
+ {
+  "text": "cascos",
+  "start": 11.151,
+  "end": 11.659,
+  "frase": 5
+ },
+ {
+  "text": "hechos",
+  "start": 11.668,
+  "end": 12.166,
+  "frase": 5
+ },
+ {
+  "text": "un",
+  "start": 12.176,
+  "end": 12.348,
+  "frase": 5
+ },
+ {
+  "text": "nudo.",
+  "start": 12.358,
+  "end": 12.79,
+  "frase": 5
+ },
+ {
+  "text": "¿Y",
+  "start": 13.03,
+  "end": 13.092,
+  "frase": 6
+ },
+ {
+  "text": "la",
+  "start": 13.102,
+  "end": 13.24,
+  "frase": 6
+ },
+ {
+  "text": "creatina?",
+  "start": 13.25,
+  "end": 13.86,
+  "frase": 6
+ },
+ {
+  "text": "En",
+  "start": 13.87,
+  "end": 14.07,
+  "frase": 6
+ },
+ {
+  "text": "casa.",
+  "start": 14.08,
+  "end": 14.5,
+  "frase": 6
+ },
+ {
+  "text": "Otra",
+  "start": 14.51,
+  "end": 14.797,
+  "frase": 6
+ },
+ {
+  "text": "vez.",
+  "start": 14.807,
+  "end": 15.15,
+  "frase": 6
+ },
+ {
+  "text": "¡Que",
+  "start": 15.39,
+  "end": 15.534,
+  "frase": 7
+ },
+ {
+  "text": "me",
+  "start": 15.544,
+  "end": 15.683,
+  "frase": 7
+ },
+ {
+  "text": "lleves!",
+  "start": 15.693,
+  "end": 16.21,
+  "frase": 7
+ },
+ {
+  "text": "¿Qué",
+  "start": 16.45,
+  "end": 16.573,
+  "frase": 8
+ },
+ {
+  "text": "llevas",
+  "start": 16.583,
+  "end": 16.961,
+  "frase": 8
+ },
+ {
+  "text": "tú",
+  "start": 16.971,
+  "end": 17.163,
+  "frase": 8
+ },
+ {
+  "text": "en",
+  "start": 17.173,
+  "end": 17.287,
+  "frase": 8
+ },
+ {
+  "text": "la",
+  "start": 17.297,
+  "end": 17.411,
+  "frase": 8
+ },
+ {
+  "text": "mochila?",
+  "start": 17.421,
+  "end": 17.83,
+  "frase": 8
+ },
+ {
+  "text": "Comenta.",
+  "start": 17.84,
+  "end": 18.42,
+  "frase": 8
+ }
+]

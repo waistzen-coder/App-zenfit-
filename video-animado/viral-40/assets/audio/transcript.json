@@ -1,0 +1,290 @@
+[
+ {
+  "text": "¿Que",
+  "start": 0.12,
+  "end": 0.2,
+  "frase": 1
+ },
+ {
+  "text": "si",
+  "start": 0.21,
+  "end": 0.355,
+  "frase": 1
+ },
+ {
+  "text": "me",
+  "start": 0.365,
+  "end": 0.51,
+  "frase": 1
+ },
+ {
+  "text": "puedes",
+  "start": 0.52,
+  "end": 0.825,
+  "frase": 1
+ },
+ {
+  "text": "tomar",
+  "start": 0.835,
+  "end": 1.13,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 1.14,
+  "end": 1.265,
+  "frase": 1
+ },
+ {
+  "text": "ayunas?",
+  "start": 1.275,
+  "end": 1.716,
+  "frase": 1
+ },
+ {
+  "text": "Puedes.",
+  "start": 1.726,
+  "end": 2.25,
+  "frase": 1
+ },
+ {
+  "text": "Conmigo",
+  "start": 2.49,
+  "end": 2.928,
+  "frase": 2
+ },
+ {
+  "text": "no",
+  "start": 2.938,
+  "end": 3.138,
+  "frase": 2
+ },
+ {
+  "text": "hace",
+  "start": 3.148,
+  "end": 3.36,
+  "frase": 2
+ },
+ {
+  "text": "falta",
+  "start": 3.37,
+  "end": 3.78,
+  "frase": 2
+ },
+ {
+  "text": "comer",
+  "start": 3.79,
+  "end": 4.123,
+  "frase": 2
+ },
+ {
+  "text": "antes",
+  "start": 4.133,
+  "end": 4.503,
+  "frase": 2
+ },
+ {
+  "text": "ni",
+  "start": 4.513,
+  "end": 4.601,
+  "frase": 2
+ },
+ {
+  "text": "después.",
+  "start": 4.611,
+  "end": 5.125,
+  "frase": 2
+ },
+ {
+  "text": "Si",
+  "start": 5.365,
+  "end": 5.45,
+  "frase": 3
+ },
+ {
+  "text": "te",
+  "start": 5.46,
+  "end": 5.54,
+  "frase": 3
+ },
+ {
+  "text": "sienta",
+  "start": 5.55,
+  "end": 5.94,
+  "frase": 3
+ },
+ {
+  "text": "mejor",
+  "start": 5.95,
+  "end": 6.37,
+  "frase": 3
+ },
+ {
+  "text": "con",
+  "start": 6.38,
+  "end": 6.501,
+  "frase": 3
+ },
+ {
+  "text": "algo",
+  "start": 6.511,
+  "end": 6.804,
+  "frase": 3
+ },
+ {
+  "text": "en",
+  "start": 6.814,
+  "end": 6.925,
+  "frase": 3
+ },
+ {
+  "text": "el",
+  "start": 6.935,
+  "end": 7.045,
+  "frase": 3
+ },
+ {
+  "text": "estómago…",
+  "start": 7.055,
+  "end": 7.64,
+  "frase": 3
+ },
+ {
+  "text": "tómame",
+  "start": 7.65,
+  "end": 8.02,
+  "frase": 3
+ },
+ {
+  "text": "con",
+  "start": 8.03,
+  "end": 8.149,
+  "frase": 3
+ },
+ {
+  "text": "el",
+  "start": 8.159,
+  "end": 8.256,
+  "frase": 3
+ },
+ {
+  "text": "desayuno.",
+  "start": 8.266,
+  "end": 8.835,
+  "frase": 3
+ },
+ {
+  "text": "El",
+  "start": 9.075,
+  "end": 9.19,
+  "frase": 4
+ },
+ {
+  "text": "momento",
+  "start": 9.2,
+  "end": 9.675,
+  "frase": 4
+ },
+ {
+  "text": "importa",
+  "start": 9.685,
+  "end": 10.143,
+  "frase": 4
+ },
+ {
+  "text": "menos",
+  "start": 10.153,
+  "end": 10.527,
+  "frase": 4
+ },
+ {
+  "text": "que",
+  "start": 10.537,
+  "end": 10.627,
+  "frase": 4
+ },
+ {
+  "text": "la",
+  "start": 10.637,
+  "end": 10.74,
+  "frase": 4
+ },
+ {
+  "text": "constancia.",
+  "start": 10.75,
+  "end": 11.475,
+  "frase": 4
+ },
+ {
+  "text": "Lo",
+  "start": 11.715,
+  "end": 11.82,
+  "frase": 5
+ },
+ {
+  "text": "que",
+  "start": 11.83,
+  "end": 11.926,
+  "frase": 5
+ },
+ {
+  "text": "de",
+  "start": 11.936,
+  "end": 12.047,
+  "frase": 5
+ },
+ {
+  "text": "verdad",
+  "start": 12.057,
+  "end": 12.41,
+  "frase": 5
+ },
+ {
+  "text": "cuenta:",
+  "start": 12.42,
+  "end": 13.0,
+  "frase": 5
+ },
+ {
+  "text": "tres",
+  "start": 13.01,
+  "end": 13.254,
+  "frase": 5
+ },
+ {
+  "text": "gramos,",
+  "start": 13.264,
+  "end": 13.888,
+  "frase": 5
+ },
+ {
+  "text": "cada",
+  "start": 13.898,
+  "end": 14.117,
+  "frase": 5
+ },
+ {
+  "text": "día.",
+  "start": 14.127,
+  "end": 14.351,
+  "frase": 5
+ },
+ {
+  "text": "¿Otra",
+  "start": 14.591,
+  "end": 14.862,
+  "frase": 6
+ },
+ {
+  "text": "duda?",
+  "start": 14.872,
+  "end": 15.21,
+  "frase": 6
+ },
+ {
+  "text": "Comenta.",
+  "start": 15.22,
+  "end": 15.818,
+  "frase": 6
+ }
+]

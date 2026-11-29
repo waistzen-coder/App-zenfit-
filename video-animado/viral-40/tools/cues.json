@@ -1,0 +1,97 @@
+{
+  "duracion": 16.366666666666667,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.726,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -13,
+      "que": "puedes",
+      "dur": null
+    },
+    {
+      "t": 2.49,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "tarjeta",
+      "dur": null
+    },
+    {
+      "t": 3.79,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila ayunas",
+      "dur": null
+    },
+    {
+      "t": 8.266,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila desayuno",
+      "dur": null
+    },
+    {
+      "t": 10.75,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila constancia",
+      "dur": null
+    },
+    {
+      "t": 13.264,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "fila 3 g",
+      "dur": null
+    },
+    {
+      "t": 14.291,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 15.32,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 15.47,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "que1": 0.12,
+    "ayunas": 1.275,
+    "puedes2": 1.726,
+    "conmigo": 2.49,
+    "comer": 3.79,
+    "despues": 4.611,
+    "si3": 0.21,
+    "sienta": 5.55,
+    "estomago": 7.055,
+    "tomame": 7.65,
+    "desayuno": 8.266,
+    "momento": 9.2,
+    "menos": 10.153,
+    "constancia": 10.75,
+    "verdad": 12.057,
+    "tres": 13.01,
+    "gramos": 13.264,
+    "cada": 13.898,
+    "otra": 14.591,
+    "comenta": 15.22,
+    "fin": 15.818
+  }
+}

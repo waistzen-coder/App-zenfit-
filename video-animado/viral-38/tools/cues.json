@@ -1,0 +1,128 @@
+{
+  "duracion": 18.966666666666665,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 3.412,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -13,
+      "que": "abre la mochila",
+      "dur": null
+    },
+    {
+      "t": 4.35,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "toalla",
+      "dur": null
+    },
+    {
+      "t": 6.532,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -13,
+      "que": "shaker",
+      "dur": null
+    },
+    {
+      "t": 7.53,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "día siete",
+      "dur": null
+    },
+    {
+      "t": 8.32,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -13,
+      "que": "calcetines",
+      "dur": null
+    },
+    {
+      "t": 10.032,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "0 parejas",
+      "dur": null
+    },
+    {
+      "t": 11.151,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "cascos",
+      "dur": null
+    },
+    {
+      "t": 13.25,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -15,
+      "que": "¿y la creatina?",
+      "dur": null
+    },
+    {
+      "t": 14.08,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -17,
+      "que": "corte a casa",
+      "dur": null
+    },
+    {
+      "t": 15.39,
+      "archivo": "assets/sfx/punch.mp3",
+      "db": -14,
+      "que": "¡que me lleves!",
+      "dur": null
+    },
+    {
+      "t": 16.283,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 17.94,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 18.09,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "soy": 0.12,
+    "mochila1": 0.428,
+    "dentro": 3.412,
+    "toalla": 4.35,
+    "nunca": 5,
+    "usado": 5.741,
+    "shaker": 6.532,
+    "siete": 7.53,
+    "tres": 8.32,
+    "calcetines": 8.572,
+    "ninguno": 9.362,
+    "pareja": 10.032,
+    "cascos": 11.151,
+    "nudo": 12.358,
+    "y6": 13.03,
+    "creatina": 13.25,
+    "casa": 14.08,
+    "otra": 14.51,
+    "vez": 14.807,
+    "que7": 15.39,
+    "lleves": 15.693,
+    "llevas": 16.583,
+    "comenta": 17.84,
+    "fin": 18.42
+  }
+}

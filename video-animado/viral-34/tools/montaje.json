@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym. Número siete: el que entrena en vaqueros.",
+   "inicio": 0.12,
+   "fin": 3.877
+  },
+  {
+   "n": 2,
+   "texto": "Aquí lo vemos, en su hábitat: vaqueros, camisa… y mocasines.",
+   "inicio": 4.117,
+   "fin": 7.707
+  },
+  {
+   "n": 3,
+   "texto": "Intenta hacer una sentadilla.",
+   "inicio": 7.947,
+   "fin": 9.987
+  },
+  {
+   "n": 4,
+   "texto": "Y se oye un… ¡crac!",
+   "inicio": 10.227,
+   "fin": 11.487
+  },
+  {
+   "n": 5,
+   "texto": "Mañana vendrá… con los mismos vaqueros.",
+   "inicio": 11.727,
+   "fin": 14.192
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: ropa cómoda, que te deje moverte.",
+   "inicio": 14.432,
+   "fin": 17.272
+  },
+  {
+   "n": 7,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 17.512,
+   "fin": 19.442
+  }
+ ],
+ "duracion": 19.992
+}
