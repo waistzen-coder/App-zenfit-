@@ -23,7 +23,7 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 13 | viral-13 | Tipos de gente del gym: el que no recoge los discos | tipos de gente + documental | hecho |
 | 14 | viral-14 | El Armario · cap. 3: el omega 3 habla por fin | microdrama | hecho |
 | 15 | viral-15 | Tipos de gente del gym · Nº 3: el que graba a todos | tipos de gente + documental | hecho |
-| 16 | viral-16 | La creatina responde: «¿Hay que hacer fase de carga?» | responder comentarios | en curso |
+| 16 | viral-16 | La creatina responde: «¿Hay que hacer fase de carga?» | responder comentarios | hecho |
 | 17 | viral-17 | El Armario · cap. 4: llega el multivitamínico | microdrama | en curso |
 | 18 | viral-18 | POV: eres el shaker del flaco (el que nadie lava) | objeto que habla + diario | en curso |
 | 19 | viral-19 | El día de pierna (el flaco se lo salta… otra vez) | meme clásico del gym | en curso |

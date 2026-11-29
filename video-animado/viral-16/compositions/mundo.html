@@ -173,7 +173,8 @@ window.__IF = {"T":{"que1":0.12,"carga1":1.31,"te":1.538,"la":2.867,"veinte":3.8
     return `M${f2(-Ws / 2)} ${f2(sy + r)}Q${f2(-Ws / 2)} ${f2(sy)} ${f2(-Ws / 2 + r)} ${f2(sy)}L${f2(Ws / 2 - r)} ${f2(sy)}Q${f2(Ws / 2)} ${f2(sy)} ${f2(Ws / 2)} ${f2(sy + r)}C${f2(Ws / 2 + bul)} ${f2(sy + H * 0.38)} ${f2(Ww / 2 + 4)} ${f2(hy - H * 0.32)} ${f2(Ww / 2)} ${f2(hy)}L${f2(-Ww / 2)} ${f2(hy)}C${f2(-Ww / 2 - 4)} ${f2(hy - H * 0.32)} ${f2(-Ws / 2 - bul)} ${f2(sy + H * 0.38)} ${f2(-Ws / 2)} ${f2(sy + r)}Z`;
   }
   // medidas según la musculatura m (0 = fideo, 1 = armario)
-  function medidas(p, m, globo = 0) {
+  function medidas(p, m, globo = 0, mp = null) {
+    const mpi = mp ?? m; // músculo de las piernas (para el que se salta el día de pierna)
     const g = p.genero === "f" ? 1 : 0;
     return {
       muslo: 120,
@@ -186,8 +187,8 @@ window.__IF = {"T":{"que1":0.12,"carga1":1.31,"te":1.538,"la":2.867,"veinte":3.8
       aw: 25 + 48 * m,
       fw: 22 + 32 * m,
       mano: 16 + 8 * m,
-      lw: 34 + 28 * m,
-      sw: 29 + 17 * m,
+      lw: 34 + 28 * mpi,
+      sw: 29 + 17 * mpi,
       cw: 30 + 40 * m,
       R: p.R || 66,
     };
@@ -247,7 +248,7 @@ window.__IF = {"T":{"que1":0.12,"carga1":1.31,"te":1.538,"la":2.867,"veinte":3.8
   function dibujarPJ(id, st, t) {
     const p = PJ[id],
       e = els[id];
-    const M = medidas(p, st.m, st.globo || 0);
+    const M = medidas(p, st.m, st.globo || 0, st.mp ?? null);
     const hipY = -(M.muslo + M.tibia + 14);
     const sy = hipY - M.Ht;
     const pose = st.pose;
@@ -500,6 +501,7 @@ window.__IF = {"T":{"que1":0.12,"carga1":1.31,"te":1.538,"la":2.867,"veinte":3.8
     ACT[id] = {
       s: a.s || 1.04,
       m: a.m ?? PJ[id].m0,
+      piernas: a.piernas ?? null,
       x: resolver(a.x),
       y: resolver(a.y),
       face: resolver(a.face),
@@ -527,7 +529,7 @@ window.__IF = {"T":{"que1":0.12,"carga1":1.31,"te":1.538,"la":2.867,"veinte":3.8
     const fa = ultimo(A.face, t);
     const ge = ultimo(A.gesto, t);
     return {
-      x, y: Kd(t, A.y, SUELO), s: A.s, face: fa ? fa[1] : 1, m: Kd(t, A.mK, A.m), v,
+      x, y: Kd(t, A.y, SUELO), s: A.s, face: fa ? fa[1] : 1, m: Kd(t, A.mK, A.m), mp: A.piernas, v,
       fase: trota ? t * 9 : 0, correr: trota || Math.abs(v) > 700,
       pose: A.pose.length ? K(t, A.pose) : POSES.reposo, gesto: GESTOS[ge ? ge[1] : "neutro"],
       habla: dentro(A.habla, t), mx: mi ? mi[1] : 0.6, my: mi ? mi[2] ?? 0 : 0,
@@ -591,6 +593,7 @@ window.__IF = {"T":{"que1":0.12,"carga1":1.31,"te":1.538,"la":2.867,"veinte":3.8
     if (o.tipo === "calendario") r.dias = resolver(o.dias);
     if (o.nivel) r.nivelK = resolver(o.nivel);
     if (o.alba) r.albaK = resolver(o.alba);
+    if (o.fuerza) r.fuerzaK = resolver(o.fuerza);
     if (r.t0 == null || Number.isNaN(r.t0) || Number.isNaN(r.t1)) throw new Error(`objeto ${i} (${o.tipo}): momento raro`);
     return r;
   });
@@ -943,7 +946,18 @@ window.__IF = {"T":{"que1":0.12,"carga1":1.31,"te":1.538,"la":2.867,"veinte":3.8
           el.setAttribute("transform", `translate(${f2(lado * 260 * u)} ${f2(-260 * u + 1400 * u * u)})`);
           setOp(el, clamp(1 - (u - 0.35) / 0.2));
         });
-      } else if (o.tipo === "discosSuelo" || o.tipo === "tripode") {
+      } else if (o.tipo === "olor") {
+        let px = o.x ?? 0,
+          py = o.y ?? 0;
+        if (o.bote != null && BOTES[o.bote]) (px = BOTES[o.bote].x), (py = BOTES[o.bote].y - 300 * BOTES[o.bote].s);
+        setOp(g.root, visible(o, t, 0.5, 0.3) * (o.fuerza != null ? Kd(t, o.fuerzaK || [], 1) : 1));
+        g.root.setAttribute("transform", `translate(${f2(px + (o.dx ?? 0))} ${f2(py + (o.dy ?? 0))}) scale(${f2(o.escala ?? 1)})`);
+        g.items.forEach((el, k) => {
+          const u = ((t * 0.6 + k / 4) % 1 + 1) % 1;
+          el.setAttribute("transform", `translate(${f2([-90, -30, 30, 90][k] + 12 * Math.sin(t * 3 + k))} ${f2(-40 - 160 * u)})`);
+          setOp(el, Math.sin(Math.PI * u));
+        });
+      } else if (o.tipo === "discosSuelo" || o.tipo === "tripode" || o.tipo === "mochila") {
         setOp(g.root, visible(o, t, 0.3, 0.2));
       } else if (o.tipo === "telarana") {
         setOp(g.root, visible(o, t, 0.8, 0.2));
