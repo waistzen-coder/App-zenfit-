@@ -468,6 +468,21 @@
         });
       } else if (o.tipo === "foco") {
         setOp(g.root, visible(o, t, 0.25, 0.3) * (0.85 + 0.15 * Math.sin(t * 7)));
+      } else if (o.tipo === "barraRack") {
+        // los discos se van quitando en sus momentos (o.quita: [momento por disco]) y caen al suelo
+        setOp(g.root, visible(o, t, 0.25, 0.2));
+        const quita = (o.quita || []).map(tkx);
+        g.items.forEach((el, k) => {
+          const tq = quita[k];
+          setOp(el, 1);
+          if (tq == null || t < tq) return el.setAttribute("transform", "");
+          const u = t - tq;
+          const lado = k % 2 ? 1 : -1;
+          el.setAttribute("transform", `translate(${f2(lado * 260 * u)} ${f2(-260 * u + 1400 * u * u)})`);
+          setOp(el, clamp(1 - (u - 0.35) / 0.2));
+        });
+      } else if (o.tipo === "discosSuelo") {
+        setOp(g.root, visible(o, t, 0.3, 0.2));
       } else if (o.tipo === "telarana") {
         setOp(g.root, visible(o, t, 0.8, 0.2));
       } else if (o.tipo === "estelas") {

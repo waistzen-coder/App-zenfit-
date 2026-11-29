@@ -1,0 +1,386 @@
+[
+ {
+  "text": "¿Que",
+  "start": 0.12,
+  "end": 0.2,
+  "frase": 1
+ },
+ {
+  "text": "si",
+  "start": 0.21,
+  "end": 0.34,
+  "frase": 1
+ },
+ {
+  "text": "sirvo",
+  "start": 0.35,
+  "end": 0.72,
+  "frase": 1
+ },
+ {
+  "text": "sin",
+  "start": 0.73,
+  "end": 0.958,
+  "frase": 1
+ },
+ {
+  "text": "entrenar?",
+  "start": 0.968,
+  "end": 1.5,
+  "frase": 1
+ },
+ {
+  "text": "Te",
+  "start": 1.51,
+  "end": 1.575,
+  "frase": 1
+ },
+ {
+  "text": "lo",
+  "start": 1.585,
+  "end": 1.75,
+  "frase": 1
+ },
+ {
+  "text": "cuento.",
+  "start": 1.76,
+  "end": 2.255,
+  "frase": 1
+ },
+ {
+  "text": "Este",
+  "start": 2.495,
+  "end": 2.6,
+  "frase": 2
+ },
+ {
+  "text": "otoño",
+  "start": 2.61,
+  "end": 3.03,
+  "frase": 2
+ },
+ {
+  "text": "se",
+  "start": 3.04,
+  "end": 3.213,
+  "frase": 2
+ },
+ {
+  "text": "hizo",
+  "start": 3.223,
+  "end": 3.397,
+  "frase": 2
+ },
+ {
+  "text": "viral",
+  "start": 3.407,
+  "end": 3.657,
+  "frase": 2
+ },
+ {
+  "text": "un",
+  "start": 3.667,
+  "end": 3.778,
+  "frase": 2
+ },
+ {
+  "text": "estudio:",
+  "start": 3.788,
+  "end": 4.65,
+  "frase": 2
+ },
+ {
+  "text": "creatina",
+  "start": 4.66,
+  "end": 5.11,
+  "frase": 2
+ },
+ {
+  "text": "sin",
+  "start": 5.12,
+  "end": 5.364,
+  "frase": 2
+ },
+ {
+  "text": "entrenar…",
+  "start": 5.374,
+  "end": 5.883,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 5.893,
+  "end": 5.966,
+  "frase": 2
+ },
+ {
+  "text": "más",
+  "start": 5.976,
+  "end": 6.209,
+  "frase": 2
+ },
+ {
+  "text": "masa",
+  "start": 6.219,
+  "end": 6.523,
+  "frase": 2
+ },
+ {
+  "text": "magra.",
+  "start": 6.533,
+  "end": 6.935,
+  "frase": 2
+ },
+ {
+  "text": "Pero",
+  "start": 7.175,
+  "end": 7.412,
+  "frase": 3
+ },
+ {
+  "text": "ojo:",
+  "start": 7.422,
+  "end": 7.85,
+  "frase": 3
+ },
+ {
+  "text": "parte",
+  "start": 7.86,
+  "end": 8.122,
+  "frase": 3
+ },
+ {
+  "text": "de",
+  "start": 8.132,
+  "end": 8.275,
+  "frase": 3
+ },
+ {
+  "text": "eso",
+  "start": 8.285,
+  "end": 8.53,
+  "frase": 3
+ },
+ {
+  "text": "puede",
+  "start": 8.54,
+  "end": 8.75,
+  "frase": 3
+ },
+ {
+  "text": "ser",
+  "start": 8.76,
+  "end": 8.959,
+  "frase": 3
+ },
+ {
+  "text": "agua",
+  "start": 8.969,
+  "end": 9.223,
+  "frase": 3
+ },
+ {
+  "text": "dentro",
+  "start": 9.233,
+  "end": 9.564,
+  "frase": 3
+ },
+ {
+  "text": "del",
+  "start": 9.574,
+  "end": 9.742,
+  "frase": 3
+ },
+ {
+  "text": "músculo.",
+  "start": 9.752,
+  "end": 10.255,
+  "frase": 3
+ },
+ {
+  "text": "Lo",
+  "start": 10.495,
+  "end": 10.61,
+  "frase": 4
+ },
+ {
+  "text": "que",
+  "start": 10.62,
+  "end": 10.731,
+  "frase": 4
+ },
+ {
+  "text": "está",
+  "start": 10.741,
+  "end": 11.003,
+  "frase": 4
+ },
+ {
+  "text": "demostrado",
+  "start": 11.013,
+  "end": 11.81,
+  "frase": 4
+ },
+ {
+  "text": "es",
+  "start": 11.82,
+  "end": 11.989,
+  "frase": 4
+ },
+ {
+  "text": "con",
+  "start": 11.999,
+  "end": 12.162,
+  "frase": 4
+ },
+ {
+  "text": "entreno.",
+  "start": 12.172,
+  "end": 12.715,
+  "frase": 4
+ },
+ {
+  "text": "Tres",
+  "start": 12.955,
+  "end": 13.198,
+  "frase": 5
+ },
+ {
+  "text": "gramos",
+  "start": 13.208,
+  "end": 13.599,
+  "frase": 5
+ },
+ {
+  "text": "al",
+  "start": 13.609,
+  "end": 13.731,
+  "frase": 5
+ },
+ {
+  "text": "día:",
+  "start": 13.741,
+  "end": 14.36,
+  "frase": 5
+ },
+ {
+  "text": "más",
+  "start": 14.37,
+  "end": 14.43,
+  "frase": 5
+ },
+ {
+  "text": "rendimiento",
+  "start": 14.44,
+  "end": 15.09,
+  "frase": 5
+ },
+ {
+  "text": "en",
+  "start": 15.1,
+  "end": 15.208,
+  "frase": 5
+ },
+ {
+  "text": "esfuerzos",
+  "start": 15.218,
+  "end": 15.771,
+  "frase": 5
+ },
+ {
+  "text": "cortos",
+  "start": 15.781,
+  "end": 16.21,
+  "frase": 5
+ },
+ {
+  "text": "e",
+  "start": 16.22,
+  "end": 16.328,
+  "frase": 5
+ },
+ {
+  "text": "intensos.",
+  "start": 16.338,
+  "end": 16.995,
+  "frase": 5
+ },
+ {
+  "text": "Así",
+  "start": 17.235,
+  "end": 17.51,
+  "frase": 6
+ },
+ {
+  "text": "que",
+  "start": 17.52,
+  "end": 17.627,
+  "frase": 6
+ },
+ {
+  "text": "no:",
+  "start": 17.637,
+  "end": 18.02,
+  "frase": 6
+ },
+ {
+  "text": "yo",
+  "start": 18.03,
+  "end": 18.16,
+  "frase": 6
+ },
+ {
+  "text": "sola",
+  "start": 18.17,
+  "end": 18.469,
+  "frase": 6
+ },
+ {
+  "text": "no",
+  "start": 18.479,
+  "end": 18.671,
+  "frase": 6
+ },
+ {
+  "text": "hago",
+  "start": 18.681,
+  "end": 18.859,
+  "frase": 6
+ },
+ {
+  "text": "milagros.",
+  "start": 18.869,
+  "end": 19.401,
+  "frase": 6
+ },
+ {
+  "text": "¿Otra",
+  "start": 19.641,
+  "end": 19.894,
+  "frase": 7
+ },
+ {
+  "text": "duda?",
+  "start": 19.904,
+  "end": 20.17,
+  "frase": 7
+ },
+ {
+  "text": "Pregunta",
+  "start": 20.18,
+  "end": 20.76,
+  "frase": 7
+ },
+ {
+  "text": "en",
+  "start": 20.77,
+  "end": 20.907,
+  "frase": 7
+ },
+ {
+  "text": "comentarios.",
+  "start": 20.917,
+  "end": 21.721,
+  "frase": 7
+ }
+]

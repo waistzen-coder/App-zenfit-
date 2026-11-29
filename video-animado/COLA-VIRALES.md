@@ -18,10 +18,10 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 8 | viral-8 | El Armario · cap. 2: el pre-entreno a las 23:00 | microdrama | hecho |
 | 9 | viral-9 | Tipos de gente del gym: el que no suelta la máquina | tipos de gente + narración de documental | hecho |
 | 10 | viral-10 | El gimnasio el 2 de enero vs el 19 de enero | memes de enero (publicar en enero) | hecho |
-| 11 | viral-11 | La creatina responde: «¿Sirve sin entrenar?» | mito del estudio viral de oct. 2026 | en curso |
+| 11 | viral-11 | La creatina responde: «¿Sirve sin entrenar?» | mito del estudio viral de oct. 2026 | hecho |
 | 12 | viral-12 | La creatina responde: «¿Solo para hombres?» (con Marta) | +42 % de contenido de creatina entre mujeres | en curso |
-| 13 | viral-13 | Tipos de gente del gym: el que no recoge los discos | tipos de gente | pendiente |
-| 14 | viral-14 | El Armario · cap. 3: el omega 3 que nadie abre | microdrama | pendiente |
+| 13 | viral-13 | Tipos de gente del gym: el que no recoge los discos | tipos de gente + documental | en curso |
+| 14 | viral-14 | El Armario · cap. 3: el omega 3 habla por fin | microdrama | en curso |
 
 ## Reglas que no cambian
 

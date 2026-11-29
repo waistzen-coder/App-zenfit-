@@ -479,6 +479,17 @@ export async function construir(RAIZ, EP) {
       case "pared":
         // tapa la fachada y el cielo por encima del interior (planos de dentro del gimnasio)
         return `<g id="o${o.i}"><rect x="${o.x}" y="-900" width="${o.w || 1800}" height="${(o.hasta || 840) + 905}" fill="#283240"/><rect x="${o.x}" y="${(o.hasta || 840) - 20}" width="${o.w || 1800}" height="26" fill="#1B2028"/></g>`;
+      case "barraRack": {
+        // barra cargada en el soporte: 3 discos por lado (k0, k2, k4 a la izquierda; k1, k3, k5 a la derecha)
+        const x = o.x, y = o.y || 1262;
+        const disco = (k) => { const lado = k % 2 ? 1 : -1, j = Math.floor(k / 2), r = [104, 92, 80][j]; return `<g id="o${o.i}-k${k}"><g transform="translate(${x + lado * (300 - 36 * j)} ${y})"><rect x="-17" y="${-r}" width="34" height="${2 * r}" rx="8" fill="#111317"/><rect x="-9" y="${-r + 12}" width="18" height="${2 * r - 24}" rx="5" fill="#2E333A"/></g></g>`; };
+        return `<g id="o${o.i}" opacity="0"><rect x="${x - 380}" y="${y - 8}" width="760" height="16" rx="8" fill="#B9C0C8"/>${[0, 1, 2, 3, 4, 5].map(disco).join("")}</g>`;
+      }
+      case "discosSuelo": {
+        // discos tirados por el suelo y apoyados en el soporte
+        const pl = (x, r, tumbado) => tumbado ? `<g transform="translate(${x} 1786)"><ellipse rx="${r}" ry="${r * 0.22}" fill="#4A515C" stroke="#7E8791" stroke-width="4"/><ellipse rx="${r * 0.35}" ry="${r * 0.08}" fill="#262B32"/></g>` : `<g transform="translate(${x} ${1800 - r}) rotate(-12)"><rect x="-16" y="${-r}" width="32" height="${2 * r}" rx="8" fill="#4A515C" stroke="#7E8791" stroke-width="4"/><rect x="-8" y="${-r + 12}" width="16" height="${2 * r - 24}" rx="5" fill="#262B32"/></g>`;
+        return `<g id="o${o.i}" opacity="0">${(o.discos || [[3000, 90, 1], [3210, 80, 0], [3600, 104, 1], [3820, 92, 0], [3920, 70, 1]]).map(([x, r, t]) => pl(x, r, t)).join("")}</g>`;
+      }
       case "icono":
         return `<g id="o${o.i}" opacity="0"><g id="o${o.i}-in">${icono(o.icono, 0, 0, o.size || 160, o.color || C.rojo)}</g></g>`;
       case "corazones":

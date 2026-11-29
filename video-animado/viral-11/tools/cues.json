@@ -1,0 +1,131 @@
+{
+  "duracion": 22.266666666666666,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 3.407,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -14,
+      "que": "estudio viral",
+      "dur": null
+    },
+    {
+      "t": 6.219,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -12,
+      "que": "se imagina enorme",
+      "dur": null
+    },
+    {
+      "t": 6.669,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -13,
+      "que": "gigante",
+      "dur": null
+    },
+    {
+      "t": 7.422,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "pero ojo",
+      "dur": null
+    },
+    {
+      "t": 8.969,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "agua",
+      "dur": null
+    },
+    {
+      "t": 10.495,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "tarjeta",
+      "dur": null
+    },
+    {
+      "t": 12.172,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila entreno",
+      "dur": null
+    },
+    {
+      "t": 12.522,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -15,
+      "que": "rep",
+      "dur": null
+    },
+    {
+      "t": 12.955,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "fila 3 g",
+      "dur": null
+    },
+    {
+      "t": 14.44,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila rendimiento",
+      "dur": null
+    },
+    {
+      "t": 18.869,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "sin milagros",
+      "dur": null
+    },
+    {
+      "t": 19.341,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 21.017,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 21.167,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "que1": 0.12,
+    "sirvo": 0.35,
+    "te": 1.51,
+    "este": 2.495,
+    "viral": 3.407,
+    "estudio": 3.788,
+    "masa": 6.219,
+    "pero": 7.175,
+    "ojo": 7.422,
+    "agua": 8.969,
+    "lo2": 10.495,
+    "demostrado": 11.013,
+    "entreno": 12.172,
+    "tres": 12.955,
+    "rendimiento": 14.44,
+    "asi": 17.235,
+    "milagros": 18.869,
+    "otra": 19.641,
+    "comentarios": 20.917,
+    "fin": 21.721
+  }
+}

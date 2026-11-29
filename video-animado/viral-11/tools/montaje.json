@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Que si sirvo sin entrenar? Te lo cuento.",
+   "inicio": 0.12,
+   "fin": 2.255
+  },
+  {
+   "n": 2,
+   "texto": "Este otoño se hizo viral un estudio: creatina sin entrenar… y más masa magra.",
+   "inicio": 2.495,
+   "fin": 6.935
+  },
+  {
+   "n": 3,
+   "texto": "Pero ojo: parte de eso puede ser agua dentro del músculo.",
+   "inicio": 7.175,
+   "fin": 10.255
+  },
+  {
+   "n": 4,
+   "texto": "Lo que está demostrado es con entreno.",
+   "inicio": 10.495,
+   "fin": 12.715
+  },
+  {
+   "n": 5,
+   "texto": "Tres gramos al día: más rendimiento en esfuerzos cortos e intensos.",
+   "inicio": 12.955,
+   "fin": 16.995
+  },
+  {
+   "n": 6,
+   "texto": "Así que no: yo sola no hago milagros.",
+   "inicio": 17.235,
+   "fin": 19.401
+  },
+  {
+   "n": 7,
+   "texto": "¿Otra duda? Pregunta en comentarios.",
+   "inicio": 19.641,
+   "fin": 21.721
+  }
+ ],
+ "duracion": 22.271
+}
