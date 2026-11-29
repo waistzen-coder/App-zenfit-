@@ -1,0 +1,53 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Anteriormente, en El Armario: el pre-entreno montó una fiesta.",
+   "inicio": 0.12,
+   "fin": 3.72
+  },
+  {
+   "n": 2,
+   "texto": "El armario ha votado… y el castigo es: ¡una noche en el confesionario!",
+   "inicio": 3.96,
+   "fin": 7.74
+  },
+  {
+   "n": 3,
+   "texto": "Querido diario: aquí no hay música.",
+   "inicio": 7.98,
+   "fin": 9.826
+  },
+  {
+   "n": 4,
+   "texto": "Ni luces. Ni fiesta.",
+   "inicio": 10.066,
+   "fin": 11.272
+  },
+  {
+   "n": 5,
+   "texto": "Ya se le pasará.",
+   "inicio": 11.512,
+   "fin": 12.762
+  },
+  {
+   "n": 6,
+   "texto": "¿Alguien tiene un altavoz?",
+   "inicio": 13.002,
+   "fin": 14.342
+  },
+  {
+   "n": 7,
+   "texto": "Lo que nadie esperaba… es que el flaco volvía de la tienda con una bolsa.",
+   "inicio": 14.582,
+   "fin": 18.332
+  },
+  {
+   "n": 8,
+   "texto": "¿Quién crees que viene dentro? Comenta.",
+   "inicio": 18.572,
+   "fin": 20.612
+  }
+ ],
+ "duracion": 21.162
+}

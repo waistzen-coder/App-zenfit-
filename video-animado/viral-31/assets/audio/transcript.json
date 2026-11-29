@@ -1,0 +1,368 @@
+[
+ {
+  "text": "Anteriormente,",
+  "start": 0.12,
+  "end": 1.135,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 1.145,
+  "end": 1.263,
+  "frase": 1
+ },
+ {
+  "text": "El",
+  "start": 1.273,
+  "end": 1.392,
+  "frase": 1
+ },
+ {
+  "text": "Armario:",
+  "start": 1.402,
+  "end": 2.01,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 2.02,
+  "end": 2.17,
+  "frase": 1
+ },
+ {
+  "text": "pre-entreno",
+  "start": 2.18,
+  "end": 2.642,
+  "frase": 1
+ },
+ {
+  "text": "montó",
+  "start": 2.652,
+  "end": 2.96,
+  "frase": 1
+ },
+ {
+  "text": "una",
+  "start": 2.97,
+  "end": 3.21,
+  "frase": 1
+ },
+ {
+  "text": "fiesta.",
+  "start": 3.22,
+  "end": 3.72,
+  "frase": 1
+ },
+ {
+  "text": "El",
+  "start": 3.96,
+  "end": 4.069,
+  "frase": 2
+ },
+ {
+  "text": "armario",
+  "start": 4.079,
+  "end": 4.508,
+  "frase": 2
+ },
+ {
+  "text": "ha",
+  "start": 4.518,
+  "end": 4.578,
+  "frase": 2
+ },
+ {
+  "text": "votado…",
+  "start": 4.588,
+  "end": 4.985,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 4.995,
+  "end": 5.121,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 5.131,
+  "end": 5.26,
+  "frase": 2
+ },
+ {
+  "text": "castigo",
+  "start": 5.27,
+  "end": 5.81,
+  "frase": 2
+ },
+ {
+  "text": "es:",
+  "start": 5.82,
+  "end": 6.25,
+  "frase": 2
+ },
+ {
+  "text": "¡una",
+  "start": 6.26,
+  "end": 6.348,
+  "frase": 2
+ },
+ {
+  "text": "noche",
+  "start": 6.358,
+  "end": 6.63,
+  "frase": 2
+ },
+ {
+  "text": "en",
+  "start": 6.64,
+  "end": 6.769,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 6.779,
+  "end": 6.9,
+  "frase": 2
+ },
+ {
+  "text": "confesionario!",
+  "start": 6.91,
+  "end": 7.74,
+  "frase": 2
+ },
+ {
+  "text": "Querido",
+  "start": 7.98,
+  "end": 8.278,
+  "frase": 3
+ },
+ {
+  "text": "diario:",
+  "start": 8.288,
+  "end": 8.778,
+  "frase": 3
+ },
+ {
+  "text": "aquí",
+  "start": 8.788,
+  "end": 8.972,
+  "frase": 3
+ },
+ {
+  "text": "no",
+  "start": 8.982,
+  "end": 9.183,
+  "frase": 3
+ },
+ {
+  "text": "hay",
+  "start": 9.193,
+  "end": 9.329,
+  "frase": 3
+ },
+ {
+  "text": "música.",
+  "start": 9.339,
+  "end": 9.826,
+  "frase": 3
+ },
+ {
+  "text": "Ni",
+  "start": 10.066,
+  "end": 10.201,
+  "frase": 4
+ },
+ {
+  "text": "luces.",
+  "start": 10.211,
+  "end": 10.617,
+  "frase": 4
+ },
+ {
+  "text": "Ni",
+  "start": 10.627,
+  "end": 10.76,
+  "frase": 4
+ },
+ {
+  "text": "fiesta.",
+  "start": 10.77,
+  "end": 11.272,
+  "frase": 4
+ },
+ {
+  "text": "Ya",
+  "start": 11.512,
+  "end": 11.74,
+  "frase": 5
+ },
+ {
+  "text": "se",
+  "start": 11.75,
+  "end": 11.932,
+  "frase": 5
+ },
+ {
+  "text": "le",
+  "start": 11.942,
+  "end": 12.1,
+  "frase": 5
+ },
+ {
+  "text": "pasará.",
+  "start": 12.11,
+  "end": 12.762,
+  "frase": 5
+ },
+ {
+  "text": "¿Alguien",
+  "start": 13.002,
+  "end": 13.38,
+  "frase": 6
+ },
+ {
+  "text": "tiene",
+  "start": 13.39,
+  "end": 13.717,
+  "frase": 6
+ },
+ {
+  "text": "un",
+  "start": 13.727,
+  "end": 13.834,
+  "frase": 6
+ },
+ {
+  "text": "altavoz?",
+  "start": 13.844,
+  "end": 14.342,
+  "frase": 6
+ },
+ {
+  "text": "Lo",
+  "start": 14.582,
+  "end": 14.69,
+  "frase": 7
+ },
+ {
+  "text": "que",
+  "start": 14.7,
+  "end": 14.81,
+  "frase": 7
+ },
+ {
+  "text": "nadie",
+  "start": 14.82,
+  "end": 15.26,
+  "frase": 7
+ },
+ {
+  "text": "esperaba…",
+  "start": 15.27,
+  "end": 15.92,
+  "frase": 7
+ },
+ {
+  "text": "es",
+  "start": 15.93,
+  "end": 15.99,
+  "frase": 7
+ },
+ {
+  "text": "que",
+  "start": 16.0,
+  "end": 16.12,
+  "frase": 7
+ },
+ {
+  "text": "el",
+  "start": 16.13,
+  "end": 16.27,
+  "frase": 7
+ },
+ {
+  "text": "flaco",
+  "start": 16.28,
+  "end": 16.611,
+  "frase": 7
+ },
+ {
+  "text": "volvía",
+  "start": 16.621,
+  "end": 16.981,
+  "frase": 7
+ },
+ {
+  "text": "de",
+  "start": 16.991,
+  "end": 17.101,
+  "frase": 7
+ },
+ {
+  "text": "la",
+  "start": 17.111,
+  "end": 17.27,
+  "frase": 7
+ },
+ {
+  "text": "tienda",
+  "start": 17.28,
+  "end": 17.62,
+  "frase": 7
+ },
+ {
+  "text": "con",
+  "start": 17.63,
+  "end": 17.763,
+  "frase": 7
+ },
+ {
+  "text": "una",
+  "start": 17.773,
+  "end": 17.945,
+  "frase": 7
+ },
+ {
+  "text": "bolsa.",
+  "start": 17.955,
+  "end": 18.332,
+  "frase": 7
+ },
+ {
+  "text": "¿Quién",
+  "start": 18.572,
+  "end": 18.81,
+  "frase": 8
+ },
+ {
+  "text": "crees",
+  "start": 18.82,
+  "end": 19.146,
+  "frase": 8
+ },
+ {
+  "text": "que",
+  "start": 19.156,
+  "end": 19.275,
+  "frase": 8
+ },
+ {
+  "text": "viene",
+  "start": 19.285,
+  "end": 19.583,
+  "frase": 8
+ },
+ {
+  "text": "dentro?",
+  "start": 19.593,
+  "end": 20.03,
+  "frase": 8
+ },
+ {
+  "text": "Comenta.",
+  "start": 20.04,
+  "end": 20.612,
+  "frase": 8
+ }
+]
