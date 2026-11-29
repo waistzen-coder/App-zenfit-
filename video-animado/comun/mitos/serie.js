@@ -38,6 +38,7 @@
     ACT[id] = {
       s: a.s || 1.04,
       m: a.m ?? PJ[id].m0,
+      piernas: a.piernas ?? null,
       x: resolver(a.x),
       y: resolver(a.y),
       face: resolver(a.face),
@@ -65,7 +66,7 @@
     const fa = ultimo(A.face, t);
     const ge = ultimo(A.gesto, t);
     return {
-      x, y: Kd(t, A.y, SUELO), s: A.s, face: fa ? fa[1] : 1, m: Kd(t, A.mK, A.m), v,
+      x, y: Kd(t, A.y, SUELO), s: A.s, face: fa ? fa[1] : 1, m: Kd(t, A.mK, A.m), mp: A.piernas, v,
       fase: trota ? t * 9 : 0, correr: trota || Math.abs(v) > 700,
       pose: A.pose.length ? K(t, A.pose) : POSES.reposo, gesto: GESTOS[ge ? ge[1] : "neutro"],
       habla: dentro(A.habla, t), mx: mi ? mi[1] : 0.6, my: mi ? mi[2] ?? 0 : 0,

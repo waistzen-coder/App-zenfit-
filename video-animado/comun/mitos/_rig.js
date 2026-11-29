@@ -19,7 +19,8 @@
     return `M${f2(-Ws / 2)} ${f2(sy + r)}Q${f2(-Ws / 2)} ${f2(sy)} ${f2(-Ws / 2 + r)} ${f2(sy)}L${f2(Ws / 2 - r)} ${f2(sy)}Q${f2(Ws / 2)} ${f2(sy)} ${f2(Ws / 2)} ${f2(sy + r)}C${f2(Ws / 2 + bul)} ${f2(sy + H * 0.38)} ${f2(Ww / 2 + 4)} ${f2(hy - H * 0.32)} ${f2(Ww / 2)} ${f2(hy)}L${f2(-Ww / 2)} ${f2(hy)}C${f2(-Ww / 2 - 4)} ${f2(hy - H * 0.32)} ${f2(-Ws / 2 - bul)} ${f2(sy + H * 0.38)} ${f2(-Ws / 2)} ${f2(sy + r)}Z`;
   }
   // medidas según la musculatura m (0 = fideo, 1 = armario)
-  function medidas(p, m, globo = 0) {
+  function medidas(p, m, globo = 0, mp = null) {
+    const mpi = mp ?? m; // músculo de las piernas (para el que se salta el día de pierna)
     const g = p.genero === "f" ? 1 : 0;
     return {
       muslo: 120,
@@ -32,8 +33,8 @@
       aw: 25 + 48 * m,
       fw: 22 + 32 * m,
       mano: 16 + 8 * m,
-      lw: 34 + 28 * m,
-      sw: 29 + 17 * m,
+      lw: 34 + 28 * mpi,
+      sw: 29 + 17 * mpi,
       cw: 30 + 40 * m,
       R: p.R || 66,
     };
@@ -93,7 +94,7 @@
   function dibujarPJ(id, st, t) {
     const p = PJ[id],
       e = els[id];
-    const M = medidas(p, st.m, st.globo || 0);
+    const M = medidas(p, st.m, st.globo || 0, st.mp ?? null);
     const hipY = -(M.muslo + M.tibia + 14);
     const sy = hipY - M.Ht;
     const pose = st.pose;
