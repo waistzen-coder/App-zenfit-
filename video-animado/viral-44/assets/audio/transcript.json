@@ -1,0 +1,350 @@
+[
+ {
+  "text": "Soy",
+  "start": 0.12,
+  "end": 0.378,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 0.388,
+  "end": 0.492,
+  "frase": 1
+ },
+ {
+  "text": "espejo",
+  "start": 0.502,
+  "end": 0.89,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 0.9,
+  "end": 1.046,
+  "frase": 1
+ },
+ {
+  "text": "gimnasio.",
+  "start": 1.056,
+  "end": 1.68,
+  "frase": 1
+ },
+ {
+  "text": "Y",
+  "start": 1.69,
+  "end": 1.75,
+  "frase": 1
+ },
+ {
+  "text": "lo",
+  "start": 1.76,
+  "end": 1.903,
+  "frase": 1
+ },
+ {
+  "text": "he",
+  "start": 1.913,
+  "end": 1.973,
+  "frase": 1
+ },
+ {
+  "text": "visto",
+  "start": 1.983,
+  "end": 2.28,
+  "frase": 1
+ },
+ {
+  "text": "todo.",
+  "start": 2.29,
+  "end": 2.6,
+  "frase": 1
+ },
+ {
+  "text": "El",
+  "start": 2.84,
+  "end": 2.92,
+  "frase": 2
+ },
+ {
+  "text": "que",
+  "start": 2.93,
+  "end": 3.04,
+  "frase": 2
+ },
+ {
+  "text": "se",
+  "start": 3.05,
+  "end": 3.241,
+  "frase": 2
+ },
+ {
+  "text": "hace",
+  "start": 3.251,
+  "end": 3.48,
+  "frase": 2
+ },
+ {
+  "text": "cuarenta",
+  "start": 3.49,
+  "end": 3.87,
+  "frase": 2
+ },
+ {
+  "text": "fotos…",
+  "start": 3.88,
+  "end": 4.362,
+  "frase": 2
+ },
+ {
+  "text": "entre",
+  "start": 4.372,
+  "end": 4.7,
+  "frase": 2
+ },
+ {
+  "text": "serie",
+  "start": 4.71,
+  "end": 5.111,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 5.121,
+  "end": 5.181,
+  "frase": 2
+ },
+ {
+  "text": "serie.",
+  "start": 5.191,
+  "end": 5.62,
+  "frase": 2
+ },
+ {
+  "text": "El",
+  "start": 5.86,
+  "end": 5.94,
+  "frase": 3
+ },
+ {
+  "text": "que",
+  "start": 5.95,
+  "end": 6.05,
+  "frase": 3
+ },
+ {
+  "text": "se",
+  "start": 6.06,
+  "end": 6.211,
+  "frase": 3
+ },
+ {
+  "text": "mira",
+  "start": 6.221,
+  "end": 6.508,
+  "frase": 3
+ },
+ {
+  "text": "el",
+  "start": 6.518,
+  "end": 6.633,
+  "frase": 3
+ },
+ {
+  "text": "bíceps",
+  "start": 6.643,
+  "end": 7.092,
+  "frase": 3
+ },
+ {
+  "text": "en",
+  "start": 7.102,
+  "end": 7.3,
+  "frase": 3
+ },
+ {
+  "text": "cada",
+  "start": 7.31,
+  "end": 7.545,
+  "frase": 3
+ },
+ {
+  "text": "repetición.",
+  "start": 7.555,
+  "end": 8.25,
+  "frase": 3
+ },
+ {
+  "text": "Y",
+  "start": 8.49,
+  "end": 8.562,
+  "frase": 4
+ },
+ {
+  "text": "el",
+  "start": 8.572,
+  "end": 8.65,
+  "frase": 4
+ },
+ {
+  "text": "que",
+  "start": 8.66,
+  "end": 8.738,
+  "frase": 4
+ },
+ {
+  "text": "me",
+  "start": 8.748,
+  "end": 8.909,
+  "frase": 4
+ },
+ {
+  "text": "usa",
+  "start": 8.919,
+  "end": 9.14,
+  "frase": 4
+ },
+ {
+  "text": "para",
+  "start": 9.15,
+  "end": 9.34,
+  "frase": 4
+ },
+ {
+  "text": "peinarse…",
+  "start": 9.35,
+  "end": 9.98,
+  "frase": 4
+ },
+ {
+  "text": "y",
+  "start": 9.99,
+  "end": 10.05,
+  "frase": 4
+ },
+ {
+  "text": "se",
+  "start": 10.06,
+  "end": 10.229,
+  "frase": 4
+ },
+ {
+  "text": "va",
+  "start": 10.239,
+  "end": 10.35,
+  "frase": 4
+ },
+ {
+  "text": "sin",
+  "start": 10.36,
+  "end": 10.563,
+  "frase": 4
+ },
+ {
+  "text": "entrenar.",
+  "start": 10.573,
+  "end": 11.04,
+  "frase": 4
+ },
+ {
+  "text": "Consejo:",
+  "start": 11.28,
+  "end": 11.869,
+  "frase": 5
+ },
+ {
+  "text": "mírame",
+  "start": 11.879,
+  "end": 12.2,
+  "frase": 5
+ },
+ {
+  "text": "para",
+  "start": 12.21,
+  "end": 12.35,
+  "frase": 5
+ },
+ {
+  "text": "corregir",
+  "start": 12.36,
+  "end": 12.749,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 12.759,
+  "end": 12.92,
+  "frase": 5
+ },
+ {
+  "text": "técnica.",
+  "start": 12.93,
+  "end": 13.42,
+  "frase": 5
+ },
+ {
+  "text": "Para",
+  "start": 13.43,
+  "end": 13.616,
+  "frase": 5
+ },
+ {
+  "text": "lo",
+  "start": 13.626,
+  "end": 13.739,
+  "frase": 5
+ },
+ {
+  "text": "demás,",
+  "start": 13.749,
+  "end": 14.3,
+  "frase": 5
+ },
+ {
+  "text": "tengo",
+  "start": 14.31,
+  "end": 14.62,
+  "frase": 5
+ },
+ {
+  "text": "cola.",
+  "start": 14.63,
+  "end": 14.98,
+  "frase": 5
+ },
+ {
+  "text": "¿Cuál",
+  "start": 15.22,
+  "end": 15.409,
+  "frase": 6
+ },
+ {
+  "text": "de",
+  "start": 15.419,
+  "end": 15.557,
+  "frase": 6
+ },
+ {
+  "text": "ellos",
+  "start": 15.567,
+  "end": 15.836,
+  "frase": 6
+ },
+ {
+  "text": "eres",
+  "start": 15.846,
+  "end": 16.142,
+  "frase": 6
+ },
+ {
+  "text": "tú?",
+  "start": 16.152,
+  "end": 16.34,
+  "frase": 6
+ },
+ {
+  "text": "Comenta.",
+  "start": 16.35,
+  "end": 16.92,
+  "frase": 6
+ }
+]

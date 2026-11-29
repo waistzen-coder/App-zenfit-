@@ -523,6 +523,20 @@ export async function construir(RAIZ, EP) {
             <ellipse id="o${o.i}-boca" cx="0" cy="74" rx="26" ry="4" fill="#111317"/></g>
         </g></g>`;
       }
+      case "espejo": {
+        // espejo de pared con cara (o.y = borde de abajo); misma cara y animación que el banco
+        const x = o.x, y0 = o.y - 580, G = "#C9DDEB";
+        return `<g id="o${o.i}" opacity="0"><g transform="translate(${x} ${y0})">
+          <rect x="-250" y="-20" width="500" height="600" rx="18" fill="#8E97A1"/><rect x="-230" y="0" width="460" height="560" rx="10" fill="${G}"/>
+          <path d="M-200 520 L-60 20 L10 20 L-130 520 Z M-40 520 L90 20 L120 20 L-10 520 Z" fill="#FFFFFF" opacity="0.35"/>
+          <g transform="translate(0 70)"><g id="o${o.i}-pad">
+            <circle cx="-70" cy="44" r="24" fill="#fff" stroke="#6B7280" stroke-width="4"/><circle cx="70" cy="44" r="24" fill="#fff" stroke="#6B7280" stroke-width="4"/>
+            <circle id="o${o.i}-pL" cx="-70" cy="46" r="11" fill="#111317"/><circle id="o${o.i}-pR" cx="70" cy="46" r="11" fill="#111317"/>
+            <rect id="o${o.i}-pa" x="-98" y="18" width="196" height="0" fill="${G}"/>
+            <rect id="o${o.i}-cejaL" x="-96" y="8" width="52" height="10" rx="5" fill="#374151"/><rect id="o${o.i}-cejaR" x="44" y="8" width="52" height="10" rx="5" fill="#374151"/>
+            <ellipse id="o${o.i}-boca" cx="0" cy="96" rx="30" ry="4" fill="#374151"/></g></g>
+        </g></g>`;
+      }
       case "mochila":
         return `<g id="o${o.i}" opacity="0"><g transform="translate(${o.x} ${o.y})"><rect x="-230" y="-250" width="460" height="250" rx="60" fill="#1A1D23"/><rect x="-230" y="-250" width="460" height="40" rx="20" fill="#2A2F37"/><path d="M-200 -232 H200" stroke="#9AA2AD" stroke-width="6" stroke-dasharray="14 8"/><rect x="-170" y="-150" width="340" height="16" fill="${C.azul}"/>${logo(0, -80, 60)}<path d="M-120 -250 Q-120 -340 0 -340 Q120 -340 120 -250" stroke="#1A1D23" stroke-width="20" fill="none"/></g></g>`;
       case "icono":

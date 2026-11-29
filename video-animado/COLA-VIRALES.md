@@ -51,7 +51,7 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 41 | viral-41 | La creatina responde: «¿3 g o 5 g?» | responder comentarios (lo pidieron en el 40) | en curso |
 | 42 | viral-42 | El Armario · cap. 9: duelo de shakers | microdrama (resuelve el cap. 8) | en curso |
 | 43 | viral-43 | Tipos de gente del gym · Nº 9: el que reserva la máquina con la toalla | tipos de gente + documental | en curso |
-| 44 | viral-44 | POV: eres el espejo del gimnasio | objeto que habla | pendiente |
+| 44 | viral-44 | POV: eres el espejo del gimnasio | objeto que habla | en curso |
 | 45 | viral-45 | Expectativa vs realidad: el batido de proteínas casero | expectativa/realidad | pendiente |
 | 46 | viral-46 | La creatina responde: «¿Hay que descansar de tomarla?» | responder comentarios | pendiente |
 

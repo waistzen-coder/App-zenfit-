@@ -1,0 +1,41 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Soy el espejo del gimnasio. Y lo he visto todo.",
+   "inicio": 0.12,
+   "fin": 2.6
+  },
+  {
+   "n": 2,
+   "texto": "El que se hace cuarenta fotos… entre serie y serie.",
+   "inicio": 2.84,
+   "fin": 5.62
+  },
+  {
+   "n": 3,
+   "texto": "El que se mira el bíceps en cada repetición.",
+   "inicio": 5.86,
+   "fin": 8.25
+  },
+  {
+   "n": 4,
+   "texto": "Y el que me usa para peinarse… y se va sin entrenar.",
+   "inicio": 8.49,
+   "fin": 11.04
+  },
+  {
+   "n": 5,
+   "texto": "Consejo: mírame para corregir la técnica. Para lo demás, tengo cola.",
+   "inicio": 11.28,
+   "fin": 14.98
+  },
+  {
+   "n": 6,
+   "texto": "¿Cuál de ellos eres tú? Comenta.",
+   "inicio": 15.22,
+   "fin": 16.92
+  }
+ ],
+ "duracion": 17.47
+}
