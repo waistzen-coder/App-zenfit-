@@ -1,0 +1,59 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tu primer día en el gym.",
+   "inicio": 0.12,
+   "fin": 1.68
+  },
+  {
+   "n": 2,
+   "texto": "Expectativa: entras y todos te miran.",
+   "inicio": 1.92,
+   "fin": 4.278
+  },
+  {
+   "n": 3,
+   "texto": "Realidad: nadie te mira. Están todos con el móvil.",
+   "inicio": 4.518,
+   "fin": 7.468
+  },
+  {
+   "n": 4,
+   "texto": "Expectativa: levantas como un profesional.",
+   "inicio": 7.708,
+   "fin": 10.208
+  },
+  {
+   "n": 5,
+   "texto": "Realidad: diez minutos buscando cómo se ajusta la máquina.",
+   "inicio": 10.448,
+   "fin": 13.808
+  },
+  {
+   "n": 6,
+   "texto": "Expectativa: al salir, ya se te nota.",
+   "inicio": 14.048,
+   "fin": 16.348
+  },
+  {
+   "n": 7,
+   "texto": "Realidad: al día siguiente, no puedes ni sentarte.",
+   "inicio": 16.588,
+   "fin": 19.418
+  },
+  {
+   "n": 8,
+   "texto": "Consejo: poco peso, buena técnica… y vuelve mañana.",
+   "inicio": 19.658,
+   "fin": 22.728
+  },
+  {
+   "n": 9,
+   "texto": "¿Cuál te ha pasado a ti? Comenta.",
+   "inicio": 22.968,
+   "fin": 24.858
+  }
+ ],
+ "duracion": 25.408
+}

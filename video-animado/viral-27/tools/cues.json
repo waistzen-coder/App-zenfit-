@@ -1,0 +1,166 @@
+{
+  "duracion": 25.4,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.92,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "expectativa",
+      "dur": null
+    },
+    {
+      "t": 4.518,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -15,
+      "que": "realidad",
+      "dur": null
+    },
+    {
+      "t": 7.708,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "expectativa",
+      "dur": null
+    },
+    {
+      "t": 8.606,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -15,
+      "que": "levanta",
+      "dur": 1
+    },
+    {
+      "t": 10.448,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -15,
+      "que": "realidad",
+      "dur": null
+    },
+    {
+      "t": 11.096,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -12,
+      "que": "reloj",
+      "dur": null
+    },
+    {
+      "t": 13.354,
+      "archivo": "assets/sfx/crujido.mp3",
+      "db": -14,
+      "que": "la máquina",
+      "dur": null
+    },
+    {
+      "t": 14.048,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "expectativa",
+      "dur": null
+    },
+    {
+      "t": 16.278,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -13,
+      "que": "músculos",
+      "dur": null
+    },
+    {
+      "t": 16.588,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -15,
+      "que": "realidad",
+      "dur": null
+    },
+    {
+      "t": 18.81,
+      "archivo": "assets/sfx/crujido.mp3",
+      "db": -12,
+      "que": "no puede sentarse",
+      "dur": null
+    },
+    {
+      "t": 19.658,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 20.55,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila peso",
+      "dur": null
+    },
+    {
+      "t": 21.36,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila técnica",
+      "dur": null
+    },
+    {
+      "t": 21.868,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "fila vuelve",
+      "dur": null
+    },
+    {
+      "t": 22.668,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 24.34,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 24.49,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "gym1": 1.348,
+    "e1": 1.92,
+    "entras": 2.846,
+    "miran": 3.853,
+    "r1": 4.518,
+    "nadie": 5.244,
+    "movil": 7.096,
+    "e2": 7.708,
+    "levantas": 8.606,
+    "profesional": 9.497,
+    "r2": 10.448,
+    "diez": 11.096,
+    "ajusta": 12.871,
+    "maquina": 13.354,
+    "e3": 14.048,
+    "salir": 15.02,
+    "nota": 15.978,
+    "r3": 16.588,
+    "siguiente": 17.53,
+    "sentarte": 18.81,
+    "consejo": 19.658,
+    "peso": 20.55,
+    "tecnica": 21.36,
+    "vuelve": 21.868,
+    "cual": 22.968,
+    "comenta": 24.24,
+    "fin": 24.858
+  }
+}

@@ -1,0 +1,120 @@
+// Vídeo viral 27: «Expectativa vs realidad: tu primer día en el gym». Tres parejas expectativa/realidad con el
+// flaco: todos te miran / nadie te mira (móviles); levantas como un pro / diez minutos con la máquina; ya se te
+// nota / al día siguiente no puedes ni sentarte. Consejo: poco peso, buena técnica y vuelve mañana.
+const E = (k) => [k, 0.13];
+const R = (k) => [k, 0];
+const publico = (id, x, m, face) => ({
+  m, x: [[0, x]], face: [[0, face]],
+  pose: [[0, "brazos"], ["r1", "telefono"], ["e2", "brazos"], ["r2", "telefono"], ["e3", "brazos"], ["r3", "telefono"], ["consejo", "brazos"]],
+  gesto: [[0, "wow"], ["r1", "neutro"], ["e2", "wow"], ["r2", "neutro"], ["e3", "wow"], ["r3", "neutro"], ["consejo", "sonrisa"]],
+  mira: [[0, 0.9, 0], ["r1", 0.5, 0.6], ["e2", 0.9, 0], ["r2", 0.5, 0.6], ["e3", 0.9, 0], ["r3", 0.5, 0.6], ["consejo", 0.9, 0]],
+});
+
+export default {
+  numero: 27,
+  sinMarcador: true,
+  palabras: {
+    gym1: ["gym"], e1: ["Expectativa", 1], entras: ["entras"], miran: ["miran"], r1: ["Realidad", 1], nadie: ["nadie"], movil: ["móvil"],
+    e2: ["Expectativa", 2], levantas: ["levantas"], profesional: ["profesional"], r2: ["Realidad", 2], diez: ["diez"],
+    ajusta: ["ajusta"], maquina: ["máquina"], e3: ["Expectativa", 3], salir: ["salir"], nota: ["nota"], r3: ["Realidad", 3],
+    siguiente: ["siguiente"], sentarte: ["sentarte"], consejo: ["Consejo"], peso: ["peso"], tecnica: ["técnica"], vuelve: ["vuelve"],
+    cual: ["Cuál"], comenta: ["Comenta"], fin: ["Comenta", 1, "fin"],
+  },
+  clave: ["gym", "expectativa", "realidad", "miran", "movil", "profesional", "maquina", "nota", "sentarte", "consejo", "peso", "tecnica", "manana", "comenta"],
+
+  cam: [
+    [0, 3450, 1450, 1.0],
+    [["r1", -0.02], 3450, 1446, 1.06, "s"],
+    [["r1", 0], 3450, 1440, 1.05, "step"],
+    [["e2", -0.02], 3450, 1438, 1.09, "s"],
+    [["e2", 0], 3450, 1420, 1.3, "step"],
+    [["r2", -0.02], 3450, 1418, 1.35, "s"],
+    [["r2", 0], 4100, 1375, 1.3, "step"],
+    [["e3", -0.02], 4100, 1373, 1.34, "s"],
+    [["e3", 0], 3450, 1430, 1.3, "step"],
+    [["r3", -0.02], 3450, 1428, 1.35, "s"],
+    [["r3", 0], 3450, 1440, 1.3, "step"],
+    [["consejo", -0.25], 3450, 1438, 1.33, "s"],
+    [["consejo", 0.2], 3450, 1390, 0.95, "io3"],
+    [["cual", -0.3], 3450, 1388, 0.96, "s"],
+    [["cual", 0.1], 3450, 1150, 0.97, "io3"],
+    [["fin", 0.5], 3450, 1149, 0.99, "s"],
+  ],
+  sacudidas: [["nota", 0.3, 6], ["sentarte", 0.05, 5]],
+
+  actores: {
+    flaco: {
+      m: 0,
+      mK: [[0, 0], [["nota", -0.1], 0], [["nota", 0.35], 1.5, "back"], [["r3", -0.02], 1.5], ["r3", 0]],
+      x: [[0, 2700], [["e1", 0], 2700], [["entras", 0.6], 3450, "o"], [["r2", -0.02], 3450], ["r2", 4100], [["e3", -0.02], 4100], ["e3", 3450]],
+      face: [[0, 1], [["entras", 0.6], 1], ["r2", 1], ["e3", 1]],
+      trota: [[["e1", 0], ["entras", 0.6]]],
+      pose: [[0, "reposo"], [["entras", 0.6], "reposo"], [["entras", 0.9], "flex", "back"], ["r1", "reposo"],
+        ["e2", "pecho"], [["levantas", 0.1], "arriba", "back"], [["profesional", 0.3], "pecho", "io"], [["profesional", 0.6], "arriba", "back"],
+        ["r2", "manos"], [["ajusta", 0], "senala", "io"], ["e3", "reposo"], [["nota", 0.1], "flex", "back"], ["r3", "miedo"], ["consejo", "reposo"], [["cual", 0.2], "senala", "back"]],
+      gesto: [[0, "sonrisa"], ["entras", "orgullo"], ["r1", "pena"], ["e2", "orgullo"], ["r2", "ceja"], ["e3", "orgullo"], ["r3", "pena"], ["consejo", "sonrisa"]],
+      mira: [[0, 0.8, 0], ["r1", -0.6, 0.1], ["r2", 0.8, -0.2], ["r3", 0.3, 0.5], ["consejo", 0.3, 0.1]],
+      temblor: [[0, 0], ["r3", 0.9], [["consejo", 0], 0.9], [["consejo", 0.2], 0]],
+      lean: [[0, 0], ["r3", 12], [["consejo", 0], 12], [["consejo", 0.3], 0, "io"]],
+    },
+    ruben: publico("ruben", 2960, 0.45, 1),
+    marta: publico("marta", 3170, 0.1, 1),
+    comp: publico("comp", 3740, 0.25, -1),
+    laura: publico("laura", 3940, 0.1, -1),
+  },
+
+  objetos: [
+    { tipo: "pared", x: 2700, w: 1900, t0: -1 },
+    { tipo: "polea", x: 4280, t0: -1 },
+    ...["ruben", "marta", "comp", "laura"].flatMap((q) => [
+      { tipo: "prop", que: "movil", quien: q, t0: "r1", t1: "e2" },
+      { tipo: "prop", que: "movil", quien: q, t0: "r2", t1: "e3" },
+      { tipo: "prop", que: "movil", quien: q, t0: "r3", t1: "consejo" },
+    ]),
+    { tipo: "barra", quien: "flaco", t0: "e2", t1: "r2", discos: 6 },
+    { tipo: "oscuro", x: 2500, color: "#F2C230", t0: -1, nivel: [[0, 0], [E("e1")[0], 0], ["e1", 0.14], [["r1", -0.01], 0.14], ["r1", 0], [["e2", -0.01], 0], ["e2", 0.14], [["r2", -0.01], 0.14], ["r2", 0], [["e3", -0.01], 0], ["e3", 0.14], [["r3", -0.01], 0.14], ["r3", 0]] },
+    { tipo: "brillos", quien: "flaco", t0: "e1", t1: "r1" },
+    { tipo: "brillos", quien: "flaco", t0: "e2", t1: "r2" },
+    { tipo: "brillos", quien: "flaco", t0: "e3", t1: "r3" },
+    { tipo: "reloj", quien: "flaco", dx: 160, dy: -175, t0: "diez", t1: ["e3", -0.05], desde: 0, sube: true, hasta: 600, velocidad: 480 },
+    { tipo: "gotas", quien: "flaco", t0: "r3", t1: "consejo" },
+    { tipo: "icono", quien: "flaco", dx: 200, dy: 260, icono: "chair", color: "#EF4444", size: 120, tiembla: true, t0: "sentarte", t1: "consejo" },
+    { tipo: "pildora", x: 3450, y: 1000, texto: "TU PRIMER DÍA", icono: "barbell", color: "#1D6BFF", t0: -1, t1: ["e1", -0.05], size: 50 },
+    { tipo: "pildora", x: 3450, y: 1030, texto: "EXPECTATIVA", icono: "sparkle", color: "#D946EF", t0: "e1", t1: ["r1", -0.02], size: 52 },
+    { tipo: "pildora", x: 3450, y: 1030, texto: "REALIDAD", icono: "warning", color: "#EF4444", t0: "r1", t1: ["e2", -0.02], size: 52 },
+    { tipo: "pildora", x: 3450, y: 1055, texto: "EXPECTATIVA", icono: "sparkle", color: "#D946EF", t0: "e2", t1: ["r2", -0.02], size: 46 },
+    { tipo: "pildora", x: 3945, y: 1110, texto: "REALIDAD", icono: "warning", color: "#EF4444", t0: "r2", t1: ["diez", -0.05], size: 46 },
+    { tipo: "pildora", x: 3450, y: 1060, texto: "EXPECTATIVA", icono: "sparkle", color: "#D946EF", t0: "e3", t1: ["r3", -0.02], size: 46 },
+    { tipo: "pildora", x: 3450, y: 1065, texto: "REALIDAD", icono: "warning", color: "#EF4444", t0: "r3", t1: ["consejo", -0.05], size: 46 },
+  ],
+  tarjeta: {
+    x: 2950, y: 874, w: 1000, t0: "consejo", hasta: "cual", cierra: ["cual", -0.3], titulo: "CONSEJO", iconoTitulo: "lightbulb",
+    filas: [
+      { t: "peso", icono: "feather", color: "#1D6BFF", texto: "POCO PESO", size: 56 },
+      { t: "tecnica", icono: "check-circle", color: "#16A34A", texto: "BUENA TÉCNICA", size: 56 },
+      { t: "vuelve", icono: "calendar-check", color: "#F59E0B", texto: "Y VUELVE MAÑANA", size: 56 },
+    ],
+  },
+  cta: { t: ["cual", -0.05], siguenos: "comenta", x: 3450, y: 872, titulo: "¿CUÁL TE PASÓ?", icono: "chat-circle-dots", boton: ["ENVIAR", "ENVIADO"], ejemplo: "¡la de la máquina!" },
+
+  sfx: [
+    ["e1", "campanilla", -15, "expectativa"],
+    ["r1", "rebobinado", -15, "realidad"],
+    ["e2", "campanilla", -15, "expectativa"],
+    ["levantas", "golpe-climax", -15, "levanta", 1.0],
+    ["r2", "rebobinado", -15, "realidad"],
+    ["diez", "click-2", -12, "reloj"],
+    ["maquina", "crujido", -14, "la máquina"],
+    ["e3", "campanilla", -15, "expectativa"],
+    [["nota", 0.3], "boing", -13, "músculos"],
+    ["r3", "rebobinado", -15, "realidad"],
+    ["sentarte", "crujido", -12, "no puede sentarse"],
+    ["consejo", "pop-1", -11, "consejo"],
+    ["peso", "pop-2", -14, "fila peso"],
+    ["tecnica", "pop-2", -14, "fila técnica"],
+    ["vuelve", "pop-3", -14, "fila vuelve"],
+    [["cual", -0.3], "whoosh-3", -13, "llamada"],
+    [["comenta", 0.1], "pop-1", -13, "la mano"],
+    [["comenta", 0.25], "click-1", -8, "ENVIAR"],
+  ],
+};

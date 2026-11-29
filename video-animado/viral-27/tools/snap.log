@@ -1,0 +1,18 @@
+◆  Capturing 2 frames at [10.8s, 12.5s] from viral-27
+[INFO] [Compiler] Fetched 11 font face(s) for "Inter" from Google Fonts (cached to /root/.cache/hyperframes/fonts/inter)
+[INFO] [Compiler] Injected deterministic @font-face rules for 1 requested font families
+[hyperframes] browserGpuMode probe → software (WebGL unavailable)
+
+   Fonts: 8 loaded
+   Note: added an end-of-timeline frame at 25.15s. Short beats between your --at times may still be skipped — pass them explicitly.
+[hyperframes] snapshot: frame 1/3 at 10.8s
+[hyperframes] snapshot: frame 2/3 at 12.5s
+[hyperframes] snapshot: frame 3/3 at 25.15s
+   Revision: none (inputs-changed)
+   State: /home/user/App-zenfit-/video-animado/viral-27/.hyperframes/video-state.json
+
+◇  3 snapshots saved to /home/user/App-zenfit-/video-animado/viral-27/.hyperframes/artifacts/snapshots/6c1b1d9f-6d5f-456d-9fe8-b6874d97ca27
+   /home/user/App-zenfit-/video-animado/viral-27/.hyperframes/artifacts/snapshots/6c1b1d9f-6d5f-456d-9fe8-b6874d97ca27/frame-00-at-10.8s.png
+   /home/user/App-zenfit-/video-animado/viral-27/.hyperframes/artifacts/snapshots/6c1b1d9f-6d5f-456d-9fe8-b6874d97ca27/frame-01-at-12.5s.png
+   /home/user/App-zenfit-/video-animado/viral-27/.hyperframes/artifacts/snapshots/6c1b1d9f-6d5f-456d-9fe8-b6874d97ca27/frame-02-at-25.15s.png
+   /home/user/App-zenfit-/video-animado/viral-27/.hyperframes/artifacts/snapshots/6c1b1d9f-6d5f-456d-9fe8-b6874d97ca27/contact-sheet.jpg (grid view for AI review)
