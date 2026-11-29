@@ -29,9 +29,9 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 19 | viral-19 | El día de pierna (el flaco se lo salta… otra vez) | meme clásico del gym | hecho |
 | 20 | viral-20 | La creatina responde: «¿Con qué la mezclo?» | responder comentarios | hecho |
 | 21 | viral-21 | Tipos de gente del gym · Nº 4: el que da consejos sin que se los pidan | tipos de gente + documental | hecho |
-| 22 | viral-22 | El Armario · cap. 5: el flaco se va de vacaciones | microdrama | en curso |
-| 23 | viral-23 | La creatina responde: «¿Puedo tomarla con el café?» | responder comentarios (lo pidieron en el 20) | en curso |
-| 24 | viral-24 | POV: eres el banco de press un lunes | objeto que habla + meme del «lunes de pecho» | pendiente |
+| 22 | viral-22 | El Armario · cap. 5: el flaco se va de vacaciones | microdrama | hecho |
+| 23 | viral-23 | La creatina responde: «¿Puedo tomarla con el café?» | responder comentarios (lo pidieron en el 20) | hecho |
+| 24 | viral-24 | POV: eres el banco de press un lunes | objeto que habla + meme del «lunes de pecho» | en curso |
 | 25 | viral-25 | El Armario · cap. 6: el pre-entreno solo en casa | microdrama (resuelve el cap. 5) | pendiente |
 | 26 | viral-26 | Tipos de gente del gym · Nº 5: el que grita en cada repetición | tipos de gente + documental | pendiente |
 | 27 | viral-27 | Expectativa vs realidad: tu primer día en el gym | expectativa/realidad | pendiente |

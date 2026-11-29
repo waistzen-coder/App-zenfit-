@@ -127,6 +127,7 @@
       });
       if (r.saltos.some((v) => v == null || Number.isNaN(v))) throw new Error("bote: salto raro");
     }
+    if (o.tipo === "banco") Object.assign(r, { hablaR: rangos(o.habla), cejasK: resolver(o.cejas), miraK: resolver(o.mira) });
     if (o.tipo === "calendario") r.dias = resolver(o.dias);
     if (o.nivel) r.nivelK = resolver(o.nivel);
     if (o.alba) r.albaK = resolver(o.alba);
@@ -156,6 +157,7 @@
           g.b = {};
           for (const n of ["cuerpo", "sombra", "boca", "polvo", "telas", "ojoL", "ojoR", "pL", "pR", "cejaL", "cejaR", "brazoL", "brazoR"]) g.b[n] = $(`o${o.i}-${n}`);
         }
+        if (o.tipo === "banco") g.b = { pad: sub("pad"), boca: sub("boca"), pL: sub("pL"), pR: sub("pR"), pa: sub("pa"), cejaL: sub("cejaL"), cejaR: sub("cejaR") };
         g.discos = [0, 1, 2, 3, 4, 5].map((k) => sub("d" + k)).filter(Boolean);
         g.items = [0, 1, 2, 3, 4, 5].map((k) => sub("k" + k)).filter(Boolean);
         return g;
@@ -361,6 +363,21 @@
         // la hoja nueva cae desde arriba y el calendario se balancea en su clavo
         g.hoja.setAttribute("transform", `translate(0 -62) scale(1 ${f2(EZ.backS(u))}) translate(0 62)`);
         g.root.setAttribute("transform", `rotate(${f2(Math.sin(u * Math.PI * 3) * (1 - u) * 6)} ${o.x} ${o.y - 140})`);
+      } else if (o.tipo === "banco") {
+        // el banco que habla: boca con la voz, parpadeo, cejas (-1 triste … 1 enfadado) y mirada (-1 … 1)
+        setOp(g.root, t >= o.t0 && t < o.t1 ? 1 : 0);
+        const talk = !o.hablaR.length || dentro(o.hablaR, t) ? voz(t) : 0;
+        g.b.boca.setAttribute("ry", f2(4 + 16 * talk));
+        g.b.pad.setAttribute("transform", `translate(0 ${f2(48)}) scale(1 ${f2(1 + 0.04 * talk)}) translate(0 ${f2(-48)})`);
+        const fb = (t + 1.3) % 3.1;
+        const parp = fb < 0.14 ? Math.sin((Math.PI * fb) / 0.14) : 0;
+        g.b.pa.setAttribute("height", f2(48 * parp));
+        const mi = Kd(t, o.miraK, 0);
+        g.b.pL.setAttribute("cx", f2(-70 + 9 * mi));
+        g.b.pR.setAttribute("cx", f2(70 + 9 * mi));
+        const c = Kd(t, o.cejasK, 0);
+        g.b.cejaL.setAttribute("transform", `rotate(${f2(c * 16)} -70 16)`);
+        g.b.cejaR.setAttribute("transform", `rotate(${f2(-c * 16)} 70 16)`);
       } else if (o.tipo === "botevivo") {
         const b = g.b;
         setOp(g.root, t >= o.t0 && t < o.t1 ? 1 : 0);

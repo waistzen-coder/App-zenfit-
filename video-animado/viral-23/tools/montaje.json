@@ -1,0 +1,41 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Que si puedes tomarme con el café? Vamos a verlo.",
+   "inicio": 0.12,
+   "fin": 2.819
+  },
+  {
+   "n": 2,
+   "texto": "Hace años, un estudio dijo que la cafeína me quitaba el efecto.",
+   "inicio": 3.059,
+   "fin": 6.527
+  },
+  {
+   "n": 3,
+   "texto": "Pero los estudios posteriores no lo han confirmado.",
+   "inicio": 6.767,
+   "fin": 9.53
+  },
+  {
+   "n": 4,
+   "texto": "Así que, café por la mañana y yo… sin drama.",
+   "inicio": 9.77,
+   "fin": 12.2
+  },
+  {
+   "n": 5,
+   "texto": "Eso sí: si el café te sienta mal, pregunta a tu médico.",
+   "inicio": 12.44,
+   "fin": 15.459
+  },
+  {
+   "n": 6,
+   "texto": "Lo importante es tomarme cada día. ¿Otra duda? Pregunta en comentarios.",
+   "inicio": 15.699,
+   "fin": 19.807
+  }
+ ],
+ "duracion": 20.357
+}

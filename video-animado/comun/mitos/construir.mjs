@@ -508,6 +508,20 @@ export async function construir(RAIZ, EP) {
         const ola = `<path d="M0 0 q14 -20 0 -40 q-14 -20 0 -40 q14 -20 0 -40" stroke="${o.color || "#7BC043"}" stroke-width="9" fill="none" stroke-linecap="round"/>`;
         return `<g id="o${o.i}" opacity="0">${items([0, 1, 2, 3].map(() => ola))}</g>`;
       }
+      case "banco": {
+        // banco de press con cara (o.y = parte de arriba del acolchado; patas hasta o.y + 252)
+        const x = o.x, y = o.y;
+        return `<g id="o${o.i}" opacity="0"><g transform="translate(${x} ${y})">
+          <rect x="-196" y="80" width="40" height="160" rx="8" fill="#9AA3AD"/><rect x="156" y="80" width="40" height="160" rx="8" fill="#9AA3AD"/>
+          <rect x="-236" y="234" width="120" height="18" rx="8" fill="#5B636D"/><rect x="116" y="234" width="120" height="18" rx="8" fill="#5B636D"/>
+          <g id="o${o.i}-pad"><rect x="-250" y="0" width="500" height="96" rx="30" fill="#2A2F37"/><rect x="-236" y="8" width="472" height="18" rx="9" fill="#3A414B"/>
+            <circle cx="-70" cy="44" r="22" fill="#fff"/><circle cx="70" cy="44" r="22" fill="#fff"/>
+            <circle id="o${o.i}-pL" cx="-70" cy="46" r="10" fill="#111317"/><circle id="o${o.i}-pR" cx="70" cy="46" r="10" fill="#111317"/>
+            <rect id="o${o.i}-pa" x="-96" y="20" width="192" height="0" fill="#2A2F37"/>
+            <rect id="o${o.i}-cejaL" x="-94" y="12" width="48" height="9" rx="4" fill="#111317"/><rect id="o${o.i}-cejaR" x="46" y="12" width="48" height="9" rx="4" fill="#111317"/>
+            <ellipse id="o${o.i}-boca" cx="0" cy="74" rx="26" ry="4" fill="#111317"/></g>
+        </g></g>`;
+      }
       case "mochila":
         return `<g id="o${o.i}" opacity="0"><g transform="translate(${o.x} ${o.y})"><rect x="-230" y="-250" width="460" height="250" rx="60" fill="#1A1D23"/><rect x="-230" y="-250" width="460" height="40" rx="20" fill="#2A2F37"/><path d="M-200 -232 H200" stroke="#9AA2AD" stroke-width="6" stroke-dasharray="14 8"/><rect x="-170" y="-150" width="340" height="16" fill="${C.azul}"/>${logo(0, -80, 60)}<path d="M-120 -250 Q-120 -340 0 -340 Q120 -340 120 -250" stroke="#1A1D23" stroke-width="20" fill="none"/></g></g>`;
       case "icono":
