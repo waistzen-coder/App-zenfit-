@@ -1,0 +1,290 @@
+[
+ {
+  "text": "El",
+  "start": 0.12,
+  "end": 0.233,
+  "frase": 1
+ },
+ {
+  "text": "batido",
+  "start": 0.243,
+  "end": 0.587,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.597,
+  "end": 0.7,
+  "frase": 1
+ },
+ {
+  "text": "proteínas",
+  "start": 0.71,
+  "end": 1.246,
+  "frase": 1
+ },
+ {
+  "text": "casero.",
+  "start": 1.256,
+  "end": 1.755,
+  "frase": 1
+ },
+ {
+  "text": "Expectativa…",
+  "start": 1.765,
+  "end": 2.83,
+  "frase": 1
+ },
+ {
+  "text": "Lo",
+  "start": 3.07,
+  "end": 3.246,
+  "frase": 2
+ },
+ {
+  "text": "agitas",
+  "start": 3.256,
+  "end": 3.671,
+  "frase": 2
+ },
+ {
+  "text": "tres",
+  "start": 3.681,
+  "end": 3.988,
+  "frase": 2
+ },
+ {
+  "text": "segundos",
+  "start": 3.998,
+  "end": 4.603,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 4.613,
+  "end": 4.75,
+  "frase": 2
+ },
+ {
+  "text": "queda",
+  "start": 4.76,
+  "end": 5.03,
+  "frase": 2
+ },
+ {
+  "text": "perfecto.",
+  "start": 5.04,
+  "end": 5.68,
+  "frase": 2
+ },
+ {
+  "text": "Realidad:",
+  "start": 5.92,
+  "end": 6.71,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 6.72,
+  "end": 6.78,
+  "frase": 3
+ },
+ {
+  "text": "tapa",
+  "start": 6.79,
+  "end": 6.957,
+  "frase": 3
+ },
+ {
+  "text": "no",
+  "start": 6.967,
+  "end": 7.126,
+  "frase": 3
+ },
+ {
+  "text": "estaba",
+  "start": 7.136,
+  "end": 7.5,
+  "frase": 3
+ },
+ {
+  "text": "cerrada.",
+  "start": 7.51,
+  "end": 8.07,
+  "frase": 3
+ },
+ {
+  "text": "Expectativa:",
+  "start": 8.31,
+  "end": 9.12,
+  "frase": 4
+ },
+ {
+  "text": "sabe",
+  "start": 9.13,
+  "end": 9.487,
+  "frase": 4
+ },
+ {
+  "text": "a",
+  "start": 9.497,
+  "end": 9.557,
+  "frase": 4
+ },
+ {
+  "text": "batido",
+  "start": 9.567,
+  "end": 9.91,
+  "frase": 4
+ },
+ {
+  "text": "de",
+  "start": 9.92,
+  "end": 10.05,
+  "frase": 4
+ },
+ {
+  "text": "chocolate.",
+  "start": 10.06,
+  "end": 10.75,
+  "frase": 4
+ },
+ {
+  "text": "Realidad:",
+  "start": 10.99,
+  "end": 11.67,
+  "frase": 5
+ },
+ {
+  "text": "tiene",
+  "start": 11.68,
+  "end": 11.95,
+  "frase": 5
+ },
+ {
+  "text": "grumos",
+  "start": 11.96,
+  "end": 12.321,
+  "frase": 5
+ },
+ {
+  "text": "del",
+  "start": 12.331,
+  "end": 12.48,
+  "frase": 5
+ },
+ {
+  "text": "tamaño",
+  "start": 12.49,
+  "end": 12.843,
+  "frase": 5
+ },
+ {
+  "text": "de",
+  "start": 12.853,
+  "end": 13.044,
+  "frase": 5
+ },
+ {
+  "text": "una",
+  "start": 13.054,
+  "end": 13.25,
+  "frase": 5
+ },
+ {
+  "text": "nuez.",
+  "start": 13.26,
+  "end": 13.62,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 13.86,
+  "end": 14.47,
+  "frase": 6
+ },
+ {
+  "text": "primero",
+  "start": 14.48,
+  "end": 14.845,
+  "frase": 6
+ },
+ {
+  "text": "el",
+  "start": 14.855,
+  "end": 14.964,
+  "frase": 6
+ },
+ {
+  "text": "agua,",
+  "start": 14.974,
+  "end": 15.4,
+  "frase": 6
+ },
+ {
+  "text": "luego",
+  "start": 15.41,
+  "end": 15.765,
+  "frase": 6
+ },
+ {
+  "text": "el",
+  "start": 15.775,
+  "end": 15.94,
+  "frase": 6
+ },
+ {
+  "text": "polvo…",
+  "start": 15.95,
+  "end": 16.344,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 16.354,
+  "end": 16.46,
+  "frase": 6
+ },
+ {
+  "text": "comprueba",
+  "start": 16.47,
+  "end": 16.965,
+  "frase": 6
+ },
+ {
+  "text": "la",
+  "start": 16.975,
+  "end": 17.13,
+  "frase": 6
+ },
+ {
+  "text": "tapa.",
+  "start": 17.14,
+  "end": 17.49,
+  "frase": 6
+ },
+ {
+  "text": "¿Te",
+  "start": 17.73,
+  "end": 17.882,
+  "frase": 7
+ },
+ {
+  "text": "ha",
+  "start": 17.892,
+  "end": 17.96,
+  "frase": 7
+ },
+ {
+  "text": "pasado?",
+  "start": 17.97,
+  "end": 18.49,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 18.5,
+  "end": 19.119,
+  "frase": 7
+ }
+]

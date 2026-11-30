@@ -597,7 +597,7 @@ window.__IF = {"T":{"soy":0.12,"mochila1":0.428,"dentro":3.412,"toalla":4.35,"nu
       });
       if (r.saltos.some((v) => v == null || Number.isNaN(v))) throw new Error("bote: salto raro");
     }
-    if (o.tipo === "banco") Object.assign(r, { hablaR: rangos(o.habla), cejasK: resolver(o.cejas), miraK: resolver(o.mira) });
+    if ((o.tipo === "banco" || o.tipo === "espejo")) Object.assign(r, { hablaR: rangos(o.habla), cejasK: resolver(o.cejas), miraK: resolver(o.mira) });
     if (o.tipo === "calendario") r.dias = resolver(o.dias);
     if (o.nivel) r.nivelK = resolver(o.nivel);
     if (o.alba) r.albaK = resolver(o.alba);
@@ -627,7 +627,7 @@ window.__IF = {"T":{"soy":0.12,"mochila1":0.428,"dentro":3.412,"toalla":4.35,"nu
           g.b = {};
           for (const n of ["cuerpo", "sombra", "boca", "polvo", "telas", "ojoL", "ojoR", "pL", "pR", "cejaL", "cejaR", "brazoL", "brazoR"]) g.b[n] = $(`o${o.i}-${n}`);
         }
-        if (o.tipo === "banco") g.b = { pad: sub("pad"), boca: sub("boca"), pL: sub("pL"), pR: sub("pR"), pa: sub("pa"), cejaL: sub("cejaL"), cejaR: sub("cejaR") };
+        if ((o.tipo === "banco" || o.tipo === "espejo")) g.b = { pad: sub("pad"), boca: sub("boca"), pL: sub("pL"), pR: sub("pR"), pa: sub("pa"), cejaL: sub("cejaL"), cejaR: sub("cejaR") };
         g.discos = [0, 1, 2, 3, 4, 5].map((k) => sub("d" + k)).filter(Boolean);
         g.items = [0, 1, 2, 3, 4, 5].map((k) => sub("k" + k)).filter(Boolean);
         return g;
@@ -833,7 +833,7 @@ window.__IF = {"T":{"soy":0.12,"mochila1":0.428,"dentro":3.412,"toalla":4.35,"nu
         // la hoja nueva cae desde arriba y el calendario se balancea en su clavo
         g.hoja.setAttribute("transform", `translate(0 -62) scale(1 ${f2(EZ.backS(u))}) translate(0 62)`);
         g.root.setAttribute("transform", `rotate(${f2(Math.sin(u * Math.PI * 3) * (1 - u) * 6)} ${o.x} ${o.y - 140})`);
-      } else if (o.tipo === "banco") {
+      } else if ((o.tipo === "banco" || o.tipo === "espejo")) {
         // el banco que habla: boca con la voz, parpadeo, cejas (-1 triste … 1 enfadado) y mirada (-1 … 1)
         setOp(g.root, t >= o.t0 && t < o.t1 ? 1 : 0);
         const talk = !o.hablaR.length || dentro(o.hablaR, t) ? voz(t) : 0;

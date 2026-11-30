@@ -44,15 +44,15 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 34 | viral-34 | Tipos de gente del gym · Nº 7: el que entrena en vaqueros | tipos de gente + documental | hecho |
 | 35 | viral-35 | El Armario · cap. 8: en la bolsa venía… un shaker nuevo | microdrama (resuelve el cap. 7) | hecho |
 | 36 | viral-36 | Tipos de gente del gym · Nº 8: el que no limpia la máquina | tipos de gente + documental | hecho |
-| 37 | viral-37 | La creatina responde: «¿Puedo mezclarla con la proteína?» | responder comentarios (lo pidieron en el 33) | en curso |
-| 38 | viral-38 | POV: eres la mochila del gym del flaco | objeto que habla + inventario | en curso |
-| 39 | viral-39 | El calentamiento del flaco: 30 segundos y a por el récord | meme + consejo | en curso |
-| 40 | viral-40 | La creatina responde: «¿Se toma en ayunas?» | responder comentarios | en curso |
-| 41 | viral-41 | La creatina responde: «¿3 g o 5 g?» | responder comentarios (lo pidieron en el 40) | en curso |
-| 42 | viral-42 | El Armario · cap. 9: duelo de shakers | microdrama (resuelve el cap. 8) | en curso |
-| 43 | viral-43 | Tipos de gente del gym · Nº 9: el que reserva la máquina con la toalla | tipos de gente + documental | en curso |
-| 44 | viral-44 | POV: eres el espejo del gimnasio | objeto que habla | en curso |
-| 45 | viral-45 | Expectativa vs realidad: el batido de proteínas casero | expectativa/realidad | pendiente |
+| 37 | viral-37 | La creatina responde: «¿Puedo mezclarla con la proteína?» | responder comentarios (lo pidieron en el 33) | hecho |
+| 38 | viral-38 | POV: eres la mochila del gym del flaco | objeto que habla + inventario | hecho |
+| 39 | viral-39 | El calentamiento del flaco: 30 segundos y a por el récord | meme + consejo | hecho |
+| 40 | viral-40 | La creatina responde: «¿Se toma en ayunas?» | responder comentarios | hecho |
+| 41 | viral-41 | La creatina responde: «¿3 g o 5 g?» | responder comentarios (lo pidieron en el 40) | hecho |
+| 42 | viral-42 | El Armario · cap. 9: duelo de shakers | microdrama (resuelve el cap. 8) | hecho |
+| 43 | viral-43 | Tipos de gente del gym · Nº 9: el que reserva la máquina con la toalla | tipos de gente + documental | hecho |
+| 44 | viral-44 | POV: eres el espejo del gimnasio | objeto que habla | hecho |
+| 45 | viral-45 | Expectativa vs realidad: el batido de proteínas casero | expectativa/realidad | parado (guion y voz hechos; falta la escena) |
 | 46 | viral-46 | La creatina responde: «¿Hay que descansar de tomarla?» | responder comentarios | pendiente |
 
 ## Reglas que no cambian

@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "El batido de proteínas casero. Expectativa…",
+   "inicio": 0.12,
+   "fin": 2.83
+  },
+  {
+   "n": 2,
+   "texto": "Lo agitas tres segundos y queda perfecto.",
+   "inicio": 3.07,
+   "fin": 5.68
+  },
+  {
+   "n": 3,
+   "texto": "Realidad: la tapa no estaba cerrada.",
+   "inicio": 5.92,
+   "fin": 8.07
+  },
+  {
+   "n": 4,
+   "texto": "Expectativa: sabe a batido de chocolate.",
+   "inicio": 8.31,
+   "fin": 10.75
+  },
+  {
+   "n": 5,
+   "texto": "Realidad: tiene grumos del tamaño de una nuez.",
+   "inicio": 10.99,
+   "fin": 13.62
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: primero el agua, luego el polvo… y comprueba la tapa.",
+   "inicio": 13.86,
+   "fin": 17.49
+  },
+  {
+   "n": 7,
+   "texto": "¿Te ha pasado? Comenta.",
+   "inicio": 17.73,
+   "fin": 19.119
+  }
+ ],
+ "duracion": 19.669
+}
