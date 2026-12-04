@@ -56,6 +56,9 @@
       bici: a.bici ? { x: a.bici[0], y: a.bici[1], r: a.bici[2] } : null,
       pedal: rangos(a.pedal),
       cadencia: resolver(a.cadencia),
+      agacha: resolver(a.agacha),
+      barraFija: a.barraFija ?? null,
+      colgado: rangos(a.colgado),
     };
     for (const [k, v] of Object.entries(ACT[id])) if (Array.isArray(v) && v.some((q) => q[0] == null || Number.isNaN(q[0]))) throw new Error(`actor ${id}: momento raro en ${k}`);
   }
@@ -75,6 +78,7 @@
       habla: dentro(A.habla, t), mx: mi ? mi[1] : 0.6, my: mi ? mi[2] ?? 0 : 0,
       temblor: Kd(t, A.temblor, 0), ojos: Kd(t, A.ojos, 1), globo: Kd(t, A.globo, 0), lean: Kd(t, A.lean, 0),
       oculto: dentro(A.oculto, t),
+      agacha: Kd(t, A.agacha, 0),
       pedal: A.bici && dentro(A.pedal, t) ? { ...A.bici, f: fasePedal(A, t) } : null,
     };
   }
@@ -203,6 +207,11 @@
     for (const id of Object.keys(ACT)) {
       const st = actor(id, t);
       H[id] = dibujarPJ(id, st, t);
+      // colgado de la barra de dominadas: sube o baja todo el cuerpo hasta que las manos quedan en la barra
+      if (ACT[id].barraFija != null && dentro(ACT[id].colgado, t)) {
+        st.y += ACT[id].barraFija - (H[id].manoL.y + H[id].manoR.y) / 2;
+        H[id] = dibujarPJ(id, st, t);
+      }
       H[id].st = st;
     }
     // la puerta se abre cuando alguien pasa por ella
@@ -279,8 +288,10 @@
       } else if (o.tipo === "reloj") {
         const p = pop(t, o.t0, 0.3);
         setOp(g.root, p.o * popOut(t, o.t1, 0.2));
-        const h = cabeza(o.quien);
-        g.root.setAttribute("transform", `translate(${f2(h.x + (o.dx ?? 0))} ${f2(h.y + (o.dy ?? -230))}) scale(${f2(p.s)})`);
+        // sobre la cabeza de «quien», o fijo en el mundo (x, y) si no hay nadie
+        const h = o.quien ? cabeza(o.quien) : null;
+        const rx = h ? h.x + (o.dx ?? 0) : o.x, ry = h ? h.y + (o.dy ?? -230) : o.y;
+        g.root.setAttribute("transform", `translate(${f2(rx)} ${f2(ry)}) scale(${f2(p.s * (o.escala || 1))})`);
         // cuenta atrás desde «desde»; con «sube», cuenta hacia arriba hasta «hasta»
         const pasa = Math.max(0, t - o.t0) * o.velocidad;
         const resto = o.sube ? Math.min(o.hasta ?? 5999, o.desde + pasa) : Math.max(0, o.desde - pasa);

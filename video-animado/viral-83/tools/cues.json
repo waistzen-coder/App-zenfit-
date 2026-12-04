@@ -1,0 +1,172 @@
+{
+  "duracion": 25.933333333333334,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.952,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "Nº 17",
+      "dur": null
+    },
+    {
+      "t": 5.84,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 5.94,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -14,
+      "que": "reloj",
+      "dur": null
+    },
+    {
+      "t": 8.683,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "recogiendo",
+      "dur": null
+    },
+    {
+      "t": 9.761,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 10.572,
+      "archivo": "assets/sfx/portazo.mp3",
+      "db": -12,
+      "que": "la puerta",
+      "dur": null
+    },
+    {
+      "t": 13.31,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -13,
+      "que": "energía",
+      "dur": null
+    },
+    {
+      "t": 14,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 15.18,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -14,
+      "que": "día de pierna",
+      "dur": null
+    },
+    {
+      "t": 15.9,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 16.2,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -10,
+      "que": "luz 1",
+      "dur": null
+    },
+    {
+      "t": 16.99,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -10,
+      "que": "luz 2",
+      "dur": null
+    },
+    {
+      "t": 18.03,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -10,
+      "que": "luz 3",
+      "dur": null
+    },
+    {
+      "t": 18.23,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "otra serie",
+      "dur": null
+    },
+    {
+      "t": 19.12,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 20.312,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 21.38,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 23.169,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 24.74,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 24.89,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "diecisiete": 1.952,
+    "son": 5.84,
+    "recogiendo": 8.683,
+    "entonces": 9.761,
+    "abre": 10.572,
+    "puerta": 10.96,
+    "ejemplar": 12.021,
+    "energia": 13.31,
+    "me": 14,
+    "pierna": 15.18,
+    "las2": 15.9,
+    "apagando": 16.74,
+    "otra": 18.23,
+    "consejo": 19.12,
+    "horario": 20.312,
+    "tiempo2": 21.38,
+    "conoces": 23.469,
+    "etiquetalo": 24.64,
+    "fin": 25.399
+  }
+}

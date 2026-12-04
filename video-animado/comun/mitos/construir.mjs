@@ -366,6 +366,12 @@ export async function construir(RAIZ, EP) {
         const disco = (k, r) => `<g id="o${o.i}-d${k}" opacity="0"><rect x="-17" y="${-r}" width="34" height="${2 * r}" rx="8" fill="#111317"/><rect x="-9" y="${-r + 12}" width="18" height="${2 * r - 24}" rx="5" fill="#2E333A"/></g>`;
         return `<g id="o${o.i}" opacity="0"><path id="o${o.i}-bar" d="" stroke="#B9C0C8" stroke-width="16" stroke-linecap="round" fill="none"/>${[0, 1, 2, 3, 4, 5].map((k) => disco(k, k < 2 ? 92 : k < 4 ? 80 : 104)).join("")}</g>`;
       }
+      case "barrafija": {
+        // barra de dominadas: dos postes desde el suelo y la barra arriba (o.y = altura de la barra, o.w = ancho)
+        const x = o.x, y = o.y, w = o.w || 560;
+        const poste = (px) => `<rect x="${px - 14}" y="${y - 34}" width="28" height="${1800 - y + 34}" rx="8" fill="#5B636D"/><rect x="${px - 44}" y="1780" width="88" height="20" rx="6" fill="#3A3F47"/>`;
+        return `<g id="o${o.i}">${poste(x - w / 2)}${poste(x + w / 2)}<rect x="${x - w / 2 - 12}" y="${y - 10}" width="${w + 24}" height="20" rx="10" fill="#C4CBD2"/><rect x="${x - w / 2 - 12}" y="${y - 10}" width="${w + 24}" height="7" rx="3" fill="#E5E9EE"/></g>`;
+      }
       case "cinta": {
         const x = o.x;
         let rayas = "";
@@ -387,6 +393,8 @@ export async function construir(RAIZ, EP) {
           maletaCaja: `<rect x="-110" y="60" width="220" height="190" rx="22" fill="#D97706"/><path d="M-96 66 Q-66 36 -36 66 Z" fill="#1D6BFF"/><path d="M34 66 Q64 40 96 66 Z" fill="#E85D75"/><rect x="-110" y="190" width="220" height="14" fill="#9A5A06"/><circle cx="-80" cy="250" r="14" fill="#1A1C20"/><circle cx="80" cy="250" r="14" fill="#1A1C20"/>`,
           // báscula de cocina sujeta por debajo, con «3» en verde en la pantalla
           bascula: `<rect x="-100" y="-62" width="200" height="14" rx="7" fill="#C9CDD3"/><rect x="-92" y="-50" width="184" height="50" rx="12" fill="#F4F5F7" stroke="#C9CDD3" stroke-width="4"/><rect x="-42" y="-42" width="84" height="34" rx="6" fill="#1B2430"/><path d="M-14 -36 H6 V-25 H-8 M6 -25 V-14 H-14" stroke="#3CFF8F" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="-15" r="3" fill="#3CFF8F"/>`,
+          // fregona: el palo baja desde la mano hasta el suelo (o.largo, en unidades del personaje)
+          fregona: `<rect x="-8" y="-90" width="16" height="${(o.largo || 300) + 94}" rx="8" fill="#3D7BD9"/><rect x="-50" y="${(o.largo || 300) - 6}" width="100" height="22" rx="9" fill="#6B7280"/>${[-42, -26, -10, 6, 22, 38].map((x, k) => `<rect x="${x - 2}" y="${(o.largo || 300) + 10}" width="14" height="${30 + (k % 2) * 10}" rx="7" fill="#E5E7EB"/>`).join("")}`,
           toalla: `<path d="M-70 -30 Q0 30 70 -30 L82 40 Q70 70 56 40 L50 0 Q0 40 -50 0 L-56 40 Q-70 70 -82 40 Z" fill="#F4F6F8" stroke="#C9CED6" stroke-width="5"/><path d="M-62 30 h20 M42 30 h20" stroke="${C.azul}" stroke-width="8"/>`,
         }[o.que];
         return `<g id="o${o.i}" opacity="0">${que}</g>`;

@@ -1,0 +1,428 @@
+[
+ {
+  "text": "Tipos",
+  "start": 0.12,
+  "end": 0.45,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.46,
+  "end": 0.575,
+  "frase": 1
+ },
+ {
+  "text": "gente",
+  "start": 0.585,
+  "end": 0.906,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 0.916,
+  "end": 1.1,
+  "frase": 1
+ },
+ {
+  "text": "gym,",
+  "start": 1.11,
+  "end": 1.548,
+  "frase": 1
+ },
+ {
+  "text": "número",
+  "start": 1.558,
+  "end": 1.942,
+  "frase": 1
+ },
+ {
+  "text": "diecisiete:",
+  "start": 1.952,
+  "end": 3.1,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 3.11,
+  "end": 3.25,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 3.26,
+  "end": 3.37,
+  "frase": 1
+ },
+ {
+  "text": "llega",
+  "start": 3.38,
+  "end": 3.69,
+  "frase": 1
+ },
+ {
+  "text": "cinco",
+  "start": 3.7,
+  "end": 4.128,
+  "frase": 1
+ },
+ {
+  "text": "minutos",
+  "start": 4.138,
+  "end": 4.687,
+  "frase": 1
+ },
+ {
+  "text": "antes",
+  "start": 4.697,
+  "end": 5.069,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 5.079,
+  "end": 5.139,
+  "frase": 1
+ },
+ {
+  "text": "cerrar.",
+  "start": 5.149,
+  "end": 5.6,
+  "frase": 1
+ },
+ {
+  "text": "Son",
+  "start": 5.84,
+  "end": 6.035,
+  "frase": 2
+ },
+ {
+  "text": "las",
+  "start": 6.045,
+  "end": 6.226,
+  "frase": 2
+ },
+ {
+  "text": "diez",
+  "start": 6.236,
+  "end": 6.503,
+  "frase": 2
+ },
+ {
+  "text": "menos",
+  "start": 6.513,
+  "end": 6.947,
+  "frase": 2
+ },
+ {
+  "text": "cinco.",
+  "start": 6.957,
+  "end": 7.491,
+  "frase": 2
+ },
+ {
+  "text": "La",
+  "start": 7.501,
+  "end": 7.627,
+  "frase": 2
+ },
+ {
+  "text": "monitora",
+  "start": 7.637,
+  "end": 8.143,
+  "frase": 2
+ },
+ {
+  "text": "ya",
+  "start": 8.153,
+  "end": 8.366,
+  "frase": 2
+ },
+ {
+  "text": "está",
+  "start": 8.376,
+  "end": 8.673,
+  "frase": 2
+ },
+ {
+  "text": "recogiendo.",
+  "start": 8.683,
+  "end": 9.4,
+  "frase": 2
+ },
+ {
+  "text": "Y",
+  "start": 9.64,
+  "end": 9.751,
+  "frase": 3
+ },
+ {
+  "text": "entonces…",
+  "start": 9.761,
+  "end": 10.26,
+  "frase": 3
+ },
+ {
+  "text": "se",
+  "start": 10.27,
+  "end": 10.562,
+  "frase": 3
+ },
+ {
+  "text": "abre",
+  "start": 10.572,
+  "end": 10.782,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 10.792,
+  "end": 10.95,
+  "frase": 3
+ },
+ {
+  "text": "puerta.",
+  "start": 10.96,
+  "end": 11.372,
+  "frase": 3
+ },
+ {
+  "text": "Llega",
+  "start": 11.382,
+  "end": 11.85,
+  "frase": 3
+ },
+ {
+  "text": "el",
+  "start": 11.86,
+  "end": 12.011,
+  "frase": 3
+ },
+ {
+  "text": "ejemplar,",
+  "start": 12.021,
+  "end": 12.68,
+  "frase": 3
+ },
+ {
+  "text": "con",
+  "start": 12.69,
+  "end": 12.9,
+  "frase": 3
+ },
+ {
+  "text": "toda",
+  "start": 12.91,
+  "end": 13.107,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 13.117,
+  "end": 13.3,
+  "frase": 3
+ },
+ {
+  "text": "energía.",
+  "start": 13.31,
+  "end": 13.76,
+  "frase": 3
+ },
+ {
+  "text": "¿Me",
+  "start": 14.0,
+  "end": 14.155,
+  "frase": 4
+ },
+ {
+  "text": "da",
+  "start": 14.165,
+  "end": 14.36,
+  "frase": 4
+ },
+ {
+  "text": "tiempo",
+  "start": 14.37,
+  "end": 14.66,
+  "frase": 4
+ },
+ {
+  "text": "a",
+  "start": 14.67,
+  "end": 14.816,
+  "frase": 4
+ },
+ {
+  "text": "hacer",
+  "start": 14.826,
+  "end": 15.17,
+  "frase": 4
+ },
+ {
+  "text": "pierna?",
+  "start": 15.18,
+  "end": 15.66,
+  "frase": 4
+ },
+ {
+  "text": "Las",
+  "start": 15.9,
+  "end": 16.082,
+  "frase": 5
+ },
+ {
+  "text": "luces",
+  "start": 16.092,
+  "end": 16.36,
+  "frase": 5
+ },
+ {
+  "text": "se",
+  "start": 16.37,
+  "end": 16.545,
+  "frase": 5
+ },
+ {
+  "text": "van",
+  "start": 16.555,
+  "end": 16.73,
+  "frase": 5
+ },
+ {
+  "text": "apagando…",
+  "start": 16.74,
+  "end": 17.339,
+  "frase": 5
+ },
+ {
+  "text": "y",
+  "start": 17.349,
+  "end": 17.51,
+  "frase": 5
+ },
+ {
+  "text": "él,",
+  "start": 17.52,
+  "end": 17.949,
+  "frase": 5
+ },
+ {
+  "text": "a",
+  "start": 17.959,
+  "end": 18.09,
+  "frase": 5
+ },
+ {
+  "text": "por",
+  "start": 18.1,
+  "end": 18.22,
+  "frase": 5
+ },
+ {
+  "text": "otra",
+  "start": 18.23,
+  "end": 18.45,
+  "frase": 5
+ },
+ {
+  "text": "serie.",
+  "start": 18.46,
+  "end": 18.88,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 19.12,
+  "end": 19.853,
+  "frase": 6
+ },
+ {
+  "text": "mira",
+  "start": 19.863,
+  "end": 20.169,
+  "frase": 6
+ },
+ {
+  "text": "el",
+  "start": 20.179,
+  "end": 20.302,
+  "frase": 6
+ },
+ {
+  "text": "horario",
+  "start": 20.312,
+  "end": 20.736,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 20.746,
+  "end": 20.81,
+  "frase": 6
+ },
+ {
+  "text": "llega",
+  "start": 20.82,
+  "end": 21.16,
+  "frase": 6
+ },
+ {
+  "text": "con",
+  "start": 21.17,
+  "end": 21.37,
+  "frase": 6
+ },
+ {
+  "text": "tiempo",
+  "start": 21.38,
+  "end": 21.66,
+  "frase": 6
+ },
+ {
+  "text": "para",
+  "start": 21.67,
+  "end": 21.83,
+  "frase": 6
+ },
+ {
+  "text": "entrenar",
+  "start": 21.84,
+  "end": 22.39,
+  "frase": 6
+ },
+ {
+  "text": "sin",
+  "start": 22.4,
+  "end": 22.71,
+  "frase": 6
+ },
+ {
+  "text": "prisas.",
+  "start": 22.72,
+  "end": 23.229,
+  "frase": 6
+ },
+ {
+  "text": "¿Conoces",
+  "start": 23.469,
+  "end": 23.965,
+  "frase": 7
+ },
+ {
+  "text": "a",
+  "start": 23.975,
+  "end": 24.135,
+  "frase": 7
+ },
+ {
+  "text": "alguno?",
+  "start": 24.145,
+  "end": 24.63,
+  "frase": 7
+ },
+ {
+  "text": "Etiquétalo.",
+  "start": 24.64,
+  "end": 25.399,
+  "frase": 7
+ }
+]

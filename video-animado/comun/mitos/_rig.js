@@ -107,13 +107,16 @@
     const bob = -Math.abs(Math.cos(fase)) * 9 * amp;
     const resp = Math.sin(t * TAU * 0.31 + p.seed) * 2.6; // respiración
     const temblor = (st.temblor || 0) * ruido(t * 6, p.seed) * 5;
-    const agache = st.agache || 0;
+    const ag = st.agacha || 0; // sentadilla: 0 de pie, 1 abajo del todo (los pies se quedan en el suelo)
+    const agache = (st.agache || 0) + ag * 0.42 * (M.muslo + M.tibia);
+    const inclina = (st.lean || 0) + ag * 30 + (st.correr ? 6 * amp : 0);
+    const atras = ag * 64; // en la sentadilla la cadera va hacia atrás y los pies no se mueven
     tr(e.root, st.x, st.y, st.s, 0, st.face * (st.sqx ?? 1));
     e.root.setAttribute("opacity", st.oculto ? 0 : 1);
-    e.cuerpo.setAttribute("transform", `translate(${f2(temblor)} ${f2(bob + agache)})`);
+    e.cuerpo.setAttribute("transform", `translate(${f2(temblor - atras)} ${f2(bob + agache)})`);
     e.superior.setAttribute(
       "transform",
-      `rotate(${f2((st.lean || 0) + (st.correr ? 6 * amp : 0))} 0 ${f2(hipY)}) translate(0 ${f2(-resp)})`,
+      `rotate(${f2(inclina)} 0 ${f2(hipY)}) translate(0 ${f2(-resp)})`,
     );
     e.tronco.setAttribute("d", troncoPath(M.Ws, M.Ww, sy, hipY + 4, st.m));
     if (e.detalle) {
@@ -127,7 +130,7 @@
     e.pelvis.setAttribute("d", `M${f2(-M.Ww / 2 - 2)} ${f2(hipY - 18)}h${f2(M.Ww + 4)}v40q0 14 -14 14h${f2(-M.Ww + 24)}q-14 0 -14 -14Z`);
     // piernas
     const legX = M.Ww * 0.26;
-    const lp = st.pedal ? pedaleo(st, M, hipY, legX) : st.piernas || { L: 0, R: 0, kL: 0, kR: 0 };
+    const lp = st.pedal ? pedaleo(st, M, hipY, legX) : ag > 0.002 ? sentadilla(ag, M, agache, atras) : st.piernas || { L: 0, R: 0, kL: 0, kR: 0 };
     e.piernaL.setAttribute("transform", `translate(${f2(-legX)} ${f2(hipY + 6)}) rotate(${f2(-(sw + lp.L))})`);
     e.piernaR.setAttribute("transform", `translate(${f2(legX)} ${f2(hipY + 6)}) rotate(${f2(-(-sw + lp.R))})`);
     e.musloL.setAttribute("d", capsula(M.muslo, M.lw));
@@ -136,8 +139,9 @@
     e.espR.setAttribute("transform", `translate(0 ${M.muslo}) rotate(${f2(rodR + lp.kR)})`);
     e.tibiaL.setAttribute("d", capsula(M.tibia, M.sw));
     e.tibiaR.setAttribute("d", capsula(M.tibia, M.sw));
-    e.zapL.setAttribute("transform", `translate(0 ${M.tibia + 2})`);
-    e.zapR.setAttribute("transform", `translate(0 ${M.tibia + 2})`);
+    // en la sentadilla las zapatillas se quedan planas en el suelo
+    e.zapL.setAttribute("transform", `translate(0 ${M.tibia + 2})${ag > 0.002 ? ` rotate(${f2(lp.L - lp.kL)})` : ""}`);
+    e.zapR.setAttribute("transform", `translate(0 ${M.tibia + 2})${ag > 0.002 ? ` rotate(${f2(lp.R - lp.kR)})` : ""}`);
     // brazos (R = el del lado hacia el que mira, delante del tronco)
     const shX = M.Ws / 2 - M.aw * 0.32,
       shY = sy + 18;
@@ -207,22 +211,22 @@
       let x = px + ex + hx,
         y = shY + ey + hy;
       // inclinación del tronco y respiración
-      const lean = (st.lean || 0) + (st.correr ? 6 * amp : 0);
+      const lean = inclina;
       y -= resp;
       [x, y] = (() => {
         const r = rad(lean);
         const yy = y - hipY;
         return [x * Math.cos(r) - yy * Math.sin(r), x * Math.sin(r) + yy * Math.cos(r) + hipY];
       })();
-      x += temblor;
+      x += temblor - atras;
       y += bob + agache;
       void s;
       return aMundo(st, x, y);
     };
     // la cabeza sigue la inclinación del tronco (para la toalla, las gotas o los «zzz» de quien se inclina)
-    const rl = rad((st.lean || 0) + (st.correr ? 6 * amp : 0)),
+    const rl = rad(inclina),
       hyy = headY - hipY;
-    return { manoL: mano("L"), manoR: mano("R"), alto: -headY + M.R, cabeza: aMundo(st, -hyy * Math.sin(rl), hyy * Math.cos(rl) + hipY) };
+    return { manoL: mano("L"), manoR: mano("R"), alto: -headY + M.R, cabeza: aMundo(st, -hyy * Math.sin(rl) - atras, hyy * Math.cos(rl) + hipY + agache) };
   }
   // piernas que siguen los pedales de una bici: st.pedal = { x, y, f, r } (eje de los pedales en el mundo, fase en radianes,
   // radio de la biela); cada pierna resuelve muslo y rodilla para llegar a su pedal (el de atrás va media vuelta por detrás)
@@ -238,6 +242,20 @@
       return [((base + a) * 180) / Math.PI, (k * 180) / Math.PI];
     };
     const [L, kL] = pierna(-legX, st.pedal.f + Math.PI), [R, kR] = pierna(legX, st.pedal.f);
+    return { L, R, kL, kR };
+  }
+  // sentadilla: la cadera baja «agache» y cada pierna dobla la rodilla para que el pie siga en su sitio del suelo
+  function sentadilla(d, M, baja, atras) {
+    const L1 = M.muslo, L2 = M.tibia + 2;
+    const pierna = (dx) => {
+      const px = atras + d * dx, py = L1 + L2 - 1 - baja;
+      const r = clamp(Math.hypot(px, py), 20, L1 + L2 - 1);
+      const base = Math.atan2(px, py);
+      const a = Math.acos(clamp((L1 * L1 + r * r - L2 * L2) / (2 * L1 * r), -1, 1));
+      const k = Math.PI - Math.acos(clamp((L1 * L1 + L2 * L2 - r * r) / (2 * L1 * L2), -1, 1));
+      return [((base + a) * 180) / Math.PI, (k * 180) / Math.PI];
+    };
+    const [L, kL] = pierna(-6), [R, kR] = pierna(10);
     return { L, R, kL, kR };
   }
   function parpadeo(t, seed) {

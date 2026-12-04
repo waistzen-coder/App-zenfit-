@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym, número diecisiete: el que llega cinco minutos antes de cerrar.",
+   "inicio": 0.12,
+   "fin": 5.6
+  },
+  {
+   "n": 2,
+   "texto": "Son las diez menos cinco. La monitora ya está recogiendo.",
+   "inicio": 5.84,
+   "fin": 9.4
+  },
+  {
+   "n": 3,
+   "texto": "Y entonces… se abre la puerta. Llega el ejemplar, con toda la energía.",
+   "inicio": 9.64,
+   "fin": 13.76
+  },
+  {
+   "n": 4,
+   "texto": "¿Me da tiempo a hacer pierna?",
+   "inicio": 14.0,
+   "fin": 15.66
+  },
+  {
+   "n": 5,
+   "texto": "Las luces se van apagando… y él, a por otra serie.",
+   "inicio": 15.9,
+   "fin": 18.88
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: mira el horario y llega con tiempo para entrenar sin prisas.",
+   "inicio": 19.12,
+   "fin": 23.229
+  },
+  {
+   "n": 7,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 23.469,
+   "fin": 25.399
+  }
+ ],
+ "duracion": 25.949
+}
