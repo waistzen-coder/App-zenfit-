@@ -1,0 +1,368 @@
+[
+ {
+  "text": "Tipos",
+  "start": 0.12,
+  "end": 0.479,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.489,
+  "end": 0.601,
+  "frase": 1
+ },
+ {
+  "text": "gente",
+  "start": 0.611,
+  "end": 0.927,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 0.937,
+  "end": 1.124,
+  "frase": 1
+ },
+ {
+  "text": "gym.",
+  "start": 1.134,
+  "end": 1.342,
+  "frase": 1
+ },
+ {
+  "text": "Número",
+  "start": 1.352,
+  "end": 1.826,
+  "frase": 1
+ },
+ {
+  "text": "once:",
+  "start": 1.836,
+  "end": 2.379,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 2.389,
+  "end": 2.57,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 2.58,
+  "end": 2.66,
+  "frase": 1
+ },
+ {
+  "text": "lo",
+  "start": 2.67,
+  "end": 2.865,
+  "frase": 1
+ },
+ {
+  "text": "estrena",
+  "start": 2.875,
+  "end": 3.36,
+  "frase": 1
+ },
+ {
+  "text": "todo",
+  "start": 3.37,
+  "end": 3.73,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 3.74,
+  "end": 3.876,
+  "frase": 1
+ },
+ {
+  "text": "primer",
+  "start": 3.886,
+  "end": 4.194,
+  "frase": 1
+ },
+ {
+  "text": "día.",
+  "start": 4.204,
+  "end": 4.45,
+  "frase": 1
+ },
+ {
+  "text": "Aquí",
+  "start": 4.69,
+  "end": 4.892,
+  "frase": 2
+ },
+ {
+  "text": "lo",
+  "start": 4.902,
+  "end": 5.016,
+  "frase": 2
+ },
+ {
+  "text": "vemos:",
+  "start": 5.026,
+  "end": 5.542,
+  "frase": 2
+ },
+ {
+  "text": "guantes",
+  "start": 5.552,
+  "end": 5.975,
+  "frase": 2
+ },
+ {
+  "text": "nuevos,",
+  "start": 5.985,
+  "end": 6.35,
+  "frase": 2
+ },
+ {
+  "text": "cinturón",
+  "start": 6.36,
+  "end": 6.896,
+  "frase": 2
+ },
+ {
+  "text": "nuevo,",
+  "start": 6.906,
+  "end": 7.44,
+  "frase": 2
+ },
+ {
+  "text": "cascos",
+  "start": 7.45,
+  "end": 7.863,
+  "frase": 2
+ },
+ {
+  "text": "nuevos…",
+  "start": 7.873,
+  "end": 8.38,
+  "frase": 2
+ },
+ {
+  "text": "…y",
+  "start": 8.62,
+  "end": 8.68,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 8.69,
+  "end": 8.841,
+  "frase": 3
+ },
+ {
+  "text": "etiqueta",
+  "start": 8.851,
+  "end": 9.345,
+  "frase": 3
+ },
+ {
+  "text": "de",
+  "start": 9.355,
+  "end": 9.454,
+  "frase": 3
+ },
+ {
+  "text": "las",
+  "start": 9.464,
+  "end": 9.637,
+  "frase": 3
+ },
+ {
+  "text": "zapatillas",
+  "start": 9.647,
+  "end": 10.381,
+  "frase": 3
+ },
+ {
+  "text": "todavía",
+  "start": 10.391,
+  "end": 10.95,
+  "frase": 3
+ },
+ {
+  "text": "puesta.",
+  "start": 10.96,
+  "end": 11.45,
+  "frase": 3
+ },
+ {
+  "text": "Tarda",
+  "start": 11.69,
+  "end": 11.965,
+  "frase": 4
+ },
+ {
+  "text": "veinte",
+  "start": 11.975,
+  "end": 12.366,
+  "frase": 4
+ },
+ {
+  "text": "minutos",
+  "start": 12.376,
+  "end": 12.912,
+  "frase": 4
+ },
+ {
+  "text": "en",
+  "start": 12.922,
+  "end": 13.07,
+  "frase": 4
+ },
+ {
+  "text": "prepararse…",
+  "start": 13.08,
+  "end": 13.89,
+  "frase": 4
+ },
+ {
+  "text": "para",
+  "start": 13.9,
+  "end": 14.076,
+  "frase": 4
+ },
+ {
+  "text": "una",
+  "start": 14.086,
+  "end": 14.21,
+  "frase": 4
+ },
+ {
+  "text": "serie",
+  "start": 14.22,
+  "end": 14.607,
+  "frase": 4
+ },
+ {
+  "text": "de",
+  "start": 14.617,
+  "end": 14.743,
+  "frase": 4
+ },
+ {
+  "text": "diez.",
+  "start": 14.753,
+  "end": 15.13,
+  "frase": 4
+ },
+ {
+  "text": "Consejo:",
+  "start": 15.37,
+  "end": 15.912,
+  "frase": 5
+ },
+ {
+  "text": "no",
+  "start": 15.922,
+  "end": 16.11,
+  "frase": 5
+ },
+ {
+  "text": "hace",
+  "start": 16.12,
+  "end": 16.31,
+  "frase": 5
+ },
+ {
+  "text": "falta",
+  "start": 16.32,
+  "end": 16.74,
+  "frase": 5
+ },
+ {
+  "text": "tenerlo",
+  "start": 16.75,
+  "end": 17.24,
+  "frase": 5
+ },
+ {
+  "text": "todo",
+  "start": 17.25,
+  "end": 17.61,
+  "frase": 5
+ },
+ {
+  "text": "el",
+  "start": 17.62,
+  "end": 17.784,
+  "frase": 5
+ },
+ {
+  "text": "primer",
+  "start": 17.794,
+  "end": 18.146,
+  "frase": 5
+ },
+ {
+  "text": "día.",
+  "start": 18.156,
+  "end": 18.362,
+  "frase": 5
+ },
+ {
+  "text": "Lo",
+  "start": 18.372,
+  "end": 18.69,
+  "frase": 5
+ },
+ {
+  "text": "que",
+  "start": 18.7,
+  "end": 18.85,
+  "frase": 5
+ },
+ {
+  "text": "cuenta",
+  "start": 18.86,
+  "end": 19.3,
+  "frase": 5
+ },
+ {
+  "text": "es",
+  "start": 19.31,
+  "end": 19.57,
+  "frase": 5
+ },
+ {
+  "text": "volver",
+  "start": 19.58,
+  "end": 19.988,
+  "frase": 5
+ },
+ {
+  "text": "mañana.",
+  "start": 19.998,
+  "end": 20.57,
+  "frase": 5
+ },
+ {
+  "text": "¿Conoces",
+  "start": 20.81,
+  "end": 21.305,
+  "frase": 6
+ },
+ {
+  "text": "a",
+  "start": 21.315,
+  "end": 21.477,
+  "frase": 6
+ },
+ {
+  "text": "alguno?",
+  "start": 21.487,
+  "end": 21.97,
+  "frase": 6
+ },
+ {
+  "text": "Etiquétalo.",
+  "start": 21.98,
+  "end": 22.74,
+  "frase": 6
+ }
+]

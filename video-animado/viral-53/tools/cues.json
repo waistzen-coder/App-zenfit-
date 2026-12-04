@@ -1,0 +1,141 @@
+{
+  "duracion": 23.3,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.836,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "Nº 11",
+      "dur": null
+    },
+    {
+      "t": 4.69,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 5.552,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "guantes",
+      "dur": null
+    },
+    {
+      "t": 6.36,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "cinturón",
+      "dur": null
+    },
+    {
+      "t": 7.45,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "cascos",
+      "dur": null
+    },
+    {
+      "t": 8.62,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte a los pies",
+      "dur": null
+    },
+    {
+      "t": 8.851,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -14,
+      "que": "la etiqueta",
+      "dur": null
+    },
+    {
+      "t": 11.69,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 11.975,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -12,
+      "que": "reloj",
+      "dur": null
+    },
+    {
+      "t": 14.22,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -14,
+      "que": "la serie",
+      "dur": 0.8
+    },
+    {
+      "t": 15.37,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 19.58,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "volver",
+      "dur": null
+    },
+    {
+      "t": 20.51,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 22.08,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 22.23,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "gym1": 1.134,
+    "once": 1.836,
+    "estrena": 2.875,
+    "aqui": 4.69,
+    "guantes": 5.552,
+    "cinturon": 6.36,
+    "cascos": 7.45,
+    "y3": 8.62,
+    "etiqueta": 8.851,
+    "zapatillas": 9.647,
+    "puesta": 10.96,
+    "tarda": 11.69,
+    "veinte": 11.975,
+    "minutos": 12.376,
+    "serie": 14.22,
+    "diez": 14.753,
+    "consejo": 15.37,
+    "falta": 16.32,
+    "volver": 19.58,
+    "manana": 19.998,
+    "conoces": 20.81,
+    "etiquetalo": 21.98,
+    "fin": 22.74
+  }
+}

@@ -60,8 +60,8 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 50 | viral-50 | Expectativa vs realidad: entrenar en casa | expectativa/realidad | hecho |
 | 51 | viral-51 | El Armario · cap. 10: el pre-entreno quiere ser el favorito | microdrama | hecho |
 | 52 | viral-52 | La creatina responde: «¿Antes o después de entrenar?» | responder comentarios | hecho |
-| 53 | viral-53 | Tipos de gente del gym · Nº 11: el que estrena todo el equipo el primer día | tipos de gente + documental | en curso |
-| 54 | viral-54 | POV: eres la alarma de las 7:00 del flaco | objeto que habla | pendiente |
+| 53 | viral-53 | Tipos de gente del gym · Nº 11: el que estrena todo el equipo el primer día | tipos de gente + documental | hecho |
+| 54 | viral-54 | POV: eres el multivitamínico del armario (nadie se acuerda de ti) | objeto que habla | en curso |
 | 55 | viral-55 | El Armario · cap. 11: el whey se pone celoso | microdrama (resuelve el cap. 10) | pendiente |
 | 56 | viral-56 | Expectativa vs realidad: los táper del domingo | expectativa/realidad | pendiente |
 

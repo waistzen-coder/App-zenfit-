@@ -1,0 +1,41 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym. Número once: el que lo estrena todo el primer día.",
+   "inicio": 0.12,
+   "fin": 4.45
+  },
+  {
+   "n": 2,
+   "texto": "Aquí lo vemos: guantes nuevos, cinturón nuevo, cascos nuevos…",
+   "inicio": 4.69,
+   "fin": 8.38
+  },
+  {
+   "n": 3,
+   "texto": "…y la etiqueta de las zapatillas todavía puesta.",
+   "inicio": 8.62,
+   "fin": 11.45
+  },
+  {
+   "n": 4,
+   "texto": "Tarda veinte minutos en prepararse… para una serie de diez.",
+   "inicio": 11.69,
+   "fin": 15.13
+  },
+  {
+   "n": 5,
+   "texto": "Consejo: no hace falta tenerlo todo el primer día. Lo que cuenta es volver mañana.",
+   "inicio": 15.37,
+   "fin": 20.57
+  },
+  {
+   "n": 6,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 20.81,
+   "fin": 22.74
+  }
+ ],
+ "duracion": 23.29
+}
