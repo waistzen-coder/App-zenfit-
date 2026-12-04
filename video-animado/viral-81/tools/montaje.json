@@ -1,0 +1,65 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Anteriormente, en El Armario: llegó una creatina de repuesto.",
+   "inicio": 0.12,
+   "fin": 3.63
+  },
+  {
+   "n": 2,
+   "texto": "Hoy… frente a frente.",
+   "inicio": 3.87,
+   "fin": 5.11
+  },
+  {
+   "n": 3,
+   "texto": "Oye… ¿tú cuántos gramos das?",
+   "inicio": 5.35,
+   "fin": 7.02
+  },
+  {
+   "n": 4,
+   "texto": "Tres al día. ¿Y tú?",
+   "inicio": 7.26,
+   "fin": 8.51
+  },
+  {
+   "n": 5,
+   "texto": "¡También tres!",
+   "inicio": 8.75,
+   "fin": 9.7
+  },
+  {
+   "n": 6,
+   "texto": "Pues sois iguales.",
+   "inicio": 9.94,
+   "fin": 11.23
+  },
+  {
+   "n": 7,
+   "texto": "Entonces… ¿no eres mi rival?",
+   "inicio": 11.47,
+   "fin": 13.25
+  },
+  {
+   "n": 8,
+   "texto": "¡Qué va! Cuando tú te acabes, sigo yo.",
+   "inicio": 13.49,
+   "fin": 15.52
+  },
+  {
+   "n": 9,
+   "texto": "Trato hecho: amigas.",
+   "inicio": 15.76,
+   "fin": 17.05
+  },
+  {
+   "n": 10,
+   "texto": "Así el flaco no se salta ni un día. ¿Qué pasa en el capítulo diecisiete? Comenta.",
+   "inicio": 17.29,
+   "fin": 21.867
+  }
+ ],
+ "duracion": 22.417
+}
