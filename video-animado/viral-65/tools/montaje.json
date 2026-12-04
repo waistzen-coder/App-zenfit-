@@ -1,0 +1,53 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Anteriormente, en El Armario: llegó la proteína vegetal.",
+   "inicio": 0.12,
+   "fin": 3.34
+  },
+  {
+   "n": 2,
+   "texto": "Hoy, el whey sigue sin hablarle.",
+   "inicio": 3.58,
+   "fin": 5.331
+  },
+  {
+   "n": 3,
+   "texto": "Oye, whey… ¿empezamos de cero?",
+   "inicio": 5.571,
+   "fin": 7.351
+  },
+  {
+   "n": 4,
+   "texto": "¿Y si me quitas el sitio?",
+   "inicio": 7.591,
+   "fin": 9.182
+  },
+  {
+   "n": 5,
+   "texto": "No vengo a quitarte nada: tú, el chocolate; yo, los batidos de Laura.",
+   "inicio": 9.422,
+   "fin": 13.092
+  },
+  {
+   "n": 6,
+   "texto": "Vale… ¿amigos?",
+   "inicio": 13.332,
+   "fin": 14.472
+  },
+  {
+   "n": 7,
+   "texto": "¡Amigos!",
+   "inicio": 14.712,
+   "fin": 15.372
+  },
+  {
+   "n": 8,
+   "texto": "Por fin. ¿Qué debería pasar en el próximo capítulo? Comenta.",
+   "inicio": 15.612,
+   "fin": 18.872
+  }
+ ],
+ "duracion": 19.422
+}
