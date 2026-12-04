@@ -1,0 +1,320 @@
+[
+ {
+  "text": "Soy",
+  "start": 0.12,
+  "end": 0.354,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 0.364,
+  "end": 0.485,
+  "frase": 1
+ },
+ {
+  "text": "botella",
+  "start": 0.495,
+  "end": 0.923,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.933,
+  "end": 1.117,
+  "frase": 1
+ },
+ {
+  "text": "agua",
+  "start": 1.127,
+  "end": 1.377,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 1.387,
+  "end": 1.53,
+  "frase": 1
+ },
+ {
+  "text": "flaco.",
+  "start": 1.54,
+  "end": 2.04,
+  "frase": 1
+ },
+ {
+  "text": "Lunes:",
+  "start": 2.28,
+  "end": 2.811,
+  "frase": 2
+ },
+ {
+  "text": "me",
+  "start": 2.821,
+  "end": 2.916,
+  "frase": 2
+ },
+ {
+  "text": "llena,",
+  "start": 2.926,
+  "end": 3.345,
+  "frase": 2
+ },
+ {
+  "text": "me",
+  "start": 3.355,
+  "end": 3.45,
+  "frase": 2
+ },
+ {
+  "text": "mira…",
+  "start": 3.46,
+  "end": 3.699,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 3.709,
+  "end": 3.769,
+  "frase": 2
+ },
+ {
+  "text": "me",
+  "start": 3.779,
+  "end": 3.863,
+  "frase": 2
+ },
+ {
+  "text": "deja",
+  "start": 3.873,
+  "end": 4.15,
+  "frase": 2
+ },
+ {
+  "text": "en",
+  "start": 4.16,
+  "end": 4.254,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 4.264,
+  "end": 4.421,
+  "frase": 2
+ },
+ {
+  "text": "encimera.",
+  "start": 4.431,
+  "end": 5.0,
+  "frase": 2
+ },
+ {
+  "text": "Martes:",
+  "start": 5.24,
+  "end": 5.932,
+  "frase": 3
+ },
+ {
+  "text": "lo",
+  "start": 5.942,
+  "end": 6.058,
+  "frase": 3
+ },
+ {
+  "text": "mismo.",
+  "start": 6.068,
+  "end": 6.46,
+  "frase": 3
+ },
+ {
+  "text": "En",
+  "start": 6.7,
+  "end": 6.828,
+  "frase": 4
+ },
+ {
+  "text": "el",
+  "start": 6.838,
+  "end": 6.966,
+  "frase": 4
+ },
+ {
+  "text": "gimnasio,",
+  "start": 6.976,
+  "end": 7.766,
+  "frase": 4
+ },
+ {
+  "text": "él",
+  "start": 7.776,
+  "end": 7.904,
+  "frase": 4
+ },
+ {
+  "text": "bebe",
+  "start": 7.914,
+  "end": 8.16,
+  "frase": 4
+ },
+ {
+  "text": "del",
+  "start": 8.17,
+  "end": 8.35,
+  "frase": 4
+ },
+ {
+  "text": "grifo",
+  "start": 8.36,
+  "end": 8.71,
+  "frase": 4
+ },
+ {
+  "text": "con",
+  "start": 8.72,
+  "end": 8.879,
+  "frase": 4
+ },
+ {
+  "text": "la",
+  "start": 8.889,
+  "end": 9.013,
+  "frase": 4
+ },
+ {
+  "text": "mano.",
+  "start": 9.023,
+  "end": 9.35,
+  "frase": 4
+ },
+ {
+  "text": "Y",
+  "start": 9.59,
+  "end": 9.661,
+  "frase": 5
+ },
+ {
+  "text": "yo",
+  "start": 9.671,
+  "end": 9.906,
+  "frase": 5
+ },
+ {
+  "text": "aquí,",
+  "start": 9.916,
+  "end": 10.264,
+  "frase": 5
+ },
+ {
+  "text": "llena,",
+  "start": 10.274,
+  "end": 10.67,
+  "frase": 5
+ },
+ {
+  "text": "desde",
+  "start": 10.68,
+  "end": 10.988,
+  "frase": 5
+ },
+ {
+  "text": "el",
+  "start": 10.998,
+  "end": 11.092,
+  "frase": 5
+ },
+ {
+  "text": "lunes.",
+  "start": 11.102,
+  "end": 11.45,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 11.69,
+  "end": 12.34,
+  "frase": 6
+ },
+ {
+  "text": "prepara",
+  "start": 12.35,
+  "end": 12.701,
+  "frase": 6
+ },
+ {
+  "text": "la",
+  "start": 12.711,
+  "end": 12.817,
+  "frase": 6
+ },
+ {
+  "text": "mochila",
+  "start": 12.827,
+  "end": 13.212,
+  "frase": 6
+ },
+ {
+  "text": "la",
+  "start": 13.222,
+  "end": 13.35,
+  "frase": 6
+ },
+ {
+  "text": "noche",
+  "start": 13.36,
+  "end": 13.753,
+  "frase": 6
+ },
+ {
+  "text": "antes…",
+  "start": 13.763,
+  "end": 14.179,
+  "frase": 6
+ },
+ {
+  "text": "conmigo",
+  "start": 14.189,
+  "end": 14.684,
+  "frase": 6
+ },
+ {
+  "text": "dentro.",
+  "start": 14.694,
+  "end": 15.13,
+  "frase": 6
+ },
+ {
+  "text": "¿Tú",
+  "start": 15.37,
+  "end": 15.54,
+  "frase": 7
+ },
+ {
+  "text": "también",
+  "start": 15.55,
+  "end": 15.94,
+  "frase": 7
+ },
+ {
+  "text": "te",
+  "start": 15.95,
+  "end": 16.05,
+  "frase": 7
+ },
+ {
+  "text": "la",
+  "start": 16.06,
+  "end": 16.255,
+  "frase": 7
+ },
+ {
+  "text": "olvidas?",
+  "start": 16.265,
+  "end": 16.715,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 16.725,
+  "end": 17.35,
+  "frase": 7
+ }
+]

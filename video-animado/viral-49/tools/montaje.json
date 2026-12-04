@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Soy la botella de agua del flaco.",
+   "inicio": 0.12,
+   "fin": 2.04
+  },
+  {
+   "n": 2,
+   "texto": "Lunes: me llena, me mira… y me deja en la encimera.",
+   "inicio": 2.28,
+   "fin": 5.0
+  },
+  {
+   "n": 3,
+   "texto": "Martes: lo mismo.",
+   "inicio": 5.24,
+   "fin": 6.46
+  },
+  {
+   "n": 4,
+   "texto": "En el gimnasio, él bebe del grifo con la mano.",
+   "inicio": 6.7,
+   "fin": 9.35
+  },
+  {
+   "n": 5,
+   "texto": "Y yo aquí, llena, desde el lunes.",
+   "inicio": 9.59,
+   "fin": 11.45
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: prepara la mochila la noche antes… conmigo dentro.",
+   "inicio": 11.69,
+   "fin": 15.13
+  },
+  {
+   "n": 7,
+   "texto": "¿Tú también te la olvidas? Comenta.",
+   "inicio": 15.37,
+   "fin": 17.35
+  }
+ ],
+ "duracion": 17.9
+}

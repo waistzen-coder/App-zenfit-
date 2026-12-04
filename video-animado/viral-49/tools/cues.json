@@ -1,0 +1,149 @@
+{
+  "duracion": 17.9,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 2.28,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "lunes",
+      "dur": null
+    },
+    {
+      "t": 2.926,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "la llena",
+      "dur": null
+    },
+    {
+      "t": 3.873,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -17,
+      "que": "se va",
+      "dur": null
+    },
+    {
+      "t": 5.24,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -16,
+      "que": "martes",
+      "dur": null
+    },
+    {
+      "t": 6.068,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -17,
+      "que": "otra vez",
+      "dur": null
+    },
+    {
+      "t": 6.976,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -16,
+      "que": "gimnasio",
+      "dur": null
+    },
+    {
+      "t": 8.36,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "el grifo",
+      "dur": null
+    },
+    {
+      "t": 9.59,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -16,
+      "que": "vuelta a la cocina",
+      "dur": null
+    },
+    {
+      "t": 10.68,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "telaraña",
+      "dur": null
+    },
+    {
+      "t": 11.69,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 12.827,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila mochila",
+      "dur": null
+    },
+    {
+      "t": 13.36,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila noche",
+      "dur": null
+    },
+    {
+      "t": 14.694,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "fila dentro",
+      "dur": null
+    },
+    {
+      "t": 15.07,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 16.825,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 16.975,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "soy": 0.12,
+    "botella": 0.495,
+    "lunes1": 2.28,
+    "llena1": 2.926,
+    "mira": 3.46,
+    "deja": 3.873,
+    "encimera": 4.431,
+    "martes": 5.24,
+    "mismo": 6.068,
+    "gimnasio": 6.976,
+    "bebe": 7.914,
+    "grifo": 8.36,
+    "mano": 9.023,
+    "y5": 9.59,
+    "llena2": 10.274,
+    "desde": 10.68,
+    "lunes2": 11.102,
+    "consejo": 11.69,
+    "mochila": 12.827,
+    "noche": 13.36,
+    "dentro": 14.694,
+    "tu": 15.37,
+    "comenta": 16.725,
+    "fin": 17.35
+  }
+}
