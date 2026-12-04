@@ -1,0 +1,41 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym. Número catorce: el que hace curl en el rack de sentadilla.",
+   "inicio": 0.12,
+   "fin": 4.97
+  },
+  {
+   "n": 2,
+   "texto": "Aquí lo vemos: el único rack libre… y él, haciendo curl de bíceps.",
+   "inicio": 5.21,
+   "fin": 9.1
+  },
+  {
+   "n": 3,
+   "texto": "Detrás, la cola: tres personas esperando para hacer sentadilla.",
+   "inicio": 9.34,
+   "fin": 13.15
+  },
+  {
+   "n": 4,
+   "texto": "Él no se da cuenta. Termina… y empieza otra serie.",
+   "inicio": 13.39,
+   "fin": 16.49
+  },
+  {
+   "n": 5,
+   "texto": "Consejo: si el ejercicio se puede hacer en otro sitio, deja el rack libre.",
+   "inicio": 16.73,
+   "fin": 21.09
+  },
+  {
+   "n": 6,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 21.33,
+   "fin": 23.26
+  }
+ ],
+ "duracion": 23.81
+}

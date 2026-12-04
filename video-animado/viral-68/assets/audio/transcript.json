@@ -1,0 +1,398 @@
+[
+ {
+  "text": "Tipos",
+  "start": 0.12,
+  "end": 0.464,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.474,
+  "end": 0.588,
+  "frase": 1
+ },
+ {
+  "text": "gente",
+  "start": 0.598,
+  "end": 0.929,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 0.939,
+  "end": 1.146,
+  "frase": 1
+ },
+ {
+  "text": "gym.",
+  "start": 1.156,
+  "end": 1.386,
+  "frase": 1
+ },
+ {
+  "text": "Número",
+  "start": 1.396,
+  "end": 1.826,
+  "frase": 1
+ },
+ {
+  "text": "catorce:",
+  "start": 1.836,
+  "end": 2.74,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 2.75,
+  "end": 2.81,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 2.82,
+  "end": 2.89,
+  "frase": 1
+ },
+ {
+  "text": "hace",
+  "start": 2.9,
+  "end": 3.28,
+  "frase": 1
+ },
+ {
+  "text": "curl",
+  "start": 3.29,
+  "end": 3.507,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 3.517,
+  "end": 3.67,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 3.68,
+  "end": 3.833,
+  "frase": 1
+ },
+ {
+  "text": "rack",
+  "start": 3.843,
+  "end": 4.102,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 4.112,
+  "end": 4.18,
+  "frase": 1
+ },
+ {
+  "text": "sentadilla.",
+  "start": 4.19,
+  "end": 4.97,
+  "frase": 1
+ },
+ {
+  "text": "Aquí",
+  "start": 5.21,
+  "end": 5.415,
+  "frase": 2
+ },
+ {
+  "text": "lo",
+  "start": 5.425,
+  "end": 5.544,
+  "frase": 2
+ },
+ {
+  "text": "vemos:",
+  "start": 5.554,
+  "end": 6.1,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 6.11,
+  "end": 6.216,
+  "frase": 2
+ },
+ {
+  "text": "único",
+  "start": 6.226,
+  "end": 6.564,
+  "frase": 2
+ },
+ {
+  "text": "rack",
+  "start": 6.574,
+  "end": 6.818,
+  "frase": 2
+ },
+ {
+  "text": "libre…",
+  "start": 6.828,
+  "end": 7.22,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 7.23,
+  "end": 7.389,
+  "frase": 2
+ },
+ {
+  "text": "él,",
+  "start": 7.399,
+  "end": 7.775,
+  "frase": 2
+ },
+ {
+  "text": "haciendo",
+  "start": 7.785,
+  "end": 8.25,
+  "frase": 2
+ },
+ {
+  "text": "curl",
+  "start": 8.26,
+  "end": 8.444,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 8.454,
+  "end": 8.572,
+  "frase": 2
+ },
+ {
+  "text": "bíceps.",
+  "start": 8.582,
+  "end": 9.1,
+  "frase": 2
+ },
+ {
+  "text": "Detrás,",
+  "start": 9.34,
+  "end": 9.9,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 9.91,
+  "end": 10.06,
+  "frase": 3
+ },
+ {
+  "text": "cola:",
+  "start": 10.07,
+  "end": 10.59,
+  "frase": 3
+ },
+ {
+  "text": "tres",
+  "start": 10.6,
+  "end": 10.822,
+  "frase": 3
+ },
+ {
+  "text": "personas",
+  "start": 10.832,
+  "end": 11.363,
+  "frase": 3
+ },
+ {
+  "text": "esperando",
+  "start": 11.373,
+  "end": 11.98,
+  "frase": 3
+ },
+ {
+  "text": "para",
+  "start": 11.99,
+  "end": 12.158,
+  "frase": 3
+ },
+ {
+  "text": "hacer",
+  "start": 12.168,
+  "end": 12.39,
+  "frase": 3
+ },
+ {
+  "text": "sentadilla.",
+  "start": 12.4,
+  "end": 13.15,
+  "frase": 3
+ },
+ {
+  "text": "Él",
+  "start": 13.39,
+  "end": 13.541,
+  "frase": 4
+ },
+ {
+  "text": "no",
+  "start": 13.551,
+  "end": 13.7,
+  "frase": 4
+ },
+ {
+  "text": "se",
+  "start": 13.71,
+  "end": 13.882,
+  "frase": 4
+ },
+ {
+  "text": "da",
+  "start": 13.892,
+  "end": 14.06,
+  "frase": 4
+ },
+ {
+  "text": "cuenta.",
+  "start": 14.07,
+  "end": 14.55,
+  "frase": 4
+ },
+ {
+  "text": "Termina…",
+  "start": 14.56,
+  "end": 15.111,
+  "frase": 4
+ },
+ {
+  "text": "y",
+  "start": 15.121,
+  "end": 15.25,
+  "frase": 4
+ },
+ {
+  "text": "empieza",
+  "start": 15.26,
+  "end": 15.844,
+  "frase": 4
+ },
+ {
+  "text": "otra",
+  "start": 15.854,
+  "end": 16.05,
+  "frase": 4
+ },
+ {
+  "text": "serie.",
+  "start": 16.06,
+  "end": 16.49,
+  "frase": 4
+ },
+ {
+  "text": "Consejo:",
+  "start": 16.73,
+  "end": 17.42,
+  "frase": 5
+ },
+ {
+  "text": "si",
+  "start": 17.43,
+  "end": 17.65,
+  "frase": 5
+ },
+ {
+  "text": "el",
+  "start": 17.66,
+  "end": 17.774,
+  "frase": 5
+ },
+ {
+  "text": "ejercicio",
+  "start": 17.784,
+  "end": 18.2,
+  "frase": 5
+ },
+ {
+  "text": "se",
+  "start": 18.21,
+  "end": 18.42,
+  "frase": 5
+ },
+ {
+  "text": "puede",
+  "start": 18.43,
+  "end": 18.693,
+  "frase": 5
+ },
+ {
+  "text": "hacer",
+  "start": 18.703,
+  "end": 18.928,
+  "frase": 5
+ },
+ {
+  "text": "en",
+  "start": 18.938,
+  "end": 19.061,
+  "frase": 5
+ },
+ {
+  "text": "otro",
+  "start": 19.071,
+  "end": 19.29,
+  "frase": 5
+ },
+ {
+  "text": "sitio,",
+  "start": 19.3,
+  "end": 19.96,
+  "frase": 5
+ },
+ {
+  "text": "deja",
+  "start": 19.97,
+  "end": 20.31,
+  "frase": 5
+ },
+ {
+  "text": "el",
+  "start": 20.32,
+  "end": 20.445,
+  "frase": 5
+ },
+ {
+  "text": "rack",
+  "start": 20.455,
+  "end": 20.691,
+  "frase": 5
+ },
+ {
+  "text": "libre.",
+  "start": 20.701,
+  "end": 21.09,
+  "frase": 5
+ },
+ {
+  "text": "¿Conoces",
+  "start": 21.33,
+  "end": 21.825,
+  "frase": 6
+ },
+ {
+  "text": "a",
+  "start": 21.835,
+  "end": 21.997,
+  "frase": 6
+ },
+ {
+  "text": "alguno?",
+  "start": 22.007,
+  "end": 22.49,
+  "frase": 6
+ },
+ {
+  "text": "Etiquétalo.",
+  "start": 22.5,
+  "end": 23.26,
+  "frase": 6
+ }
+]
