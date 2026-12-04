@@ -1,0 +1,392 @@
+[
+ {
+  "text": "Tipos",
+  "start": 0.12,
+  "end": 0.647,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.657,
+  "end": 0.784,
+  "frase": 1
+ },
+ {
+  "text": "gente",
+  "start": 0.794,
+  "end": 1.14,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 1.15,
+  "end": 1.342,
+  "frase": 1
+ },
+ {
+  "text": "gym.",
+  "start": 1.352,
+  "end": 1.567,
+  "frase": 1
+ },
+ {
+  "text": "Número",
+  "start": 1.577,
+  "end": 2.02,
+  "frase": 1
+ },
+ {
+  "text": "trece:",
+  "start": 2.03,
+  "end": 2.59,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 2.6,
+  "end": 2.73,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 2.74,
+  "end": 2.83,
+  "frase": 1
+ },
+ {
+  "text": "suelta",
+  "start": 2.84,
+  "end": 3.247,
+  "frase": 1
+ },
+ {
+  "text": "las",
+  "start": 3.257,
+  "end": 3.421,
+  "frase": 1
+ },
+ {
+  "text": "mancuernas",
+  "start": 3.431,
+  "end": 4.083,
+  "frase": 1
+ },
+ {
+  "text": "desde",
+  "start": 4.093,
+  "end": 4.419,
+  "frase": 1
+ },
+ {
+  "text": "arriba.",
+  "start": 4.429,
+  "end": 4.76,
+  "frase": 1
+ },
+ {
+  "text": "Aquí",
+  "start": 5.0,
+  "end": 5.244,
+  "frase": 2
+ },
+ {
+  "text": "lo",
+  "start": 5.254,
+  "end": 5.408,
+  "frase": 2
+ },
+ {
+  "text": "vemos",
+  "start": 5.418,
+  "end": 5.835,
+  "frase": 2
+ },
+ {
+  "text": "terminar",
+  "start": 5.845,
+  "end": 6.37,
+  "frase": 2
+ },
+ {
+  "text": "su",
+  "start": 6.38,
+  "end": 6.676,
+  "frase": 2
+ },
+ {
+  "text": "última",
+  "start": 6.686,
+  "end": 7.095,
+  "frase": 2
+ },
+ {
+  "text": "repetición…",
+  "start": 7.105,
+  "end": 7.8,
+  "frase": 2
+ },
+ {
+  "text": "Y",
+  "start": 8.04,
+  "end": 8.193,
+  "frase": 3
+ },
+ {
+  "text": "en",
+  "start": 8.203,
+  "end": 8.334,
+  "frase": 3
+ },
+ {
+  "text": "lugar",
+  "start": 8.344,
+  "end": 8.639,
+  "frase": 3
+ },
+ {
+  "text": "de",
+  "start": 8.649,
+  "end": 8.77,
+  "frase": 3
+ },
+ {
+  "text": "bajarlas…",
+  "start": 8.78,
+  "end": 9.338,
+  "frase": 3
+ },
+ {
+  "text": "las",
+  "start": 9.348,
+  "end": 9.52,
+  "frase": 3
+ },
+ {
+  "text": "suelta.",
+  "start": 9.53,
+  "end": 10.14,
+  "frase": 3
+ },
+ {
+  "text": "Retumba",
+  "start": 10.38,
+  "end": 10.842,
+  "frase": 4
+ },
+ {
+  "text": "el",
+  "start": 10.852,
+  "end": 10.912,
+  "frase": 4
+ },
+ {
+  "text": "suelo.",
+  "start": 10.922,
+  "end": 11.285,
+  "frase": 4
+ },
+ {
+  "text": "Se",
+  "start": 11.295,
+  "end": 11.48,
+  "frase": 4
+ },
+ {
+  "text": "cae",
+  "start": 11.49,
+  "end": 11.7,
+  "frase": 4
+ },
+ {
+  "text": "una",
+  "start": 11.71,
+  "end": 11.994,
+  "frase": 4
+ },
+ {
+  "text": "botella.",
+  "start": 12.004,
+  "end": 12.68,
+  "frase": 4
+ },
+ {
+  "text": "Alguien",
+  "start": 12.69,
+  "end": 13.11,
+  "frase": 4
+ },
+ {
+  "text": "grita.",
+  "start": 13.12,
+  "end": 13.55,
+  "frase": 4
+ },
+ {
+  "text": "Él,",
+  "start": 13.79,
+  "end": 14.02,
+  "frase": 5
+ },
+ {
+  "text": "tranquilo:",
+  "start": 14.03,
+  "end": 14.72,
+  "frase": 5
+ },
+ {
+  "text": "se",
+  "start": 14.73,
+  "end": 14.885,
+  "frase": 5
+ },
+ {
+  "text": "mira",
+  "start": 14.895,
+  "end": 15.14,
+  "frase": 5
+ },
+ {
+  "text": "en",
+  "start": 15.15,
+  "end": 15.247,
+  "frase": 5
+ },
+ {
+  "text": "el",
+  "start": 15.257,
+  "end": 15.355,
+  "frase": 5
+ },
+ {
+  "text": "espejo.",
+  "start": 15.365,
+  "end": 15.91,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 16.15,
+  "end": 16.733,
+  "frase": 6
+ },
+ {
+  "text": "acompaña",
+  "start": 16.743,
+  "end": 17.294,
+  "frase": 6
+ },
+ {
+  "text": "el",
+  "start": 17.304,
+  "end": 17.46,
+  "frase": 6
+ },
+ {
+  "text": "peso",
+  "start": 17.47,
+  "end": 17.92,
+  "frase": 6
+ },
+ {
+  "text": "hasta",
+  "start": 17.93,
+  "end": 18.425,
+  "frase": 6
+ },
+ {
+  "text": "el",
+  "start": 18.435,
+  "end": 18.56,
+  "frase": 6
+ },
+ {
+  "text": "suelo.",
+  "start": 18.57,
+  "end": 19.015,
+  "frase": 6
+ },
+ {
+  "text": "El",
+  "start": 19.025,
+  "end": 19.12,
+  "frase": 6
+ },
+ {
+  "text": "suelo,",
+  "start": 19.13,
+  "end": 19.711,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 19.721,
+  "end": 19.81,
+  "frase": 6
+ },
+ {
+  "text": "tus",
+  "start": 19.82,
+  "end": 19.986,
+  "frase": 6
+ },
+ {
+  "text": "vecinos",
+  "start": 19.996,
+  "end": 20.439,
+  "frase": 6
+ },
+ {
+  "text": "de",
+  "start": 20.449,
+  "end": 20.549,
+  "frase": 6
+ },
+ {
+  "text": "máquina,",
+  "start": 20.559,
+  "end": 21.07,
+  "frase": 6
+ },
+ {
+  "text": "te",
+  "start": 21.08,
+  "end": 21.14,
+  "frase": 6
+ },
+ {
+  "text": "lo",
+  "start": 21.15,
+  "end": 21.322,
+  "frase": 6
+ },
+ {
+  "text": "agradecerán.",
+  "start": 21.332,
+  "end": 21.99,
+  "frase": 6
+ },
+ {
+  "text": "¿Conoces",
+  "start": 22.23,
+  "end": 22.725,
+  "frase": 7
+ },
+ {
+  "text": "a",
+  "start": 22.735,
+  "end": 22.897,
+  "frase": 7
+ },
+ {
+  "text": "alguno?",
+  "start": 22.907,
+  "end": 23.39,
+  "frase": 7
+ },
+ {
+  "text": "Etiquétalo.",
+  "start": 23.4,
+  "end": 24.16,
+  "frase": 7
+ }
+]

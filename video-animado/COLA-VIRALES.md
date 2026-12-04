@@ -70,10 +70,10 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 60 | viral-60 | El Armario · cap. 12: llega la proteína vegetal | microdrama (sigue al cap. 11) | hecho |
 | 61 | viral-61 | Expectativa vs realidad: madrugar para entrenar | expectativa/realidad | hecho |
 | 62 | viral-62 | La creatina responde: «¿Cómo la guardo en casa?» | responder comentarios (ejemplo del 57) | hecho |
-| 63 | viral-63 | Tipos de gente del gym · Nº 13: el que suelta las mancuernas desde arriba | tipos de gente + documental | en curso |
+| 63 | viral-63 | Tipos de gente del gym · Nº 13: el que suelta las mancuernas desde arriba | tipos de gente + documental | hecho |
 | 64 | viral-64 | POV: eres el whey del flaco (te echa en todo) | objeto que habla | en curso |
 | 65 | viral-65 | El Armario · cap. 13: el whey y la vegetal hacen las paces | microdrama (sigue al cap. 12) | en curso |
-| 66 | viral-66 | Expectativa vs realidad: el día después de pierna | expectativa/realidad | pendiente |
+| 66 | viral-66 | Expectativa vs realidad: el día después de pierna | expectativa/realidad | en curso |
 
 ## Reglas que no cambian
 

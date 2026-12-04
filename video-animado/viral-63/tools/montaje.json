@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym. Número trece: el que suelta las mancuernas desde arriba.",
+   "inicio": 0.12,
+   "fin": 4.76
+  },
+  {
+   "n": 2,
+   "texto": "Aquí lo vemos terminar su última repetición…",
+   "inicio": 5.0,
+   "fin": 7.8
+  },
+  {
+   "n": 3,
+   "texto": "Y en lugar de bajarlas… las suelta.",
+   "inicio": 8.04,
+   "fin": 10.14
+  },
+  {
+   "n": 4,
+   "texto": "Retumba el suelo. Se cae una botella. Alguien grita.",
+   "inicio": 10.38,
+   "fin": 13.55
+  },
+  {
+   "n": 5,
+   "texto": "Él, tranquilo: se mira en el espejo.",
+   "inicio": 13.79,
+   "fin": 15.91
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: acompaña el peso hasta el suelo. El suelo, y tus vecinos de máquina, te lo agradecerán.",
+   "inicio": 16.15,
+   "fin": 21.99
+  },
+  {
+   "n": 7,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 22.23,
+   "fin": 24.16
+  }
+ ],
+ "duracion": 24.71
+}

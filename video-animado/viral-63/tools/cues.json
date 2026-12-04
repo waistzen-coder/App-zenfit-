@@ -1,0 +1,131 @@
+{
+  "duracion": 24.7,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 2.03,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "Nº 13",
+      "dur": null
+    },
+    {
+      "t": 5,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 8.04,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 9.58,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -9,
+      "que": "¡PUM!",
+      "dur": null
+    },
+    {
+      "t": 10.38,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -13,
+      "que": "retumba",
+      "dur": 1
+    },
+    {
+      "t": 11.49,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -13,
+      "que": "la botella",
+      "dur": null
+    },
+    {
+      "t": 13.12,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -14,
+      "que": "grito",
+      "dur": null
+    },
+    {
+      "t": 14.03,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "tranquilo",
+      "dur": null
+    },
+    {
+      "t": 16.15,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 16.743,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 17.93,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 21.93,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 23.5,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 23.65,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "trece": 2.03,
+    "aqui": 5,
+    "ultima": 6.686,
+    "y1": 8.04,
+    "bajarlas": 8.78,
+    "suelta2": 9.53,
+    "retumba": 10.38,
+    "cae": 11.49,
+    "botella": 12.004,
+    "alguien": 12.69,
+    "grita": 13.12,
+    "tranquilo": 14.03,
+    "espejo": 15.365,
+    "consejo": 16.15,
+    "acompana": 16.743,
+    "hasta": 17.93,
+    "vecinos": 19.996,
+    "conoces": 22.23,
+    "etiquetalo": 23.4,
+    "fin": 24.16
+  }
+}
