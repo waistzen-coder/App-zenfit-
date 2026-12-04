@@ -53,6 +53,9 @@
       habla: rangos(a.habla),
       oculto: rangos(a.oculto),
       trota: rangos(a.trota),
+      bici: a.bici || null,
+      pedal: rangos(a.pedal),
+      cadencia: resolver(a.cadencia),
     };
     for (const [k, v] of Object.entries(ACT[id])) if (Array.isArray(v) && v.some((q) => q[0] == null || Number.isNaN(q[0]))) throw new Error(`actor ${id}: momento raro en ${k}`);
   }
@@ -72,7 +75,16 @@
       habla: dentro(A.habla, t), mx: mi ? mi[1] : 0.6, my: mi ? mi[2] ?? 0 : 0,
       temblor: Kd(t, A.temblor, 0), ojos: Kd(t, A.ojos, 1), globo: Kd(t, A.globo, 0), lean: Kd(t, A.lean, 0),
       oculto: dentro(A.oculto, t),
+      pedal: A.bici && dentro(A.pedal, t) ? { x: A.bici[0], y: A.bici[1], r: A.bici[2], f: fasePedal(A, t) } : null,
     };
+  }
+  // fase de los pedales: la integral de la cadencia (rad/s), para que cambie de ritmo sin saltos
+  function fasePedal(A, t) {
+    if (!A.cadencia.length) return t * 9;
+    let f = 0;
+    const dt = 1 / 60;
+    for (let u = 0; u < t; u += dt) f += Kd(u, A.cadencia, 9) * Math.min(dt, t - u);
+    return f;
   }
 
   // ── el bote que habla: caras y brazos (se pasa de una a otra en un instante) ──
@@ -153,7 +165,7 @@
       o: OBJ.map((o) => {
         const g = { root: $(`o${o.i}`) };
         const sub = (n) => document.getElementById(`o${o.i}-${n}`);
-        for (const n of ["in", "sello", "tacha", "nube", "fx", "txt", "bar", "cinta", "luna", "hora", "num", "hoja", "mov"]) if (sub(n)) g[n] = sub(n);
+        for (const n of ["in", "sello", "tacha", "nube", "fx", "txt", "bar", "cinta", "luna", "hora", "num", "hoja", "mov", "biela", "rueda"]) if (sub(n)) g[n] = sub(n);
         if (o.tipo === "botevivo") {
           g.b = {};
           for (const n of ["cuerpo", "sombra", "boca", "polvo", "telas", "ojoL", "ojoR", "pL", "pR", "cejaL", "cejaR", "brazoL", "brazoR"]) g.b[n] = $(`o${o.i}-${n}`);
@@ -354,6 +366,13 @@
             g.root.setAttribute("transform", `translate(${f2(m.x)} ${f2(m.y)}) scale(${f2(h.st.s)})`);
           }
         }
+      } else if (o.tipo === "bici") {
+        // bici de spinning: las bielas giran con los pedales de quien la monta, el volante va más rápido
+        setOp(g.root, t >= o.t0 && t < o.t1 ? 1 : 0);
+        const pd = o.quien && H[o.quien] ? H[o.quien].st.pedal : null;
+        const f = pd ? pd.f : 0;
+        if (g.biela) g.biela.setAttribute("transform", `rotate(${f2((f * 180) / Math.PI)})`);
+        if (g.rueda) g.rueda.setAttribute("transform", `rotate(${f2((f * 180 * 2.6) / Math.PI)})`);
       } else if (o.tipo === "cocina" || o.tipo === "confesionario" || o.tipo === "polea" || o.tipo === "pared") {
         setOp(g.root, 1);
       } else if (o.tipo === "calendario") {

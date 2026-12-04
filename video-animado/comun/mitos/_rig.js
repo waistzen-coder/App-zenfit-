@@ -127,7 +127,7 @@
     e.pelvis.setAttribute("d", `M${f2(-M.Ww / 2 - 2)} ${f2(hipY - 18)}h${f2(M.Ww + 4)}v40q0 14 -14 14h${f2(-M.Ww + 24)}q-14 0 -14 -14Z`);
     // piernas
     const legX = M.Ww * 0.26;
-    const lp = st.piernas || { L: 0, R: 0, kL: 0, kR: 0 };
+    const lp = st.pedal ? pedaleo(st, M, hipY, legX) : st.piernas || { L: 0, R: 0, kL: 0, kR: 0 };
     e.piernaL.setAttribute("transform", `translate(${f2(-legX)} ${f2(hipY + 6)}) rotate(${f2(-(sw + lp.L))})`);
     e.piernaR.setAttribute("transform", `translate(${f2(legX)} ${f2(hipY + 6)}) rotate(${f2(-(-sw + lp.R))})`);
     e.musloL.setAttribute("d", capsula(M.muslo, M.lw));
@@ -220,6 +220,22 @@
       return aMundo(st, x, y);
     };
     return { manoL: mano("L"), manoR: mano("R"), alto: -headY + M.R, cabeza: aMundo(st, 0, headY) };
+  }
+  // piernas que siguen los pedales de una bici: st.pedal = { x, y, f, r } (eje de los pedales en el mundo, fase en radianes,
+  // radio de la biela); cada pierna resuelve muslo y rodilla para llegar a su pedal (el de atrás va media vuelta por detrás)
+  function pedaleo(st, M, hipY, legX) {
+    const cx = ((st.pedal.x - st.x) * st.face) / st.s, cy = (st.pedal.y - st.y) / st.s;
+    const L1 = M.muslo, L2 = M.tibia + 2, r = st.pedal.r ?? 55;
+    const pierna = (hx, f) => {
+      const px = cx + Math.cos(f) * r - hx, py = cy + Math.sin(f) * r - (hipY + 6);
+      const d = clamp(Math.hypot(px, py), 20, L1 + L2 - 1);
+      const base = Math.atan2(px, py);
+      const a = Math.acos(clamp((L1 * L1 + d * d - L2 * L2) / (2 * L1 * d), -1, 1));
+      const k = Math.PI - Math.acos(clamp((L1 * L1 + L2 * L2 - d * d) / (2 * L1 * L2), -1, 1));
+      return [((base + a) * 180) / Math.PI, (k * 180) / Math.PI];
+    };
+    const [L, kL] = pierna(-legX, st.pedal.f + Math.PI), [R, kR] = pierna(legX, st.pedal.f);
+    return { L, R, kL, kR };
   }
   function parpadeo(t, seed) {
     // parpadea cada 2,6-4,2 s (determinista)

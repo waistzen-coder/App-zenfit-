@@ -1,0 +1,129 @@
+{
+  "duracion": 15.533333333333333,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.497,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "depende del bote",
+      "dur": null
+    },
+    {
+      "t": 2.665,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "tarjeta",
+      "dur": null
+    },
+    {
+      "t": 3.05,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila etiqueta",
+      "dur": null
+    },
+    {
+      "t": 4.534,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila gramos",
+      "dur": null
+    },
+    {
+      "t": 6.006,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila raso",
+      "dur": null
+    },
+    {
+      "t": 6.57,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -13,
+      "que": "¡no colmado!",
+      "dur": null
+    },
+    {
+      "t": 7.368,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -17,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 8.424,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "báscula",
+      "dur": null
+    },
+    {
+      "t": 9.64,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "3 g",
+      "dur": null
+    },
+    {
+      "t": 10.563,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 12.21,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "tres gramos",
+      "dur": null
+    },
+    {
+      "t": 13.463,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 14.49,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 14.64,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "que": 0.12,
+    "cacito": 1.16,
+    "depende": 1.497,
+    "bote": 2.066,
+    "mira": 2.665,
+    "etiqueta": 3.05,
+    "gramos1": 4.534,
+    "raso": 6.006,
+    "colmado": 6.57,
+    "no2": 7.368,
+    "bascula": 8.424,
+    "tres1": 9.64,
+    "lo": 10.563,
+    "constancia": 11.34,
+    "tres2": 12.21,
+    "otra": 13.763,
+    "comenta": 14.39,
+    "fin": 14.991
+  }
+}

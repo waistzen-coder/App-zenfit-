@@ -385,6 +385,8 @@ export async function construir(RAIZ, EP) {
           // maleta abierta en dos piezas: la tapa (detrás de lo que se mete) y la caja (delante)
           maletaTapa: `<g transform="skewX(-6)"><rect x="-110" y="-150" width="220" height="200" rx="22" fill="#B86305"/><rect x="-94" y="-134" width="188" height="168" rx="14" fill="#8A4A04"/><rect x="-94" y="-70" width="188" height="10" fill="#6E3B03"/></g><rect x="-104" y="40" width="208" height="40" rx="10" fill="#3A2206"/>`,
           maletaCaja: `<rect x="-110" y="60" width="220" height="190" rx="22" fill="#D97706"/><path d="M-96 66 Q-66 36 -36 66 Z" fill="#1D6BFF"/><path d="M34 66 Q64 40 96 66 Z" fill="#E85D75"/><rect x="-110" y="190" width="220" height="14" fill="#9A5A06"/><circle cx="-80" cy="250" r="14" fill="#1A1C20"/><circle cx="80" cy="250" r="14" fill="#1A1C20"/>`,
+          // báscula de cocina sujeta por debajo, con «3» en verde en la pantalla
+          bascula: `<rect x="-100" y="-62" width="200" height="14" rx="7" fill="#C9CDD3"/><rect x="-92" y="-50" width="184" height="50" rx="12" fill="#F4F5F7" stroke="#C9CDD3" stroke-width="4"/><rect x="-42" y="-42" width="84" height="34" rx="6" fill="#1B2430"/><path d="M-14 -36 H6 V-25 H-8 M6 -25 V-14 H-14" stroke="#3CFF8F" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="-15" r="3" fill="#3CFF8F"/>`,
           toalla: `<path d="M-70 -30 Q0 30 70 -30 L82 40 Q70 70 56 40 L50 0 Q0 40 -50 0 L-56 40 Q-70 70 -82 40 Z" fill="#F4F6F8" stroke="#C9CED6" stroke-width="5"/><path d="M-62 30 h20 M42 30 h20" stroke="${C.azul}" stroke-width="8"/>`,
         }[o.que];
         return `<g id="o${o.i}" opacity="0">${que}</g>`;
@@ -446,7 +448,7 @@ export async function construir(RAIZ, EP) {
         const h = 104 + L.length * (fs + 10);
         return `<g id="o${o.i}" opacity="0"><g transform="rotate(${o.rot ?? -2})"><rect x="${-w / 2}" y="${-h / 2}" width="${w}" height="${h}" rx="30" fill="#fff" filter="url(#sombra)"/>
           <circle cx="${-w / 2 + 58}" cy="${-h / 2 + 52}" r="30" fill="#E5E7EB"/>${icono("user-circle", -w / 2 + 58, -h / 2 + 52, 52, "#9CA3AF")}
-          ${txt(-w / 2 + 104, -h / 2 + 64, o.cabecera || "Respuesta a @usuario", 32, "#4B5563", 700, "start")}
+          ${txt(-w / 2 + 104, -h / 2 + 64, o.cabecera || "Respuesta a @usuario", 42, "#4B5563", 700, "start")}
           ${L.map((l, k) => txt(-w / 2 + 40, -h / 2 + 104 + fs * 0.82 + k * (fs + 10), l, fs, C.tinta, 900, "start")).join("")}</g></g>`;
       }
       case "confesionario": {
@@ -521,6 +523,20 @@ export async function construir(RAIZ, EP) {
             <rect id="o${o.i}-pa" x="-96" y="20" width="192" height="0" fill="#2A2F37"/>
             <rect id="o${o.i}-cejaL" x="-94" y="12" width="48" height="9" rx="4" fill="#C9CED6"/><rect id="o${o.i}-cejaR" x="46" y="12" width="48" height="9" rx="4" fill="#C9CED6"/>
             <ellipse id="o${o.i}-boca" cx="0" cy="74" rx="26" ry="4" fill="#111317"/></g>
+        </g></g>`;
+      }
+      case "bici": {
+        // bici de spinning (o.x = eje de los pedales, o.y = suelo; los pedales quedan 150 por encima del suelo);
+        // o.face -1 la pone mirando a la izquierda; sillín en x -60, manillar en x 200 (150 y 370 por encima del eje)
+        const rayos = [0, 60, 120].map((a) => `<rect x="-84" y="-5" width="168" height="10" rx="5" fill="#59616C" transform="rotate(${a})"/>`).join("");
+        return `<g id="o${o.i}" opacity="0"><g transform="translate(${o.x} ${o.y}) scale(${o.face || 1} 1)">
+          <rect x="-210" y="-24" width="190" height="24" rx="12" fill="#22262D"/><rect x="90" y="-24" width="210" height="24" rx="12" fill="#22262D"/>
+          <path d="M-115 -20 L-40 -150 M190 -20 L150 -150" stroke="#3A414B" stroke-width="26" stroke-linecap="round"/>
+          <g transform="translate(175 -160)"><circle r="98" fill="#1B1F25" stroke="${o.color || "#E4572E"}" stroke-width="12"/><g id="o${o.i}-rueda">${rayos}</g><circle r="18" fill="#9AA3AD"/></g>
+          <path d="M-40 -150 L-62 -282 M-40 -150 L60 -150 L150 -335 L150 -362" stroke="#3A414B" stroke-width="24" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="-118" y="-300" width="116" height="24" rx="12" fill="#111317"/>
+          <path d="M120 -370 H230" stroke="#111317" stroke-width="20" stroke-linecap="round"/>
+          <g transform="translate(0 -150)"><g id="o${o.i}-biela"><rect x="-60" y="-7" width="120" height="14" rx="7" fill="#9AA3AD"/><rect x="-74" y="-8" width="30" height="16" rx="5" fill="#111317"/><rect x="44" y="-8" width="30" height="16" rx="5" fill="#111317"/></g><circle r="22" fill="#2A2F37"/></g>
         </g></g>`;
       }
       case "mancuernavivo": {

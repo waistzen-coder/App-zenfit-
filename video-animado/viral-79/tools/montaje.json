@@ -1,0 +1,41 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Que cuánto es un cacito? Depende del bote.",
+   "inicio": 0.12,
+   "fin": 2.425
+  },
+  {
+   "n": 2,
+   "texto": "Mira la etiqueta: ahí pone cuántos gramos lleva.",
+   "inicio": 2.665,
+   "fin": 5.258
+  },
+  {
+   "n": 3,
+   "texto": "Llénalo raso… no colmado.",
+   "inicio": 5.498,
+   "fin": 7.128
+  },
+  {
+   "n": 4,
+   "texto": "¿No te fías? Usa una báscula de cocina: tres gramos.",
+   "inicio": 7.368,
+   "fin": 10.323
+  },
+  {
+   "n": 5,
+   "texto": "Lo que cuenta es la constancia: tres gramos, cada día.",
+   "inicio": 10.563,
+   "fin": 13.523
+  },
+  {
+   "n": 6,
+   "texto": "¿Otra duda? Comenta.",
+   "inicio": 13.763,
+   "fin": 14.991
+  }
+ ],
+ "duracion": 15.541
+}

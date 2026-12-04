@@ -1,0 +1,260 @@
+[
+ {
+  "text": "¿Que",
+  "start": 0.12,
+  "end": 0.48,
+  "frase": 1
+ },
+ {
+  "text": "cuánto",
+  "start": 0.49,
+  "end": 0.879,
+  "frase": 1
+ },
+ {
+  "text": "es",
+  "start": 0.889,
+  "end": 1.015,
+  "frase": 1
+ },
+ {
+  "text": "un",
+  "start": 1.025,
+  "end": 1.15,
+  "frase": 1
+ },
+ {
+  "text": "cacito?",
+  "start": 1.16,
+  "end": 1.487,
+  "frase": 1
+ },
+ {
+  "text": "Depende",
+  "start": 1.497,
+  "end": 1.884,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 1.894,
+  "end": 2.056,
+  "frase": 1
+ },
+ {
+  "text": "bote.",
+  "start": 2.066,
+  "end": 2.425,
+  "frase": 1
+ },
+ {
+  "text": "Mira",
+  "start": 2.665,
+  "end": 2.872,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 2.882,
+  "end": 3.04,
+  "frase": 2
+ },
+ {
+  "text": "etiqueta:",
+  "start": 3.05,
+  "end": 3.74,
+  "frase": 2
+ },
+ {
+  "text": "ahí",
+  "start": 3.75,
+  "end": 3.91,
+  "frase": 2
+ },
+ {
+  "text": "pone",
+  "start": 3.92,
+  "end": 4.18,
+  "frase": 2
+ },
+ {
+  "text": "cuántos",
+  "start": 4.19,
+  "end": 4.524,
+  "frase": 2
+ },
+ {
+  "text": "gramos",
+  "start": 4.534,
+  "end": 4.928,
+  "frase": 2
+ },
+ {
+  "text": "lleva.",
+  "start": 4.938,
+  "end": 5.258,
+  "frase": 2
+ },
+ {
+  "text": "Llénalo",
+  "start": 5.498,
+  "end": 5.996,
+  "frase": 3
+ },
+ {
+  "text": "raso…",
+  "start": 6.006,
+  "end": 6.322,
+  "frase": 3
+ },
+ {
+  "text": "no",
+  "start": 6.332,
+  "end": 6.56,
+  "frase": 3
+ },
+ {
+  "text": "colmado.",
+  "start": 6.57,
+  "end": 7.128,
+  "frase": 3
+ },
+ {
+  "text": "¿No",
+  "start": 7.368,
+  "end": 7.53,
+  "frase": 4
+ },
+ {
+  "text": "te",
+  "start": 7.54,
+  "end": 7.63,
+  "frase": 4
+ },
+ {
+  "text": "fías?",
+  "start": 7.64,
+  "end": 7.952,
+  "frase": 4
+ },
+ {
+  "text": "Usa",
+  "start": 7.962,
+  "end": 8.2,
+  "frase": 4
+ },
+ {
+  "text": "una",
+  "start": 8.21,
+  "end": 8.414,
+  "frase": 4
+ },
+ {
+  "text": "báscula",
+  "start": 8.424,
+  "end": 8.912,
+  "frase": 4
+ },
+ {
+  "text": "de",
+  "start": 8.922,
+  "end": 9.06,
+  "frase": 4
+ },
+ {
+  "text": "cocina:",
+  "start": 9.07,
+  "end": 9.63,
+  "frase": 4
+ },
+ {
+  "text": "tres",
+  "start": 9.64,
+  "end": 9.855,
+  "frase": 4
+ },
+ {
+  "text": "gramos.",
+  "start": 9.865,
+  "end": 10.323,
+  "frase": 4
+ },
+ {
+  "text": "Lo",
+  "start": 10.563,
+  "end": 10.64,
+  "frase": 5
+ },
+ {
+  "text": "que",
+  "start": 10.65,
+  "end": 10.8,
+  "frase": 5
+ },
+ {
+  "text": "cuenta",
+  "start": 10.81,
+  "end": 11.138,
+  "frase": 5
+ },
+ {
+  "text": "es",
+  "start": 11.148,
+  "end": 11.229,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 11.239,
+  "end": 11.33,
+  "frase": 5
+ },
+ {
+  "text": "constancia:",
+  "start": 11.34,
+  "end": 12.2,
+  "frase": 5
+ },
+ {
+  "text": "tres",
+  "start": 12.21,
+  "end": 12.447,
+  "frase": 5
+ },
+ {
+  "text": "gramos,",
+  "start": 12.457,
+  "end": 13.062,
+  "frase": 5
+ },
+ {
+  "text": "cada",
+  "start": 13.072,
+  "end": 13.29,
+  "frase": 5
+ },
+ {
+  "text": "día.",
+  "start": 13.3,
+  "end": 13.523,
+  "frase": 5
+ },
+ {
+  "text": "¿Otra",
+  "start": 13.763,
+  "end": 14.032,
+  "frase": 6
+ },
+ {
+  "text": "duda?",
+  "start": 14.042,
+  "end": 14.38,
+  "frase": 6
+ },
+ {
+  "text": "Comenta.",
+  "start": 14.39,
+  "end": 14.991,
+  "frase": 6
+ }
+]
