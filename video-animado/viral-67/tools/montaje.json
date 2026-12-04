@@ -1,0 +1,35 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Que si me puedes tomar con zumo? ¡Claro!",
+   "inicio": 0.12,
+   "fin": 2.255
+  },
+  {
+   "n": 2,
+   "texto": "Con agua, con zumo o en tu batido: como más te guste.",
+   "inicio": 2.495,
+   "fin": 5.407
+  },
+  {
+   "n": 3,
+   "texto": "Eso sí: remueve bien, que no queden grumos en el fondo.",
+   "inicio": 5.647,
+   "fin": 8.527
+  },
+  {
+   "n": 4,
+   "texto": "Lo que cuenta es la constancia: tres gramos, cada día.",
+   "inicio": 8.767,
+   "fin": 11.727
+  },
+  {
+   "n": 5,
+   "texto": "¿Otra duda? Comenta.",
+   "inicio": 11.967,
+   "fin": 13.195
+  }
+ ],
+ "duracion": 13.745
+}

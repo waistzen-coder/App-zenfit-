@@ -74,7 +74,7 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 64 | viral-64 | POV: eres el whey del flaco (te echa en todo) | objeto que habla | hecho |
 | 65 | viral-65 | El Armario · cap. 13: el whey y la vegetal hacen las paces | microdrama (sigue al cap. 12) | hecho |
 | 66 | viral-66 | Expectativa vs realidad: el día después de pierna | expectativa/realidad | hecho |
-| 67 | viral-67 | La creatina responde: «¿La puedo tomar con zumo?» | responder comentarios (ejemplo del 62) | en curso |
+| 67 | viral-67 | La creatina responde: «¿La puedo tomar con zumo?» | responder comentarios (ejemplo del 62) | hecho |
 | 68 | viral-68 | Tipos de gente del gym · Nº 14: el que hace curl en el rack de sentadilla | tipos de gente + documental | en curso |
 | 69 | viral-69 | POV: eres la cinta de correr (todos andan mirando el móvil) | objeto que habla | en curso |
 | 70 | viral-70 | El Armario · cap. 14: se pierde el cacito | microdrama (ejemplo del 65) | pendiente |

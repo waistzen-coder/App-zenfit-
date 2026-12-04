@@ -1,0 +1,120 @@
+{
+  "duracion": 13.733333333333333,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.82,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "¡claro!",
+      "dur": null
+    },
+    {
+      "t": 2.495,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "tarjeta",
+      "dur": null
+    },
+    {
+      "t": 2.621,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila agua",
+      "dur": null
+    },
+    {
+      "t": 3.12,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila zumo",
+      "dur": null
+    },
+    {
+      "t": 3.868,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila batido",
+      "dur": null
+    },
+    {
+      "t": 5.647,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -17,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 6.179,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "remueve",
+      "dur": null
+    },
+    {
+      "t": 7.556,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -13,
+      "que": "¡grumos!",
+      "dur": null
+    },
+    {
+      "t": 8.767,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 10.41,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "tres gramos",
+      "dur": null
+    },
+    {
+      "t": 11.667,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 12.69,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 12.84,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "claro": 1.82,
+    "con2": 2.495,
+    "agua": 2.621,
+    "zumo2": 3.12,
+    "batido": 3.868,
+    "guste": 4.995,
+    "eso": 5.647,
+    "remueve": 6.179,
+    "grumos": 7.556,
+    "lo": 8.767,
+    "constancia": 9.55,
+    "tres": 10.41,
+    "cada": 11.277,
+    "otra": 11.967,
+    "comenta": 12.59,
+    "fin": 13.195
+  }
+}
