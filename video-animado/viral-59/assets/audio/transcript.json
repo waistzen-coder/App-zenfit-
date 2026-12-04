@@ -1,0 +1,320 @@
+[
+ {
+  "text": "POV:",
+  "start": 0.12,
+  "end": 0.497,
+  "frase": 1
+ },
+ {
+  "text": "eres",
+  "start": 0.507,
+  "end": 0.761,
+  "frase": 1
+ },
+ {
+  "text": "un",
+  "start": 0.771,
+  "end": 0.914,
+  "frase": 1
+ },
+ {
+  "text": "bote",
+  "start": 0.924,
+  "end": 1.179,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 1.189,
+  "end": 1.3,
+  "frase": 1
+ },
+ {
+  "text": "creatina",
+  "start": 1.31,
+  "end": 1.818,
+  "frase": 1
+ },
+ {
+  "text": "recién",
+  "start": 1.828,
+  "end": 2.212,
+  "frase": 1
+ },
+ {
+  "text": "abierto.",
+  "start": 2.222,
+  "end": 2.713,
+  "frase": 1
+ },
+ {
+  "text": "El",
+  "start": 2.953,
+  "end": 3.02,
+  "frase": 2
+ },
+ {
+  "text": "flaco",
+  "start": 3.03,
+  "end": 3.38,
+  "frase": 2
+ },
+ {
+  "text": "quita",
+  "start": 3.39,
+  "end": 3.639,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 3.649,
+  "end": 3.73,
+  "frase": 2
+ },
+ {
+  "text": "precinto…",
+  "start": 3.74,
+  "end": 4.38,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 4.39,
+  "end": 4.488,
+  "frase": 2
+ },
+ {
+  "text": "busca",
+  "start": 4.498,
+  "end": 4.73,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 4.74,
+  "end": 4.93,
+  "frase": 2
+ },
+ {
+  "text": "cacito.",
+  "start": 4.94,
+  "end": 5.481,
+  "frase": 2
+ },
+ {
+  "text": "Mete",
+  "start": 5.721,
+  "end": 6.074,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 6.084,
+  "end": 6.31,
+  "frase": 3
+ },
+ {
+  "text": "cuchara.",
+  "start": 6.32,
+  "end": 6.789,
+  "frase": 3
+ },
+ {
+  "text": "Nada.",
+  "start": 6.799,
+  "end": 7.221,
+  "frase": 3
+ },
+ {
+  "text": "Mete",
+  "start": 7.461,
+  "end": 7.798,
+  "frase": 4
+ },
+ {
+  "text": "la",
+  "start": 7.808,
+  "end": 7.979,
+  "frase": 4
+ },
+ {
+  "text": "mano.",
+  "start": 7.989,
+  "end": 8.341,
+  "frase": 4
+ },
+ {
+  "text": "Nada.",
+  "start": 8.351,
+  "end": 8.781,
+  "frase": 4
+ },
+ {
+  "text": "Mete",
+  "start": 9.021,
+  "end": 9.318,
+  "frase": 5
+ },
+ {
+  "text": "el",
+  "start": 9.328,
+  "end": 9.434,
+  "frase": 5
+ },
+ {
+  "text": "brazo",
+  "start": 9.444,
+  "end": 9.87,
+  "frase": 5
+ },
+ {
+  "text": "hasta",
+  "start": 9.88,
+  "end": 10.29,
+  "frase": 5
+ },
+ {
+  "text": "el",
+  "start": 10.3,
+  "end": 10.395,
+  "frase": 5
+ },
+ {
+  "text": "codo…",
+  "start": 10.405,
+  "end": 10.662,
+  "frase": 5
+ },
+ {
+  "text": "y",
+  "start": 10.672,
+  "end": 10.732,
+  "frase": 5
+ },
+ {
+  "text": "sale",
+  "start": 10.742,
+  "end": 11.06,
+  "frase": 5
+ },
+ {
+  "text": "todo",
+  "start": 11.07,
+  "end": 11.29,
+  "frase": 5
+ },
+ {
+  "text": "blanco.",
+  "start": 11.3,
+  "end": 11.763,
+  "frase": 5
+ },
+ {
+  "text": "Truco:",
+  "start": 12.003,
+  "end": 12.37,
+  "frase": 6
+ },
+ {
+  "text": "cierra",
+  "start": 12.38,
+  "end": 12.708,
+  "frase": 6
+ },
+ {
+  "text": "bien",
+  "start": 12.718,
+  "end": 12.919,
+  "frase": 6
+ },
+ {
+  "text": "el",
+  "start": 12.929,
+  "end": 13.029,
+  "frase": 6
+ },
+ {
+  "text": "bote,",
+  "start": 13.039,
+  "end": 13.52,
+  "frase": 6
+ },
+ {
+  "text": "agítalo",
+  "start": 13.53,
+  "end": 13.984,
+  "frase": 6
+ },
+ {
+  "text": "un",
+  "start": 13.994,
+  "end": 14.09,
+  "frase": 6
+ },
+ {
+  "text": "poco…",
+  "start": 14.1,
+  "end": 14.409,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 14.419,
+  "end": 14.543,
+  "frase": 6
+ },
+ {
+  "text": "el",
+  "start": 14.553,
+  "end": 14.68,
+  "frase": 6
+ },
+ {
+  "text": "cacito",
+  "start": 14.69,
+  "end": 15.07,
+  "frase": 6
+ },
+ {
+  "text": "suele",
+  "start": 15.08,
+  "end": 15.36,
+  "frase": 6
+ },
+ {
+  "text": "subir",
+  "start": 15.37,
+  "end": 15.69,
+  "frase": 6
+ },
+ {
+  "text": "solo.",
+  "start": 15.7,
+  "end": 16.083,
+  "frase": 6
+ },
+ {
+  "text": "¿Te",
+  "start": 16.323,
+  "end": 16.47,
+  "frase": 7
+ },
+ {
+  "text": "ha",
+  "start": 16.48,
+  "end": 16.55,
+  "frase": 7
+ },
+ {
+  "text": "pasado?",
+  "start": 16.56,
+  "end": 17.03,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 17.04,
+  "end": 17.647,
+  "frase": 7
+ }
+]

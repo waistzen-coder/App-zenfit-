@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "POV: eres un bote de creatina recién abierto.",
+   "inicio": 0.12,
+   "fin": 2.713
+  },
+  {
+   "n": 2,
+   "texto": "El flaco quita el precinto… y busca el cacito.",
+   "inicio": 2.953,
+   "fin": 5.481
+  },
+  {
+   "n": 3,
+   "texto": "Mete la cuchara. Nada.",
+   "inicio": 5.721,
+   "fin": 7.221
+  },
+  {
+   "n": 4,
+   "texto": "Mete la mano. Nada.",
+   "inicio": 7.461,
+   "fin": 8.781
+  },
+  {
+   "n": 5,
+   "texto": "Mete el brazo hasta el codo… y sale todo blanco.",
+   "inicio": 9.021,
+   "fin": 11.763
+  },
+  {
+   "n": 6,
+   "texto": "Truco: cierra bien el bote, agítalo un poco… y el cacito suele subir solo.",
+   "inicio": 12.003,
+   "fin": 16.083
+  },
+  {
+   "n": 7,
+   "texto": "¿Te ha pasado? Comenta.",
+   "inicio": 16.323,
+   "fin": 17.647
+  }
+ ],
+ "duracion": 18.197
+}

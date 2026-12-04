@@ -1,0 +1,98 @@
+// Vídeo viral 59: «POV: eres un bote de creatina recién abierto (¿y el cacito?)». El bote cuenta cómo el flaco quita
+// el precinto y busca el cacito: mete la cuchara, nada; mete la mano, nada; mete el brazo hasta el codo y sale todo
+// blanco. Truco: cierra bien el bote, agítalo un poco y el cacito suele subir solo. Sin declaraciones de salud.
+export default {
+  numero: 59,
+  palabras: {
+    pov: ["POV"], elflaco: ["flaco"], precinto: ["precinto"], busca: ["busca"], mete1: ["Mete", 1], nada1: ["Nada", 1],
+    mete2: ["Mete", 2], mano: ["mano"], nada2: ["Nada", 2], mete3: ["Mete", 3], brazo: ["brazo"], blanco: ["blanco"],
+    truco: ["Truco"], cierra: ["cierra"], agitalo: ["agítalo"], suele: ["suele"], subir: ["subir"], te: ["Te"], comenta: ["Comenta"],
+    fin: ["Comenta", 1, "fin"],
+  },
+  clave: ["pov", "creatina", "abierto", "precinto", "cacito", "cuchara", "nada", "mano", "brazo", "codo", "blanco", "truco", "cierra", "agitalo", "subir", "comenta"],
+
+  cam: [
+    [0, 5880, 1290, 1.5],
+    [["elflaco", -0.02], 5880, 1286, 1.55, "s"],
+    [["elflaco", 0], 6010, 1200, 1.2, "step"],
+    [["brazo", -0.02], 6010, 1196, 1.24, "s"],
+    [["brazo", 0], 5900, 1320, 1.6, "step"],
+    [["truco", -0.25], 5900, 1316, 1.64, "s"],
+    [["truco", 0.2], 5990, 1040, 0.9, "io3"],
+    [["te", -0.3], 5990, 1036, 0.93, "s"],
+    [["te", 0.15], 5990, 1107, 0.97, "io3"],
+    [["fin", 0.5], 5990, 1106, 0.99, "s"],
+  ],
+  sacudidas: [["blanco", 0.05, 6]],
+
+  actores: {
+    flaco: {
+      m: 0,
+      x: [[0, 6520], [["elflaco", -0.3], 6520], [["elflaco", 0.45], 6200, "io"], [["mete1", -0.1], 6200], [["mete1", 0.35], 6070, "io"], [["brazo", -0.1], 6070], [["brazo", 0.25], 6000, "io"], [["truco", 0], 6000], [["truco", 0.5], 6130, "io"]],
+      face: [[0, -1]],
+      trota: [[["elflaco", -0.3], ["elflaco", 0.45]], [["mete1", -0.1], ["mete1", 0.35]], [["truco", 0], ["truco", 0.5]]],
+      lean: [[0, 0], [["brazo", 0], 0], [["brazo", 0.3], 12, "io"], [["blanco", 0], 12], [["blanco", 0.25], 0, "back"]],
+      pose: [[0, "reposo"], [["busca", 0], "reposo"], [["busca", 0.15], "explica", "back"], [["mete1", 0.2], "explica"], [["mete1", 0.4], "senala", "io"],
+        [["nada1", 0], "senala"], [["nada1", 0.15], "manos", "back"], [["mete2", 0], "manos"], [["mete2", 0.2], "senala", "io"],
+        [["nada2", 0], "senala"], [["nada2", 0.15], "manos", "back"], [["mete3", 0], "manos"], [["mete3", 0.2], "senala", "io"],
+        [["blanco", 0], "senala"], [["blanco", 0.15], "miedo", "back"], [["truco", 0], "miedo"], [["truco", 0.3], "reposo", "io"],
+        [["subir", -0.1], "reposo"], [["subir", 0.15], "alto", "back"], [["te", 0], "alto"], [["te", 0.25], "reposo", "io"]],
+      gesto: [[0, "neutro"], ["precinto", "sonrisa"], ["busca", "ceja"], ["nada1", "pena"], ["mete2", "esfuerzo"], ["nada2", "pena"], ["mete3", "esfuerzo"],
+        ["blanco", "wow"], ["truco", "sonrisa"], ["subir", "orgullo"], ["te", "sonrisa"]],
+      mira: [[0, 0.4, 0.3], ["busca", 0.8, 0.6], ["truco", 0.3, 0.2], ["subir", 0.4, -0.6], ["te", 0.3, 0.1]],
+    },
+  },
+
+  objetos: [
+    { tipo: "cocina", x: 5200, t0: -1 },
+    {
+      tipo: "botevivo", x: 5820, y: 1500, s: 0.8, alto: 100, t0: -1,
+      saltos: ["subir"],
+      emo: [[0, "alegre"], ["precinto", "sorpresa"], ["busca", "alegre"], ["mete1", "seria"], ["nada1", "aburrida"], ["mete2", "sorpresa"], ["nada2", "aburrida"],
+        ["mete3", "enfadada"], ["blanco", "sorpresa"], ["truco", "alegre"], ["subir", "feliz"], ["te", "alegre"]],
+      brazos: [[0, "saludo"], ["elflaco", "abajo"], ["mete1", "jarras"], ["mete3", "arriba"], ["blanco", "abiertos"], ["truco", "dedo"], ["agitalo", "arriba"], ["subir", "posa"], ["te", "saludo"]],
+      temblor: [[0, 0], [["mete3", 0.1], 0], [["mete3", 0.4], 0.6], [["blanco", 0.3], 0.6], [["blanco", 0.6], 0], [["agitalo", 0], 0], [["agitalo", 0.1], 1], [["suele", -0.1], 1], [["suele", 0.1], 0]],
+      rot: [[0, 0], [["agitalo", 0], 0], [["agitalo", 0.15], -10], [["agitalo", 0.35], 10], [["agitalo", 0.55], -10], [["agitalo", 0.75], 10], [["agitalo", 0.95], 0]],
+      saluda: [[["te", 0.2], "fin"]],
+      mira: [[0, 0, 0.2], ["elflaco", 1, 0.1], ["truco", 0, 0.2], ["subir", 1, -0.2], ["te", 0, 0.2]],
+    },
+    { tipo: "icono", x: 5820, y: 1125, icono: "seal-check", color: "#22C55E", size: 110, t0: "precinto", t1: ["busca", -0.05] },
+    { tipo: "icono", quien: "flaco", mano: "R", icono: "magnifying-glass", color: "#F4F5F7", size: 100, t0: "busca", t1: ["mete1", 0.3] },
+    { tipo: "icono", x: 5820, y: 1125, icono: "hand-grabbing", color: "#F2C9A0", size: 110, tiembla: true, t0: "mano", t1: ["nada2", -0.02] },
+    { tipo: "flash", x: 5820, y: 1330, t0: "blanco" },
+    { tipo: "cacitos", quien: "flaco", n: 1, t0: "subir", t1: ["te", -0.05] },
+    { tipo: "pildora", x: 5880, y: 1100, texto: "POV: BOTE RECIÉN ABIERTO", icono: "jar", color: "#1D6BFF", t0: -1, t1: ["elflaco", -0.05], size: 30 },
+    { tipo: "pildora", x: 6010, y: 1010, texto: "¿Y EL CACITO?", icono: "magnifying-glass", color: "#1D6BFF", t0: "busca", t1: ["mete1", -0.05], size: 48 },
+    { tipo: "pildora", x: 6010, y: 1010, texto: "NADA", icono: "x-circle", color: "#EF4444", t0: "nada1", t1: ["mete2", -0.05], size: 56 },
+    { tipo: "pildora", x: 6010, y: 1010, texto: "NADA (OTRA VEZ)", icono: "x-circle", color: "#EF4444", t0: "nada2", t1: ["mete3", -0.05], size: 46 },
+    { tipo: "pildora", x: 5900, y: 1055, texto: "SALE TODO BLANCO", icono: "snowflake", color: "#3BA4F6", t0: "blanco", t1: ["truco", -0.05], size: 36 },
+  ],
+  tarjeta: {
+    x: 5490, y: 496, w: 1000, t0: "truco", hasta: "te", cierra: ["te", -0.3], titulo: "TRUCO", iconoTitulo: "lightbulb",
+    filas: [
+      { t: "cierra", icono: "lock-simple", color: "#1D6BFF", texto: "CIERRA BIEN EL BOTE", size: 54 },
+      { t: "agitalo", icono: "vibrate", color: "#F59E0B", texto: "AGÍTALO UN POCO", size: 56 },
+      { t: "suele", icono: "arrow-fat-up", color: "#22C55E", texto: "EL CACITO SUELE SUBIR", size: 50 },
+    ],
+  },
+  cta: { t: ["te", -0.05], siguenos: "comenta", x: 5990, y: 854, titulo: "¿TE HA PASADO?", icono: "chat-circle-dots", boton: ["ENVIAR", "ENVIADO"], ejemplo: "¡estaba en el fondo!" },
+
+  sfx: [
+    ["precinto", "click-2", -12, "precinto"],
+    ["busca", "pop-2", -14, "¿y el cacito?"],
+    ["mete1", "whoosh-1", -17, "la cuchara"],
+    ["nada1", "boing", -14, "nada"],
+    ["mete2", "whoosh-1", -17, "la mano"],
+    ["nada2", "boing", -13, "nada otra vez"],
+    ["brazo", "whoosh-3", -16, "el brazo"],
+    ["blanco", "pop-3", -12, "puf"],
+    ["truco", "pop-1", -11, "truco"],
+    ["cierra", "pop-2", -14, "fila cierra"],
+    ["agitalo", "pop-2", -14, "fila agita"],
+    ["suele", "pop-2", -14, "fila sube"],
+    ["subir", "campanilla", -15, "¡el cacito!"],
+    [["te", -0.3], "whoosh-3", -13, "llamada"],
+    [["comenta", 0.1], "pop-1", -13, "la mano"],
+    [["comenta", 0.25], "click-1", -8, "ENVIAR"],
+  ],
+};
