@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym. Número diez: el que canta con los cascos puestos.",
+   "inicio": 0.12,
+   "fin": 4.56
+  },
+  {
+   "n": 2,
+   "texto": "Aquí lo vemos, convencido de que nadie le oye.",
+   "inicio": 4.8,
+   "fin": 7.38
+  },
+  {
+   "n": 3,
+   "texto": "Primero, tararea bajito…",
+   "inicio": 7.62,
+   "fin": 9.41
+  },
+  {
+   "n": 4,
+   "texto": "…luego, el estribillo a pleno pulmón.",
+   "inicio": 9.65,
+   "fin": 11.94
+  },
+  {
+   "n": 5,
+   "texto": "El resto del gimnasio ya se sabe la canción.",
+   "inicio": 12.18,
+   "fin": 15.11
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: si llevas cascos, canta por dentro.",
+   "inicio": 15.35,
+   "fin": 18.2
+  },
+  {
+   "n": 7,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 18.44,
+   "fin": 20.37
+  }
+ ],
+ "duracion": 20.92
+}

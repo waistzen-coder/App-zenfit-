@@ -1,0 +1,314 @@
+[
+ {
+  "text": "Tipos",
+  "start": 0.12,
+  "end": 0.47,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.48,
+  "end": 0.595,
+  "frase": 1
+ },
+ {
+  "text": "gente",
+  "start": 0.605,
+  "end": 0.931,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 0.941,
+  "end": 1.134,
+  "frase": 1
+ },
+ {
+  "text": "gym.",
+  "start": 1.144,
+  "end": 1.358,
+  "frase": 1
+ },
+ {
+  "text": "Número",
+  "start": 1.368,
+  "end": 1.77,
+  "frase": 1
+ },
+ {
+  "text": "diez:",
+  "start": 1.78,
+  "end": 2.329,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 2.339,
+  "end": 2.51,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 2.52,
+  "end": 2.67,
+  "frase": 1
+ },
+ {
+  "text": "canta",
+  "start": 2.68,
+  "end": 3.06,
+  "frase": 1
+ },
+ {
+  "text": "con",
+  "start": 3.07,
+  "end": 3.267,
+  "frase": 1
+ },
+ {
+  "text": "los",
+  "start": 3.277,
+  "end": 3.529,
+  "frase": 1
+ },
+ {
+  "text": "cascos",
+  "start": 3.539,
+  "end": 3.969,
+  "frase": 1
+ },
+ {
+  "text": "puestos.",
+  "start": 3.979,
+  "end": 4.56,
+  "frase": 1
+ },
+ {
+  "text": "Aquí",
+  "start": 4.8,
+  "end": 4.996,
+  "frase": 2
+ },
+ {
+  "text": "lo",
+  "start": 5.006,
+  "end": 5.12,
+  "frase": 2
+ },
+ {
+  "text": "vemos,",
+  "start": 5.13,
+  "end": 5.68,
+  "frase": 2
+ },
+ {
+  "text": "convencido",
+  "start": 5.69,
+  "end": 6.299,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 6.309,
+  "end": 6.45,
+  "frase": 2
+ },
+ {
+  "text": "que",
+  "start": 6.46,
+  "end": 6.558,
+  "frase": 2
+ },
+ {
+  "text": "nadie",
+  "start": 6.568,
+  "end": 6.886,
+  "frase": 2
+ },
+ {
+  "text": "le",
+  "start": 6.896,
+  "end": 7.096,
+  "frase": 2
+ },
+ {
+  "text": "oye.",
+  "start": 7.106,
+  "end": 7.38,
+  "frase": 2
+ },
+ {
+  "text": "Primero,",
+  "start": 7.62,
+  "end": 8.24,
+  "frase": 3
+ },
+ {
+  "text": "tararea",
+  "start": 8.25,
+  "end": 8.712,
+  "frase": 3
+ },
+ {
+  "text": "bajito…",
+  "start": 8.722,
+  "end": 9.41,
+  "frase": 3
+ },
+ {
+  "text": "…luego,",
+  "start": 9.65,
+  "end": 10.192,
+  "frase": 4
+ },
+ {
+  "text": "el",
+  "start": 10.202,
+  "end": 10.326,
+  "frase": 4
+ },
+ {
+  "text": "estribillo",
+  "start": 10.336,
+  "end": 11.009,
+  "frase": 4
+ },
+ {
+  "text": "a",
+  "start": 11.019,
+  "end": 11.13,
+  "frase": 4
+ },
+ {
+  "text": "pleno",
+  "start": 11.14,
+  "end": 11.46,
+  "frase": 4
+ },
+ {
+  "text": "pulmón.",
+  "start": 11.47,
+  "end": 11.94,
+  "frase": 4
+ },
+ {
+  "text": "El",
+  "start": 12.18,
+  "end": 12.322,
+  "frase": 5
+ },
+ {
+  "text": "resto",
+  "start": 12.332,
+  "end": 12.693,
+  "frase": 5
+ },
+ {
+  "text": "del",
+  "start": 12.703,
+  "end": 12.895,
+  "frase": 5
+ },
+ {
+  "text": "gimnasio",
+  "start": 12.905,
+  "end": 13.517,
+  "frase": 5
+ },
+ {
+  "text": "ya",
+  "start": 13.527,
+  "end": 13.681,
+  "frase": 5
+ },
+ {
+  "text": "se",
+  "start": 13.691,
+  "end": 13.87,
+  "frase": 5
+ },
+ {
+  "text": "sabe",
+  "start": 13.88,
+  "end": 14.246,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 14.256,
+  "end": 14.47,
+  "frase": 5
+ },
+ {
+  "text": "canción.",
+  "start": 14.48,
+  "end": 15.11,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 15.35,
+  "end": 15.94,
+  "frase": 6
+ },
+ {
+  "text": "si",
+  "start": 15.95,
+  "end": 16.119,
+  "frase": 6
+ },
+ {
+  "text": "llevas",
+  "start": 16.129,
+  "end": 16.542,
+  "frase": 6
+ },
+ {
+  "text": "cascos,",
+  "start": 16.552,
+  "end": 17.36,
+  "frase": 6
+ },
+ {
+  "text": "canta",
+  "start": 17.37,
+  "end": 17.606,
+  "frase": 6
+ },
+ {
+  "text": "por",
+  "start": 17.616,
+  "end": 17.762,
+  "frase": 6
+ },
+ {
+  "text": "dentro.",
+  "start": 17.772,
+  "end": 18.2,
+  "frase": 6
+ },
+ {
+  "text": "¿Conoces",
+  "start": 18.44,
+  "end": 18.935,
+  "frase": 7
+ },
+ {
+  "text": "a",
+  "start": 18.945,
+  "end": 19.107,
+  "frase": 7
+ },
+ {
+  "text": "alguno?",
+  "start": 19.117,
+  "end": 19.6,
+  "frase": 7
+ },
+ {
+  "text": "Etiquétalo.",
+  "start": 19.61,
+  "end": 20.37,
+  "frase": 7
+ }
+]

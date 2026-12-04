@@ -55,9 +55,9 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 45 | viral-45 | Expectativa vs realidad: el batido de proteínas casero | expectativa/realidad | hecho |
 | 46 | viral-46 | La creatina responde: «¿Hay que descansar de tomarla?» | responder comentarios | hecho |
 | 47 | viral-47 | La creatina responde: «¿Puedo tomarla con el pre-entreno?» | responder comentarios (lo pidieron en el 46) | hecho |
-| 48 | viral-48 | Tipos de gente del gym · Nº 10: el que canta con los cascos puestos | tipos de gente + documental | en curso |
-| 49 | viral-49 | POV: eres la botella de agua del flaco (siempre se queda en casa) | objeto que habla | pendiente |
-| 50 | viral-50 | Expectativa vs realidad: entrenar en casa | expectativa/realidad | pendiente |
+| 48 | viral-48 | Tipos de gente del gym · Nº 10: el que canta con los cascos puestos | tipos de gente + documental | hecho |
+| 49 | viral-49 | POV: eres la botella de agua del flaco (siempre se queda en casa) | objeto que habla | en curso |
+| 50 | viral-50 | Expectativa vs realidad: entrenar en casa | expectativa/realidad | en curso |
 | 51 | viral-51 | El Armario · cap. 10: el pre-entreno quiere ser el favorito | microdrama | pendiente |
 
 ## Reglas que no cambian

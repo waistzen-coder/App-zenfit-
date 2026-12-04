@@ -1,0 +1,127 @@
+{
+  "duracion": 20.933333333333334,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 2.68,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "el que canta",
+      "dur": null
+    },
+    {
+      "t": 4.8,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 6.568,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "nadie me oye",
+      "dur": null
+    },
+    {
+      "t": 8.25,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -17,
+      "que": "tarareo",
+      "dur": null
+    },
+    {
+      "t": 9.65,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 10.336,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -12,
+      "que": "estribillo",
+      "dur": 1.2
+    },
+    {
+      "t": 12.332,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -16,
+      "que": "todos",
+      "dur": null
+    },
+    {
+      "t": 13.88,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "se la saben",
+      "dur": null
+    },
+    {
+      "t": 15.35,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 17.37,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "canta por dentro",
+      "dur": null
+    },
+    {
+      "t": 18.14,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 19.71,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 19.86,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "gym1": 1.144,
+    "diez": 1.78,
+    "canta1": 2.68,
+    "cascos1": 3.539,
+    "aqui": 4.8,
+    "nadie": 6.568,
+    "oye": 7.106,
+    "primero": 7.62,
+    "tararea": 8.25,
+    "bajito": 8.722,
+    "luego": 9.65,
+    "estribillo": 10.336,
+    "pulmon": 11.47,
+    "resto": 12.332,
+    "sabe": 13.88,
+    "cancion": 14.48,
+    "consejo": 15.35,
+    "llevas": 16.129,
+    "canta2": 17.37,
+    "dentro": 17.772,
+    "conoces": 18.44,
+    "etiquetalo": 19.61,
+    "fin": 20.37
+  }
+}
