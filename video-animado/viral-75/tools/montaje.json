@@ -1,0 +1,53 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Anteriormente, en El Armario: el whey encontró su cacito.",
+   "inicio": 0.12,
+   "fin": 3.459
+  },
+  {
+   "n": 2,
+   "texto": "Hoy… ha llegado un paquete.",
+   "inicio": 3.699,
+   "fin": 5.159
+  },
+  {
+   "n": 3,
+   "texto": "¿Un bote nuevo? ¿Quién será?",
+   "inicio": 5.399,
+   "fin": 7.149
+  },
+  {
+   "n": 4,
+   "texto": "¡Hola a todos! Soy creatina.",
+   "inicio": 7.389,
+   "fin": 9.001
+  },
+  {
+   "n": 5,
+   "texto": "¿Otra creatina? ¿Me vais a cambiar?",
+   "inicio": 9.241,
+   "fin": 11.172
+  },
+  {
+   "n": 6,
+   "texto": "Tranquila: soy de repuesto, para cuando te acabes.",
+   "inicio": 11.412,
+   "fin": 14.002
+  },
+  {
+   "n": 7,
+   "texto": "…¿Cuando me acabe?",
+   "inicio": 14.242,
+   "fin": 15.292
+  },
+  {
+   "n": 8,
+   "texto": "Esto se pone interesante. ¿Qué debería pasar en el próximo capítulo? Comenta.",
+   "inicio": 15.532,
+   "fin": 20.032
+  }
+ ],
+ "duracion": 20.582
+}
