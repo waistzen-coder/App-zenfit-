@@ -527,17 +527,36 @@ export async function construir(RAIZ, EP) {
       }
       case "bici": {
         // bici de spinning (o.x = eje de los pedales, o.y = suelo; los pedales quedan 150 por encima del suelo);
-        // o.face -1 la pone mirando a la izquierda; sillín en x -60, manillar en x 200 (150 y 370 por encima del eje)
+        // o.face -1 la pone mirando a la izquierda; sillín en x -60 a 262 del suelo, manillar en x 120-230 a 370
         const rayos = [0, 60, 120].map((a) => `<rect x="-84" y="-5" width="168" height="10" rx="5" fill="#59616C" transform="rotate(${a})"/>`).join("");
         return `<g id="o${o.i}" opacity="0"><g transform="translate(${o.x} ${o.y}) scale(${o.face || 1} 1)">
           <rect x="-210" y="-24" width="190" height="24" rx="12" fill="#22262D"/><rect x="90" y="-24" width="210" height="24" rx="12" fill="#22262D"/>
           <path d="M-115 -20 L-40 -150 M190 -20 L150 -150" stroke="#3A414B" stroke-width="26" stroke-linecap="round"/>
           <g transform="translate(175 -160)"><circle r="98" fill="#1B1F25" stroke="${o.color || "#E4572E"}" stroke-width="12"/><g id="o${o.i}-rueda">${rayos}</g><circle r="18" fill="#9AA3AD"/></g>
-          <path d="M-40 -150 L-62 -282 M-40 -150 L60 -150 L150 -335 L150 -362" stroke="#3A414B" stroke-width="24" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-          <rect x="-118" y="-300" width="116" height="24" rx="12" fill="#111317"/>
+          <path d="M-40 -150 L-58 -250 M-40 -150 L60 -150 L150 -335 L150 -362" stroke="#3A414B" stroke-width="24" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="-118" y="-262" width="116" height="24" rx="12" fill="#111317"/>
           <path d="M120 -370 H230" stroke="#111317" stroke-width="20" stroke-linecap="round"/>
           <g transform="translate(0 -150)"><g id="o${o.i}-biela"><rect x="-60" y="-7" width="120" height="14" rx="7" fill="#9AA3AD"/><rect x="-74" y="-8" width="30" height="16" rx="5" fill="#111317"/><rect x="44" y="-8" width="30" height="16" rx="5" fill="#111317"/></g><circle r="22" fill="#2A2F37"/></g>
         </g></g>`;
+      }
+      case "esterilla": {
+        // esterilla enrollada de pie (o.y = suelo, 460 de alto) con cara; misma cara y animación que el banco y la mancuerna
+        const c = o.color || "#8B5CF6", cs = o.colorOscuro || "#5B21B6";
+        return `<g id="o${o.i}" opacity="0"><g id="o${o.i}-mov"><g transform="translate(${o.x} ${o.y}) scale(${o.s || 1})">
+          <ellipse cx="0" cy="0" rx="150" ry="18" fill="#000" opacity="0.25"/>
+          <rect x="-110" y="-460" width="220" height="460" rx="40" fill="${c}"/>
+          <rect x="-96" y="-440" width="34" height="420" rx="17" fill="#fff" opacity="0.14"/><rect x="66" y="-440" width="34" height="420" rx="17" fill="#000" opacity="0.14"/>
+          <ellipse cx="0" cy="-460" rx="110" ry="30" fill="${cs}"/>
+          <path d="M-4 -460 a5 4 0 1 1 10 0 a14 9 0 1 1 -26 0 a28 16 0 1 1 54 0 a44 24 0 1 1 -86 0" stroke="${c}" stroke-width="7" fill="none"/>
+          <rect x="-112" y="-412" width="224" height="24" fill="#2A2F37"/><rect x="-112" y="-84" width="224" height="24" fill="#2A2F37"/>
+          <g transform="translate(0 -320)"><g id="o${o.i}-pad">
+            <circle cx="-70" cy="44" r="26" fill="#fff"/><circle cx="70" cy="44" r="26" fill="#fff"/>
+            <circle id="o${o.i}-pL" cx="-70" cy="46" r="12" fill="#111317"/><circle id="o${o.i}-pR" cx="70" cy="46" r="12" fill="#111317"/>
+            <rect id="o${o.i}-pa" x="-100" y="16" width="200" height="0" fill="${c}"/>
+            <rect id="o${o.i}-cejaL" x="-96" y="2" width="52" height="11" rx="5" fill="${cs}"/><rect id="o${o.i}-cejaR" x="44" y="2" width="52" height="11" rx="5" fill="${cs}"/>
+            <ellipse id="o${o.i}-boca" cx="0" cy="94" rx="34" ry="4" fill="#2A0718"/>
+          </g></g>
+        </g></g></g>`;
       }
       case "mancuernavivo": {
         // mancuerna hexagonal de 10 kg con cara en el disco de delante (o.y = suelo); misma cara y animación que el banco

@@ -1,0 +1,53 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "POV: eres la esterilla del flaco.",
+   "inicio": 0.12,
+   "fin": 1.956
+  },
+  {
+   "n": 2,
+   "texto": "Me compró en enero… con muchísima ilusión.",
+   "inicio": 2.196,
+   "fin": 4.646
+  },
+  {
+   "n": 3,
+   "texto": "Desde entonces: enrollada, en un rincón.",
+   "inicio": 4.886,
+   "fin": 7.256
+  },
+  {
+   "n": 4,
+   "texto": "Un año viéndole hacer scroll… de vídeos de abdominales.",
+   "inicio": 7.496,
+   "fin": 10.579
+  },
+  {
+   "n": 5,
+   "texto": "Hoy me ha mirado. ¡Me ha cogido! ¡Por fin!",
+   "inicio": 10.819,
+   "fin": 12.889
+  },
+  {
+   "n": 6,
+   "texto": "…Solo me ha cambiado de sitio.",
+   "inicio": 13.129,
+   "fin": 14.816
+  },
+  {
+   "n": 7,
+   "texto": "Consejo: deja la esterilla a la vista, y empieza con cinco minutos al día.",
+   "inicio": 15.056,
+   "fin": 19.476
+  },
+  {
+   "n": 8,
+   "texto": "¿Te ha pasado? Comenta.",
+   "inicio": 19.716,
+   "fin": 21.084
+  }
+ ],
+ "duracion": 21.634
+}

@@ -1,0 +1,171 @@
+{
+  "duracion": 21.633333333333333,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.12,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -14,
+      "que": "pov",
+      "dur": null
+    },
+    {
+      "t": 2.33,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "enero",
+      "dur": null
+    },
+    {
+      "t": 4.04,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "¡qué ilusión!",
+      "dur": null
+    },
+    {
+      "t": 4.886,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -15,
+      "que": "desde entonces",
+      "dur": null
+    },
+    {
+      "t": 6.875,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "en un rincón",
+      "dur": null
+    },
+    {
+      "t": 7.496,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 7.627,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "365 días",
+      "dur": null
+    },
+    {
+      "t": 8.688,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -13,
+      "que": "scroll",
+      "dur": null
+    },
+    {
+      "t": 9.811,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -14,
+      "que": "vídeos de abdominales",
+      "dur": null
+    },
+    {
+      "t": 11.284,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "¡me ha mirado!",
+      "dur": null
+    },
+    {
+      "t": 12.003,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -15,
+      "que": "la coge",
+      "dur": null
+    },
+    {
+      "t": 12.32,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -14,
+      "que": "¡por fin!",
+      "dur": null
+    },
+    {
+      "t": 14.39,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -12,
+      "que": "la deja",
+      "dur": null
+    },
+    {
+      "t": 15.056,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 16.76,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila vista",
+      "dur": null
+    },
+    {
+      "t": 18.1,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila cinco minutos",
+      "dur": null
+    },
+    {
+      "t": 19.416,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 20.56,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 20.71,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "pov": 0.12,
+    "compro": 2.33,
+    "enero": 2.913,
+    "ilusion": 4.04,
+    "desde": 4.886,
+    "enrollada": 5.933,
+    "rincon": 6.875,
+    "un2": 7.496,
+    "ano": 7.627,
+    "scroll": 8.688,
+    "abdominales": 9.811,
+    "hoy": 10.819,
+    "mirado": 11.284,
+    "cogido": 11.953,
+    "por": 12.32,
+    "solo": 13.129,
+    "cambiado": 13.76,
+    "sitio": 14.29,
+    "consejo": 15.056,
+    "deja": 15.656,
+    "vista": 16.76,
+    "cinco": 18.1,
+    "te": 19.716,
+    "comenta": 20.46,
+    "fin": 21.084
+  }
+}
