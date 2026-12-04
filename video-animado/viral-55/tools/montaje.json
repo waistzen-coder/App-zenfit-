@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Anteriormente, en El Armario: el flaco eligió a la creatina.",
+   "inicio": 0.12,
+   "fin": 3.6
+  },
+  {
+   "n": 2,
+   "texto": "Hoy, el whey está celoso.",
+   "inicio": 3.84,
+   "fin": 5.43
+  },
+  {
+   "n": 3,
+   "texto": "Tres días seguidos con la creatina… ¿y yo qué?",
+   "inicio": 5.67,
+   "fin": 8.24
+  },
+  {
+   "n": 4,
+   "texto": "Pero entonces, el flaco vuelve del gimnasio… y coge el whey.",
+   "inicio": 8.48,
+   "fin": 11.91
+  },
+  {
+   "n": 5,
+   "texto": "¡Batido de chocolate! ¡Me ha elegido a mí!",
+   "inicio": 12.15,
+   "fin": 14.52
+  },
+  {
+   "n": 6,
+   "texto": "Aquí no hay favoritos: cada uno tiene su momento.",
+   "inicio": 14.76,
+   "fin": 17.459
+  },
+  {
+   "n": 7,
+   "texto": "¿Y tú? ¿Con quién te quedas? Comenta.",
+   "inicio": 17.699,
+   "fin": 19.559
+  }
+ ],
+ "duracion": 20.109
+}

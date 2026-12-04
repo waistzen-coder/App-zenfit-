@@ -1,0 +1,135 @@
+{
+  "duracion": 20.1,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.12,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -14,
+      "que": "anteriormente",
+      "dur": null
+    },
+    {
+      "t": 3.84,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 5.67,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 8.48,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 12.15,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 14.76,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 4.85,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -14,
+      "que": "celoso",
+      "dur": null
+    },
+    {
+      "t": 10.46,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "la bolsa",
+      "dur": null
+    },
+    {
+      "t": 11.17,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "lo coge",
+      "dur": null
+    },
+    {
+      "t": 13.658,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -12,
+      "que": "¡me ha elegido!",
+      "dur": 1
+    },
+    {
+      "t": 13.658,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -14,
+      "que": "brillo whey",
+      "dur": null
+    },
+    {
+      "t": 16.02,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "su momento",
+      "dur": null
+    },
+    {
+      "t": 17.399,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 19.057,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 19.207,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "VOTAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "anteriormente": 0.12,
+    "hoy": 3.84,
+    "celoso": 4.85,
+    "tres": 5.67,
+    "y1": 7.67,
+    "pero": 8.48,
+    "gimnasio": 10.46,
+    "coge": 11.17,
+    "batido": 12.15,
+    "elegido": 13.658,
+    "aqui": 14.76,
+    "favoritos": 15.26,
+    "cada": 16.02,
+    "momento": 16.902,
+    "y3": 17.699,
+    "comenta": 18.957,
+    "fin": 19.559
+  }
+}

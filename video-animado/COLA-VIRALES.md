@@ -62,8 +62,13 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 52 | viral-52 | La creatina responde: «¿Antes o después de entrenar?» | responder comentarios | hecho |
 | 53 | viral-53 | Tipos de gente del gym · Nº 11: el que estrena todo el equipo el primer día | tipos de gente + documental | hecho |
 | 54 | viral-54 | POV: eres el multivitamínico del armario (nadie se acuerda de ti) | objeto que habla | hecho |
-| 55 | viral-55 | El Armario · cap. 11: el whey se pone celoso | microdrama (resuelve el cap. 10) | en curso |
+| 55 | viral-55 | El Armario · cap. 11: el whey se pone celoso | microdrama (resuelve el cap. 10) | hecho |
 | 56 | viral-56 | Expectativa vs realidad: los táper del domingo | expectativa/realidad | en curso |
+| 57 | viral-57 | La creatina responde: «¿Me la puedo llevar de viaje?» | responder comentarios (lo pidieron en el 52) | en curso |
+| 58 | viral-58 | Tipos de gente del gym · Nº 12: el que viene a charlar | tipos de gente + documental | pendiente |
+| 59 | viral-59 | POV: eres el calendario del flaco (y sus cruces) | objeto que habla | pendiente |
+| 60 | viral-60 | El Armario · cap. 12: llega la proteína vegetal | microdrama (sigue al cap. 11) | pendiente |
+| 61 | viral-61 | Expectativa vs realidad: madrugar para entrenar | expectativa/realidad | pendiente |
 
 ## Reglas que no cambian
 
