@@ -1,0 +1,139 @@
+{
+  "duracion": 22,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.74,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "Nº 12",
+      "dur": null
+    },
+    {
+      "t": 3.84,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 5.22,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -12,
+      "que": "40 min",
+      "dur": null
+    },
+    {
+      "t": 7.232,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "cero series",
+      "dur": null
+    },
+    {
+      "t": 8.29,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 9.36,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "bla bla",
+      "dur": null
+    },
+    {
+      "t": 10.94,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -17,
+      "que": "se apoya",
+      "dur": null
+    },
+    {
+      "t": 12.26,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 13.574,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "mancuerna",
+      "dur": null
+    },
+    {
+      "t": 15.011,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -14,
+      "que": "otra historia",
+      "dur": null
+    },
+    {
+      "t": 16.06,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 18.258,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 19.213,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 20.79,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 20.94,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "gym1": 1.12,
+    "doce": 1.74,
+    "charlar": 3.13,
+    "aqui": 3.84,
+    "cuarenta": 5.22,
+    "cero": 7.232,
+    "saluda": 8.29,
+    "cuenta": 9.36,
+    "y2": 10.68,
+    "apoya": 10.94,
+    "cuando": 12.26,
+    "coge": 13.03,
+    "mancuerna": 13.574,
+    "acuerda": 14.417,
+    "otra": 15.011,
+    "consejo": 16.06,
+    "charla": 16.79,
+    "lugar": 18.258,
+    "conoces": 19.513,
+    "etiquetalo": 20.69,
+    "fin": 21.443
+  }
+}

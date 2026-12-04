@@ -1,0 +1,41 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym. Número doce: el que viene a charlar.",
+   "inicio": 0.12,
+   "fin": 3.6
+  },
+  {
+   "n": 2,
+   "texto": "Aquí lo vemos: lleva cuarenta minutos en el gimnasio… y cero series.",
+   "inicio": 3.84,
+   "fin": 8.05
+  },
+  {
+   "n": 3,
+   "texto": "Saluda a todos, cuenta su fin de semana… y se apoya en tu máquina.",
+   "inicio": 8.29,
+   "fin": 12.02
+  },
+  {
+   "n": 4,
+   "texto": "Cuando por fin coge una mancuerna… se acuerda de otra historia.",
+   "inicio": 12.26,
+   "fin": 15.82
+  },
+  {
+   "n": 5,
+   "texto": "Consejo: charla entre series, no en lugar de las series.",
+   "inicio": 16.06,
+   "fin": 19.273
+  },
+  {
+   "n": 6,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 19.513,
+   "fin": 21.443
+  }
+ ],
+ "duracion": 21.993
+}

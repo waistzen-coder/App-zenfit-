@@ -1,0 +1,380 @@
+[
+ {
+  "text": "Tipos",
+  "start": 0.12,
+  "end": 0.464,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.474,
+  "end": 0.586,
+  "frase": 1
+ },
+ {
+  "text": "gente",
+  "start": 0.596,
+  "end": 0.913,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 0.923,
+  "end": 1.11,
+  "frase": 1
+ },
+ {
+  "text": "gym.",
+  "start": 1.12,
+  "end": 1.329,
+  "frase": 1
+ },
+ {
+  "text": "Número",
+  "start": 1.339,
+  "end": 1.73,
+  "frase": 1
+ },
+ {
+  "text": "doce:",
+  "start": 1.74,
+  "end": 2.275,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 2.285,
+  "end": 2.42,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 2.43,
+  "end": 2.569,
+  "frase": 1
+ },
+ {
+  "text": "viene",
+  "start": 2.579,
+  "end": 3.013,
+  "frase": 1
+ },
+ {
+  "text": "a",
+  "start": 3.023,
+  "end": 3.12,
+  "frase": 1
+ },
+ {
+  "text": "charlar.",
+  "start": 3.13,
+  "end": 3.6,
+  "frase": 1
+ },
+ {
+  "text": "Aquí",
+  "start": 3.84,
+  "end": 4.089,
+  "frase": 2
+ },
+ {
+  "text": "lo",
+  "start": 4.099,
+  "end": 4.26,
+  "frase": 2
+ },
+ {
+  "text": "vemos:",
+  "start": 4.27,
+  "end": 4.886,
+  "frase": 2
+ },
+ {
+  "text": "lleva",
+  "start": 4.896,
+  "end": 5.21,
+  "frase": 2
+ },
+ {
+  "text": "cuarenta",
+  "start": 5.22,
+  "end": 5.686,
+  "frase": 2
+ },
+ {
+  "text": "minutos",
+  "start": 5.696,
+  "end": 6.237,
+  "frase": 2
+ },
+ {
+  "text": "en",
+  "start": 6.247,
+  "end": 6.379,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 6.389,
+  "end": 6.521,
+  "frase": 2
+ },
+ {
+  "text": "gimnasio…",
+  "start": 6.531,
+  "end": 7.152,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 7.162,
+  "end": 7.222,
+  "frase": 2
+ },
+ {
+  "text": "cero",
+  "start": 7.232,
+  "end": 7.49,
+  "frase": 2
+ },
+ {
+  "text": "series.",
+  "start": 7.5,
+  "end": 8.05,
+  "frase": 2
+ },
+ {
+  "text": "Saluda",
+  "start": 8.29,
+  "end": 8.714,
+  "frase": 3
+ },
+ {
+  "text": "a",
+  "start": 8.724,
+  "end": 8.82,
+  "frase": 3
+ },
+ {
+  "text": "todos,",
+  "start": 8.83,
+  "end": 9.35,
+  "frase": 3
+ },
+ {
+  "text": "cuenta",
+  "start": 9.36,
+  "end": 9.6,
+  "frase": 3
+ },
+ {
+  "text": "su",
+  "start": 9.61,
+  "end": 9.76,
+  "frase": 3
+ },
+ {
+  "text": "fin",
+  "start": 9.77,
+  "end": 9.975,
+  "frase": 3
+ },
+ {
+  "text": "de",
+  "start": 9.985,
+  "end": 10.08,
+  "frase": 3
+ },
+ {
+  "text": "semana…",
+  "start": 10.09,
+  "end": 10.67,
+  "frase": 3
+ },
+ {
+  "text": "y",
+  "start": 10.68,
+  "end": 10.75,
+  "frase": 3
+ },
+ {
+  "text": "se",
+  "start": 10.76,
+  "end": 10.93,
+  "frase": 3
+ },
+ {
+  "text": "apoya",
+  "start": 10.94,
+  "end": 11.256,
+  "frase": 3
+ },
+ {
+  "text": "en",
+  "start": 11.266,
+  "end": 11.38,
+  "frase": 3
+ },
+ {
+  "text": "tu",
+  "start": 11.39,
+  "end": 11.513,
+  "frase": 3
+ },
+ {
+  "text": "máquina.",
+  "start": 11.523,
+  "end": 12.02,
+  "frase": 3
+ },
+ {
+  "text": "Cuando",
+  "start": 12.26,
+  "end": 12.53,
+  "frase": 4
+ },
+ {
+  "text": "por",
+  "start": 12.54,
+  "end": 12.67,
+  "frase": 4
+ },
+ {
+  "text": "fin",
+  "start": 12.68,
+  "end": 13.02,
+  "frase": 4
+ },
+ {
+  "text": "coge",
+  "start": 13.03,
+  "end": 13.349,
+  "frase": 4
+ },
+ {
+  "text": "una",
+  "start": 13.359,
+  "end": 13.564,
+  "frase": 4
+ },
+ {
+  "text": "mancuerna…",
+  "start": 13.574,
+  "end": 14.155,
+  "frase": 4
+ },
+ {
+  "text": "se",
+  "start": 14.165,
+  "end": 14.407,
+  "frase": 4
+ },
+ {
+  "text": "acuerda",
+  "start": 14.417,
+  "end": 14.818,
+  "frase": 4
+ },
+ {
+  "text": "de",
+  "start": 14.828,
+  "end": 15.001,
+  "frase": 4
+ },
+ {
+  "text": "otra",
+  "start": 15.011,
+  "end": 15.241,
+  "frase": 4
+ },
+ {
+  "text": "historia.",
+  "start": 15.251,
+  "end": 15.82,
+  "frase": 4
+ },
+ {
+  "text": "Consejo:",
+  "start": 16.06,
+  "end": 16.78,
+  "frase": 5
+ },
+ {
+  "text": "charla",
+  "start": 16.79,
+  "end": 17.075,
+  "frase": 5
+ },
+ {
+  "text": "entre",
+  "start": 17.085,
+  "end": 17.35,
+  "frase": 5
+ },
+ {
+  "text": "series,",
+  "start": 17.36,
+  "end": 17.95,
+  "frase": 5
+ },
+ {
+  "text": "no",
+  "start": 17.96,
+  "end": 18.129,
+  "frase": 5
+ },
+ {
+  "text": "en",
+  "start": 18.139,
+  "end": 18.248,
+  "frase": 5
+ },
+ {
+  "text": "lugar",
+  "start": 18.258,
+  "end": 18.502,
+  "frase": 5
+ },
+ {
+  "text": "de",
+  "start": 18.512,
+  "end": 18.612,
+  "frase": 5
+ },
+ {
+  "text": "las",
+  "start": 18.622,
+  "end": 18.812,
+  "frase": 5
+ },
+ {
+  "text": "series.",
+  "start": 18.822,
+  "end": 19.273,
+  "frase": 5
+ },
+ {
+  "text": "¿Conoces",
+  "start": 19.513,
+  "end": 20.005,
+  "frase": 6
+ },
+ {
+  "text": "a",
+  "start": 20.015,
+  "end": 20.179,
+  "frase": 6
+ },
+ {
+  "text": "alguno?",
+  "start": 20.189,
+  "end": 20.68,
+  "frase": 6
+ },
+ {
+  "text": "Etiquétalo.",
+  "start": 20.69,
+  "end": 21.443,
+  "frase": 6
+ }
+]
