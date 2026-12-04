@@ -1,0 +1,231 @@
+{
+  "duracion": 22.433333333333334,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27,
+    "curva": [
+      [
+        0,
+        -27
+      ],
+      [
+        10.899,
+        -27
+      ],
+      [
+        11.019,
+        -21
+      ],
+      [
+        15.39,
+        -21
+      ],
+      [
+        15.56,
+        -36
+      ],
+      [
+        17.06,
+        -36
+      ],
+      [
+        17.56,
+        -27
+      ]
+    ]
+  },
+  "efectos": [
+    {
+      "t": 0.12,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -14,
+      "que": "anteriormente",
+      "dur": null
+    },
+    {
+      "t": 4.19,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 7.31,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 9.54,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 13.093,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 16.86,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 4.53,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "el flaco se va",
+      "dur": null
+    },
+    {
+      "t": 6.875,
+      "archivo": "assets/sfx/portazo.mp3",
+      "db": -15,
+      "que": "se cierra la puerta",
+      "dur": null
+    },
+    {
+      "t": 5.836,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "fiesta de bienvenida",
+      "dur": null
+    },
+    {
+      "t": 8.43,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "¿sin castigo?",
+      "dur": null
+    },
+    {
+      "t": 9.92,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -16,
+      "que": "me porto bien",
+      "dur": null
+    },
+    {
+      "t": 10.919,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -14,
+      "que": "luces de fiesta",
+      "dur": 1
+    },
+    {
+      "t": 11.26,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -18,
+      "que": "scratch del DJ",
+      "dur": 0.5
+    },
+    {
+      "t": 12.418,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "¡a bailar!",
+      "dur": null
+    },
+    {
+      "t": 14.35,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "sale a la pista",
+      "dur": null
+    },
+    {
+      "t": 14.86,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -16,
+      "que": "a la pista",
+      "dur": null
+    },
+    {
+      "t": 15.44,
+      "archivo": "assets/sfx/punch.mp3",
+      "db": -13,
+      "que": "¡cuidado!",
+      "dur": null
+    },
+    {
+      "t": 16.91,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -15,
+      "que": "todos a su sitio",
+      "dur": null
+    },
+    {
+      "t": 17.561,
+      "archivo": "assets/sfx/portazo.mp3",
+      "db": -16,
+      "que": "vuelve el flaco",
+      "dur": null
+    },
+    {
+      "t": 18.961,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -16,
+      "que": "no ha pasado nada",
+      "dur": null
+    },
+    {
+      "t": 19.222,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 21.41,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 21.56,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "anteriormente": 0.12,
+    "hoy": 4.19,
+    "flaco": 4.53,
+    "gym": 5.366,
+    "fiesta1": 5.836,
+    "bienvenida": 6.375,
+    "fiesta2": 7.31,
+    "castigo": 8.43,
+    "eh": 9.154,
+    "yo": 9.54,
+    "porto": 9.92,
+    "bien": 10.274,
+    "whey": 11.019,
+    "pincha": 11.21,
+    "baila": 12.418,
+    "omega": 13.093,
+    "sale": 14.3,
+    "pista": 14.81,
+    "cuidado": 15.44,
+    "vuelve": 16.207,
+    "todos": 16.86,
+    "sitio": 17.36,
+    "aqui": 18.061,
+    "nada": 18.961,
+    "que2": 19.522,
+    "comenta": 21.31,
+    "fin": 21.872
+  }
+}

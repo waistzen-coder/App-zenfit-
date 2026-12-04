@@ -93,8 +93,8 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 83 | viral-83 | Tipos de gente del gym · Nº 17: el que llega cinco minutos antes de cerrar | tipos de gente + documental | hecho |
 | 84 | viral-84 | Expectativa vs realidad: tu primera dominada | expectativa/realidad | hecho |
 | 85 | viral-85 | La creatina responde: «¿Sabe a algo?» | responder comentarios | hecho |
-| 86 | viral-86 | El Armario · cap. 17: fiesta en el armario | microdrama (lo pidió la llamada del cap. 16) | en curso |
-| 87 | viral-87 | Tipos de gente del gym · Nº 18: el que se pesa entre serie y serie | tipos de gente + documental | pendiente |
+| 86 | viral-86 | El Armario · cap. 17: fiesta de bienvenida (sin castigo esta vez) | microdrama (lo pidió la llamada del cap. 16) | hecho |
+| 87 | viral-87 | Tipos de gente del gym · Nº 18: el que se pesa entre serie y serie | tipos de gente + documental | en curso |
 | 88 | viral-88 | POV: eres el candado de la taquilla (nadie se acuerda de la combinación) | objeto que habla | pendiente |
 | 89 | viral-89 | Expectativa vs realidad: saltar a la comba | expectativa/realidad | pendiente |
 | 90 | viral-90 | La creatina responde: «¿Es apta para veganos?» | responder comentarios (ejemplo del 85) | pendiente |

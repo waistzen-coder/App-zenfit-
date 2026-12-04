@@ -396,6 +396,8 @@ export async function construir(RAIZ, EP) {
           maletaTapa: `<g transform="skewX(-6)"><rect x="-110" y="-150" width="220" height="200" rx="22" fill="#B86305"/><rect x="-94" y="-134" width="188" height="168" rx="14" fill="#8A4A04"/><rect x="-94" y="-70" width="188" height="10" fill="#6E3B03"/></g><rect x="-104" y="40" width="208" height="40" rx="10" fill="#3A2206"/>`,
           maletaCaja: `<rect x="-110" y="60" width="220" height="190" rx="22" fill="#D97706"/><path d="M-96 66 Q-66 36 -36 66 Z" fill="#1D6BFF"/><path d="M34 66 Q64 40 96 66 Z" fill="#E85D75"/><rect x="-110" y="190" width="220" height="14" fill="#9A5A06"/><circle cx="-80" cy="250" r="14" fill="#1A1C20"/><circle cx="80" cy="250" r="14" fill="#1A1C20"/>`,
           // báscula de cocina sujeta por debajo, con «3» en verde en la pantalla
+          // báscula de baño en el suelo (origen abajo en el centro), con la pantalla en reposo (rayitas)
+          basculaSuelo: `<ellipse cx="0" cy="2" rx="112" ry="10" fill="#000" opacity="0.25"/><rect x="-104" y="-32" width="208" height="32" rx="12" fill="#E9ECEF" stroke="#AEB6BF" stroke-width="4"/><rect x="-96" y="-30" width="192" height="8" rx="4" fill="#fff" opacity="0.7"/><rect x="-40" y="-26" width="80" height="20" rx="5" fill="#1B2430"/>${[-26, -8, 10].map((x) => `<rect x="${x}" y="-17" width="${x === 10 ? 8 : 14}" height="4" rx="2" fill="#3CFF8F"/>`).join("")}<circle cx="5" cy="-10" r="2" fill="#3CFF8F"/>`,
           bascula: `<rect x="-100" y="-62" width="200" height="14" rx="7" fill="#C9CDD3"/><rect x="-92" y="-50" width="184" height="50" rx="12" fill="#F4F5F7" stroke="#C9CDD3" stroke-width="4"/><rect x="-42" y="-42" width="84" height="34" rx="6" fill="#1B2430"/><path d="M-14 -36 H6 V-25 H-8 M6 -25 V-14 H-14" stroke="#3CFF8F" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="-15" r="3" fill="#3CFF8F"/>`,
           vaso: vasoSVG(false),
           vasoArena: vasoSVG(true),
@@ -876,7 +878,8 @@ ${motor}
   const cues = {
     duracion: D,
     voz: "assets/audio/voz.wav",
-    musica: { archivo: "assets/music/basketball-training.mp3", desde: 60.0, db: -27 },
+    // la música se puede cambiar por episodio (EP.musica); su curva admite palabras: [[momento, dB], …]
+    musica: { archivo: "assets/music/basketball-training.mp3", desde: 60.0, db: -27, ...(EP.musica || {}), ...(EP.musica?.curva ? { curva: EP.musica.curva.map(([k, d]) => [+tk(k).toFixed(3), d]) } : {}) },
     efectos: SFX.map(([t, f, db, que, dur]) => ({ t: +t.toFixed(3), archivo: `assets/sfx/${f}.mp3`, db, que, dur: dur ? +dur.toFixed(3) : null })),
     apariciones: Object.fromEntries(Object.entries(T).map(([k, v]) => [k, +v.toFixed(3)])),
   };

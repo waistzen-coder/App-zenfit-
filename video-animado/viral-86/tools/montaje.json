@@ -1,0 +1,53 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Anteriormente, en El Armario: las dos creatinas se hicieron amigas.",
+   "inicio": 0.12,
+   "fin": 3.95
+  },
+  {
+   "n": 2,
+   "texto": "Hoy, el flaco se va al gym… y hay fiesta de bienvenida.",
+   "inicio": 4.19,
+   "fin": 7.07
+  },
+  {
+   "n": 3,
+   "texto": "¿Fiesta? Esta vez sin castigo, ¿eh?",
+   "inicio": 7.31,
+   "fin": 9.3
+  },
+  {
+   "n": 4,
+   "texto": "¡Yo me porto bien!",
+   "inicio": 9.54,
+   "fin": 10.68
+  },
+  {
+   "n": 5,
+   "texto": "El whey pincha, el pre-entreno baila… y el omega tres, por fin, sale a la pista.",
+   "inicio": 10.92,
+   "fin": 15.2
+  },
+  {
+   "n": 6,
+   "texto": "¡Cuidado, que vuelve!",
+   "inicio": 15.44,
+   "fin": 16.62
+  },
+  {
+   "n": 7,
+   "texto": "Todos a su sitio… y aquí no ha pasado nada.",
+   "inicio": 16.86,
+   "fin": 19.282
+  },
+  {
+   "n": 8,
+   "texto": "¿Qué pasa en el capítulo dieciocho? Comenta.",
+   "inicio": 19.522,
+   "fin": 21.872
+  }
+ ],
+ "duracion": 22.422
+}
