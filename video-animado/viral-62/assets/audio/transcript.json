@@ -1,0 +1,254 @@
+[
+ {
+  "text": "¿Que",
+  "start": 0.12,
+  "end": 0.25,
+  "frase": 1
+ },
+ {
+  "text": "cómo",
+  "start": 0.26,
+  "end": 0.509,
+  "frase": 1
+ },
+ {
+  "text": "me",
+  "start": 0.519,
+  "end": 0.654,
+  "frase": 1
+ },
+ {
+  "text": "guardas",
+  "start": 0.664,
+  "end": 1.129,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 1.139,
+  "end": 1.29,
+  "frase": 1
+ },
+ {
+  "text": "casa?",
+  "start": 1.3,
+  "end": 1.78,
+  "frase": 1
+ },
+ {
+  "text": "Fácil.",
+  "start": 1.79,
+  "end": 2.297,
+  "frase": 1
+ },
+ {
+  "text": "Bien",
+  "start": 2.537,
+  "end": 2.73,
+  "frase": 2
+ },
+ {
+  "text": "cerrada,",
+  "start": 2.74,
+  "end": 3.373,
+  "frase": 2
+ },
+ {
+  "text": "en",
+  "start": 3.383,
+  "end": 3.507,
+  "frase": 2
+ },
+ {
+  "text": "un",
+  "start": 3.517,
+  "end": 3.63,
+  "frase": 2
+ },
+ {
+  "text": "sitio",
+  "start": 3.64,
+  "end": 3.96,
+  "frase": 2
+ },
+ {
+  "text": "fresco",
+  "start": 3.97,
+  "end": 4.29,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 4.3,
+  "end": 4.42,
+  "frase": 2
+ },
+ {
+  "text": "seco.",
+  "start": 4.43,
+  "end": 4.874,
+  "frase": 2
+ },
+ {
+  "text": "Nada",
+  "start": 5.114,
+  "end": 5.346,
+  "frase": 3
+ },
+ {
+  "text": "de",
+  "start": 5.356,
+  "end": 5.462,
+  "frase": 3
+ },
+ {
+  "text": "dejarme",
+  "start": 5.472,
+  "end": 6.07,
+  "frase": 3
+ },
+ {
+  "text": "al",
+  "start": 6.08,
+  "end": 6.198,
+  "frase": 3
+ },
+ {
+  "text": "lado",
+  "start": 6.208,
+  "end": 6.426,
+  "frase": 3
+ },
+ {
+  "text": "de",
+  "start": 6.436,
+  "end": 6.535,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 6.545,
+  "end": 6.68,
+  "frase": 3
+ },
+ {
+  "text": "cafetera…",
+  "start": 6.69,
+  "end": 7.105,
+  "frase": 3
+ },
+ {
+  "text": "ni",
+  "start": 7.115,
+  "end": 7.3,
+  "frase": 3
+ },
+ {
+  "text": "encima",
+  "start": 7.31,
+  "end": 7.809,
+  "frase": 3
+ },
+ {
+  "text": "del",
+  "start": 7.819,
+  "end": 7.979,
+  "frase": 3
+ },
+ {
+  "text": "horno.",
+  "start": 7.989,
+  "end": 8.264,
+  "frase": 3
+ },
+ {
+  "text": "Y",
+  "start": 8.504,
+  "end": 8.572,
+  "frase": 4
+ },
+ {
+  "text": "el",
+  "start": 8.582,
+  "end": 8.65,
+  "frase": 4
+ },
+ {
+  "text": "cacito,",
+  "start": 8.66,
+  "end": 9.12,
+  "frase": 4
+ },
+ {
+  "text": "siempre",
+  "start": 9.13,
+  "end": 9.48,
+  "frase": 4
+ },
+ {
+  "text": "seco:",
+  "start": 9.49,
+  "end": 10.11,
+  "frase": 4
+ },
+ {
+  "text": "si",
+  "start": 10.12,
+  "end": 10.18,
+  "frase": 4
+ },
+ {
+  "text": "le",
+  "start": 10.19,
+  "end": 10.294,
+  "frase": 4
+ },
+ {
+  "text": "entra",
+  "start": 10.304,
+  "end": 10.605,
+  "frase": 4
+ },
+ {
+  "text": "agua,",
+  "start": 10.615,
+  "end": 11.006,
+  "frase": 4
+ },
+ {
+  "text": "me",
+  "start": 11.016,
+  "end": 11.179,
+  "frase": 4
+ },
+ {
+  "text": "hago",
+  "start": 11.189,
+  "end": 11.341,
+  "frase": 4
+ },
+ {
+  "text": "bloques.",
+  "start": 11.351,
+  "end": 11.794,
+  "frase": 4
+ },
+ {
+  "text": "¿Otra",
+  "start": 12.034,
+  "end": 12.302,
+  "frase": 5
+ },
+ {
+  "text": "duda?",
+  "start": 12.312,
+  "end": 12.65,
+  "frase": 5
+ },
+ {
+  "text": "Comenta.",
+  "start": 12.66,
+  "end": 13.261,
+  "frase": 5
+ }
+]

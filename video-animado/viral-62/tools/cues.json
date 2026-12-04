@@ -1,0 +1,127 @@
+{
+  "duracion": 13.8,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.79,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "¡fácil!",
+      "dur": null
+    },
+    {
+      "t": 2.537,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "tarjeta",
+      "dur": null
+    },
+    {
+      "t": 2.74,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila cerrada",
+      "dur": null
+    },
+    {
+      "t": 3.97,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila fresco",
+      "dur": null
+    },
+    {
+      "t": 5.114,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -17,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 6.69,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "la cafetera",
+      "dur": null
+    },
+    {
+      "t": 7.989,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -14,
+      "que": "el horno",
+      "dur": null
+    },
+    {
+      "t": 8.504,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 8.66,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "el cacito",
+      "dur": null
+    },
+    {
+      "t": 10.615,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "gota",
+      "dur": null
+    },
+    {
+      "t": 11.351,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -13,
+      "que": "¡bloques!",
+      "dur": null
+    },
+    {
+      "t": 11.734,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 12.76,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 12.91,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "casa": 1.3,
+    "facil": 1.79,
+    "bien": 2.537,
+    "cerrada": 2.74,
+    "fresco": 3.97,
+    "nada": 5.114,
+    "cafetera": 6.69,
+    "horno": 7.989,
+    "y2": 8.504,
+    "cacito": 8.66,
+    "siempre": 9.13,
+    "agua": 10.615,
+    "bloques": 11.351,
+    "otra": 12.034,
+    "comenta": 12.66,
+    "fin": 13.261
+  }
+}

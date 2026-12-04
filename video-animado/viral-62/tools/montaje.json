@@ -1,0 +1,35 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Que cómo me guardas en casa? Fácil.",
+   "inicio": 0.12,
+   "fin": 2.297
+  },
+  {
+   "n": 2,
+   "texto": "Bien cerrada, en un sitio fresco y seco.",
+   "inicio": 2.537,
+   "fin": 4.874
+  },
+  {
+   "n": 3,
+   "texto": "Nada de dejarme al lado de la cafetera… ni encima del horno.",
+   "inicio": 5.114,
+   "fin": 8.264
+  },
+  {
+   "n": 4,
+   "texto": "Y el cacito, siempre seco: si le entra agua, me hago bloques.",
+   "inicio": 8.504,
+   "fin": 11.794
+  },
+  {
+   "n": 5,
+   "texto": "¿Otra duda? Comenta.",
+   "inicio": 12.034,
+   "fin": 13.261
+  }
+ ],
+ "duracion": 13.811
+}
