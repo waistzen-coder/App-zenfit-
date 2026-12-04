@@ -1,0 +1,122 @@
+{
+  "duracion": 14.733333333333333,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 2.19,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "¡claro!",
+      "dur": null
+    },
+    {
+      "t": 2.847,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "tarjeta",
+      "dur": null
+    },
+    {
+      "t": 2.999,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila avena",
+      "dur": null
+    },
+    {
+      "t": 3.479,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila soja",
+      "dur": null
+    },
+    {
+      "t": 4.152,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila almendra",
+      "dur": null
+    },
+    {
+      "t": 6.149,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -17,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 7.717,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "al momento",
+      "dur": null
+    },
+    {
+      "t": 9.065,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -13,
+      "que": "¡no para mañana!",
+      "dur": null
+    },
+    {
+      "t": 9.739,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 11.38,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "tres gramos",
+      "dur": null
+    },
+    {
+      "t": 12.639,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 13.67,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 13.82,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "claro": 2.19,
+    "de1": 2.847,
+    "avena": 2.999,
+    "soja": 3.479,
+    "almendra": 4.152,
+    "guste": 5.493,
+    "eso": 6.149,
+    "prepara": 6.66,
+    "momento": 7.717,
+    "no": 8.299,
+    "manana": 9.065,
+    "lo": 9.739,
+    "constancia": 10.52,
+    "tres": 11.38,
+    "cada": 12.248,
+    "otra": 12.939,
+    "comenta": 13.57,
+    "fin": 14.167
+  }
+}

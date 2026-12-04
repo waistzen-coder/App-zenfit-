@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "POV: eres el regalo de Navidad del flaco.",
+   "inicio": 0.12,
+   "fin": 2.32
+  },
+  {
+   "n": 2,
+   "texto": "Llevo tres días debajo del árbol, y cada mañana me agita.",
+   "inicio": 2.56,
+   "fin": 5.71
+  },
+  {
+   "n": 3,
+   "texto": "Primero pensó que eran calcetines… luego, unas zapatillas.",
+   "inicio": 5.95,
+   "fin": 9.19
+  },
+  {
+   "n": 4,
+   "texto": "Hoy por fin me abre… ¡y soy su bote de creatina!",
+   "inicio": 9.43,
+   "fin": 11.98
+  },
+  {
+   "n": 5,
+   "texto": "¿Y esto cuándo me lo tomo?",
+   "inicio": 12.22,
+   "fin": 13.84
+  },
+  {
+   "n": 6,
+   "texto": "Cuando quieras: lo que cuenta es tomar tres gramos, cada día.",
+   "inicio": 14.08,
+   "fin": 17.38
+  },
+  {
+   "n": 7,
+   "texto": "¿Y a ti, qué te gustaría encontrar? Comenta.",
+   "inicio": 17.62,
+   "fin": 19.95
+  }
+ ],
+ "duracion": 20.5
+}

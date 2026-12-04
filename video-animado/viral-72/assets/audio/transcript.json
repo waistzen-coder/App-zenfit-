@@ -1,0 +1,380 @@
+[
+ {
+  "text": "POV:",
+  "start": 0.12,
+  "end": 0.491,
+  "frase": 1
+ },
+ {
+  "text": "eres",
+  "start": 0.501,
+  "end": 0.74,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 0.75,
+  "end": 0.859,
+  "frase": 1
+ },
+ {
+  "text": "regalo",
+  "start": 0.869,
+  "end": 1.182,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 1.192,
+  "end": 1.292,
+  "frase": 1
+ },
+ {
+  "text": "Navidad",
+  "start": 1.302,
+  "end": 1.677,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 1.687,
+  "end": 1.82,
+  "frase": 1
+ },
+ {
+  "text": "flaco.",
+  "start": 1.83,
+  "end": 2.32,
+  "frase": 1
+ },
+ {
+  "text": "Llevo",
+  "start": 2.56,
+  "end": 2.85,
+  "frase": 2
+ },
+ {
+  "text": "tres",
+  "start": 2.86,
+  "end": 3.133,
+  "frase": 2
+ },
+ {
+  "text": "días",
+  "start": 3.143,
+  "end": 3.406,
+  "frase": 2
+ },
+ {
+  "text": "debajo",
+  "start": 3.416,
+  "end": 3.783,
+  "frase": 2
+ },
+ {
+  "text": "del",
+  "start": 3.793,
+  "end": 3.951,
+  "frase": 2
+ },
+ {
+  "text": "árbol,",
+  "start": 3.961,
+  "end": 4.415,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 4.425,
+  "end": 4.52,
+  "frase": 2
+ },
+ {
+  "text": "cada",
+  "start": 4.53,
+  "end": 4.729,
+  "frase": 2
+ },
+ {
+  "text": "mañana",
+  "start": 4.739,
+  "end": 5.106,
+  "frase": 2
+ },
+ {
+  "text": "me",
+  "start": 5.116,
+  "end": 5.306,
+  "frase": 2
+ },
+ {
+  "text": "agita.",
+  "start": 5.316,
+  "end": 5.71,
+  "frase": 2
+ },
+ {
+  "text": "Primero",
+  "start": 5.95,
+  "end": 6.29,
+  "frase": 3
+ },
+ {
+  "text": "pensó",
+  "start": 6.3,
+  "end": 6.69,
+  "frase": 3
+ },
+ {
+  "text": "que",
+  "start": 6.7,
+  "end": 6.824,
+  "frase": 3
+ },
+ {
+  "text": "eran",
+  "start": 6.834,
+  "end": 7.005,
+  "frase": 3
+ },
+ {
+  "text": "calcetines…",
+  "start": 7.015,
+  "end": 7.712,
+  "frase": 3
+ },
+ {
+  "text": "luego,",
+  "start": 7.722,
+  "end": 8.3,
+  "frase": 3
+ },
+ {
+  "text": "unas",
+  "start": 8.31,
+  "end": 8.51,
+  "frase": 3
+ },
+ {
+  "text": "zapatillas.",
+  "start": 8.52,
+  "end": 9.19,
+  "frase": 3
+ },
+ {
+  "text": "Hoy",
+  "start": 9.43,
+  "end": 9.6,
+  "frase": 4
+ },
+ {
+  "text": "por",
+  "start": 9.61,
+  "end": 9.73,
+  "frase": 4
+ },
+ {
+  "text": "fin",
+  "start": 9.74,
+  "end": 10.013,
+  "frase": 4
+ },
+ {
+  "text": "me",
+  "start": 10.023,
+  "end": 10.262,
+  "frase": 4
+ },
+ {
+  "text": "abre…",
+  "start": 10.272,
+  "end": 10.58,
+  "frase": 4
+ },
+ {
+  "text": "¡y",
+  "start": 10.59,
+  "end": 10.66,
+  "frase": 4
+ },
+ {
+  "text": "soy",
+  "start": 10.67,
+  "end": 10.91,
+  "frase": 4
+ },
+ {
+  "text": "su",
+  "start": 10.92,
+  "end": 11.081,
+  "frase": 4
+ },
+ {
+  "text": "bote",
+  "start": 11.091,
+  "end": 11.3,
+  "frase": 4
+ },
+ {
+  "text": "de",
+  "start": 11.31,
+  "end": 11.4,
+  "frase": 4
+ },
+ {
+  "text": "creatina!",
+  "start": 11.41,
+  "end": 11.98,
+  "frase": 4
+ },
+ {
+  "text": "¿Y",
+  "start": 12.22,
+  "end": 12.373,
+  "frase": 5
+ },
+ {
+  "text": "esto",
+  "start": 12.383,
+  "end": 12.74,
+  "frase": 5
+ },
+ {
+  "text": "cuándo",
+  "start": 12.75,
+  "end": 13.102,
+  "frase": 5
+ },
+ {
+  "text": "me",
+  "start": 13.112,
+  "end": 13.236,
+  "frase": 5
+ },
+ {
+  "text": "lo",
+  "start": 13.246,
+  "end": 13.41,
+  "frase": 5
+ },
+ {
+  "text": "tomo?",
+  "start": 13.42,
+  "end": 13.84,
+  "frase": 5
+ },
+ {
+  "text": "Cuando",
+  "start": 14.08,
+  "end": 14.441,
+  "frase": 6
+ },
+ {
+  "text": "quieras:",
+  "start": 14.451,
+  "end": 14.962,
+  "frase": 6
+ },
+ {
+  "text": "lo",
+  "start": 14.972,
+  "end": 15.07,
+  "frase": 6
+ },
+ {
+  "text": "que",
+  "start": 15.08,
+  "end": 15.22,
+  "frase": 6
+ },
+ {
+  "text": "cuenta",
+  "start": 15.23,
+  "end": 15.539,
+  "frase": 6
+ },
+ {
+  "text": "es",
+  "start": 15.549,
+  "end": 15.652,
+  "frase": 6
+ },
+ {
+  "text": "tomar",
+  "start": 15.662,
+  "end": 16.03,
+  "frase": 6
+ },
+ {
+  "text": "tres",
+  "start": 16.04,
+  "end": 16.288,
+  "frase": 6
+ },
+ {
+  "text": "gramos,",
+  "start": 16.298,
+  "end": 16.911,
+  "frase": 6
+ },
+ {
+  "text": "cada",
+  "start": 16.921,
+  "end": 17.143,
+  "frase": 6
+ },
+ {
+  "text": "día.",
+  "start": 17.153,
+  "end": 17.38,
+  "frase": 6
+ },
+ {
+  "text": "¿Y",
+  "start": 17.62,
+  "end": 17.72,
+  "frase": 7
+ },
+ {
+  "text": "a",
+  "start": 17.73,
+  "end": 17.81,
+  "frase": 7
+ },
+ {
+  "text": "ti,",
+  "start": 17.82,
+  "end": 18.07,
+  "frase": 7
+ },
+ {
+  "text": "qué",
+  "start": 18.08,
+  "end": 18.21,
+  "frase": 7
+ },
+ {
+  "text": "te",
+  "start": 18.22,
+  "end": 18.309,
+  "frase": 7
+ },
+ {
+  "text": "gustaría",
+  "start": 18.319,
+  "end": 18.852,
+  "frase": 7
+ },
+ {
+  "text": "encontrar?",
+  "start": 18.862,
+  "end": 19.37,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 19.38,
+  "end": 19.95,
+  "frase": 7
+ }
+]

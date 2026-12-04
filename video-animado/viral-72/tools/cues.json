@@ -1,0 +1,164 @@
+{
+  "duracion": 20.5,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.869,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "el regalo",
+      "dur": null
+    },
+    {
+      "t": 2.56,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 2.86,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -13,
+      "que": "3 días",
+      "dur": null
+    },
+    {
+      "t": 5.316,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -14,
+      "que": "lo agita",
+      "dur": null
+    },
+    {
+      "t": 5.95,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 7.015,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "¿calcetines?",
+      "dur": null
+    },
+    {
+      "t": 8.52,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "¿zapatillas?",
+      "dur": null
+    },
+    {
+      "t": 9.43,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 10.272,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -11,
+      "que": "¡lo abre!",
+      "dur": null
+    },
+    {
+      "t": 10.322,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -13,
+      "que": "sorpresa",
+      "dur": null
+    },
+    {
+      "t": 12.22,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 12.75,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "¿cuándo?",
+      "dur": null
+    },
+    {
+      "t": 14.08,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 14.451,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "cuando quieras",
+      "dur": null
+    },
+    {
+      "t": 16.04,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "tres gramos",
+      "dur": null
+    },
+    {
+      "t": 17.32,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 19.48,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 19.63,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "regalo": 0.869,
+    "llevo": 2.56,
+    "tres1": 2.86,
+    "arbol": 3.961,
+    "cada1": 4.53,
+    "agita": 5.316,
+    "primero": 5.95,
+    "calcetines": 7.015,
+    "luego": 7.722,
+    "zapatillas": 8.52,
+    "hoy": 9.43,
+    "abre": 10.272,
+    "y2": 10.59,
+    "soy": 10.67,
+    "creatina": 11.41,
+    "y3": 12.22,
+    "cuando1": 12.75,
+    "tomo": 13.42,
+    "cuando2": 14.08,
+    "quieras": 14.451,
+    "tres2": 16.04,
+    "cada2": 16.921,
+    "yti": 17.62,
+    "comenta": 19.38,
+    "fin": 19.95
+  }
+}

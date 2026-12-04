@@ -1,0 +1,35 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Que si me puedes tomar con leche vegetal? ¡Claro!",
+   "inicio": 0.12,
+   "fin": 2.607
+  },
+  {
+   "n": 2,
+   "texto": "De avena, de soja o de almendra: la que más te guste.",
+   "inicio": 2.847,
+   "fin": 5.909
+  },
+  {
+   "n": 3,
+   "texto": "Eso sí: prepárame y tómame al momento, no me dejes para mañana.",
+   "inicio": 6.149,
+   "fin": 9.499
+  },
+  {
+   "n": 4,
+   "texto": "Lo que cuenta es la constancia: tres gramos, cada día.",
+   "inicio": 9.739,
+   "fin": 12.699
+  },
+  {
+   "n": 5,
+   "texto": "¿Otra duda? Comenta.",
+   "inicio": 12.939,
+   "fin": 14.167
+  }
+ ],
+ "duracion": 14.717
+}
