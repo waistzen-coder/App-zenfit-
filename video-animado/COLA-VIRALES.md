@@ -84,9 +84,9 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 74 | viral-74 | Tipos de gente del gym · Nº 15: el que da consejos sin que se los pidan | tipos de gente + documental | hecho |
 | 75 | viral-75 | El Armario · cap. 15: llega un bote nuevo | microdrama (ejemplo del 70) | hecho |
 | 76 | viral-76 | Expectativa vs realidad: el propósito de Año Nuevo | expectativa/realidad (temporada) | hecho |
-| 77 | viral-77 | POV: eres la última mancuerna de 10 kg (todos te quieren a la vez) | objeto que habla | en curso |
+| 77 | viral-77 | POV: eres la última mancuerna de 10 kg (todos te quieren a la vez) | objeto que habla | hecho |
 | 78 | viral-78 | Tipos de gente del gym · Nº 16: el que se pone justo delante de tu espejo | tipos de gente + documental | en curso |
-| 79 | viral-79 | La creatina responde: «¿Cuánto es un cacito?» | responder comentarios | pendiente |
+| 79 | viral-79 | La creatina responde: «¿Cuánto es un cacito?» | responder comentarios | en curso |
 | 80 | viral-80 | Expectativa vs realidad: la primera clase de spinning | expectativa/realidad | pendiente |
 | 81 | viral-81 | El Armario · cap. 16: ¿amigas o rivales? | microdrama (lo pidió la llamada del cap. 15) | pendiente |
 | 82 | viral-82 | POV: eres la esterilla del flaco (lleva un año enrollada) | objeto que habla | pendiente |

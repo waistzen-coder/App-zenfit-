@@ -1,0 +1,166 @@
+{
+  "duracion": 23.466666666666665,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.931,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "la última",
+      "dur": null
+    },
+    {
+      "t": 3.568,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 4.174,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -13,
+      "que": "ocupadas",
+      "dur": null
+    },
+    {
+      "t": 6.066,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -14,
+      "que": "dos a la vez",
+      "dur": null
+    },
+    {
+      "t": 6.9,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 8.59,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 10.88,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 11.82,
+      "archivo": "assets/sfx/crujido.mp3",
+      "db": -14,
+      "que": "tira y afloja",
+      "dur": null
+    },
+    {
+      "t": 13.59,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 14.75,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "por turnos",
+      "dur": null
+    },
+    {
+      "t": 15.65,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "serie tú",
+      "dur": null
+    },
+    {
+      "t": 16.254,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "serie yo",
+      "dur": null
+    },
+    {
+      "t": 16.68,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 19.029,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 20.023,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 21.22,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 22.42,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 22.57,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "pov": 0.12,
+    "ultima": 0.931,
+    "diez": 1.97,
+    "demas": 3.568,
+    "ocupadas": 4.174,
+    "llegan": 5.709,
+    "dos": 6.066,
+    "vez": 6.474,
+    "la3": 6.9,
+    "primero": 7.78,
+    "pero": 8.59,
+    "serie1": 10.13,
+    "y2": 10.88,
+    "medio": 11.446,
+    "tirando": 11.82,
+    "lado": 12.489,
+    "otro": 13.043,
+    "al": 13.59,
+    "turnos": 14.75,
+    "tu": 15.65,
+    "yo4": 16.254,
+    "consejo": 16.68,
+    "alterna": 19.029,
+    "devuelvelo": 20.023,
+    "te": 21.52,
+    "comenta": 22.32,
+    "fin": 22.92
+  }
+}

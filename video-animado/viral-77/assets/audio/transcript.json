@@ -1,0 +1,434 @@
+[
+ {
+  "text": "POV:",
+  "start": 0.12,
+  "end": 0.488,
+  "frase": 1
+ },
+ {
+  "text": "eres",
+  "start": 0.498,
+  "end": 0.734,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 0.744,
+  "end": 0.921,
+  "frase": 1
+ },
+ {
+  "text": "última",
+  "start": 0.931,
+  "end": 1.3,
+  "frase": 1
+ },
+ {
+  "text": "mancuerna",
+  "start": 1.31,
+  "end": 1.843,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 1.853,
+  "end": 1.96,
+  "frase": 1
+ },
+ {
+  "text": "diez",
+  "start": 1.97,
+  "end": 2.242,
+  "frase": 1
+ },
+ {
+  "text": "kilos",
+  "start": 2.252,
+  "end": 2.663,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 2.673,
+  "end": 2.859,
+  "frase": 1
+ },
+ {
+  "text": "gym.",
+  "start": 2.869,
+  "end": 3.15,
+  "frase": 1
+ },
+ {
+  "text": "Las",
+  "start": 3.39,
+  "end": 3.558,
+  "frase": 2
+ },
+ {
+  "text": "demás",
+  "start": 3.568,
+  "end": 3.852,
+  "frase": 2
+ },
+ {
+  "text": "están",
+  "start": 3.862,
+  "end": 4.164,
+  "frase": 2
+ },
+ {
+  "text": "ocupadas…",
+  "start": 4.174,
+  "end": 4.814,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 4.824,
+  "end": 4.888,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 4.898,
+  "end": 5.012,
+  "frase": 2
+ },
+ {
+  "text": "repente,",
+  "start": 5.022,
+  "end": 5.699,
+  "frase": 2
+ },
+ {
+  "text": "llegan",
+  "start": 5.709,
+  "end": 6.056,
+  "frase": 2
+ },
+ {
+  "text": "dos",
+  "start": 6.066,
+  "end": 6.259,
+  "frase": 2
+ },
+ {
+  "text": "a",
+  "start": 6.269,
+  "end": 6.332,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 6.342,
+  "end": 6.464,
+  "frase": 2
+ },
+ {
+  "text": "vez.",
+  "start": 6.474,
+  "end": 6.66,
+  "frase": 2
+ },
+ {
+  "text": "¡La",
+  "start": 6.9,
+  "end": 7.107,
+  "frase": 3
+ },
+ {
+  "text": "he",
+  "start": 7.117,
+  "end": 7.183,
+  "frase": 3
+ },
+ {
+  "text": "visto",
+  "start": 7.193,
+  "end": 7.563,
+  "frase": 3
+ },
+ {
+  "text": "yo",
+  "start": 7.573,
+  "end": 7.77,
+  "frase": 3
+ },
+ {
+  "text": "primero!",
+  "start": 7.78,
+  "end": 8.35,
+  "frase": 3
+ },
+ {
+  "text": "¡Pero",
+  "start": 8.59,
+  "end": 8.846,
+  "frase": 4
+ },
+ {
+  "text": "yo",
+  "start": 8.856,
+  "end": 9.003,
+  "frase": 4
+ },
+ {
+  "text": "la",
+  "start": 9.013,
+  "end": 9.15,
+  "frase": 4
+ },
+ {
+  "text": "necesito",
+  "start": 9.16,
+  "end": 9.85,
+  "frase": 4
+ },
+ {
+  "text": "para",
+  "start": 9.86,
+  "end": 10.033,
+  "frase": 4
+ },
+ {
+  "text": "mi",
+  "start": 10.043,
+  "end": 10.12,
+  "frase": 4
+ },
+ {
+  "text": "serie!",
+  "start": 10.13,
+  "end": 10.64,
+  "frase": 4
+ },
+ {
+  "text": "Y",
+  "start": 10.88,
+  "end": 10.944,
+  "frase": 5
+ },
+ {
+  "text": "yo,",
+  "start": 10.954,
+  "end": 11.303,
+  "frase": 5
+ },
+ {
+  "text": "en",
+  "start": 11.313,
+  "end": 11.436,
+  "frase": 5
+ },
+ {
+  "text": "medio…",
+  "start": 11.446,
+  "end": 11.81,
+  "frase": 5
+ },
+ {
+  "text": "tirando",
+  "start": 11.82,
+  "end": 12.165,
+  "frase": 5
+ },
+ {
+  "text": "de",
+  "start": 12.175,
+  "end": 12.354,
+  "frase": 5
+ },
+ {
+  "text": "un",
+  "start": 12.364,
+  "end": 12.479,
+  "frase": 5
+ },
+ {
+  "text": "lado",
+  "start": 12.489,
+  "end": 12.793,
+  "frase": 5
+ },
+ {
+  "text": "y",
+  "start": 12.803,
+  "end": 12.863,
+  "frase": 5
+ },
+ {
+  "text": "del",
+  "start": 12.873,
+  "end": 13.033,
+  "frase": 5
+ },
+ {
+  "text": "otro.",
+  "start": 13.043,
+  "end": 13.35,
+  "frase": 5
+ },
+ {
+  "text": "Al",
+  "start": 13.59,
+  "end": 13.68,
+  "frase": 6
+ },
+ {
+  "text": "final,",
+  "start": 13.69,
+  "end": 14.097,
+  "frase": 6
+ },
+ {
+  "text": "me",
+  "start": 14.107,
+  "end": 14.247,
+  "frase": 6
+ },
+ {
+  "text": "usan",
+  "start": 14.257,
+  "end": 14.51,
+  "frase": 6
+ },
+ {
+  "text": "por",
+  "start": 14.52,
+  "end": 14.74,
+  "frase": 6
+ },
+ {
+  "text": "turnos:",
+  "start": 14.75,
+  "end": 15.09,
+  "frase": 6
+ },
+ {
+  "text": "serie",
+  "start": 15.1,
+  "end": 15.64,
+  "frase": 6
+ },
+ {
+  "text": "tú,",
+  "start": 15.65,
+  "end": 15.93,
+  "frase": 6
+ },
+ {
+  "text": "serie",
+  "start": 15.94,
+  "end": 16.244,
+  "frase": 6
+ },
+ {
+  "text": "yo.",
+  "start": 16.254,
+  "end": 16.44,
+  "frase": 6
+ },
+ {
+  "text": "Consejo:",
+  "start": 16.68,
+  "end": 17.29,
+  "frase": 7
+ },
+ {
+  "text": "si",
+  "start": 17.3,
+  "end": 17.461,
+  "frase": 7
+ },
+ {
+  "text": "el",
+  "start": 17.471,
+  "end": 17.539,
+  "frase": 7
+ },
+ {
+  "text": "material",
+  "start": 17.549,
+  "end": 17.963,
+  "frase": 7
+ },
+ {
+  "text": "es",
+  "start": 17.973,
+  "end": 18.116,
+  "frase": 7
+ },
+ {
+  "text": "compartido,",
+  "start": 18.126,
+  "end": 19.019,
+  "frase": 7
+ },
+ {
+  "text": "alterna",
+  "start": 19.029,
+  "end": 19.52,
+  "frase": 7
+ },
+ {
+  "text": "series",
+  "start": 19.53,
+  "end": 19.943,
+  "frase": 7
+ },
+ {
+  "text": "y",
+  "start": 19.953,
+  "end": 20.013,
+  "frase": 7
+ },
+ {
+  "text": "devuélvelo",
+  "start": 20.023,
+  "end": 20.658,
+  "frase": 7
+ },
+ {
+  "text": "a",
+  "start": 20.668,
+  "end": 20.728,
+  "frase": 7
+ },
+ {
+  "text": "su",
+  "start": 20.738,
+  "end": 20.86,
+  "frase": 7
+ },
+ {
+  "text": "sitio.",
+  "start": 20.87,
+  "end": 21.28,
+  "frase": 7
+ },
+ {
+  "text": "¿Te",
+  "start": 21.52,
+  "end": 21.689,
+  "frase": 8
+ },
+ {
+  "text": "ha",
+  "start": 21.699,
+  "end": 21.78,
+  "frase": 8
+ },
+ {
+  "text": "pasado?",
+  "start": 21.79,
+  "end": 22.31,
+  "frase": 8
+ },
+ {
+  "text": "Comenta.",
+  "start": 22.32,
+  "end": 22.92,
+  "frase": 8
+ }
+]

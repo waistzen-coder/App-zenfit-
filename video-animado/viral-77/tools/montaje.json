@@ -1,0 +1,53 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "POV: eres la última mancuerna de diez kilos del gym.",
+   "inicio": 0.12,
+   "fin": 3.15
+  },
+  {
+   "n": 2,
+   "texto": "Las demás están ocupadas… y de repente, llegan dos a la vez.",
+   "inicio": 3.39,
+   "fin": 6.66
+  },
+  {
+   "n": 3,
+   "texto": "¡La he visto yo primero!",
+   "inicio": 6.9,
+   "fin": 8.35
+  },
+  {
+   "n": 4,
+   "texto": "¡Pero yo la necesito para mi serie!",
+   "inicio": 8.59,
+   "fin": 10.64
+  },
+  {
+   "n": 5,
+   "texto": "Y yo, en medio… tirando de un lado y del otro.",
+   "inicio": 10.88,
+   "fin": 13.35
+  },
+  {
+   "n": 6,
+   "texto": "Al final, me usan por turnos: serie tú, serie yo.",
+   "inicio": 13.59,
+   "fin": 16.44
+  },
+  {
+   "n": 7,
+   "texto": "Consejo: si el material es compartido, alterna series y devuélvelo a su sitio.",
+   "inicio": 16.68,
+   "fin": 21.28
+  },
+  {
+   "n": 8,
+   "texto": "¿Te ha pasado? Comenta.",
+   "inicio": 21.52,
+   "fin": 22.92
+  }
+ ],
+ "duracion": 23.47
+}
