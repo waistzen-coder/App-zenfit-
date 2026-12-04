@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Anteriormente, en El Armario: el whey se puso celoso.",
+   "inicio": 0.12,
+   "fin": 3.37
+  },
+  {
+   "n": 2,
+   "texto": "Hoy llega alguien nuevo.",
+   "inicio": 3.61,
+   "fin": 5.072
+  },
+  {
+   "n": 3,
+   "texto": "Hola. Soy la proteína vegetal: de guisante y arroz.",
+   "inicio": 5.312,
+   "fin": 8.062
+  },
+  {
+   "n": 4,
+   "texto": "¿Vegetal? ¿Y tú qué haces aquí?",
+   "inicio": 8.302,
+   "fin": 10.142
+  },
+  {
+   "n": 5,
+   "texto": "Vengo para Laura: no toma lácteos.",
+   "inicio": 10.382,
+   "fin": 12.402
+  },
+  {
+   "n": 6,
+   "texto": "Vale… pero el batido de chocolate sigue siendo mío.",
+   "inicio": 12.642,
+   "fin": 15.512
+  },
+  {
+   "n": 7,
+   "texto": "Aquí cabe todo el mundo. ¿Quién debería llegar al armario? Comenta.",
+   "inicio": 15.752,
+   "fin": 19.252
+  }
+ ],
+ "duracion": 19.802
+}

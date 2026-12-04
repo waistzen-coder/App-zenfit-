@@ -1,0 +1,326 @@
+[
+ {
+  "text": "Anteriormente,",
+  "start": 0.12,
+  "end": 1.113,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 1.123,
+  "end": 1.242,
+  "frase": 1
+ },
+ {
+  "text": "El",
+  "start": 1.252,
+  "end": 1.37,
+  "frase": 1
+ },
+ {
+  "text": "Armario:",
+  "start": 1.38,
+  "end": 1.978,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 1.988,
+  "end": 2.106,
+  "frase": 1
+ },
+ {
+  "text": "whey",
+  "start": 2.116,
+  "end": 2.35,
+  "frase": 1
+ },
+ {
+  "text": "se",
+  "start": 2.36,
+  "end": 2.57,
+  "frase": 1
+ },
+ {
+  "text": "puso",
+  "start": 2.58,
+  "end": 2.8,
+  "frase": 1
+ },
+ {
+  "text": "celoso.",
+  "start": 2.81,
+  "end": 3.37,
+  "frase": 1
+ },
+ {
+  "text": "Hoy",
+  "start": 3.61,
+  "end": 3.764,
+  "frase": 2
+ },
+ {
+  "text": "llega",
+  "start": 3.774,
+  "end": 4.2,
+  "frase": 2
+ },
+ {
+  "text": "alguien",
+  "start": 4.21,
+  "end": 4.631,
+  "frase": 2
+ },
+ {
+  "text": "nuevo.",
+  "start": 4.641,
+  "end": 5.072,
+  "frase": 2
+ },
+ {
+  "text": "Hola.",
+  "start": 5.312,
+  "end": 5.56,
+  "frase": 3
+ },
+ {
+  "text": "Soy",
+  "start": 5.57,
+  "end": 5.755,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 5.765,
+  "end": 5.86,
+  "frase": 3
+ },
+ {
+  "text": "proteína",
+  "start": 5.87,
+  "end": 6.283,
+  "frase": 3
+ },
+ {
+  "text": "vegetal:",
+  "start": 6.293,
+  "end": 6.93,
+  "frase": 3
+ },
+ {
+  "text": "de",
+  "start": 6.94,
+  "end": 7.054,
+  "frase": 3
+ },
+ {
+  "text": "guisante",
+  "start": 7.064,
+  "end": 7.638,
+  "frase": 3
+ },
+ {
+  "text": "y",
+  "start": 7.648,
+  "end": 7.771,
+  "frase": 3
+ },
+ {
+  "text": "arroz.",
+  "start": 7.781,
+  "end": 8.062,
+  "frase": 3
+ },
+ {
+  "text": "¿Vegetal?",
+  "start": 8.302,
+  "end": 8.783,
+  "frase": 4
+ },
+ {
+  "text": "¿Y",
+  "start": 8.793,
+  "end": 8.867,
+  "frase": 4
+ },
+ {
+  "text": "tú",
+  "start": 8.877,
+  "end": 9.07,
+  "frase": 4
+ },
+ {
+  "text": "qué",
+  "start": 9.08,
+  "end": 9.24,
+  "frase": 4
+ },
+ {
+  "text": "haces",
+  "start": 9.25,
+  "end": 9.707,
+  "frase": 4
+ },
+ {
+  "text": "aquí?",
+  "start": 9.717,
+  "end": 10.142,
+  "frase": 4
+ },
+ {
+  "text": "Vengo",
+  "start": 10.382,
+  "end": 10.71,
+  "frase": 5
+ },
+ {
+  "text": "para",
+  "start": 10.72,
+  "end": 10.922,
+  "frase": 5
+ },
+ {
+  "text": "Laura:",
+  "start": 10.932,
+  "end": 11.425,
+  "frase": 5
+ },
+ {
+  "text": "no",
+  "start": 11.435,
+  "end": 11.59,
+  "frase": 5
+ },
+ {
+  "text": "toma",
+  "start": 11.6,
+  "end": 11.84,
+  "frase": 5
+ },
+ {
+  "text": "lácteos.",
+  "start": 11.85,
+  "end": 12.402,
+  "frase": 5
+ },
+ {
+  "text": "Vale…",
+  "start": 12.642,
+  "end": 12.841,
+  "frase": 6
+ },
+ {
+  "text": "pero",
+  "start": 12.851,
+  "end": 13.1,
+  "frase": 6
+ },
+ {
+  "text": "el",
+  "start": 13.11,
+  "end": 13.274,
+  "frase": 6
+ },
+ {
+  "text": "batido",
+  "start": 13.284,
+  "end": 13.684,
+  "frase": 6
+ },
+ {
+  "text": "de",
+  "start": 13.694,
+  "end": 13.83,
+  "frase": 6
+ },
+ {
+  "text": "chocolate",
+  "start": 13.84,
+  "end": 14.43,
+  "frase": 6
+ },
+ {
+  "text": "sigue",
+  "start": 14.44,
+  "end": 14.77,
+  "frase": 6
+ },
+ {
+  "text": "siendo",
+  "start": 14.78,
+  "end": 15.225,
+  "frase": 6
+ },
+ {
+  "text": "mío.",
+  "start": 15.235,
+  "end": 15.512,
+  "frase": 6
+ },
+ {
+  "text": "Aquí",
+  "start": 15.752,
+  "end": 15.97,
+  "frase": 7
+ },
+ {
+  "text": "cabe",
+  "start": 15.98,
+  "end": 16.27,
+  "frase": 7
+ },
+ {
+  "text": "todo",
+  "start": 16.28,
+  "end": 16.58,
+  "frase": 7
+ },
+ {
+  "text": "el",
+  "start": 16.59,
+  "end": 16.719,
+  "frase": 7
+ },
+ {
+  "text": "mundo.",
+  "start": 16.729,
+  "end": 17.19,
+  "frase": 7
+ },
+ {
+  "text": "¿Quién",
+  "start": 17.2,
+  "end": 17.325,
+  "frase": 7
+ },
+ {
+  "text": "debería",
+  "start": 17.335,
+  "end": 17.755,
+  "frase": 7
+ },
+ {
+  "text": "llegar",
+  "start": 17.765,
+  "end": 18.105,
+  "frase": 7
+ },
+ {
+  "text": "al",
+  "start": 18.115,
+  "end": 18.24,
+  "frase": 7
+ },
+ {
+  "text": "armario?",
+  "start": 18.25,
+  "end": 18.7,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 18.71,
+  "end": 19.252,
+  "frase": 7
+ }
+]
