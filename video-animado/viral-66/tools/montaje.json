@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Expectativa vs realidad: el día después de pierna.",
+   "inicio": 0.12,
+   "fin": 3.37
+  },
+  {
+   "n": 2,
+   "texto": "Expectativa: te levantas como nuevo y entras en la cocina dando saltitos.",
+   "inicio": 3.61,
+   "fin": 7.91
+  },
+  {
+   "n": 3,
+   "texto": "Realidad: entras como un pingüino… y temblando.",
+   "inicio": 8.15,
+   "fin": 10.81
+  },
+  {
+   "n": 4,
+   "texto": "Expectativa: se te cae el batido y lo recoges al momento.",
+   "inicio": 11.05,
+   "fin": 14.4
+  },
+  {
+   "n": 5,
+   "texto": "Realidad: lo miras… y lo dejas en el suelo hasta mañana.",
+   "inicio": 14.64,
+   "fin": 17.77
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: sube la carga poco a poco y respeta los descansos.",
+   "inicio": 18.01,
+   "fin": 21.541
+  },
+  {
+   "n": 7,
+   "texto": "¿Cuántos días te dura? Comenta.",
+   "inicio": 21.781,
+   "fin": 23.671
+  }
+ ],
+ "duracion": 24.221
+}
