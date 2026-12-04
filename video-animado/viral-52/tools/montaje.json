@@ -1,0 +1,41 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Que si me tomas antes o después de entrenar? Te cuento.",
+   "inicio": 0.12,
+   "fin": 2.969
+  },
+  {
+   "n": 2,
+   "texto": "Lo importante no es la hora… es no olvidarte de mí.",
+   "inicio": 3.209,
+   "fin": 5.839
+  },
+  {
+   "n": 3,
+   "texto": "Así que elige un momento fijo: con el desayuno, por ejemplo.",
+   "inicio": 6.079,
+   "fin": 9.418
+  },
+  {
+   "n": 4,
+   "texto": "Y los días de descanso, también.",
+   "inicio": 9.658,
+   "fin": 11.484
+  },
+  {
+   "n": 5,
+   "texto": "Lo que cuenta: tres gramos, cada día.",
+   "inicio": 11.724,
+   "fin": 13.923
+  },
+  {
+   "n": 6,
+   "texto": "¿Otra duda? Comenta.",
+   "inicio": 14.163,
+   "fin": 15.39
+  }
+ ],
+ "duracion": 15.94
+}

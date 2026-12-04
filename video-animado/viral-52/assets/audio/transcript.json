@@ -1,0 +1,296 @@
+[
+ {
+  "text": "¿Que",
+  "start": 0.12,
+  "end": 0.19,
+  "frase": 1
+ },
+ {
+  "text": "si",
+  "start": 0.2,
+  "end": 0.341,
+  "frase": 1
+ },
+ {
+  "text": "me",
+  "start": 0.351,
+  "end": 0.49,
+  "frase": 1
+ },
+ {
+  "text": "tomas",
+  "start": 0.5,
+  "end": 0.821,
+  "frase": 1
+ },
+ {
+  "text": "antes",
+  "start": 0.831,
+  "end": 1.239,
+  "frase": 1
+ },
+ {
+  "text": "o",
+  "start": 1.249,
+  "end": 1.309,
+  "frase": 1
+ },
+ {
+  "text": "después",
+  "start": 1.319,
+  "end": 1.737,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 1.747,
+  "end": 1.905,
+  "frase": 1
+ },
+ {
+  "text": "entrenar?",
+  "start": 1.915,
+  "end": 2.37,
+  "frase": 1
+ },
+ {
+  "text": "Te",
+  "start": 2.38,
+  "end": 2.51,
+  "frase": 1
+ },
+ {
+  "text": "cuento.",
+  "start": 2.52,
+  "end": 2.969,
+  "frase": 1
+ },
+ {
+  "text": "Lo",
+  "start": 3.209,
+  "end": 3.37,
+  "frase": 2
+ },
+ {
+  "text": "importante",
+  "start": 3.38,
+  "end": 3.86,
+  "frase": 2
+ },
+ {
+  "text": "no",
+  "start": 3.87,
+  "end": 4.046,
+  "frase": 2
+ },
+ {
+  "text": "es",
+  "start": 4.056,
+  "end": 4.199,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 4.209,
+  "end": 4.434,
+  "frase": 2
+ },
+ {
+  "text": "hora…",
+  "start": 4.444,
+  "end": 4.74,
+  "frase": 2
+ },
+ {
+  "text": "es",
+  "start": 4.75,
+  "end": 4.918,
+  "frase": 2
+ },
+ {
+  "text": "no",
+  "start": 4.928,
+  "end": 5.099,
+  "frase": 2
+ },
+ {
+  "text": "olvidarte",
+  "start": 5.109,
+  "end": 5.566,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 5.576,
+  "end": 5.668,
+  "frase": 2
+ },
+ {
+  "text": "mí.",
+  "start": 5.678,
+  "end": 5.839,
+  "frase": 2
+ },
+ {
+  "text": "Así",
+  "start": 6.079,
+  "end": 6.36,
+  "frase": 3
+ },
+ {
+  "text": "que",
+  "start": 6.37,
+  "end": 6.502,
+  "frase": 3
+ },
+ {
+  "text": "elige",
+  "start": 6.512,
+  "end": 6.823,
+  "frase": 3
+ },
+ {
+  "text": "un",
+  "start": 6.833,
+  "end": 6.927,
+  "frase": 3
+ },
+ {
+  "text": "momento",
+  "start": 6.937,
+  "end": 7.29,
+  "frase": 3
+ },
+ {
+  "text": "fijo:",
+  "start": 7.3,
+  "end": 7.96,
+  "frase": 3
+ },
+ {
+  "text": "con",
+  "start": 7.97,
+  "end": 8.03,
+  "frase": 3
+ },
+ {
+  "text": "el",
+  "start": 8.04,
+  "end": 8.15,
+  "frase": 3
+ },
+ {
+  "text": "desayuno,",
+  "start": 8.16,
+  "end": 8.78,
+  "frase": 3
+ },
+ {
+  "text": "por",
+  "start": 8.79,
+  "end": 8.902,
+  "frase": 3
+ },
+ {
+  "text": "ejemplo.",
+  "start": 8.912,
+  "end": 9.418,
+  "frase": 3
+ },
+ {
+  "text": "Y",
+  "start": 9.658,
+  "end": 9.718,
+  "frase": 4
+ },
+ {
+  "text": "los",
+  "start": 9.728,
+  "end": 9.924,
+  "frase": 4
+ },
+ {
+  "text": "días",
+  "start": 9.934,
+  "end": 10.181,
+  "frase": 4
+ },
+ {
+  "text": "de",
+  "start": 10.191,
+  "end": 10.268,
+  "frase": 4
+ },
+ {
+  "text": "descanso,",
+  "start": 10.277,
+  "end": 10.97,
+  "frase": 4
+ },
+ {
+  "text": "también.",
+  "start": 10.98,
+  "end": 11.484,
+  "frase": 4
+ },
+ {
+  "text": "Lo",
+  "start": 11.724,
+  "end": 11.84,
+  "frase": 5
+ },
+ {
+  "text": "que",
+  "start": 11.85,
+  "end": 12.0,
+  "frase": 5
+ },
+ {
+  "text": "cuenta:",
+  "start": 12.01,
+  "end": 12.56,
+  "frase": 5
+ },
+ {
+  "text": "tres",
+  "start": 12.57,
+  "end": 12.824,
+  "frase": 5
+ },
+ {
+  "text": "gramos,",
+  "start": 12.834,
+  "end": 13.459,
+  "frase": 5
+ },
+ {
+  "text": "cada",
+  "start": 13.469,
+  "end": 13.688,
+  "frase": 5
+ },
+ {
+  "text": "día.",
+  "start": 13.698,
+  "end": 13.923,
+  "frase": 5
+ },
+ {
+  "text": "¿Otra",
+  "start": 14.163,
+  "end": 14.432,
+  "frase": 6
+ },
+ {
+  "text": "duda?",
+  "start": 14.442,
+  "end": 14.78,
+  "frase": 6
+ },
+ {
+  "text": "Comenta.",
+  "start": 14.79,
+  "end": 15.39,
+  "frase": 6
+ }
+]
