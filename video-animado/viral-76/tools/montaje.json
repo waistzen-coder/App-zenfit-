@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Expectativa vs realidad: el propósito de Año Nuevo.",
+   "inicio": 0.12,
+   "fin": 3.53
+  },
+  {
+   "n": 2,
+   "texto": "Expectativa: uno de enero, me apunto al gym… y voy todos los días.",
+   "inicio": 3.77,
+   "fin": 7.61
+  },
+  {
+   "n": 3,
+   "texto": "Realidad: el día dos está lleno… y no queda ni una máquina libre.",
+   "inicio": 7.85,
+   "fin": 11.53
+  },
+  {
+   "n": 4,
+   "texto": "Expectativa: en febrero sigo yendo, más motivado que nunca.",
+   "inicio": 11.77,
+   "fin": 15.31
+  },
+  {
+   "n": 5,
+   "texto": "Realidad: en febrero… ¿dónde dejé la tarjeta del gym?",
+   "inicio": 15.55,
+   "fin": 18.55
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: empieza con dos o tres días por semana, y apunta cada entreno.",
+   "inicio": 18.79,
+   "fin": 23.03
+  },
+  {
+   "n": 7,
+   "texto": "¿Cuál es tu propósito? Comenta.",
+   "inicio": 23.27,
+   "fin": 25.1
+  }
+ ],
+ "duracion": 25.65
+}

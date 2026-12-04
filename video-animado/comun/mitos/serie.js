@@ -127,7 +127,8 @@
       });
       if (r.saltos.some((v) => v == null || Number.isNaN(v))) throw new Error("bote: salto raro");
     }
-    if ((o.tipo === "banco" || o.tipo === "espejo")) Object.assign(r, { hablaR: rangos(o.habla), cejasK: resolver(o.cejas), miraK: resolver(o.mira) });
+    if (["banco", "espejo", "mancuernavivo"].includes(o.tipo)) Object.assign(r, { hablaR: rangos(o.habla), cejasK: resolver(o.cejas), miraK: resolver(o.mira) });
+    if (o.tipo === "mancuernavivo") Object.assign(r, { xk: resolver(o.xk), yk: resolver(o.yk), rotK: resolver(o.rot), temblorK: resolver(o.temblor) });
     if (o.tipo === "calendario") r.dias = resolver(o.dias);
     if (o.nivel) r.nivelK = resolver(o.nivel);
     if (o.alba) r.albaK = resolver(o.alba);
@@ -152,12 +153,12 @@
       o: OBJ.map((o) => {
         const g = { root: $(`o${o.i}`) };
         const sub = (n) => document.getElementById(`o${o.i}-${n}`);
-        for (const n of ["in", "sello", "tacha", "nube", "fx", "txt", "bar", "cinta", "luna", "hora", "num", "hoja"]) if (sub(n)) g[n] = sub(n);
+        for (const n of ["in", "sello", "tacha", "nube", "fx", "txt", "bar", "cinta", "luna", "hora", "num", "hoja", "mov"]) if (sub(n)) g[n] = sub(n);
         if (o.tipo === "botevivo") {
           g.b = {};
           for (const n of ["cuerpo", "sombra", "boca", "polvo", "telas", "ojoL", "ojoR", "pL", "pR", "cejaL", "cejaR", "brazoL", "brazoR"]) g.b[n] = $(`o${o.i}-${n}`);
         }
-        if ((o.tipo === "banco" || o.tipo === "espejo")) g.b = { pad: sub("pad"), boca: sub("boca"), pL: sub("pL"), pR: sub("pR"), pa: sub("pa"), cejaL: sub("cejaL"), cejaR: sub("cejaR") };
+        if (["banco", "espejo", "mancuernavivo"].includes(o.tipo)) g.b = { pad: sub("pad"), boca: sub("boca"), pL: sub("pL"), pR: sub("pR"), pa: sub("pa"), cejaL: sub("cejaL"), cejaR: sub("cejaR") };
         g.discos = [0, 1, 2, 3, 4, 5].map((k) => sub("d" + k)).filter(Boolean);
         g.items = [0, 1, 2, 3, 4, 5].map((k) => sub("k" + k)).filter(Boolean);
         return g;
@@ -365,9 +366,14 @@
         // la hoja nueva cae desde arriba y el calendario se balancea en su clavo
         g.hoja.setAttribute("transform", `translate(0 -62) scale(1 ${f2(EZ.backS(u))}) translate(0 62)`);
         g.root.setAttribute("transform", `rotate(${f2(Math.sin(u * Math.PI * 3) * (1 - u) * 6)} ${o.x} ${o.y - 140})`);
-      } else if ((o.tipo === "banco" || o.tipo === "espejo")) {
+      } else if (["banco", "espejo", "mancuernavivo"].includes(o.tipo)) {
         // el banco que habla: boca con la voz, parpadeo, cejas (-1 triste … 1 enfadado) y mirada (-1 … 1)
         setOp(g.root, t >= o.t0 && t < o.t1 ? 1 : 0);
+        if (g.mov) {
+          // la mancuerna se puede mover (xk, yk: desplazamiento), girar (rot, grados) y temblar (temblor)
+          const tb = Kd(t, o.temblorK, 0);
+          g.mov.setAttribute("transform", `translate(${f2(Kd(t, o.xk, 0) + Math.sin(t * 71) * tb * 8)} ${f2(Kd(t, o.yk, 0))}) rotate(${f2(Kd(t, o.rotK, 0))} ${o.x} ${f2(o.y - 130 * (o.s || 1))})`);
+        }
         const talk = !o.hablaR.length || dentro(o.hablaR, t) ? voz(t) : 0;
         g.b.boca.setAttribute("ry", f2(4 + 16 * talk));
         g.b.pad.setAttribute("transform", `translate(0 ${f2(48)}) scale(1 ${f2(1 + 0.04 * talk)}) translate(0 ${f2(-48)})`);
@@ -554,10 +560,10 @@
     {
       const p = pop(t, CTA.t, 0.4);
       setOp(R.cta, p.o);
-      R.cta.setAttribute("transform", `translate(${CTA.x} ${CTA.y}) scale(${f2(p.s)})`);
+      R.cta.setAttribute("transform", `translate(${CTA.x} ${CTA.y}) scale(${f2(p.s * (EP.cta.s || 1))})`);
       escribir(R.ctaTxt, EP.cta.ejemplo, t, CTA.t + 0.5, CTA.siguenos - 0.2);
       setOp(R.ctaCursor, Math.sin(t * 12) > 0 ? 1 : 0);
-      R.ctaCursor.setAttribute("x", f2(-290 + R.ctaTxt.textContent.length * 25.5));
+      R.ctaCursor.setAttribute("x", f2(-290 + R.ctaTxt.textContent.length * 27.8));
       const tp = CTA.siguenos + 0.25;
       const dp = pop(t, CTA.siguenos + 0.1, 0.3);
       setOp(R.dedo, dp.o * popOut(t, tp + 0.4, 0.2));

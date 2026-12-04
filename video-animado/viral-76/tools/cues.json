@@ -1,0 +1,179 @@
+{
+  "duracion": 25.666666666666668,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 2.2,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "año nuevo",
+      "dur": null
+    },
+    {
+      "t": 3.77,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "expectativa",
+      "dur": null
+    },
+    {
+      "t": 4.65,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "1 de enero",
+      "dur": null
+    },
+    {
+      "t": 6.73,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "todos los días",
+      "dur": null
+    },
+    {
+      "t": 7.85,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -15,
+      "que": "realidad",
+      "dur": null
+    },
+    {
+      "t": 8.878,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "día 2",
+      "dur": null
+    },
+    {
+      "t": 9.422,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -14,
+      "que": "lleno",
+      "dur": null
+    },
+    {
+      "t": 10.759,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -13,
+      "que": "0 libres",
+      "dur": null
+    },
+    {
+      "t": 11.77,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "expectativa",
+      "dur": null
+    },
+    {
+      "t": 12.78,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "febrero",
+      "dur": null
+    },
+    {
+      "t": 14.205,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "+ motivado",
+      "dur": null
+    },
+    {
+      "t": 15.55,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -15,
+      "que": "realidad",
+      "dur": null
+    },
+    {
+      "t": 16.813,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "¿dónde?",
+      "dur": null
+    },
+    {
+      "t": 17.57,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -13,
+      "que": "¿y mi tarjeta?",
+      "dur": null
+    },
+    {
+      "t": 18.79,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 20.045,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila días",
+      "dur": null
+    },
+    {
+      "t": 21.895,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila apunta",
+      "dur": null
+    },
+    {
+      "t": 22.97,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 24.6,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 24.75,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "proposito1": 2.2,
+    "nuevo": 3.165,
+    "e1": 3.77,
+    "uno": 4.65,
+    "enero": 4.93,
+    "apunto": 5.55,
+    "gym1": 6.242,
+    "todos": 6.73,
+    "r1": 7.85,
+    "dos1": 8.878,
+    "lleno": 9.422,
+    "maquina": 10.759,
+    "e2": 11.77,
+    "febrero1": 12.78,
+    "sigo": 13.13,
+    "motivado": 14.205,
+    "r2": 15.55,
+    "febrero2": 16.39,
+    "donde": 16.813,
+    "tarjeta": 17.57,
+    "consejo": 18.79,
+    "dos2": 20.045,
+    "apunta": 21.895,
+    "cual": 23.27,
+    "comenta": 24.5,
+    "fin": 25.1
+  }
+}

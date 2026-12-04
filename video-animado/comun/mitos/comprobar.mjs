@@ -100,9 +100,21 @@ for (const [que, id, t0, t1] of IMPORTANTES) {
       const fuera = Math.max(60 - r.left, r.right - 1020, 220 - r.top, r.bottom - 1500, 0);
       if (fuera > 4 && (!peor || fuera > peor.fuera)) peor = { t, fuera, caja: [r.left, r.top, r.right, r.bottom].map(Math.round) };
     }
-    return peor;
+    // letra más pequeña en pantalla (tamaño de la fuente × escala real), sin contar el logo ni lo marcado como ignorable
+    let letra = 1e9, cual = "";
+    for (let t = t0; t <= t1; t += 0.25) {
+      window.__IF.render(t);
+      for (const tx of el.querySelectorAll("text")) {
+        if (tx.closest("[data-logo]") || tx.getAttribute("letter-spacing") || !tx.textContent.trim()) continue;
+        const m = tx.getScreenCTM();
+        if (!m) continue;
+        const px = parseFloat(getComputedStyle(tx).fontSize) * Math.hypot(m.a, m.b);
+        if (px < letra) (letra = px), (cual = tx.textContent.trim().slice(0, 30));
+      }
+    }
+    return peor || letra < 1e9 ? { ...(peor || {}), letra, cual } : null;
   }, [id, t0, t1]);
-  zonas.push([que, t0, t1, peor]);
+  zonas.push([que, t0, t1, peor && peor.fuera ? peor : null, peor ? peor.letra : null, peor ? peor.cual : ""]);
 }
 await browser.close();
 
@@ -113,11 +125,16 @@ for (const [ok, que, pal, tw, d] of filas) {
   if (!ok) console.log(`✗ ${que} «${pal}» ${tw.toFixed(2)} s  ${fr}`);
 }
 md += `\n${mal ? `${mal} fuera de margen.` : "Todo cae en su palabra."}\n\n## Zonas seguras\n\n`;
-let fz = 0;
-for (const [que, t0, t1, peor] of zonas) {
+let fz = 0,
+  fl = 0,
+  nl = 0;
+for (const [que, t0, t1, peor, letra, cual] of zonas) {
   if (peor) fz++;
-  md += `- ${peor ? "✗" : "✓"} ${que} (${t0.toFixed(2)}–${t1.toFixed(2)} s)${peor ? `: se sale ${Math.round(peor.fuera)} px a los ${peor.t.toFixed(2)} s (caja ${peor.caja.join(", ")})` : ""}\n`;
+  md += `- ${peor ? "✗" : "✓"} ${que} (${t0.toFixed(2)}–${t1.toFixed(2)} s)${peor ? `: se sale ${Math.round(peor.fuera)} px a los ${peor.t.toFixed(2)} s (caja ${peor.caja.join(", ")})` : ""}${letra ? ` · letra mínima ${letra.toFixed(1)} px` : ""}\n`;
   if (peor) console.log(`✗ zona: ${que} se sale ${Math.round(peor.fuera)} px a los ${peor.t.toFixed(2)} s (caja ${peor.caja.join(", ")})`);
+  // regla de la serie: el texto en pantalla, de 46 px o más
+  if (letra) nl++;
+  if (letra && letra < 45.5) fl++, console.log(`✗ letra: ${que} «${cual}» se ve a ${letra.toFixed(1)} px (mínimo 46)`);
 }
 fs.writeFileSync(path.join(RAIZ, "SINCRONIA.md"), md);
-console.log(`${filas.length - mal}/${filas.length} en su palabra · ${zonas.length - fz}/${zonas.length} dentro de la zona segura`);
+console.log(`${filas.length - mal}/${filas.length} en su palabra · ${zonas.length - fz}/${zonas.length} dentro de la zona segura · ${nl - fl}/${nl} con letra de 46 px o más`);

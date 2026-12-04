@@ -1,0 +1,422 @@
+[
+ {
+  "text": "Expectativa",
+  "start": 0.12,
+  "end": 1.08,
+  "frase": 1
+ },
+ {
+  "text": "vs",
+  "start": 1.09,
+  "end": 1.239,
+  "frase": 1
+ },
+ {
+  "text": "realidad:",
+  "start": 1.249,
+  "end": 2.03,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 2.04,
+  "end": 2.19,
+  "frase": 1
+ },
+ {
+  "text": "propósito",
+  "start": 2.2,
+  "end": 2.772,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 2.782,
+  "end": 2.961,
+  "frase": 1
+ },
+ {
+  "text": "Año",
+  "start": 2.971,
+  "end": 3.155,
+  "frase": 1
+ },
+ {
+  "text": "Nuevo.",
+  "start": 3.165,
+  "end": 3.53,
+  "frase": 1
+ },
+ {
+  "text": "Expectativa:",
+  "start": 3.77,
+  "end": 4.64,
+  "frase": 2
+ },
+ {
+  "text": "uno",
+  "start": 4.65,
+  "end": 4.747,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 4.757,
+  "end": 4.92,
+  "frase": 2
+ },
+ {
+  "text": "enero,",
+  "start": 4.93,
+  "end": 5.372,
+  "frase": 2
+ },
+ {
+  "text": "me",
+  "start": 5.382,
+  "end": 5.54,
+  "frase": 2
+ },
+ {
+  "text": "apunto",
+  "start": 5.55,
+  "end": 6.104,
+  "frase": 2
+ },
+ {
+  "text": "al",
+  "start": 6.114,
+  "end": 6.232,
+  "frase": 2
+ },
+ {
+  "text": "gym…",
+  "start": 6.242,
+  "end": 6.426,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 6.436,
+  "end": 6.497,
+  "frase": 2
+ },
+ {
+  "text": "voy",
+  "start": 6.507,
+  "end": 6.72,
+  "frase": 2
+ },
+ {
+  "text": "todos",
+  "start": 6.73,
+  "end": 7.004,
+  "frase": 2
+ },
+ {
+  "text": "los",
+  "start": 7.014,
+  "end": 7.196,
+  "frase": 2
+ },
+ {
+  "text": "días.",
+  "start": 7.206,
+  "end": 7.61,
+  "frase": 2
+ },
+ {
+  "text": "Realidad:",
+  "start": 7.85,
+  "end": 8.538,
+  "frase": 3
+ },
+ {
+  "text": "el",
+  "start": 8.548,
+  "end": 8.671,
+  "frase": 3
+ },
+ {
+  "text": "día",
+  "start": 8.681,
+  "end": 8.868,
+  "frase": 3
+ },
+ {
+  "text": "dos",
+  "start": 8.878,
+  "end": 9.077,
+  "frase": 3
+ },
+ {
+  "text": "está",
+  "start": 9.087,
+  "end": 9.412,
+  "frase": 3
+ },
+ {
+  "text": "lleno…",
+  "start": 9.422,
+  "end": 9.89,
+  "frase": 3
+ },
+ {
+  "text": "y",
+  "start": 9.9,
+  "end": 9.982,
+  "frase": 3
+ },
+ {
+  "text": "no",
+  "start": 9.992,
+  "end": 10.18,
+  "frase": 3
+ },
+ {
+  "text": "queda",
+  "start": 10.19,
+  "end": 10.373,
+  "frase": 3
+ },
+ {
+  "text": "ni",
+  "start": 10.383,
+  "end": 10.563,
+  "frase": 3
+ },
+ {
+  "text": "una",
+  "start": 10.573,
+  "end": 10.749,
+  "frase": 3
+ },
+ {
+  "text": "máquina",
+  "start": 10.759,
+  "end": 11.152,
+  "frase": 3
+ },
+ {
+  "text": "libre.",
+  "start": 11.162,
+  "end": 11.53,
+  "frase": 3
+ },
+ {
+  "text": "Expectativa:",
+  "start": 11.77,
+  "end": 12.65,
+  "frase": 4
+ },
+ {
+  "text": "en",
+  "start": 12.66,
+  "end": 12.77,
+  "frase": 4
+ },
+ {
+  "text": "febrero",
+  "start": 12.78,
+  "end": 13.12,
+  "frase": 4
+ },
+ {
+  "text": "sigo",
+  "start": 13.13,
+  "end": 13.425,
+  "frase": 4
+ },
+ {
+  "text": "yendo,",
+  "start": 13.435,
+  "end": 13.975,
+  "frase": 4
+ },
+ {
+  "text": "más",
+  "start": 13.985,
+  "end": 14.195,
+  "frase": 4
+ },
+ {
+  "text": "motivado",
+  "start": 14.205,
+  "end": 14.74,
+  "frase": 4
+ },
+ {
+  "text": "que",
+  "start": 14.75,
+  "end": 14.866,
+  "frase": 4
+ },
+ {
+  "text": "nunca.",
+  "start": 14.876,
+  "end": 15.31,
+  "frase": 4
+ },
+ {
+  "text": "Realidad:",
+  "start": 15.55,
+  "end": 16.246,
+  "frase": 5
+ },
+ {
+  "text": "en",
+  "start": 16.256,
+  "end": 16.38,
+  "frase": 5
+ },
+ {
+  "text": "febrero…",
+  "start": 16.39,
+  "end": 16.803,
+  "frase": 5
+ },
+ {
+  "text": "¿dónde",
+  "start": 16.813,
+  "end": 17.111,
+  "frase": 5
+ },
+ {
+  "text": "dejé",
+  "start": 17.121,
+  "end": 17.396,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 17.406,
+  "end": 17.56,
+  "frase": 5
+ },
+ {
+  "text": "tarjeta",
+  "start": 17.57,
+  "end": 18.026,
+  "frase": 5
+ },
+ {
+  "text": "del",
+  "start": 18.036,
+  "end": 18.237,
+  "frase": 5
+ },
+ {
+  "text": "gym?",
+  "start": 18.247,
+  "end": 18.55,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 18.79,
+  "end": 19.381,
+  "frase": 6
+ },
+ {
+  "text": "empieza",
+  "start": 19.391,
+  "end": 19.82,
+  "frase": 6
+ },
+ {
+  "text": "con",
+  "start": 19.83,
+  "end": 20.035,
+  "frase": 6
+ },
+ {
+  "text": "dos",
+  "start": 20.045,
+  "end": 20.304,
+  "frase": 6
+ },
+ {
+  "text": "o",
+  "start": 20.314,
+  "end": 20.44,
+  "frase": 6
+ },
+ {
+  "text": "tres",
+  "start": 20.45,
+  "end": 20.693,
+  "frase": 6
+ },
+ {
+  "text": "días",
+  "start": 20.703,
+  "end": 20.975,
+  "frase": 6
+ },
+ {
+  "text": "por",
+  "start": 20.985,
+  "end": 21.13,
+  "frase": 6
+ },
+ {
+  "text": "semana,",
+  "start": 21.14,
+  "end": 21.78,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 21.79,
+  "end": 21.885,
+  "frase": 6
+ },
+ {
+  "text": "apunta",
+  "start": 21.895,
+  "end": 22.33,
+  "frase": 6
+ },
+ {
+  "text": "cada",
+  "start": 22.34,
+  "end": 22.581,
+  "frase": 6
+ },
+ {
+  "text": "entreno.",
+  "start": 22.591,
+  "end": 23.03,
+  "frase": 6
+ },
+ {
+  "text": "¿Cuál",
+  "start": 23.27,
+  "end": 23.486,
+  "frase": 7
+ },
+ {
+  "text": "es",
+  "start": 23.496,
+  "end": 23.633,
+  "frase": 7
+ },
+ {
+  "text": "tu",
+  "start": 23.643,
+  "end": 23.782,
+  "frase": 7
+ },
+ {
+  "text": "propósito?",
+  "start": 23.792,
+  "end": 24.49,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 24.5,
+  "end": 25.1,
+  "frase": 7
+ }
+]

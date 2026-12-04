@@ -523,6 +523,24 @@ export async function construir(RAIZ, EP) {
             <ellipse id="o${o.i}-boca" cx="0" cy="74" rx="26" ry="4" fill="#111317"/></g>
         </g></g>`;
       }
+      case "mancuernavivo": {
+        // mancuerna hexagonal de 10 kg con cara en el disco de delante (o.y = suelo); misma cara y animación que el banco
+        const hex = (cx, cy, k) => [[-115, -130], [115, -130], [150, -60], [150, 60], [115, 130], [-115, 130], [-150, 60], [-150, -60]].map(([a, b]) => `${f2(cx + a * k * 0.8)},${f2(cy + b * k)}`).join(" ");
+        const kg = o.kg || "10 KG";
+        return `<g id="o${o.i}" opacity="0"><g id="o${o.i}-mov"><g transform="translate(${o.x} ${o.y}) scale(${o.s || 1}) translate(-160 -180)">
+          <ellipse cx="160" cy="182" rx="330" ry="22" fill="#000" opacity="0.25"/>
+          <polygon points="${hex(390, 50, 0.85)}" fill="#15181C" stroke="#2A2F37" stroke-width="8"/>
+          <rect x="60" y="22" width="300" height="56" rx="14" fill="#AEB6C0"/><rect x="60" y="22" width="300" height="14" rx="7" fill="#D5DBE2"/>
+          ${[110, 150, 190, 230, 270, 310].map((x) => `<rect x="${x}" y="34" width="6" height="40" fill="#8A929C"/>`).join("")}
+          <g id="o${o.i}-pad"><polygon points="${hex(0, 50, 1)}" fill="#22262D" stroke="#3A414B" stroke-width="10"/>
+            <circle cx="-70" cy="44" r="26" fill="#fff"/><circle cx="70" cy="44" r="26" fill="#fff"/>
+            <circle id="o${o.i}-pL" cx="-70" cy="46" r="12" fill="#111317"/><circle id="o${o.i}-pR" cx="70" cy="46" r="12" fill="#111317"/>
+            <rect id="o${o.i}-pa" x="-100" y="16" width="200" height="0" fill="#22262D"/>
+            <rect id="o${o.i}-cejaL" x="-96" y="2" width="52" height="11" rx="5" fill="#C9CED6"/><rect id="o${o.i}-cejaR" x="44" y="2" width="52" height="11" rx="5" fill="#C9CED6"/>
+            <ellipse id="o${o.i}-boca" cx="0" cy="94" rx="28" ry="4" fill="#E2554B"/>
+            ${txt(0, 152, kg, 40, "#F7C948", 900, "middle", "data-layout-ignore")}</g>
+        </g></g></g>`;
+      }
       case "espejo": {
         // espejo de pared con cara (o.y = borde de abajo); misma cara y animación que el banco
         const x = o.x, y0 = o.y - 580, G = "#C9DDEB";
@@ -575,9 +593,9 @@ export async function construir(RAIZ, EP) {
       y = tj.y,
       w = tj.w || 820;
     const tituloT = tj.titulo || "REALIDAD";
-    const wT = Math.round(116 + tituloT.length * 29.5);
+    const wT = Math.round(122 + tituloT.length * 33.5);
     const filas = [
-      { id: "r-titulo", t: tj.t0, cx: x + 170, cy: y + 62, abajo: y + 104, svg: `<rect x="${x + 34}" y="${y + 26}" width="${wT}" height="76" rx="38" fill="${C.verdeTxt}"/>${icono(tj.iconoTitulo || "check-circle", x + 84, y + 64, 50, "#fff")}${txt(x + 109 + (wT - 95) / 2, y + 81, tituloT, 44, "#fff", 900)}` },
+      { id: "r-titulo", t: tj.t0, cx: x + 170, cy: y + 62, abajo: y + 104, svg: `<rect x="${x + 34}" y="${y + 26}" width="${wT}" height="76" rx="38" fill="${C.verdeTxt}"/>${icono(tj.iconoTitulo || "check-circle", x + 84, y + 64, 50, "#fff")}${txt(x + 109 + (wT - 95) / 2, y + 82, tituloT, 50, "#fff", 900)}` },
     ];
     let yy = y + 160;
     tj.filas.forEach((f, k) => {
@@ -607,11 +625,11 @@ export async function construir(RAIZ, EP) {
     return `<g id="cta" opacity="0"><rect x="-450" y="-270" width="900" height="540" rx="48" fill="#fff" filter="url(#sombra)"/>
     ${icono(EP.cta.icono || "chat-circle-dots", -370, -170, 70, C.azul)}${txt(55, -150, EP.cta.titulo || "¿QUÉ MITO DESMONTAMOS?", 52, C.tinta, 900)}
     <rect x="-400" y="-90" width="800" height="110" rx="55" fill="#F1F3F6"/>${logo(-345, -35, 38)}
-    <text id="cta-escribe" x="-290" y="-20" font-family="Inter" font-weight="700" font-size="44" fill="#4B515B"></text><rect id="cta-cursor" x="-290" y="-62" width="5" height="52" fill="${C.azul}"/>
+    <text id="cta-escribe" x="-290" y="-20" font-family="Inter" font-weight="700" font-size="48" fill="#4B515B"></text><rect id="cta-cursor" x="-290" y="-62" width="5" height="52" fill="${C.azul}"/>
     ${logo(-350, 160, 62)}${txt(-275, 150, "IRON FUEL", 52, C.tinta, 900, "start")}${txt(-275, 194, "NUTRITION", 28, C.azulTxt, 900, "start", 'letter-spacing="6"')}
     <rect id="boton-fondo" x="80" y="100" width="340" height="110" rx="55" fill="${C.azul}"/>
     <g id="boton-seguir-txt">${txt(250, 174, (EP.cta.boton || [])[0] || "SEGUIR", 56, "#fff", 900)}</g>
-    <g id="boton-siguiendo" opacity="0">${icono("check-circle", 122, 155, 52, C.verdeTxt)}${txt(280, 171, (EP.cta.boton || [])[1] || "SIGUIENDO", 44, C.tinta, 900)}</g>
+    <g id="boton-siguiendo" opacity="0">${icono("check-circle", 122, 155, 52, C.verdeTxt)}${txt(280, 172, (EP.cta.boton || [])[1] || "SIGUIENDO", Math.min(48, Math.floor(270 / (((EP.cta.boton || [])[1] || "SIGUIENDO").length * 0.66))), C.tinta, 900)}</g>
     <g id="dedo-tap" opacity="0">${icono("hand-tap", 0, 0, 140, C.tinta)}</g></g>`;
   }
 
@@ -639,7 +657,7 @@ export async function construir(RAIZ, EP) {
   ${calle()}
   ${tienda()}
   ${gimnasio()}
-  ${E_.filter((o) => ["cinta", "noche", "cocina", "calendario", "confesionario", "ventana", "polea"].includes(o.tipo)).map(objetoSVG).join("")}
+  ${E_.filter((o) => o.fondo || ["cinta", "noche", "cocina", "calendario", "confesionario", "ventana", "polea"].includes(o.tipo)).map(objetoSVG).join("")}
   ${Object.keys(EP.actores).filter((id) => EP.actores[id].detras).map(personaje).join("")}
   ${mostrador()}
   ${productoSVG()}
@@ -648,7 +666,7 @@ export async function construir(RAIZ, EP) {
   <rect x="300" y="1760" width="4200" height="60" fill="url(#brillo-suelo)"/>
   ${E_.filter((o) => o.tipo === "estelas").map(objetoSVG).join("")}
   ${Object.keys(EP.actores).filter((id) => !EP.actores[id].detras).map(personaje).join("")}
-  ${E_.filter((o) => !["cinta", "noche", "estelas", "cocina", "calendario", "confesionario", "ventana", "polea"].includes(o.tipo)).map(objetoSVG).join("")}
+  ${E_.filter((o) => !o.fondo && !["cinta", "noche", "estelas", "cocina", "calendario", "confesionario", "ventana", "polea"].includes(o.tipo)).map(objetoSVG).join("")}
   ${validarTarjetas(CARDS).map(tarjetaSVG).join("")}
   ${EP.veredicto ? veredictoSVG() : ""}
   ${ctaSVG()}
