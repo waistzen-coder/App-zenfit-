@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym, número dieciséis: el que se pone justo delante de tu espejo.",
+   "inicio": 0.12,
+   "fin": 5.25
+  },
+  {
+   "n": 2,
+   "texto": "Aquí vemos a alguien haciendo elevaciones, mirándose la técnica.",
+   "inicio": 5.49,
+   "fin": 9.29
+  },
+  {
+   "n": 3,
+   "texto": "Y de repente, el ejemplar se coloca… justo en medio.",
+   "inicio": 9.53,
+   "fin": 12.63
+  },
+  {
+   "n": 4,
+   "texto": "Con todo el gimnasio libre, elige este metro cuadrado.",
+   "inicio": 12.87,
+   "fin": 16.23
+  },
+  {
+   "n": 5,
+   "texto": "El espejo y ella se miran. Nadie dice nada.",
+   "inicio": 16.47,
+   "fin": 19.22
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: deja un metro de espacio y no tapes el espejo de quien está entrenando.",
+   "inicio": 19.46,
+   "fin": 24.07
+  },
+  {
+   "n": 7,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 24.31,
+   "fin": 26.24
+  }
+ ],
+ "duracion": 26.79
+}

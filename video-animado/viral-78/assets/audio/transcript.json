@@ -1,0 +1,434 @@
+[
+ {
+  "text": "Tipos",
+  "start": 0.12,
+  "end": 0.45,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.46,
+  "end": 0.575,
+  "frase": 1
+ },
+ {
+  "text": "gente",
+  "start": 0.585,
+  "end": 0.902,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 0.912,
+  "end": 1.089,
+  "frase": 1
+ },
+ {
+  "text": "gym,",
+  "start": 1.099,
+  "end": 1.521,
+  "frase": 1
+ },
+ {
+  "text": "número",
+  "start": 1.531,
+  "end": 1.901,
+  "frase": 1
+ },
+ {
+  "text": "dieciséis:",
+  "start": 1.911,
+  "end": 3.0,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 3.01,
+  "end": 3.15,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 3.16,
+  "end": 3.25,
+  "frase": 1
+ },
+ {
+  "text": "se",
+  "start": 3.26,
+  "end": 3.47,
+  "frase": 1
+ },
+ {
+  "text": "pone",
+  "start": 3.48,
+  "end": 3.711,
+  "frase": 1
+ },
+ {
+  "text": "justo",
+  "start": 3.721,
+  "end": 4.106,
+  "frase": 1
+ },
+ {
+  "text": "delante",
+  "start": 4.116,
+  "end": 4.521,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 4.531,
+  "end": 4.63,
+  "frase": 1
+ },
+ {
+  "text": "tu",
+  "start": 4.64,
+  "end": 4.748,
+  "frase": 1
+ },
+ {
+  "text": "espejo.",
+  "start": 4.758,
+  "end": 5.25,
+  "frase": 1
+ },
+ {
+  "text": "Aquí",
+  "start": 5.49,
+  "end": 5.701,
+  "frase": 2
+ },
+ {
+  "text": "vemos",
+  "start": 5.711,
+  "end": 6.02,
+  "frase": 2
+ },
+ {
+  "text": "a",
+  "start": 6.03,
+  "end": 6.162,
+  "frase": 2
+ },
+ {
+  "text": "alguien",
+  "start": 6.172,
+  "end": 6.523,
+  "frase": 2
+ },
+ {
+  "text": "haciendo",
+  "start": 6.533,
+  "end": 7.053,
+  "frase": 2
+ },
+ {
+  "text": "elevaciones,",
+  "start": 7.063,
+  "end": 8.051,
+  "frase": 2
+ },
+ {
+  "text": "mirándose",
+  "start": 8.061,
+  "end": 8.579,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 8.589,
+  "end": 8.75,
+  "frase": 2
+ },
+ {
+  "text": "técnica.",
+  "start": 8.76,
+  "end": 9.29,
+  "frase": 2
+ },
+ {
+  "text": "Y",
+  "start": 9.53,
+  "end": 9.596,
+  "frase": 3
+ },
+ {
+  "text": "de",
+  "start": 9.606,
+  "end": 9.723,
+  "frase": 3
+ },
+ {
+  "text": "repente,",
+  "start": 9.733,
+  "end": 10.371,
+  "frase": 3
+ },
+ {
+  "text": "el",
+  "start": 10.381,
+  "end": 10.482,
+  "frase": 3
+ },
+ {
+  "text": "ejemplar",
+  "start": 10.492,
+  "end": 10.97,
+  "frase": 3
+ },
+ {
+  "text": "se",
+  "start": 10.98,
+  "end": 11.18,
+  "frase": 3
+ },
+ {
+  "text": "coloca…",
+  "start": 11.19,
+  "end": 11.578,
+  "frase": 3
+ },
+ {
+  "text": "justo",
+  "start": 11.588,
+  "end": 12.01,
+  "frase": 3
+ },
+ {
+  "text": "en",
+  "start": 12.02,
+  "end": 12.194,
+  "frase": 3
+ },
+ {
+  "text": "medio.",
+  "start": 12.204,
+  "end": 12.63,
+  "frase": 3
+ },
+ {
+  "text": "Con",
+  "start": 12.87,
+  "end": 13.06,
+  "frase": 4
+ },
+ {
+  "text": "todo",
+  "start": 13.07,
+  "end": 13.379,
+  "frase": 4
+ },
+ {
+  "text": "el",
+  "start": 13.389,
+  "end": 13.515,
+  "frase": 4
+ },
+ {
+  "text": "gimnasio",
+  "start": 13.525,
+  "end": 14.082,
+  "frase": 4
+ },
+ {
+  "text": "libre,",
+  "start": 14.092,
+  "end": 14.598,
+  "frase": 4
+ },
+ {
+  "text": "elige",
+  "start": 14.608,
+  "end": 15.019,
+  "frase": 4
+ },
+ {
+  "text": "este",
+  "start": 15.029,
+  "end": 15.317,
+  "frase": 4
+ },
+ {
+  "text": "metro",
+  "start": 15.327,
+  "end": 15.66,
+  "frase": 4
+ },
+ {
+  "text": "cuadrado.",
+  "start": 15.67,
+  "end": 16.23,
+  "frase": 4
+ },
+ {
+  "text": "El",
+  "start": 16.47,
+  "end": 16.561,
+  "frase": 5
+ },
+ {
+  "text": "espejo",
+  "start": 16.571,
+  "end": 17.133,
+  "frase": 5
+ },
+ {
+  "text": "y",
+  "start": 17.143,
+  "end": 17.307,
+  "frase": 5
+ },
+ {
+  "text": "ella",
+  "start": 17.317,
+  "end": 17.61,
+  "frase": 5
+ },
+ {
+  "text": "se",
+  "start": 17.62,
+  "end": 17.796,
+  "frase": 5
+ },
+ {
+  "text": "miran.",
+  "start": 17.806,
+  "end": 18.133,
+  "frase": 5
+ },
+ {
+  "text": "Nadie",
+  "start": 18.143,
+  "end": 18.509,
+  "frase": 5
+ },
+ {
+  "text": "dice",
+  "start": 18.519,
+  "end": 18.839,
+  "frase": 5
+ },
+ {
+  "text": "nada.",
+  "start": 18.849,
+  "end": 19.22,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 19.46,
+  "end": 20.141,
+  "frase": 6
+ },
+ {
+  "text": "deja",
+  "start": 20.151,
+  "end": 20.472,
+  "frase": 6
+ },
+ {
+  "text": "un",
+  "start": 20.482,
+  "end": 20.593,
+  "frase": 6
+ },
+ {
+  "text": "metro",
+  "start": 20.603,
+  "end": 20.908,
+  "frase": 6
+ },
+ {
+  "text": "de",
+  "start": 20.918,
+  "end": 21.14,
+  "frase": 6
+ },
+ {
+  "text": "espacio",
+  "start": 21.15,
+  "end": 21.766,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 21.776,
+  "end": 21.836,
+  "frase": 6
+ },
+ {
+  "text": "no",
+  "start": 21.846,
+  "end": 21.99,
+  "frase": 6
+ },
+ {
+  "text": "tapes",
+  "start": 22.0,
+  "end": 22.329,
+  "frase": 6
+ },
+ {
+  "text": "el",
+  "start": 22.339,
+  "end": 22.43,
+  "frase": 6
+ },
+ {
+  "text": "espejo",
+  "start": 22.44,
+  "end": 22.856,
+  "frase": 6
+ },
+ {
+  "text": "de",
+  "start": 22.866,
+  "end": 23.0,
+  "frase": 6
+ },
+ {
+  "text": "quien",
+  "start": 23.01,
+  "end": 23.193,
+  "frase": 6
+ },
+ {
+  "text": "está",
+  "start": 23.203,
+  "end": 23.501,
+  "frase": 6
+ },
+ {
+  "text": "entrenando.",
+  "start": 23.511,
+  "end": 24.07,
+  "frase": 6
+ },
+ {
+  "text": "¿Conoces",
+  "start": 24.31,
+  "end": 24.805,
+  "frase": 7
+ },
+ {
+  "text": "a",
+  "start": 24.815,
+  "end": 24.977,
+  "frase": 7
+ },
+ {
+  "text": "alguno?",
+  "start": 24.987,
+  "end": 25.47,
+  "frase": 7
+ },
+ {
+  "text": "Etiquétalo.",
+  "start": 25.48,
+  "end": 26.24,
+  "frase": 7
+ }
+]
