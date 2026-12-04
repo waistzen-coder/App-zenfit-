@@ -1,0 +1,41 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Que si hay que descansar de tomarme? Te lo cuento.",
+   "inicio": 0.12,
+   "fin": 2.62
+  },
+  {
+   "n": 2,
+   "texto": "No hace falta hacer ciclos ni parar unas semanas.",
+   "inicio": 2.86,
+   "fin": 5.57
+  },
+  {
+   "n": 3,
+   "texto": "Tómame cada día, también los días que no entrenas.",
+   "inicio": 5.81,
+   "fin": 8.55
+  },
+  {
+   "n": 4,
+   "texto": "Lo que cuenta es la constancia: tres gramos al día.",
+   "inicio": 8.79,
+   "fin": 11.62
+  },
+  {
+   "n": 5,
+   "texto": "Y si tienes dudas de salud, pregunta a tu médico.",
+   "inicio": 11.86,
+   "fin": 14.602
+  },
+  {
+   "n": 6,
+   "texto": "¿Otra duda? Comenta.",
+   "inicio": 14.842,
+   "fin": 16.069
+  }
+ ],
+ "duracion": 16.619
+}
