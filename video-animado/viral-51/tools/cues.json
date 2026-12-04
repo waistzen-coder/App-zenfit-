@@ -1,0 +1,131 @@
+{
+  "duracion": 19,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.12,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -14,
+      "que": "anteriormente",
+      "dur": null
+    },
+    {
+      "t": 3.94,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 9.373,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 12.343,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 5.22,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "el plan",
+      "dur": null
+    },
+    {
+      "t": 6.773,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -13,
+      "que": "¡mírame!",
+      "dur": 1
+    },
+    {
+      "t": 8.177,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -14,
+      "que": "brillo",
+      "dur": null
+    },
+    {
+      "t": 9.968,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -12,
+      "que": "las diez",
+      "dur": null
+    },
+    {
+      "t": 11.744,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "dormir",
+      "dur": null
+    },
+    {
+      "t": 13.552,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -12,
+      "que": "¡a mí!",
+      "dur": 1
+    },
+    {
+      "t": 13.552,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -14,
+      "que": "brillo creatina",
+      "dur": null
+    },
+    {
+      "t": 15.263,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 18,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 18.15,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "VOTAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "anteriormente": 0.12,
+    "hoy1": 3.94,
+    "plan": 5.22,
+    "favorito": 5.94,
+    "mirame": 6.773,
+    "rojo": 7.747,
+    "brillo": 8.177,
+    "sandia": 8.84,
+    "pero": 9.373,
+    "diez": 9.968,
+    "noche": 10.432,
+    "dormir": 11.744,
+    "asi": 12.343,
+    "elige": 13.053,
+    "mi": 13.552,
+    "tres": 13.78,
+    "y6": 15.563,
+    "equipo1": 15.883,
+    "comenta": 17.9,
+    "fin": 18.454
+  }
+}

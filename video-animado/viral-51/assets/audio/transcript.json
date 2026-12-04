@@ -1,0 +1,356 @@
+[
+ {
+  "text": "Anteriormente,",
+  "start": 0.12,
+  "end": 1.14,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 1.15,
+  "end": 1.27,
+  "frase": 1
+ },
+ {
+  "text": "El",
+  "start": 1.28,
+  "end": 1.401,
+  "frase": 1
+ },
+ {
+  "text": "Armario:",
+  "start": 1.411,
+  "end": 2.021,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 2.031,
+  "end": 2.13,
+  "frase": 1
+ },
+ {
+  "text": "flaco",
+  "start": 2.14,
+  "end": 2.481,
+  "frase": 1
+ },
+ {
+  "text": "lavó",
+  "start": 2.491,
+  "end": 2.778,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 2.788,
+  "end": 2.896,
+  "frase": 1
+ },
+ {
+  "text": "shaker",
+  "start": 2.906,
+  "end": 3.254,
+  "frase": 1
+ },
+ {
+  "text": "viejo.",
+  "start": 3.264,
+  "end": 3.7,
+  "frase": 1
+ },
+ {
+  "text": "Hoy,",
+  "start": 3.94,
+  "end": 4.193,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 4.203,
+  "end": 4.32,
+  "frase": 2
+ },
+ {
+  "text": "pre-entreno",
+  "start": 4.33,
+  "end": 4.87,
+  "frase": 2
+ },
+ {
+  "text": "tiene",
+  "start": 4.88,
+  "end": 5.107,
+  "frase": 2
+ },
+ {
+  "text": "un",
+  "start": 5.117,
+  "end": 5.21,
+  "frase": 2
+ },
+ {
+  "text": "plan:",
+  "start": 5.22,
+  "end": 5.58,
+  "frase": 2
+ },
+ {
+  "text": "ser",
+  "start": 5.59,
+  "end": 5.795,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 5.805,
+  "end": 5.93,
+  "frase": 2
+ },
+ {
+  "text": "favorito.",
+  "start": 5.94,
+  "end": 6.533,
+  "frase": 2
+ },
+ {
+  "text": "¡Mírame,",
+  "start": 6.773,
+  "end": 7.05,
+  "frase": 3
+ },
+ {
+  "text": "flaco!",
+  "start": 7.06,
+  "end": 7.49,
+  "frase": 3
+ },
+ {
+  "text": "¡Soy",
+  "start": 7.5,
+  "end": 7.737,
+  "frase": 3
+ },
+ {
+  "text": "rojo,",
+  "start": 7.747,
+  "end": 8.167,
+  "frase": 3
+ },
+ {
+  "text": "brillo",
+  "start": 8.177,
+  "end": 8.529,
+  "frase": 3
+ },
+ {
+  "text": "y",
+  "start": 8.539,
+  "end": 8.599,
+  "frase": 3
+ },
+ {
+  "text": "sé",
+  "start": 8.609,
+  "end": 8.76,
+  "frase": 3
+ },
+ {
+  "text": "a",
+  "start": 8.77,
+  "end": 8.83,
+  "frase": 3
+ },
+ {
+  "text": "sandía!",
+  "start": 8.84,
+  "end": 9.133,
+  "frase": 3
+ },
+ {
+  "text": "Pero",
+  "start": 9.373,
+  "end": 9.53,
+  "frase": 4
+ },
+ {
+  "text": "son",
+  "start": 9.54,
+  "end": 9.755,
+  "frase": 4
+ },
+ {
+  "text": "las",
+  "start": 9.765,
+  "end": 9.958,
+  "frase": 4
+ },
+ {
+  "text": "diez",
+  "start": 9.968,
+  "end": 10.229,
+  "frase": 4
+ },
+ {
+  "text": "de",
+  "start": 10.239,
+  "end": 10.322,
+  "frase": 4
+ },
+ {
+  "text": "la",
+  "start": 10.332,
+  "end": 10.422,
+  "frase": 4
+ },
+ {
+  "text": "noche…",
+  "start": 10.432,
+  "end": 10.741,
+  "frase": 4
+ },
+ {
+  "text": "y",
+  "start": 10.751,
+  "end": 10.9,
+  "frase": 4
+ },
+ {
+  "text": "el",
+  "start": 10.91,
+  "end": 11.08,
+  "frase": 4
+ },
+ {
+  "text": "flaco",
+  "start": 11.09,
+  "end": 11.46,
+  "frase": 4
+ },
+ {
+  "text": "quiere",
+  "start": 11.47,
+  "end": 11.734,
+  "frase": 4
+ },
+ {
+  "text": "dormir.",
+  "start": 11.744,
+  "end": 12.103,
+  "frase": 4
+ },
+ {
+  "text": "Así",
+  "start": 12.343,
+  "end": 12.62,
+  "frase": 5
+ },
+ {
+  "text": "que",
+  "start": 12.63,
+  "end": 12.809,
+  "frase": 5
+ },
+ {
+  "text": "hoy",
+  "start": 12.819,
+  "end": 13.043,
+  "frase": 5
+ },
+ {
+  "text": "elige…",
+  "start": 13.053,
+  "end": 13.466,
+  "frase": 5
+ },
+ {
+  "text": "¡a",
+  "start": 13.476,
+  "end": 13.542,
+  "frase": 5
+ },
+ {
+  "text": "mí!",
+  "start": 13.552,
+  "end": 13.77,
+  "frase": 5
+ },
+ {
+  "text": "Tres",
+  "start": 13.78,
+  "end": 14.023,
+  "frase": 5
+ },
+ {
+  "text": "gramos,",
+  "start": 14.033,
+  "end": 14.68,
+  "frase": 5
+ },
+ {
+  "text": "como",
+  "start": 14.69,
+  "end": 14.875,
+  "frase": 5
+ },
+ {
+  "text": "cada",
+  "start": 14.885,
+  "end": 15.096,
+  "frase": 5
+ },
+ {
+  "text": "día.",
+  "start": 15.106,
+  "end": 15.323,
+  "frase": 5
+ },
+ {
+  "text": "¿Y",
+  "start": 15.563,
+  "end": 15.67,
+  "frase": 6
+ },
+ {
+  "text": "tú?",
+  "start": 15.68,
+  "end": 15.873,
+  "frase": 6
+ },
+ {
+  "text": "¿Equipo",
+  "start": 15.883,
+  "end": 16.26,
+  "frase": 6
+ },
+ {
+  "text": "pre-entreno",
+  "start": 16.27,
+  "end": 16.802,
+  "frase": 6
+ },
+ {
+  "text": "o",
+  "start": 16.812,
+  "end": 16.929,
+  "frase": 6
+ },
+ {
+  "text": "equipo",
+  "start": 16.939,
+  "end": 17.28,
+  "frase": 6
+ },
+ {
+  "text": "creatina?",
+  "start": 17.29,
+  "end": 17.89,
+  "frase": 6
+ },
+ {
+  "text": "Comenta.",
+  "start": 17.9,
+  "end": 18.454,
+  "frase": 6
+ }
+]

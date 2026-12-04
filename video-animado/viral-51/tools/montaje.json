@@ -1,0 +1,41 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Anteriormente, en El Armario: el flaco lavó el shaker viejo.",
+   "inicio": 0.12,
+   "fin": 3.7
+  },
+  {
+   "n": 2,
+   "texto": "Hoy, el pre-entreno tiene un plan: ser el favorito.",
+   "inicio": 3.94,
+   "fin": 6.533
+  },
+  {
+   "n": 3,
+   "texto": "¡Mírame, flaco! ¡Soy rojo, brillo y sé a sandía!",
+   "inicio": 6.773,
+   "fin": 9.133
+  },
+  {
+   "n": 4,
+   "texto": "Pero son las diez de la noche… y el flaco quiere dormir.",
+   "inicio": 9.373,
+   "fin": 12.103
+  },
+  {
+   "n": 5,
+   "texto": "Así que hoy elige… ¡a mí! Tres gramos, como cada día.",
+   "inicio": 12.343,
+   "fin": 15.323
+  },
+  {
+   "n": 6,
+   "texto": "¿Y tú? ¿Equipo pre-entreno o equipo creatina? Comenta.",
+   "inicio": 15.563,
+   "fin": 18.454
+  }
+ ],
+ "duracion": 19.004
+}
