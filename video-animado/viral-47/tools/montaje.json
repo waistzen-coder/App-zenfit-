@@ -1,0 +1,41 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Que si puedes tomarme con el pre-entreno? Se puede.",
+   "inicio": 0.12,
+   "fin": 2.798
+  },
+  {
+   "n": 2,
+   "texto": "Pero antes, mira su etiqueta.",
+   "inicio": 3.038,
+   "fin": 4.788
+  },
+  {
+   "n": 3,
+   "texto": "¡Sorpresa! Yo ya llevo creatina.",
+   "inicio": 5.028,
+   "fin": 6.767
+  },
+  {
+   "n": 4,
+   "texto": "Pues entonces suma las dos cantidades, y no pases de la dosis del bote.",
+   "inicio": 7.007,
+   "fin": 10.897
+  },
+  {
+   "n": 5,
+   "texto": "Y el pre-entreno, por la noche no, que lleva cafeína.",
+   "inicio": 11.137,
+   "fin": 13.922
+  },
+  {
+   "n": 6,
+   "texto": "¿Otra duda? Comenta.",
+   "inicio": 14.162,
+   "fin": 15.389
+  }
+ ],
+ "duracion": 15.939
+}

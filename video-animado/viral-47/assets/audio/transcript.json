@@ -1,0 +1,278 @@
+[
+ {
+  "text": "¿Que",
+  "start": 0.12,
+  "end": 0.19,
+  "frase": 1
+ },
+ {
+  "text": "si",
+  "start": 0.2,
+  "end": 0.39,
+  "frase": 1
+ },
+ {
+  "text": "puedes",
+  "start": 0.4,
+  "end": 0.703,
+  "frase": 1
+ },
+ {
+  "text": "tomarme",
+  "start": 0.713,
+  "end": 1.15,
+  "frase": 1
+ },
+ {
+  "text": "con",
+  "start": 1.16,
+  "end": 1.287,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 1.297,
+  "end": 1.42,
+  "frase": 1
+ },
+ {
+  "text": "pre-entreno?",
+  "start": 1.43,
+  "end": 2.16,
+  "frase": 1
+ },
+ {
+  "text": "Se",
+  "start": 2.17,
+  "end": 2.39,
+  "frase": 1
+ },
+ {
+  "text": "puede.",
+  "start": 2.4,
+  "end": 2.798,
+  "frase": 1
+ },
+ {
+  "text": "Pero",
+  "start": 3.038,
+  "end": 3.315,
+  "frase": 2
+ },
+ {
+  "text": "antes,",
+  "start": 3.325,
+  "end": 3.87,
+  "frase": 2
+ },
+ {
+  "text": "mira",
+  "start": 3.88,
+  "end": 4.03,
+  "frase": 2
+ },
+ {
+  "text": "su",
+  "start": 4.04,
+  "end": 4.27,
+  "frase": 2
+ },
+ {
+  "text": "etiqueta.",
+  "start": 4.28,
+  "end": 4.788,
+  "frase": 2
+ },
+ {
+  "text": "¡Sorpresa!",
+  "start": 5.028,
+  "end": 5.527,
+  "frase": 3
+ },
+ {
+  "text": "Yo",
+  "start": 5.537,
+  "end": 5.681,
+  "frase": 3
+ },
+ {
+  "text": "ya",
+  "start": 5.691,
+  "end": 5.834,
+  "frase": 3
+ },
+ {
+  "text": "llevo",
+  "start": 5.844,
+  "end": 6.2,
+  "frase": 3
+ },
+ {
+  "text": "creatina.",
+  "start": 6.21,
+  "end": 6.767,
+  "frase": 3
+ },
+ {
+  "text": "Pues",
+  "start": 7.007,
+  "end": 7.199,
+  "frase": 4
+ },
+ {
+  "text": "entonces",
+  "start": 7.209,
+  "end": 7.69,
+  "frase": 4
+ },
+ {
+  "text": "suma",
+  "start": 7.7,
+  "end": 7.983,
+  "frase": 4
+ },
+ {
+  "text": "las",
+  "start": 7.993,
+  "end": 8.175,
+  "frase": 4
+ },
+ {
+  "text": "dos",
+  "start": 8.185,
+  "end": 8.362,
+  "frase": 4
+ },
+ {
+  "text": "cantidades,",
+  "start": 8.372,
+  "end": 9.316,
+  "frase": 4
+ },
+ {
+  "text": "y",
+  "start": 9.326,
+  "end": 9.395,
+  "frase": 4
+ },
+ {
+  "text": "no",
+  "start": 9.405,
+  "end": 9.59,
+  "frase": 4
+ },
+ {
+  "text": "pases",
+  "start": 9.6,
+  "end": 9.908,
+  "frase": 4
+ },
+ {
+  "text": "de",
+  "start": 9.918,
+  "end": 10.001,
+  "frase": 4
+ },
+ {
+  "text": "la",
+  "start": 10.011,
+  "end": 10.103,
+  "frase": 4
+ },
+ {
+  "text": "dosis",
+  "start": 10.113,
+  "end": 10.411,
+  "frase": 4
+ },
+ {
+  "text": "del",
+  "start": 10.421,
+  "end": 10.571,
+  "frase": 4
+ },
+ {
+  "text": "bote.",
+  "start": 10.581,
+  "end": 10.897,
+  "frase": 4
+ },
+ {
+  "text": "Y",
+  "start": 11.137,
+  "end": 11.211,
+  "frase": 5
+ },
+ {
+  "text": "el",
+  "start": 11.221,
+  "end": 11.31,
+  "frase": 5
+ },
+ {
+  "text": "pre-entreno,",
+  "start": 11.32,
+  "end": 12.07,
+  "frase": 5
+ },
+ {
+  "text": "por",
+  "start": 12.08,
+  "end": 12.165,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 12.175,
+  "end": 12.291,
+  "frase": 5
+ },
+ {
+  "text": "noche",
+  "start": 12.301,
+  "end": 12.556,
+  "frase": 5
+ },
+ {
+  "text": "no,",
+  "start": 12.566,
+  "end": 12.98,
+  "frase": 5
+ },
+ {
+  "text": "que",
+  "start": 12.99,
+  "end": 13.05,
+  "frase": 5
+ },
+ {
+  "text": "lleva",
+  "start": 13.06,
+  "end": 13.38,
+  "frase": 5
+ },
+ {
+  "text": "cafeína.",
+  "start": 13.39,
+  "end": 13.922,
+  "frase": 5
+ },
+ {
+  "text": "¿Otra",
+  "start": 14.162,
+  "end": 14.432,
+  "frase": 6
+ },
+ {
+  "text": "duda?",
+  "start": 14.442,
+  "end": 14.78,
+  "frase": 6
+ },
+ {
+  "text": "Comenta.",
+  "start": 14.79,
+  "end": 15.389,
+  "frase": 6
+ }
+]

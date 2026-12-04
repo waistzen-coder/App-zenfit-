@@ -1,0 +1,115 @@
+{
+  "duracion": 15.933333333333334,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 3.038,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 3.88,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "lupa",
+      "dur": null
+    },
+    {
+      "t": 5.028,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -13,
+      "que": "sorpresa",
+      "dur": 1
+    },
+    {
+      "t": 6.21,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "ya lleva creatina",
+      "dur": null
+    },
+    {
+      "t": 7.007,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "tarjeta",
+      "dur": null
+    },
+    {
+      "t": 7.7,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila suma",
+      "dur": null
+    },
+    {
+      "t": 10.113,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila dosis",
+      "dur": null
+    },
+    {
+      "t": 12.301,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila noche",
+      "dur": null
+    },
+    {
+      "t": 13.39,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "fila cafeína",
+      "dur": null
+    },
+    {
+      "t": 13.862,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 14.89,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 15.04,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "que1": 0.12,
+    "se": 2.17,
+    "pero": 3.038,
+    "mira": 3.88,
+    "etiqueta": 4.28,
+    "sorpresa": 5.028,
+    "llevo": 5.844,
+    "creatina": 6.21,
+    "pues": 7.007,
+    "suma": 7.7,
+    "dosis": 10.113,
+    "bote": 10.581,
+    "y5": 11.137,
+    "noche": 12.301,
+    "cafeina": 13.39,
+    "otra": 14.162,
+    "comenta": 14.79,
+    "fin": 15.389
+  }
+}
