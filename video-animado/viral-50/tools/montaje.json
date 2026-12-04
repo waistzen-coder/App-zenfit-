@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Entrenar en casa. Expectativa…",
+   "inicio": 0.12,
+   "fin": 2.19
+  },
+  {
+   "n": 2,
+   "texto": "Rutina completa, sin distracciones.",
+   "inicio": 2.43,
+   "fin": 4.596
+  },
+  {
+   "n": 3,
+   "texto": "Realidad: el sofá te llama.",
+   "inicio": 4.836,
+   "fin": 6.576
+  },
+  {
+   "n": 4,
+   "texto": "Expectativa: cuarenta y cinco minutos de entreno.",
+   "inicio": 6.816,
+   "fin": 9.786
+  },
+  {
+   "n": 5,
+   "texto": "Realidad: cinco minutos… y a mirar el móvil.",
+   "inicio": 10.026,
+   "fin": 12.496
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: pon una alarma y deja el móvil en otra habitación.",
+   "inicio": 12.736,
+   "fin": 16.086
+  },
+  {
+   "n": 7,
+   "texto": "¿Te ha pasado? Comenta.",
+   "inicio": 16.326,
+   "fin": 17.715
+  }
+ ],
+ "duracion": 18.265
+}

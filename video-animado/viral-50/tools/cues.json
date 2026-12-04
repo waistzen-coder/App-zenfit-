@@ -1,0 +1,137 @@
+{
+  "duracion": 18.266666666666666,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.193,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "expectativa",
+      "dur": null
+    },
+    {
+      "t": 4.836,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -15,
+      "que": "realidad",
+      "dur": null
+    },
+    {
+      "t": 5.58,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -13,
+      "que": "el sofá",
+      "dur": null
+    },
+    {
+      "t": 6.127,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -17,
+      "que": "va al sofá",
+      "dur": null
+    },
+    {
+      "t": 6.816,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "expectativa",
+      "dur": null
+    },
+    {
+      "t": 7.73,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "45 min",
+      "dur": null
+    },
+    {
+      "t": 10.026,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -15,
+      "que": "realidad",
+      "dur": null
+    },
+    {
+      "t": 10.56,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -12,
+      "que": "reloj",
+      "dur": null
+    },
+    {
+      "t": 11.714,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "el móvil",
+      "dur": null
+    },
+    {
+      "t": 12.736,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 13.729,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila alarma",
+      "dur": null
+    },
+    {
+      "t": 14.606,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila móvil",
+      "dur": null
+    },
+    {
+      "t": 16.026,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 17.2,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 17.35,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "casa": 0.76,
+    "e1": 1.193,
+    "rutina": 2.43,
+    "distracciones": 3.724,
+    "r1": 4.836,
+    "sofa": 5.58,
+    "llama": 6.127,
+    "e2": 6.816,
+    "cuarenta": 7.73,
+    "r2": 10.026,
+    "cinco2": 10.56,
+    "mirar": 11.714,
+    "consejo": 12.736,
+    "alarma": 13.729,
+    "movil2": 14.606,
+    "habitacion": 15.35,
+    "te": 16.326,
+    "comenta": 17.1,
+    "fin": 17.715
+  }
+}

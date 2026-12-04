@@ -1,0 +1,260 @@
+[
+ {
+  "text": "Entrenar",
+  "start": 0.12,
+  "end": 0.587,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 0.597,
+  "end": 0.75,
+  "frase": 1
+ },
+ {
+  "text": "casa.",
+  "start": 0.76,
+  "end": 1.183,
+  "frase": 1
+ },
+ {
+  "text": "Expectativa…",
+  "start": 1.193,
+  "end": 2.19,
+  "frase": 1
+ },
+ {
+  "text": "Rutina",
+  "start": 2.43,
+  "end": 2.84,
+  "frase": 2
+ },
+ {
+  "text": "completa,",
+  "start": 2.85,
+  "end": 3.5,
+  "frase": 2
+ },
+ {
+  "text": "sin",
+  "start": 3.51,
+  "end": 3.714,
+  "frase": 2
+ },
+ {
+  "text": "distracciones.",
+  "start": 3.724,
+  "end": 4.596,
+  "frase": 2
+ },
+ {
+  "text": "Realidad:",
+  "start": 4.836,
+  "end": 5.467,
+  "frase": 3
+ },
+ {
+  "text": "el",
+  "start": 5.477,
+  "end": 5.57,
+  "frase": 3
+ },
+ {
+  "text": "sofá",
+  "start": 5.58,
+  "end": 6.0,
+  "frase": 3
+ },
+ {
+  "text": "te",
+  "start": 6.01,
+  "end": 6.117,
+  "frase": 3
+ },
+ {
+  "text": "llama.",
+  "start": 6.127,
+  "end": 6.576,
+  "frase": 3
+ },
+ {
+  "text": "Expectativa:",
+  "start": 6.816,
+  "end": 7.72,
+  "frase": 4
+ },
+ {
+  "text": "cuarenta",
+  "start": 7.73,
+  "end": 8.234,
+  "frase": 4
+ },
+ {
+  "text": "y",
+  "start": 8.244,
+  "end": 8.304,
+  "frase": 4
+ },
+ {
+  "text": "cinco",
+  "start": 8.314,
+  "end": 8.681,
+  "frase": 4
+ },
+ {
+  "text": "minutos",
+  "start": 8.691,
+  "end": 9.217,
+  "frase": 4
+ },
+ {
+  "text": "de",
+  "start": 9.227,
+  "end": 9.39,
+  "frase": 4
+ },
+ {
+  "text": "entreno.",
+  "start": 9.4,
+  "end": 9.786,
+  "frase": 4
+ },
+ {
+  "text": "Realidad:",
+  "start": 10.026,
+  "end": 10.55,
+  "frase": 5
+ },
+ {
+  "text": "cinco",
+  "start": 10.56,
+  "end": 11.008,
+  "frase": 5
+ },
+ {
+  "text": "minutos…",
+  "start": 11.018,
+  "end": 11.536,
+  "frase": 5
+ },
+ {
+  "text": "y",
+  "start": 11.546,
+  "end": 11.606,
+  "frase": 5
+ },
+ {
+  "text": "a",
+  "start": 11.616,
+  "end": 11.704,
+  "frase": 5
+ },
+ {
+  "text": "mirar",
+  "start": 11.714,
+  "end": 11.973,
+  "frase": 5
+ },
+ {
+  "text": "el",
+  "start": 11.983,
+  "end": 12.108,
+  "frase": 5
+ },
+ {
+  "text": "móvil.",
+  "start": 12.118,
+  "end": 12.496,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 12.736,
+  "end": 13.37,
+  "frase": 6
+ },
+ {
+  "text": "pon",
+  "start": 13.38,
+  "end": 13.474,
+  "frase": 6
+ },
+ {
+  "text": "una",
+  "start": 13.484,
+  "end": 13.719,
+  "frase": 6
+ },
+ {
+  "text": "alarma",
+  "start": 13.729,
+  "end": 14.105,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 14.115,
+  "end": 14.175,
+  "frase": 6
+ },
+ {
+  "text": "deja",
+  "start": 14.185,
+  "end": 14.482,
+  "frase": 6
+ },
+ {
+  "text": "el",
+  "start": 14.492,
+  "end": 14.596,
+  "frase": 6
+ },
+ {
+  "text": "móvil",
+  "start": 14.606,
+  "end": 14.867,
+  "frase": 6
+ },
+ {
+  "text": "en",
+  "start": 14.877,
+  "end": 14.981,
+  "frase": 6
+ },
+ {
+  "text": "otra",
+  "start": 14.991,
+  "end": 15.34,
+  "frase": 6
+ },
+ {
+  "text": "habitación.",
+  "start": 15.35,
+  "end": 16.086,
+  "frase": 6
+ },
+ {
+  "text": "¿Te",
+  "start": 16.326,
+  "end": 16.481,
+  "frase": 7
+ },
+ {
+  "text": "ha",
+  "start": 16.491,
+  "end": 16.56,
+  "frase": 7
+ },
+ {
+  "text": "pasado?",
+  "start": 16.57,
+  "end": 17.09,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 17.1,
+  "end": 17.715,
+  "frase": 7
+ }
+]
