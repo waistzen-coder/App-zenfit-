@@ -1,0 +1,138 @@
+{
+  "duracion": 21.366666666666667,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.444,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "el multi",
+      "dur": null
+    },
+    {
+      "t": 3.784,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "telaraña",
+      "dur": null
+    },
+    {
+      "t": 5.044,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 6.17,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 9.52,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 7.988,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "me mira",
+      "dur": null
+    },
+    {
+      "t": 8.77,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -14,
+      "que": "la creatina",
+      "dur": null
+    },
+    {
+      "t": 10.513,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -13,
+      "que": "¡me ha movido!",
+      "dur": 0.8
+    },
+    {
+      "t": 11.6,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "el café",
+      "dur": null
+    },
+    {
+      "t": 12.21,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 14.688,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila vista",
+      "dur": null
+    },
+    {
+      "t": 17.862,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila dieta",
+      "dur": null
+    },
+    {
+      "t": 18.58,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 20.36,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 20.51,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "multivitaminico": 0.444,
+    "nadie": 2.237,
+    "enero": 3.784,
+    "detras": 5.044,
+    "cada1": 6.17,
+    "manana": 6.415,
+    "mira": 7.988,
+    "coge": 8.39,
+    "creatina": 8.77,
+    "hoy": 9.52,
+    "movido": 10.513,
+    "cafe": 11.6,
+    "consejo": 12.21,
+    "vista": 14.688,
+    "recuerda": 2.563,
+    "ningun": 16.053,
+    "dieta": 17.862,
+    "a2": 18.88,
+    "comenta": 20.26,
+    "fin": 20.82
+  }
+}

@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Soy el multivitamínico del flaco… el que nadie recuerda.",
+   "inicio": 0.12,
+   "fin": 3.09
+  },
+  {
+   "n": 2,
+   "texto": "Me compró en enero, y aquí sigo: detrás del whey.",
+   "inicio": 3.33,
+   "fin": 5.93
+  },
+  {
+   "n": 3,
+   "texto": "Cada mañana abre el armario, me mira… y coge la creatina.",
+   "inicio": 6.17,
+   "fin": 9.28
+  },
+  {
+   "n": 4,
+   "texto": "Hoy, por fin, me ha movido… para alcanzar el café.",
+   "inicio": 9.52,
+   "fin": 11.97
+  },
+  {
+   "n": 5,
+   "texto": "Consejo: lo que tomes cada día, déjalo a la vista.",
+   "inicio": 12.21,
+   "fin": 15.08
+  },
+  {
+   "n": 6,
+   "texto": "Y recuerda: ningún complemento sustituye una dieta variada.",
+   "inicio": 15.32,
+   "fin": 18.64
+  },
+  {
+   "n": 7,
+   "texto": "¿A ti también se te olvida? Comenta.",
+   "inicio": 18.88,
+   "fin": 20.82
+  }
+ ],
+ "duracion": 21.37
+}
