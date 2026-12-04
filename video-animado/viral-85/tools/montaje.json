@@ -1,0 +1,41 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Que a qué sé? Si soy monohidrato sin sabor… a casi nada.",
+   "inicio": 0.12,
+   "fin": 3.24
+  },
+  {
+   "n": 2,
+   "texto": "Eso sí: si no me remueves, me quedo en el fondo, como arenilla.",
+   "inicio": 3.48,
+   "fin": 6.64
+  },
+  {
+   "n": 3,
+   "texto": "Truco: mézclame con agua, zumo o tu batido… y remueve bien.",
+   "inicio": 6.88,
+   "fin": 10.21
+  },
+  {
+   "n": 4,
+   "texto": "¿Y si soy de sabor? Pues sé a lo que diga mi etiqueta.",
+   "inicio": 10.45,
+   "fin": 13.043
+  },
+  {
+   "n": 5,
+   "texto": "Tres gramos al día… como más te guste.",
+   "inicio": 13.283,
+   "fin": 15.577
+  },
+  {
+   "n": 6,
+   "texto": "¿Otra duda? Comenta.",
+   "inicio": 15.817,
+   "fin": 17.044
+  }
+ ],
+ "duracion": 17.594
+}

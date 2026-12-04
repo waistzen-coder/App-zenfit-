@@ -1,0 +1,146 @@
+{
+  "duracion": 17.6,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.174,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "sin sabor",
+      "dur": null
+    },
+    {
+      "t": 3.48,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -17,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 5.48,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "arenilla",
+      "dur": null
+    },
+    {
+      "t": 6.98,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "tarjeta",
+      "dur": null
+    },
+    {
+      "t": 7.943,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila agua",
+      "dur": null
+    },
+    {
+      "t": 8.33,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila zumo",
+      "dur": null
+    },
+    {
+      "t": 8.932,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila batido",
+      "dur": null
+    },
+    {
+      "t": 9.47,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila remueve",
+      "dur": null
+    },
+    {
+      "t": 9.62,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -16,
+      "que": "cucharilla",
+      "dur": null
+    },
+    {
+      "t": 9.948,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -16,
+      "que": "cucharilla",
+      "dur": null
+    },
+    {
+      "t": 10.45,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 12.57,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "etiqueta",
+      "dur": null
+    },
+    {
+      "t": 13.283,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "3 g",
+      "dur": null
+    },
+    {
+      "t": 15.517,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 16.54,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 16.69,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "que": 0.12,
+    "monohidrato": 1.174,
+    "nada": 2.88,
+    "eso": 3.48,
+    "remueves": 4.251,
+    "fondo": 5.48,
+    "arenilla": 6.166,
+    "truco": 6.88,
+    "agua": 7.943,
+    "zumo": 8.33,
+    "batido": 8.932,
+    "remueve": 9.47,
+    "bien": 9.898,
+    "y2": 10.45,
+    "sabor2": 10.97,
+    "etiqueta": 12.57,
+    "tres": 13.283,
+    "guste": 15.158,
+    "otra": 15.817,
+    "comenta": 16.44,
+    "fin": 17.044
+  }
+}

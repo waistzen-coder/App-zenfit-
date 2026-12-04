@@ -1,0 +1,362 @@
+[
+ {
+  "text": "¿Que",
+  "start": 0.12,
+  "end": 0.3,
+  "frase": 1
+ },
+ {
+  "text": "a",
+  "start": 0.31,
+  "end": 0.416,
+  "frase": 1
+ },
+ {
+  "text": "qué",
+  "start": 0.426,
+  "end": 0.582,
+  "frase": 1
+ },
+ {
+  "text": "sé?",
+  "start": 0.592,
+  "end": 0.78,
+  "frase": 1
+ },
+ {
+  "text": "Si",
+  "start": 0.79,
+  "end": 0.93,
+  "frase": 1
+ },
+ {
+  "text": "soy",
+  "start": 0.94,
+  "end": 1.164,
+  "frase": 1
+ },
+ {
+  "text": "monohidrato",
+  "start": 1.174,
+  "end": 1.75,
+  "frase": 1
+ },
+ {
+  "text": "sin",
+  "start": 1.76,
+  "end": 1.95,
+  "frase": 1
+ },
+ {
+  "text": "sabor…",
+  "start": 1.96,
+  "end": 2.391,
+  "frase": 1
+ },
+ {
+  "text": "a",
+  "start": 2.401,
+  "end": 2.55,
+  "frase": 1
+ },
+ {
+  "text": "casi",
+  "start": 2.56,
+  "end": 2.87,
+  "frase": 1
+ },
+ {
+  "text": "nada.",
+  "start": 2.88,
+  "end": 3.24,
+  "frase": 1
+ },
+ {
+  "text": "Eso",
+  "start": 3.48,
+  "end": 3.63,
+  "frase": 2
+ },
+ {
+  "text": "sí:",
+  "start": 3.64,
+  "end": 3.89,
+  "frase": 2
+ },
+ {
+  "text": "si",
+  "start": 3.9,
+  "end": 4.046,
+  "frase": 2
+ },
+ {
+  "text": "no",
+  "start": 4.056,
+  "end": 4.144,
+  "frase": 2
+ },
+ {
+  "text": "me",
+  "start": 4.154,
+  "end": 4.241,
+  "frase": 2
+ },
+ {
+  "text": "remueves,",
+  "start": 4.251,
+  "end": 4.781,
+  "frase": 2
+ },
+ {
+  "text": "me",
+  "start": 4.791,
+  "end": 4.9,
+  "frase": 2
+ },
+ {
+  "text": "quedo",
+  "start": 4.91,
+  "end": 5.1,
+  "frase": 2
+ },
+ {
+  "text": "en",
+  "start": 5.11,
+  "end": 5.287,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 5.297,
+  "end": 5.47,
+  "frase": 2
+ },
+ {
+  "text": "fondo,",
+  "start": 5.48,
+  "end": 5.89,
+  "frase": 2
+ },
+ {
+  "text": "como",
+  "start": 5.9,
+  "end": 6.156,
+  "frase": 2
+ },
+ {
+  "text": "arenilla.",
+  "start": 6.166,
+  "end": 6.64,
+  "frase": 2
+ },
+ {
+  "text": "Truco:",
+  "start": 6.88,
+  "end": 7.32,
+  "frase": 3
+ },
+ {
+  "text": "mézclame",
+  "start": 7.33,
+  "end": 7.78,
+  "frase": 3
+ },
+ {
+  "text": "con",
+  "start": 7.79,
+  "end": 7.933,
+  "frase": 3
+ },
+ {
+  "text": "agua,",
+  "start": 7.943,
+  "end": 8.32,
+  "frase": 3
+ },
+ {
+  "text": "zumo",
+  "start": 8.33,
+  "end": 8.713,
+  "frase": 3
+ },
+ {
+  "text": "o",
+  "start": 8.723,
+  "end": 8.82,
+  "frase": 3
+ },
+ {
+  "text": "tu",
+  "start": 8.83,
+  "end": 8.922,
+  "frase": 3
+ },
+ {
+  "text": "batido…",
+  "start": 8.932,
+  "end": 9.387,
+  "frase": 3
+ },
+ {
+  "text": "y",
+  "start": 9.397,
+  "end": 9.46,
+  "frase": 3
+ },
+ {
+  "text": "remueve",
+  "start": 9.47,
+  "end": 9.888,
+  "frase": 3
+ },
+ {
+  "text": "bien.",
+  "start": 9.898,
+  "end": 10.21,
+  "frase": 3
+ },
+ {
+  "text": "¿Y",
+  "start": 10.45,
+  "end": 10.51,
+  "frase": 4
+ },
+ {
+  "text": "si",
+  "start": 10.52,
+  "end": 10.64,
+  "frase": 4
+ },
+ {
+  "text": "soy",
+  "start": 10.65,
+  "end": 10.868,
+  "frase": 4
+ },
+ {
+  "text": "de",
+  "start": 10.878,
+  "end": 10.96,
+  "frase": 4
+ },
+ {
+  "text": "sabor?",
+  "start": 10.97,
+  "end": 11.277,
+  "frase": 4
+ },
+ {
+  "text": "Pues",
+  "start": 11.287,
+  "end": 11.568,
+  "frase": 4
+ },
+ {
+  "text": "sé",
+  "start": 11.578,
+  "end": 11.801,
+  "frase": 4
+ },
+ {
+  "text": "a",
+  "start": 11.811,
+  "end": 11.873,
+  "frase": 4
+ },
+ {
+  "text": "lo",
+  "start": 11.883,
+  "end": 12.02,
+  "frase": 4
+ },
+ {
+  "text": "que",
+  "start": 12.03,
+  "end": 12.136,
+  "frase": 4
+ },
+ {
+  "text": "diga",
+  "start": 12.146,
+  "end": 12.377,
+  "frase": 4
+ },
+ {
+  "text": "mi",
+  "start": 12.387,
+  "end": 12.56,
+  "frase": 4
+ },
+ {
+  "text": "etiqueta.",
+  "start": 12.57,
+  "end": 13.043,
+  "frase": 4
+ },
+ {
+  "text": "Tres",
+  "start": 13.283,
+  "end": 13.523,
+  "frase": 5
+ },
+ {
+  "text": "gramos",
+  "start": 13.533,
+  "end": 13.947,
+  "frase": 5
+ },
+ {
+  "text": "al",
+  "start": 13.957,
+  "end": 14.148,
+  "frase": 5
+ },
+ {
+  "text": "día…",
+  "start": 14.158,
+  "end": 14.51,
+  "frase": 5
+ },
+ {
+  "text": "como",
+  "start": 14.52,
+  "end": 14.761,
+  "frase": 5
+ },
+ {
+  "text": "más",
+  "start": 14.771,
+  "end": 15.006,
+  "frase": 5
+ },
+ {
+  "text": "te",
+  "start": 15.016,
+  "end": 15.148,
+  "frase": 5
+ },
+ {
+  "text": "guste.",
+  "start": 15.158,
+  "end": 15.577,
+  "frase": 5
+ },
+ {
+  "text": "¿Otra",
+  "start": 15.817,
+  "end": 16.098,
+  "frase": 6
+ },
+ {
+  "text": "duda?",
+  "start": 16.108,
+  "end": 16.43,
+  "frase": 6
+ },
+ {
+  "text": "Comenta.",
+  "start": 16.44,
+  "end": 17.044,
+  "frase": 6
+ }
+]
