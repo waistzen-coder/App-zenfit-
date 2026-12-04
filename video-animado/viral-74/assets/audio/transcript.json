@@ -1,0 +1,446 @@
+[
+ {
+  "text": "Tipos",
+  "start": 0.12,
+  "end": 0.459,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.469,
+  "end": 0.581,
+  "frase": 1
+ },
+ {
+  "text": "gente",
+  "start": 0.591,
+  "end": 0.903,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 0.913,
+  "end": 1.093,
+  "frase": 1
+ },
+ {
+  "text": "gym,",
+  "start": 1.103,
+  "end": 1.529,
+  "frase": 1
+ },
+ {
+  "text": "número",
+  "start": 1.539,
+  "end": 1.95,
+  "frase": 1
+ },
+ {
+  "text": "quince:",
+  "start": 1.96,
+  "end": 2.68,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 2.69,
+  "end": 2.82,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 2.83,
+  "end": 2.935,
+  "frase": 1
+ },
+ {
+  "text": "da",
+  "start": 2.945,
+  "end": 3.1,
+  "frase": 1
+ },
+ {
+  "text": "consejos",
+  "start": 3.11,
+  "end": 3.67,
+  "frase": 1
+ },
+ {
+  "text": "sin",
+  "start": 3.68,
+  "end": 3.92,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 3.93,
+  "end": 4.03,
+  "frase": 1
+ },
+ {
+  "text": "se",
+  "start": 4.04,
+  "end": 4.17,
+  "frase": 1
+ },
+ {
+  "text": "los",
+  "start": 4.18,
+  "end": 4.355,
+  "frase": 1
+ },
+ {
+  "text": "pidan.",
+  "start": 4.365,
+  "end": 4.79,
+  "frase": 1
+ },
+ {
+  "text": "Aquí",
+  "start": 5.03,
+  "end": 5.268,
+  "frase": 2
+ },
+ {
+  "text": "le",
+  "start": 5.278,
+  "end": 5.425,
+  "frase": 2
+ },
+ {
+  "text": "vemos",
+  "start": 5.435,
+  "end": 5.817,
+  "frase": 2
+ },
+ {
+  "text": "acercarse",
+  "start": 5.827,
+  "end": 6.434,
+  "frase": 2
+ },
+ {
+  "text": "a",
+  "start": 6.444,
+  "end": 6.504,
+  "frase": 2
+ },
+ {
+  "text": "su",
+  "start": 6.514,
+  "end": 6.66,
+  "frase": 2
+ },
+ {
+  "text": "presa:",
+  "start": 6.67,
+  "end": 7.34,
+  "frase": 2
+ },
+ {
+  "text": "alguien",
+  "start": 7.35,
+  "end": 7.603,
+  "frase": 2
+ },
+ {
+  "text": "que",
+  "start": 7.613,
+  "end": 7.78,
+  "frase": 2
+ },
+ {
+  "text": "entrena",
+  "start": 7.79,
+  "end": 8.34,
+  "frase": 2
+ },
+ {
+  "text": "tranquila.",
+  "start": 8.35,
+  "end": 8.98,
+  "frase": 2
+ },
+ {
+  "text": "Eso",
+  "start": 9.22,
+  "end": 9.485,
+  "frase": 3
+ },
+ {
+  "text": "lo",
+  "start": 9.495,
+  "end": 9.71,
+  "frase": 3
+ },
+ {
+  "text": "estás",
+  "start": 9.72,
+  "end": 10.174,
+  "frase": 3
+ },
+ {
+  "text": "haciendo",
+  "start": 10.184,
+  "end": 10.608,
+  "frase": 3
+ },
+ {
+  "text": "mal.",
+  "start": 10.618,
+  "end": 10.84,
+  "frase": 3
+ },
+ {
+  "text": "Nadie",
+  "start": 11.08,
+  "end": 11.367,
+  "frase": 4
+ },
+ {
+  "text": "le",
+  "start": 11.377,
+  "end": 11.557,
+  "frase": 4
+ },
+ {
+  "text": "ha",
+  "start": 11.567,
+  "end": 11.66,
+  "frase": 4
+ },
+ {
+  "text": "preguntado.",
+  "start": 11.67,
+  "end": 12.39,
+  "frase": 4
+ },
+ {
+  "text": "Ella",
+  "start": 12.4,
+  "end": 12.821,
+  "frase": 4
+ },
+ {
+  "text": "asiente…",
+  "start": 12.831,
+  "end": 13.413,
+  "frase": 4
+ },
+ {
+  "text": "y",
+  "start": 13.423,
+  "end": 13.483,
+  "frase": 4
+ },
+ {
+  "text": "sigue",
+  "start": 13.493,
+  "end": 13.83,
+  "frase": 4
+ },
+ {
+  "text": "a",
+  "start": 13.84,
+  "end": 13.903,
+  "frase": 4
+ },
+ {
+  "text": "lo",
+  "start": 13.913,
+  "end": 14.036,
+  "frase": 4
+ },
+ {
+  "text": "suyo.",
+  "start": 14.046,
+  "end": 14.41,
+  "frase": 4
+ },
+ {
+  "text": "Él",
+  "start": 14.65,
+  "end": 14.76,
+  "frase": 5
+ },
+ {
+  "text": "se",
+  "start": 14.77,
+  "end": 14.96,
+  "frase": 5
+ },
+ {
+  "text": "marcha,",
+  "start": 14.97,
+  "end": 15.54,
+  "frase": 5
+ },
+ {
+  "text": "satisfecho…",
+  "start": 15.55,
+  "end": 16.367,
+  "frase": 5
+ },
+ {
+  "text": "y",
+  "start": 16.377,
+  "end": 16.449,
+  "frase": 5
+ },
+ {
+  "text": "vuelve",
+  "start": 16.459,
+  "end": 16.957,
+  "frase": 5
+ },
+ {
+  "text": "a",
+  "start": 16.967,
+  "end": 17.039,
+  "frase": 5
+ },
+ {
+  "text": "los",
+  "start": 17.049,
+  "end": 17.274,
+  "frase": 5
+ },
+ {
+  "text": "dos",
+  "start": 17.284,
+  "end": 17.465,
+  "frase": 5
+ },
+ {
+  "text": "minutos.",
+  "start": 17.475,
+  "end": 18.053,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 18.293,
+  "end": 18.83,
+  "frase": 6
+ },
+ {
+  "text": "si",
+  "start": 18.84,
+  "end": 18.988,
+  "frase": 6
+ },
+ {
+  "text": "no",
+  "start": 18.998,
+  "end": 19.13,
+  "frase": 6
+ },
+ {
+  "text": "te",
+  "start": 19.14,
+  "end": 19.222,
+  "frase": 6
+ },
+ {
+  "text": "lo",
+  "start": 19.232,
+  "end": 19.38,
+  "frase": 6
+ },
+ {
+  "text": "piden,",
+  "start": 19.39,
+  "end": 19.867,
+  "frase": 6
+ },
+ {
+  "text": "no",
+  "start": 19.877,
+  "end": 20.0,
+  "frase": 6
+ },
+ {
+  "text": "lo",
+  "start": 20.01,
+  "end": 20.133,
+  "frase": 6
+ },
+ {
+  "text": "des;",
+  "start": 20.143,
+  "end": 20.64,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 20.65,
+  "end": 20.71,
+  "frase": 6
+ },
+ {
+  "text": "si",
+  "start": 20.72,
+  "end": 20.879,
+  "frase": 6
+ },
+ {
+  "text": "ves",
+  "start": 20.889,
+  "end": 21.086,
+  "frase": 6
+ },
+ {
+  "text": "algo",
+  "start": 21.096,
+  "end": 21.39,
+  "frase": 6
+ },
+ {
+  "text": "peligroso,",
+  "start": 21.4,
+  "end": 22.179,
+  "frase": 6
+ },
+ {
+  "text": "avisa",
+  "start": 22.189,
+  "end": 22.564,
+  "frase": 6
+ },
+ {
+  "text": "al",
+  "start": 22.574,
+  "end": 22.671,
+  "frase": 6
+ },
+ {
+  "text": "monitor.",
+  "start": 22.681,
+  "end": 23.203,
+  "frase": 6
+ },
+ {
+  "text": "¿Conoces",
+  "start": 23.443,
+  "end": 23.935,
+  "frase": 7
+ },
+ {
+  "text": "a",
+  "start": 23.945,
+  "end": 24.109,
+  "frase": 7
+ },
+ {
+  "text": "alguno?",
+  "start": 24.119,
+  "end": 24.61,
+  "frase": 7
+ },
+ {
+  "text": "Etiquétalo.",
+  "start": 24.62,
+  "end": 25.373,
+  "frase": 7
+ }
+]

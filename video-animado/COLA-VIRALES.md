@@ -81,9 +81,9 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 71 | viral-71 | Expectativa vs realidad: la cena de Navidad | expectativa/realidad (temporada) | hecho |
 | 72 | viral-72 | POV: eres el regalo de Navidad del flaco | objeto que habla (temporada) | hecho |
 | 73 | viral-73 | La creatina responde: «¿Y con leche vegetal?» | responder comentarios (ejemplo del 67) | hecho |
-| 74 | viral-74 | Tipos de gente del gym · Nº 15: el que da consejos sin que se los pidan | tipos de gente + documental | en curso |
-| 75 | viral-75 | El Armario · cap. 15: llega un bote nuevo | microdrama (ejemplo del 70) | pendiente |
-| 76 | viral-76 | Expectativa vs realidad: el propósito de Año Nuevo | expectativa/realidad (temporada) | pendiente |
+| 74 | viral-74 | Tipos de gente del gym · Nº 15: el que da consejos sin que se los pidan | tipos de gente + documental | hecho |
+| 75 | viral-75 | El Armario · cap. 15: llega un bote nuevo | microdrama (ejemplo del 70) | en curso |
+| 76 | viral-76 | Expectativa vs realidad: el propósito de Año Nuevo | expectativa/realidad (temporada) | en curso |
 | 77 | viral-77 | POV: eres la última mancuerna de 10 kg (todos te quieren a la vez) | objeto que habla | pendiente |
 | 78 | viral-78 | Tipos de gente del gym · Nº 16: el que lo graba todo para redes | tipos de gente + documental | pendiente |
 | 79 | viral-79 | La creatina responde: «¿Tengo que hacer fase de carga?» | responder comentarios | pendiente |

@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym, número quince: el que da consejos sin que se los pidan.",
+   "inicio": 0.12,
+   "fin": 4.79
+  },
+  {
+   "n": 2,
+   "texto": "Aquí le vemos acercarse a su presa: alguien que entrena tranquila.",
+   "inicio": 5.03,
+   "fin": 8.98
+  },
+  {
+   "n": 3,
+   "texto": "Eso lo estás haciendo mal.",
+   "inicio": 9.22,
+   "fin": 10.84
+  },
+  {
+   "n": 4,
+   "texto": "Nadie le ha preguntado. Ella asiente… y sigue a lo suyo.",
+   "inicio": 11.08,
+   "fin": 14.41
+  },
+  {
+   "n": 5,
+   "texto": "Él se marcha, satisfecho… y vuelve a los dos minutos.",
+   "inicio": 14.65,
+   "fin": 18.053
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: si no te lo piden, no lo des; y si ves algo peligroso, avisa al monitor.",
+   "inicio": 18.293,
+   "fin": 23.203
+  },
+  {
+   "n": 7,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 23.443,
+   "fin": 25.373
+  }
+ ],
+ "duracion": 25.923
+}
