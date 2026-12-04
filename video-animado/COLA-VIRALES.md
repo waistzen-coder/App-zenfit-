@@ -64,7 +64,7 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 54 | viral-54 | POV: eres el multivitamínico del armario (nadie se acuerda de ti) | objeto que habla | hecho |
 | 55 | viral-55 | El Armario · cap. 11: el whey se pone celoso | microdrama (resuelve el cap. 10) | hecho |
 | 56 | viral-56 | Expectativa vs realidad: los táper del domingo | expectativa/realidad | hecho |
-| 57 | viral-57 | La creatina responde: «¿Me la puedo llevar de viaje?» | responder comentarios (lo pidieron en el 52) | en curso |
+| 57 | viral-57 | La creatina responde: «¿Me la puedo llevar de viaje?» | responder comentarios (lo pidieron en el 52) | hecho |
 | 58 | viral-58 | Tipos de gente del gym · Nº 12: el que viene a charlar | tipos de gente + documental | en curso |
 | 59 | viral-59 | POV: eres el calendario del flaco (y sus cruces) | objeto que habla | pendiente |
 | 60 | viral-60 | El Armario · cap. 12: llega la proteína vegetal | microdrama (sigue al cap. 11) | pendiente |

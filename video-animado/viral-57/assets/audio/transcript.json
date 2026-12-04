@@ -1,0 +1,278 @@
+[
+ {
+  "text": "¿Que",
+  "start": 0.12,
+  "end": 0.19,
+  "frase": 1
+ },
+ {
+  "text": "si",
+  "start": 0.2,
+  "end": 0.345,
+  "frase": 1
+ },
+ {
+  "text": "me",
+  "start": 0.355,
+  "end": 0.5,
+  "frase": 1
+ },
+ {
+  "text": "puedes",
+  "start": 0.51,
+  "end": 0.842,
+  "frase": 1
+ },
+ {
+  "text": "llevar",
+  "start": 0.852,
+  "end": 1.167,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 1.177,
+  "end": 1.283,
+  "frase": 1
+ },
+ {
+  "text": "viaje?",
+  "start": 1.293,
+  "end": 1.68,
+  "frase": 1
+ },
+ {
+  "text": "¡Claro",
+  "start": 1.69,
+  "end": 2.03,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 2.04,
+  "end": 2.12,
+  "frase": 1
+ },
+ {
+  "text": "sí!",
+  "start": 2.13,
+  "end": 2.458,
+  "frase": 1
+ },
+ {
+  "text": "Mete",
+  "start": 2.698,
+  "end": 2.99,
+  "frase": 2
+ },
+ {
+  "text": "tus",
+  "start": 3.0,
+  "end": 3.201,
+  "frase": 2
+ },
+ {
+  "text": "dosis",
+  "start": 3.211,
+  "end": 3.594,
+  "frase": 2
+ },
+ {
+  "text": "en",
+  "start": 3.604,
+  "end": 3.724,
+  "frase": 2
+ },
+ {
+  "text": "un",
+  "start": 3.734,
+  "end": 3.855,
+  "frase": 2
+ },
+ {
+  "text": "bote",
+  "start": 3.865,
+  "end": 4.14,
+  "frase": 2
+ },
+ {
+  "text": "pequeño…",
+  "start": 4.15,
+  "end": 4.583,
+  "frase": 2
+ },
+ {
+  "text": "o",
+  "start": 4.593,
+  "end": 4.736,
+  "frase": 2
+ },
+ {
+  "text": "en",
+  "start": 4.746,
+  "end": 4.86,
+  "frase": 2
+ },
+ {
+  "text": "sobres.",
+  "start": 4.87,
+  "end": 5.388,
+  "frase": 2
+ },
+ {
+  "text": "Así",
+  "start": 5.628,
+  "end": 5.862,
+  "frase": 3
+ },
+ {
+  "text": "no",
+  "start": 5.872,
+  "end": 6.004,
+  "frase": 3
+ },
+ {
+  "text": "rompes",
+  "start": 6.014,
+  "end": 6.354,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 6.364,
+  "end": 6.469,
+  "frase": 3
+ },
+ {
+  "text": "rutina:",
+  "start": 6.479,
+  "end": 7.06,
+  "frase": 3
+ },
+ {
+  "text": "tres",
+  "start": 7.07,
+  "end": 7.308,
+  "frase": 3
+ },
+ {
+  "text": "gramos,",
+  "start": 7.318,
+  "end": 7.927,
+  "frase": 3
+ },
+ {
+  "text": "cada",
+  "start": 7.937,
+  "end": 8.15,
+  "frase": 3
+ },
+ {
+  "text": "día.",
+  "start": 8.16,
+  "end": 8.378,
+  "frase": 3
+ },
+ {
+  "text": "Con",
+  "start": 8.618,
+  "end": 8.749,
+  "frase": 4
+ },
+ {
+  "text": "el",
+  "start": 8.759,
+  "end": 8.845,
+  "frase": 4
+ },
+ {
+  "text": "desayuno",
+  "start": 8.855,
+  "end": 9.348,
+  "frase": 4
+ },
+ {
+  "text": "del",
+  "start": 9.358,
+  "end": 9.525,
+  "frase": 4
+ },
+ {
+  "text": "hotel,",
+  "start": 9.535,
+  "end": 9.96,
+  "frase": 4
+ },
+ {
+  "text": "por",
+  "start": 9.97,
+  "end": 10.054,
+  "frase": 4
+ },
+ {
+  "text": "ejemplo.",
+  "start": 10.064,
+  "end": 10.625,
+  "frase": 4
+ },
+ {
+  "text": "Eso",
+  "start": 10.865,
+  "end": 11.05,
+  "frase": 5
+ },
+ {
+  "text": "sí:",
+  "start": 11.06,
+  "end": 11.381,
+  "frase": 5
+ },
+ {
+  "text": "mete",
+  "start": 11.391,
+  "end": 11.65,
+  "frase": 5
+ },
+ {
+  "text": "también",
+  "start": 11.66,
+  "end": 12.028,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 12.038,
+  "end": 12.146,
+  "frase": 5
+ },
+ {
+  "text": "ropa,",
+  "start": 12.156,
+  "end": 12.606,
+  "frase": 5
+ },
+ {
+  "text": "¿eh?",
+  "start": 12.616,
+  "end": 12.755,
+  "frase": 5
+ },
+ {
+  "text": "¿Otra",
+  "start": 12.995,
+  "end": 13.262,
+  "frase": 6
+ },
+ {
+  "text": "duda?",
+  "start": 13.272,
+  "end": 13.61,
+  "frase": 6
+ },
+ {
+  "text": "Comenta.",
+  "start": 13.62,
+  "end": 14.222,
+  "frase": 6
+ }
+]

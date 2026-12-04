@@ -1,0 +1,115 @@
+{
+  "duracion": 14.766666666666667,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.293,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la maleta",
+      "dur": null
+    },
+    {
+      "t": 1.69,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "¡claro!",
+      "dur": null
+    },
+    {
+      "t": 2.698,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "tarjeta",
+      "dur": null
+    },
+    {
+      "t": 3.865,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila bote",
+      "dur": null
+    },
+    {
+      "t": 6.479,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila rutina",
+      "dur": null
+    },
+    {
+      "t": 7.07,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila 3 g",
+      "dur": null
+    },
+    {
+      "t": 8.855,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila desayuno",
+      "dur": null
+    },
+    {
+      "t": 10.865,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -17,
+      "que": "a la maleta",
+      "dur": null
+    },
+    {
+      "t": 12.156,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -13,
+      "que": "¿y la ropa?",
+      "dur": null
+    },
+    {
+      "t": 12.695,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 13.72,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 13.87,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "que1": 0.12,
+    "viaje": 1.293,
+    "claro": 1.69,
+    "mete1": 2.698,
+    "dosis": 3.211,
+    "bote": 3.865,
+    "sobres": 4.87,
+    "asi": 5.628,
+    "rutina": 6.479,
+    "tres": 7.07,
+    "cada": 7.937,
+    "desayuno": 8.855,
+    "hotel": 9.535,
+    "eso": 10.865,
+    "ropa": 12.156,
+    "otra": 12.995,
+    "comenta": 13.62,
+    "fin": 14.222
+  }
+}

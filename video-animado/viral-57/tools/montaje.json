@@ -1,0 +1,41 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Que si me puedes llevar de viaje? ¡Claro que sí!",
+   "inicio": 0.12,
+   "fin": 2.458
+  },
+  {
+   "n": 2,
+   "texto": "Mete tus dosis en un bote pequeño… o en sobres.",
+   "inicio": 2.698,
+   "fin": 5.388
+  },
+  {
+   "n": 3,
+   "texto": "Así no rompes la rutina: tres gramos, cada día.",
+   "inicio": 5.628,
+   "fin": 8.378
+  },
+  {
+   "n": 4,
+   "texto": "Con el desayuno del hotel, por ejemplo.",
+   "inicio": 8.618,
+   "fin": 10.625
+  },
+  {
+   "n": 5,
+   "texto": "Eso sí: mete también la ropa, ¿eh?",
+   "inicio": 10.865,
+   "fin": 12.755
+  },
+  {
+   "n": 6,
+   "texto": "¿Otra duda? Comenta.",
+   "inicio": 12.995,
+   "fin": 14.222
+  }
+ ],
+ "duracion": 14.772
+}
