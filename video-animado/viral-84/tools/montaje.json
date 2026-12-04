@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Expectativa vs realidad: tu primera dominada.",
+   "inicio": 0.12,
+   "fin": 3.07
+  },
+  {
+   "n": 2,
+   "texto": "Expectativa: salto a la barra… y subo como si nada.",
+   "inicio": 3.31,
+   "fin": 6.36
+  },
+  {
+   "n": 3,
+   "texto": "Realidad: salto a la barra… y me quedo colgando.",
+   "inicio": 6.6,
+   "fin": 9.3
+  },
+  {
+   "n": 4,
+   "texto": "Expectativa: diez seguidas, y bajo saludando.",
+   "inicio": 9.54,
+   "fin": 12.26
+  },
+  {
+   "n": 5,
+   "texto": "Realidad: subo… tres centímetros.",
+   "inicio": 12.5,
+   "fin": 14.538
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: empieza con dominadas asistidas o con goma elástica… y ve sumando poco a poco.",
+   "inicio": 14.778,
+   "fin": 20.008
+  },
+  {
+   "n": 7,
+   "texto": "¿Cuántas haces tú? Comenta.",
+   "inicio": 20.248,
+   "fin": 21.908
+  }
+ ],
+ "duracion": 22.458
+}

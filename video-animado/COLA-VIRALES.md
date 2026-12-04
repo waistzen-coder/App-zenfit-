@@ -91,8 +91,8 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 81 | viral-81 | El Armario · cap. 16: ¿amigas o rivales? | microdrama (lo pidió la llamada del cap. 15) | hecho |
 | 82 | viral-82 | POV: eres la esterilla del flaco (lleva un año enrollada) | objeto que habla | hecho |
 | 83 | viral-83 | Tipos de gente del gym · Nº 17: el que llega cinco minutos antes de cerrar | tipos de gente + documental | hecho |
-| 84 | viral-84 | Expectativa vs realidad: tu primera dominada | expectativa/realidad | en curso |
-| 85 | viral-85 | La creatina responde: «¿Sabe a algo?» | responder comentarios | pendiente |
+| 84 | viral-84 | Expectativa vs realidad: tu primera dominada | expectativa/realidad | hecho |
+| 85 | viral-85 | La creatina responde: «¿Sabe a algo?» | responder comentarios | en curso |
 
 ## Reglas que no cambian
 

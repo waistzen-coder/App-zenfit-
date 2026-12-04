@@ -1,0 +1,326 @@
+[
+ {
+  "text": "Expectativa",
+  "start": 0.12,
+  "end": 1.001,
+  "frase": 1
+ },
+ {
+  "text": "vs",
+  "start": 1.011,
+  "end": 1.15,
+  "frase": 1
+ },
+ {
+  "text": "realidad:",
+  "start": 1.16,
+  "end": 1.94,
+  "frase": 1
+ },
+ {
+  "text": "tu",
+  "start": 1.95,
+  "end": 2.08,
+  "frase": 1
+ },
+ {
+  "text": "primera",
+  "start": 2.09,
+  "end": 2.468,
+  "frase": 1
+ },
+ {
+  "text": "dominada.",
+  "start": 2.478,
+  "end": 3.07,
+  "frase": 1
+ },
+ {
+  "text": "Expectativa:",
+  "start": 3.31,
+  "end": 4.15,
+  "frase": 2
+ },
+ {
+  "text": "salto",
+  "start": 4.16,
+  "end": 4.644,
+  "frase": 2
+ },
+ {
+  "text": "a",
+  "start": 4.654,
+  "end": 4.717,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 4.727,
+  "end": 4.848,
+  "frase": 2
+ },
+ {
+  "text": "barra…",
+  "start": 4.858,
+  "end": 5.178,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 5.188,
+  "end": 5.248,
+  "frase": 2
+ },
+ {
+  "text": "subo",
+  "start": 5.258,
+  "end": 5.59,
+  "frase": 2
+ },
+ {
+  "text": "como",
+  "start": 5.6,
+  "end": 5.8,
+  "frase": 2
+ },
+ {
+  "text": "si",
+  "start": 5.81,
+  "end": 5.99,
+  "frase": 2
+ },
+ {
+  "text": "nada.",
+  "start": 6.0,
+  "end": 6.36,
+  "frase": 2
+ },
+ {
+  "text": "Realidad:",
+  "start": 6.6,
+  "end": 7.09,
+  "frase": 3
+ },
+ {
+  "text": "salto",
+  "start": 7.1,
+  "end": 7.53,
+  "frase": 3
+ },
+ {
+  "text": "a",
+  "start": 7.54,
+  "end": 7.645,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 7.655,
+  "end": 7.791,
+  "frase": 3
+ },
+ {
+  "text": "barra…",
+  "start": 7.801,
+  "end": 8.16,
+  "frase": 3
+ },
+ {
+  "text": "y",
+  "start": 8.17,
+  "end": 8.241,
+  "frase": 3
+ },
+ {
+  "text": "me",
+  "start": 8.251,
+  "end": 8.43,
+  "frase": 3
+ },
+ {
+  "text": "quedo",
+  "start": 8.44,
+  "end": 8.7,
+  "frase": 3
+ },
+ {
+  "text": "colgando.",
+  "start": 8.71,
+  "end": 9.3,
+  "frase": 3
+ },
+ {
+  "text": "Expectativa:",
+  "start": 9.54,
+  "end": 10.415,
+  "frase": 4
+ },
+ {
+  "text": "diez",
+  "start": 10.425,
+  "end": 10.65,
+  "frase": 4
+ },
+ {
+  "text": "seguidas,",
+  "start": 10.66,
+  "end": 11.302,
+  "frase": 4
+ },
+ {
+  "text": "y",
+  "start": 11.312,
+  "end": 11.372,
+  "frase": 4
+ },
+ {
+  "text": "bajo",
+  "start": 11.382,
+  "end": 11.6,
+  "frase": 4
+ },
+ {
+  "text": "saludando.",
+  "start": 11.61,
+  "end": 12.26,
+  "frase": 4
+ },
+ {
+  "text": "Realidad:",
+  "start": 12.5,
+  "end": 13.193,
+  "frase": 5
+ },
+ {
+  "text": "subo…",
+  "start": 13.203,
+  "end": 13.52,
+  "frase": 5
+ },
+ {
+  "text": "tres",
+  "start": 13.53,
+  "end": 13.7,
+  "frase": 5
+ },
+ {
+  "text": "centímetros.",
+  "start": 13.71,
+  "end": 14.538,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 14.778,
+  "end": 15.392,
+  "frase": 6
+ },
+ {
+  "text": "empieza",
+  "start": 15.402,
+  "end": 15.86,
+  "frase": 6
+ },
+ {
+  "text": "con",
+  "start": 15.87,
+  "end": 16.01,
+  "frase": 6
+ },
+ {
+  "text": "dominadas",
+  "start": 16.02,
+  "end": 16.525,
+  "frase": 6
+ },
+ {
+  "text": "asistidas",
+  "start": 16.535,
+  "end": 17.223,
+  "frase": 6
+ },
+ {
+  "text": "o",
+  "start": 17.233,
+  "end": 17.33,
+  "frase": 6
+ },
+ {
+  "text": "con",
+  "start": 17.34,
+  "end": 17.514,
+  "frase": 6
+ },
+ {
+  "text": "goma",
+  "start": 17.524,
+  "end": 17.871,
+  "frase": 6
+ },
+ {
+  "text": "elástica…",
+  "start": 17.881,
+  "end": 18.54,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 18.55,
+  "end": 18.628,
+  "frase": 6
+ },
+ {
+  "text": "ve",
+  "start": 18.638,
+  "end": 18.78,
+  "frase": 6
+ },
+ {
+  "text": "sumando",
+  "start": 18.79,
+  "end": 19.35,
+  "frase": 6
+ },
+ {
+  "text": "poco",
+  "start": 19.36,
+  "end": 19.613,
+  "frase": 6
+ },
+ {
+  "text": "a",
+  "start": 19.623,
+  "end": 19.69,
+  "frase": 6
+ },
+ {
+  "text": "poco.",
+  "start": 19.7,
+  "end": 20.008,
+  "frase": 6
+ },
+ {
+  "text": "¿Cuántas",
+  "start": 20.248,
+  "end": 20.667,
+  "frase": 7
+ },
+ {
+  "text": "haces",
+  "start": 20.677,
+  "end": 21.041,
+  "frase": 7
+ },
+ {
+  "text": "tú?",
+  "start": 21.051,
+  "end": 21.26,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 21.27,
+  "end": 21.908,
+  "frase": 7
+ }
+]
