@@ -1,0 +1,154 @@
+{
+  "duracion": 22.666666666666668,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 3.47,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "para correr",
+      "dur": null
+    },
+    {
+      "t": 4.907,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "a andar",
+      "dur": null
+    },
+    {
+      "t": 6.52,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 7.08,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -12,
+      "que": "40 minutos",
+      "dur": null
+    },
+    {
+      "t": 9.106,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "2 km/h",
+      "dur": null
+    },
+    {
+      "t": 10.63,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 13.07,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -13,
+      "que": "montaña rusa",
+      "dur": null
+    },
+    {
+      "t": 14.199,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 14.8,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "a tope",
+      "dur": null
+    },
+    {
+      "t": 15.11,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -12,
+      "que": "5 minutos",
+      "dur": null
+    },
+    {
+      "t": 16.538,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -16,
+      "que": "se va",
+      "dur": null
+    },
+    {
+      "t": 16.95,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 18.04,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 19.124,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 20.14,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 21.573,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 21.723,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "me": 2.56,
+    "correr2": 3.47,
+    "gente": 3.968,
+    "andar": 4.907,
+    "mirando": 5.211,
+    "movil": 5.882,
+    "este1": 6.52,
+    "cuarenta": 7.08,
+    "dos": 9.106,
+    "esta": 10.63,
+    "agarra": 11.065,
+    "montana": 13.07,
+    "este2": 14.199,
+    "tope": 14.8,
+    "cinco": 15.11,
+    "va": 16.538,
+    "consejo": 16.95,
+    "suelta": 18.04,
+    "mira": 19.124,
+    "tu": 20.44,
+    "comenta": 21.473,
+    "fin": 22.1
+  }
+}

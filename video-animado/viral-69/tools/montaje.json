@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "POV: eres la cinta de correr del gym.",
+   "inicio": 0.12,
+   "fin": 2.32
+  },
+  {
+   "n": 2,
+   "texto": "Me compraron para correr… y la gente viene a andar mirando el móvil.",
+   "inicio": 2.56,
+   "fin": 6.28
+  },
+  {
+   "n": 3,
+   "texto": "Este lleva cuarenta minutos viendo vídeos, a dos kilómetros por hora.",
+   "inicio": 6.52,
+   "fin": 10.39
+  },
+  {
+   "n": 4,
+   "texto": "Esta se agarra a mis barras como si fuera una montaña rusa.",
+   "inicio": 10.63,
+   "fin": 13.86
+  },
+  {
+   "n": 5,
+   "texto": "Y este corre a tope… cinco minutos, y se va.",
+   "inicio": 14.1,
+   "fin": 16.71
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: si andas, suelta las barras y mira al frente.",
+   "inicio": 16.95,
+   "fin": 20.03
+  },
+  {
+   "n": 7,
+   "texto": "¿Y tú, qué tipo eres? Comenta.",
+   "inicio": 20.27,
+   "fin": 22.1
+  }
+ ],
+ "duracion": 22.65
+}

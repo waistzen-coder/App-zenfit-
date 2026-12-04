@@ -1,0 +1,422 @@
+[
+ {
+  "text": "POV:",
+  "start": 0.12,
+  "end": 0.501,
+  "frase": 1
+ },
+ {
+  "text": "eres",
+  "start": 0.511,
+  "end": 0.76,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 0.77,
+  "end": 0.86,
+  "frase": 1
+ },
+ {
+  "text": "cinta",
+  "start": 0.87,
+  "end": 1.275,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 1.285,
+  "end": 1.41,
+  "frase": 1
+ },
+ {
+  "text": "correr",
+  "start": 1.42,
+  "end": 1.751,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 1.761,
+  "end": 1.981,
+  "frase": 1
+ },
+ {
+  "text": "gym.",
+  "start": 1.991,
+  "end": 2.32,
+  "frase": 1
+ },
+ {
+  "text": "Me",
+  "start": 2.56,
+  "end": 2.68,
+  "frase": 2
+ },
+ {
+  "text": "compraron",
+  "start": 2.69,
+  "end": 3.24,
+  "frase": 2
+ },
+ {
+  "text": "para",
+  "start": 3.25,
+  "end": 3.46,
+  "frase": 2
+ },
+ {
+  "text": "correr…",
+  "start": 3.47,
+  "end": 3.738,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 3.748,
+  "end": 3.817,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 3.827,
+  "end": 3.958,
+  "frase": 2
+ },
+ {
+  "text": "gente",
+  "start": 3.968,
+  "end": 4.299,
+  "frase": 2
+ },
+ {
+  "text": "viene",
+  "start": 4.309,
+  "end": 4.734,
+  "frase": 2
+ },
+ {
+  "text": "a",
+  "start": 4.744,
+  "end": 4.897,
+  "frase": 2
+ },
+ {
+  "text": "andar",
+  "start": 4.907,
+  "end": 5.201,
+  "frase": 2
+ },
+ {
+  "text": "mirando",
+  "start": 5.211,
+  "end": 5.73,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 5.74,
+  "end": 5.872,
+  "frase": 2
+ },
+ {
+  "text": "móvil.",
+  "start": 5.882,
+  "end": 6.28,
+  "frase": 2
+ },
+ {
+  "text": "Este",
+  "start": 6.52,
+  "end": 6.762,
+  "frase": 3
+ },
+ {
+  "text": "lleva",
+  "start": 6.772,
+  "end": 7.07,
+  "frase": 3
+ },
+ {
+  "text": "cuarenta",
+  "start": 7.08,
+  "end": 7.486,
+  "frase": 3
+ },
+ {
+  "text": "minutos",
+  "start": 7.496,
+  "end": 7.979,
+  "frase": 3
+ },
+ {
+  "text": "viendo",
+  "start": 7.989,
+  "end": 8.395,
+  "frase": 3
+ },
+ {
+  "text": "vídeos,",
+  "start": 8.405,
+  "end": 9.026,
+  "frase": 3
+ },
+ {
+  "text": "a",
+  "start": 9.036,
+  "end": 9.096,
+  "frase": 3
+ },
+ {
+  "text": "dos",
+  "start": 9.106,
+  "end": 9.28,
+  "frase": 3
+ },
+ {
+  "text": "kilómetros",
+  "start": 9.29,
+  "end": 9.893,
+  "frase": 3
+ },
+ {
+  "text": "por",
+  "start": 9.903,
+  "end": 10.095,
+  "frase": 3
+ },
+ {
+  "text": "hora.",
+  "start": 10.105,
+  "end": 10.39,
+  "frase": 3
+ },
+ {
+  "text": "Esta",
+  "start": 10.63,
+  "end": 10.82,
+  "frase": 4
+ },
+ {
+  "text": "se",
+  "start": 10.83,
+  "end": 11.055,
+  "frase": 4
+ },
+ {
+  "text": "agarra",
+  "start": 11.065,
+  "end": 11.43,
+  "frase": 4
+ },
+ {
+  "text": "a",
+  "start": 11.44,
+  "end": 11.5,
+  "frase": 4
+ },
+ {
+  "text": "mis",
+  "start": 11.51,
+  "end": 11.7,
+  "frase": 4
+ },
+ {
+  "text": "barras",
+  "start": 11.71,
+  "end": 12.018,
+  "frase": 4
+ },
+ {
+  "text": "como",
+  "start": 12.028,
+  "end": 12.27,
+  "frase": 4
+ },
+ {
+  "text": "si",
+  "start": 12.28,
+  "end": 12.42,
+  "frase": 4
+ },
+ {
+  "text": "fuera",
+  "start": 12.43,
+  "end": 12.852,
+  "frase": 4
+ },
+ {
+  "text": "una",
+  "start": 12.862,
+  "end": 13.06,
+  "frase": 4
+ },
+ {
+  "text": "montaña",
+  "start": 13.07,
+  "end": 13.526,
+  "frase": 4
+ },
+ {
+  "text": "rusa.",
+  "start": 13.536,
+  "end": 13.86,
+  "frase": 4
+ },
+ {
+  "text": "Y",
+  "start": 14.1,
+  "end": 14.189,
+  "frase": 5
+ },
+ {
+  "text": "este",
+  "start": 14.199,
+  "end": 14.43,
+  "frase": 5
+ },
+ {
+  "text": "corre",
+  "start": 14.44,
+  "end": 14.695,
+  "frase": 5
+ },
+ {
+  "text": "a",
+  "start": 14.705,
+  "end": 14.79,
+  "frase": 5
+ },
+ {
+  "text": "tope…",
+  "start": 14.8,
+  "end": 15.1,
+  "frase": 5
+ },
+ {
+  "text": "cinco",
+  "start": 15.11,
+  "end": 15.536,
+  "frase": 5
+ },
+ {
+  "text": "minutos,",
+  "start": 15.546,
+  "end": 16.306,
+  "frase": 5
+ },
+ {
+  "text": "y",
+  "start": 16.316,
+  "end": 16.376,
+  "frase": 5
+ },
+ {
+  "text": "se",
+  "start": 16.386,
+  "end": 16.528,
+  "frase": 5
+ },
+ {
+  "text": "va.",
+  "start": 16.538,
+  "end": 16.71,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 16.95,
+  "end": 17.48,
+  "frase": 6
+ },
+ {
+  "text": "si",
+  "start": 17.49,
+  "end": 17.691,
+  "frase": 6
+ },
+ {
+  "text": "andas,",
+  "start": 17.701,
+  "end": 18.03,
+  "frase": 6
+ },
+ {
+  "text": "suelta",
+  "start": 18.04,
+  "end": 18.485,
+  "frase": 6
+ },
+ {
+  "text": "las",
+  "start": 18.495,
+  "end": 18.674,
+  "frase": 6
+ },
+ {
+  "text": "barras",
+  "start": 18.684,
+  "end": 19.044,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 19.054,
+  "end": 19.114,
+  "frase": 6
+ },
+ {
+  "text": "mira",
+  "start": 19.124,
+  "end": 19.388,
+  "frase": 6
+ },
+ {
+  "text": "al",
+  "start": 19.398,
+  "end": 19.49,
+  "frase": 6
+ },
+ {
+  "text": "frente.",
+  "start": 19.5,
+  "end": 20.03,
+  "frase": 6
+ },
+ {
+  "text": "¿Y",
+  "start": 20.27,
+  "end": 20.43,
+  "frase": 7
+ },
+ {
+  "text": "tú,",
+  "start": 20.44,
+  "end": 20.63,
+  "frase": 7
+ },
+ {
+  "text": "qué",
+  "start": 20.64,
+  "end": 20.8,
+  "frase": 7
+ },
+ {
+  "text": "tipo",
+  "start": 20.81,
+  "end": 21.174,
+  "frase": 7
+ },
+ {
+  "text": "eres?",
+  "start": 21.184,
+  "end": 21.463,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 21.473,
+  "end": 22.1,
+  "frase": 7
+ }
+]

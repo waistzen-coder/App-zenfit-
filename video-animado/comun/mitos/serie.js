@@ -300,7 +300,9 @@
           }
         });
       } else if (o.tipo === "cacitos") {
-        const h = H[o.quien];
+        // en la mano de un personaje (quien), encima de un bote (bote: índice del objeto) o en un sitio fijo (x, y)
+        const B = o.bote != null ? BOTES[o.bote] : null;
+        const h = B ? { manoR: { x: B.x, y: B.y - 300 * B.s } } : o.quien ? H[o.quien] : { manoR: { x: o.x ?? 0, y: o.y ?? 0 } };
         setOp(g.root, popOut(t, o.t1, 0.2) * (t >= o.t0 ? 1 : 0));
         g.root.setAttribute("transform", `translate(${f2(h.manoR.x + (o.dx ?? 0))} ${f2(h.manoR.y + (o.dy ?? -120))})`);
         g.items.forEach((el, k) => {

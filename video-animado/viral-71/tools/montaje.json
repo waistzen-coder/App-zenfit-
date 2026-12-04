@@ -1,0 +1,53 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Expectativa vs realidad: la cena de Navidad.",
+   "inicio": 0.12,
+   "fin": 3.0
+  },
+  {
+   "n": 2,
+   "texto": "Expectativa: ceno ligero… y mañana, al gym a primera hora.",
+   "inicio": 3.24,
+   "fin": 6.71
+  },
+  {
+   "n": 3,
+   "texto": "Realidad: tres platos, turrón… y mañana, sofá.",
+   "inicio": 6.95,
+   "fin": 9.71
+  },
+  {
+   "n": 4,
+   "texto": "Expectativa: me llevo mi batido a casa del abuelo.",
+   "inicio": 9.95,
+   "fin": 12.83
+  },
+  {
+   "n": 5,
+   "texto": "Realidad:",
+   "inicio": 13.07,
+   "fin": 13.88
+  },
+  {
+   "n": 6,
+   "texto": "¿Y eso qué es? ¡Anda, come croquetas!",
+   "inicio": 14.12,
+   "fin": 16.38
+  },
+  {
+   "n": 7,
+   "texto": "Consejo: disfruta la cena y, al día siguiente, vuelve a tu rutina.",
+   "inicio": 16.62,
+   "fin": 20.46
+  },
+  {
+   "n": 8,
+   "texto": "¿Cuál te ha pasado a ti? Comenta.",
+   "inicio": 20.7,
+   "fin": 22.59
+  }
+ ],
+ "duracion": 23.14
+}
