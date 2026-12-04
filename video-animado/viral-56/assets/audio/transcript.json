@@ -1,0 +1,320 @@
+[
+ {
+  "text": "Expectativa",
+  "start": 0.12,
+  "end": 1.07,
+  "frase": 1
+ },
+ {
+  "text": "vs",
+  "start": 1.08,
+  "end": 1.228,
+  "frase": 1
+ },
+ {
+  "text": "realidad:",
+  "start": 1.238,
+  "end": 2.02,
+  "frase": 1
+ },
+ {
+  "text": "los",
+  "start": 2.03,
+  "end": 2.233,
+  "frase": 1
+ },
+ {
+  "text": "táper",
+  "start": 2.243,
+  "end": 2.547,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 2.557,
+  "end": 2.722,
+  "frase": 1
+ },
+ {
+  "text": "domingo.",
+  "start": 2.732,
+  "end": 3.21,
+  "frase": 1
+ },
+ {
+  "text": "Expectativa:",
+  "start": 3.45,
+  "end": 4.28,
+  "frase": 2
+ },
+ {
+  "text": "cocinas",
+  "start": 4.29,
+  "end": 4.761,
+  "frase": 2
+ },
+ {
+  "text": "para",
+  "start": 4.771,
+  "end": 5.02,
+  "frase": 2
+ },
+ {
+  "text": "toda",
+  "start": 5.03,
+  "end": 5.225,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 5.235,
+  "end": 5.34,
+  "frase": 2
+ },
+ {
+  "text": "semana.",
+  "start": 5.35,
+  "end": 5.93,
+  "frase": 2
+ },
+ {
+  "text": "Cinco",
+  "start": 5.94,
+  "end": 6.34,
+  "frase": 2
+ },
+ {
+  "text": "táper",
+  "start": 6.35,
+  "end": 6.67,
+  "frase": 2
+ },
+ {
+  "text": "perfectos.",
+  "start": 6.68,
+  "end": 7.34,
+  "frase": 2
+ },
+ {
+  "text": "Realidad:",
+  "start": 7.58,
+  "end": 8.234,
+  "frase": 3
+ },
+ {
+  "text": "el",
+  "start": 8.244,
+  "end": 8.36,
+  "frase": 3
+ },
+ {
+  "text": "lunes",
+  "start": 8.37,
+  "end": 8.692,
+  "frase": 3
+ },
+ {
+  "text": "ya",
+  "start": 8.702,
+  "end": 8.877,
+  "frase": 3
+ },
+ {
+  "text": "estás",
+  "start": 8.887,
+  "end": 9.293,
+  "frase": 3
+ },
+ {
+  "text": "harto",
+  "start": 9.303,
+  "end": 9.615,
+  "frase": 3
+ },
+ {
+  "text": "del",
+  "start": 9.625,
+  "end": 9.817,
+  "frase": 3
+ },
+ {
+  "text": "arroz.",
+  "start": 9.827,
+  "end": 10.215,
+  "frase": 3
+ },
+ {
+  "text": "Expectativa:",
+  "start": 10.455,
+  "end": 11.339,
+  "frase": 4
+ },
+ {
+  "text": "el",
+  "start": 11.349,
+  "end": 11.466,
+  "frase": 4
+ },
+ {
+  "text": "miércoles",
+  "start": 11.476,
+  "end": 12.023,
+  "frase": 4
+ },
+ {
+  "text": "sigues",
+  "start": 12.033,
+  "end": 12.344,
+  "frase": 4
+ },
+ {
+  "text": "con",
+  "start": 12.354,
+  "end": 12.517,
+  "frase": 4
+ },
+ {
+  "text": "el",
+  "start": 12.527,
+  "end": 12.67,
+  "frase": 4
+ },
+ {
+  "text": "plan.",
+  "start": 12.68,
+  "end": 13.055,
+  "frase": 4
+ },
+ {
+  "text": "Realidad:",
+  "start": 13.295,
+  "end": 13.941,
+  "frase": 5
+ },
+ {
+  "text": "el",
+  "start": 13.951,
+  "end": 14.066,
+  "frase": 5
+ },
+ {
+  "text": "miércoles",
+  "start": 14.076,
+  "end": 14.578,
+  "frase": 5
+ },
+ {
+  "text": "pides",
+  "start": 14.588,
+  "end": 14.948,
+  "frase": 5
+ },
+ {
+  "text": "comida",
+  "start": 14.958,
+  "end": 15.351,
+  "frase": 5
+ },
+ {
+  "text": "a",
+  "start": 15.361,
+  "end": 15.421,
+  "frase": 5
+ },
+ {
+  "text": "domicilio.",
+  "start": 15.431,
+  "end": 16.075,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 16.315,
+  "end": 16.9,
+  "frase": 6
+ },
+ {
+  "text": "cocina",
+  "start": 16.91,
+  "end": 17.37,
+  "frase": 6
+ },
+ {
+  "text": "dos",
+  "start": 17.38,
+  "end": 17.64,
+  "frase": 6
+ },
+ {
+  "text": "o",
+  "start": 17.65,
+  "end": 17.78,
+  "frase": 6
+ },
+ {
+  "text": "tres",
+  "start": 17.79,
+  "end": 18.014,
+  "frase": 6
+ },
+ {
+  "text": "platos",
+  "start": 18.024,
+  "end": 18.402,
+  "frase": 6
+ },
+ {
+  "text": "distintos,",
+  "start": 18.412,
+  "end": 19.213,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 19.223,
+  "end": 19.283,
+  "frase": 6
+ },
+ {
+  "text": "congela",
+  "start": 19.293,
+  "end": 19.691,
+  "frase": 6
+ },
+ {
+  "text": "la",
+  "start": 19.701,
+  "end": 19.819,
+  "frase": 6
+ },
+ {
+  "text": "mitad.",
+  "start": 19.829,
+  "end": 20.255,
+  "frase": 6
+ },
+ {
+  "text": "¿Te",
+  "start": 20.495,
+  "end": 20.647,
+  "frase": 7
+ },
+ {
+  "text": "ha",
+  "start": 20.657,
+  "end": 20.73,
+  "frase": 7
+ },
+ {
+  "text": "pasado?",
+  "start": 20.74,
+  "end": 21.26,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 21.27,
+  "end": 21.885,
+  "frase": 7
+ }
+]

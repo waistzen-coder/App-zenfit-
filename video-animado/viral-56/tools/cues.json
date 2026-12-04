@@ -1,0 +1,139 @@
+{
+  "duracion": 22.433333333333334,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 3.45,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "expectativa",
+      "dur": null
+    },
+    {
+      "t": 6.35,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "los táper",
+      "dur": null
+    },
+    {
+      "t": 7.58,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -15,
+      "que": "realidad",
+      "dur": null
+    },
+    {
+      "t": 9.303,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -13,
+      "que": "harto",
+      "dur": null
+    },
+    {
+      "t": 10.455,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "expectativa",
+      "dur": null
+    },
+    {
+      "t": 12.68,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "el plan",
+      "dur": null
+    },
+    {
+      "t": 13.295,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -15,
+      "que": "realidad",
+      "dur": null
+    },
+    {
+      "t": 14.588,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "el móvil",
+      "dur": null
+    },
+    {
+      "t": 15.431,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -12,
+      "que": "pedido",
+      "dur": null
+    },
+    {
+      "t": 16.315,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 17.38,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila platos",
+      "dur": null
+    },
+    {
+      "t": 19.293,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila congela",
+      "dur": null
+    },
+    {
+      "t": 20.195,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 21.37,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 21.52,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "e1": 3.45,
+    "cocinas": 4.29,
+    "semana": 5.35,
+    "cinco": 5.94,
+    "taper2": 6.35,
+    "perfectos": 6.68,
+    "r1": 7.58,
+    "lunes": 8.37,
+    "harto": 9.303,
+    "arroz": 9.827,
+    "e2": 10.455,
+    "plan": 12.68,
+    "r2": 13.295,
+    "pides": 14.588,
+    "domicilio": 15.431,
+    "consejo": 16.315,
+    "dos": 17.38,
+    "congela": 19.293,
+    "te": 20.495,
+    "comenta": 21.27,
+    "fin": 21.885
+  }
+}

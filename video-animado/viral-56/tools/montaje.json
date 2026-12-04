@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Expectativa vs realidad: los táper del domingo.",
+   "inicio": 0.12,
+   "fin": 3.21
+  },
+  {
+   "n": 2,
+   "texto": "Expectativa: cocinas para toda la semana. Cinco táper perfectos.",
+   "inicio": 3.45,
+   "fin": 7.34
+  },
+  {
+   "n": 3,
+   "texto": "Realidad: el lunes ya estás harto del arroz.",
+   "inicio": 7.58,
+   "fin": 10.215
+  },
+  {
+   "n": 4,
+   "texto": "Expectativa: el miércoles sigues con el plan.",
+   "inicio": 10.455,
+   "fin": 13.055
+  },
+  {
+   "n": 5,
+   "texto": "Realidad: el miércoles pides comida a domicilio.",
+   "inicio": 13.295,
+   "fin": 16.075
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: cocina dos o tres platos distintos, y congela la mitad.",
+   "inicio": 16.315,
+   "fin": 20.255
+  },
+  {
+   "n": 7,
+   "texto": "¿Te ha pasado? Comenta.",
+   "inicio": 20.495,
+   "fin": 21.885
+  }
+ ],
+ "duracion": 22.435
+}
