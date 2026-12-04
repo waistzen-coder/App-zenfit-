@@ -1,0 +1,179 @@
+{
+  "duracion": 25.133333333333333,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 2.03,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "spinning",
+      "dur": null
+    },
+    {
+      "t": 3.76,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "expectativa",
+      "dur": null
+    },
+    {
+      "t": 5.21,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "primera fila",
+      "dur": null
+    },
+    {
+      "t": 6.766,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "al ritmo",
+      "dur": null
+    },
+    {
+      "t": 8.04,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -15,
+      "que": "realidad",
+      "dur": null
+    },
+    {
+      "t": 8.908,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "minuto 5",
+      "dur": null
+    },
+    {
+      "t": 10.328,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -14,
+      "que": "¿y mi toalla?",
+      "dur": null
+    },
+    {
+      "t": 11.68,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "expectativa",
+      "dur": null
+    },
+    {
+      "t": 13.18,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "de pie",
+      "dur": null
+    },
+    {
+      "t": 14.33,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "sin despeinarme",
+      "dur": null
+    },
+    {
+      "t": 15.5,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -15,
+      "que": "realidad",
+      "dur": null
+    },
+    {
+      "t": 16.374,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "10 segundos",
+      "dur": null
+    },
+    {
+      "t": 17.96,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -13,
+      "que": "vuelta al sillín",
+      "dur": null
+    },
+    {
+      "t": 18.75,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 19.948,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila ritmo",
+      "dur": null
+    },
+    {
+      "t": 20.363,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila sillín",
+      "dur": null
+    },
+    {
+      "t": 21.577,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila agua",
+      "dur": null
+    },
+    {
+      "t": 22.14,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 24.06,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 24.21,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "tu": 2.03,
+    "e1": 3.76,
+    "primera2": 5.21,
+    "fila": 5.52,
+    "pedaleo": 6.13,
+    "ritmo1": 6.766,
+    "musica": 7.315,
+    "r1": 8.04,
+    "cinco": 8.908,
+    "buscando": 10.328,
+    "toalla": 10.99,
+    "e2": 11.68,
+    "pie1": 13.18,
+    "monitora": 13.783,
+    "sin": 14.33,
+    "r2": 15.5,
+    "diez": 16.374,
+    "vuelta": 17.332,
+    "sillin1": 17.96,
+    "consejo": 18.75,
+    "ritmo2": 19.948,
+    "ajusta": 20.363,
+    "bebe": 21.577,
+    "cual": 22.44,
+    "comenta": 23.96,
+    "fin": 24.57
+  }
+}

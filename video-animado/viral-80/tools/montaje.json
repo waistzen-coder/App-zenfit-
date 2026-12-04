@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Expectativa vs realidad: tu primera clase de spinning.",
+   "inicio": 0.12,
+   "fin": 3.52
+  },
+  {
+   "n": 2,
+   "texto": "Expectativa: me pongo en primera fila… y pedaleo al ritmo de la música.",
+   "inicio": 3.76,
+   "fin": 7.8
+  },
+  {
+   "n": 3,
+   "texto": "Realidad: a los cinco minutos… ya estoy buscando la toalla.",
+   "inicio": 8.04,
+   "fin": 11.44
+  },
+  {
+   "n": 4,
+   "texto": "Expectativa: me pongo de pie, como la monitora, sin despeinarme.",
+   "inicio": 11.68,
+   "fin": 15.26
+  },
+  {
+   "n": 5,
+   "texto": "Realidad: de pie… diez segundos. Y vuelta al sillín.",
+   "inicio": 15.5,
+   "fin": 18.51
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: ve a tu ritmo, ajusta bien el sillín… y bebe agua.",
+   "inicio": 18.75,
+   "fin": 22.2
+  },
+  {
+   "n": 7,
+   "texto": "¿Cuál es tu clase favorita? Comenta.",
+   "inicio": 22.44,
+   "fin": 24.57
+  }
+ ],
+ "duracion": 25.12
+}

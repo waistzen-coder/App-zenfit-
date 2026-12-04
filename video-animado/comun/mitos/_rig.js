@@ -219,7 +219,10 @@
       void s;
       return aMundo(st, x, y);
     };
-    return { manoL: mano("L"), manoR: mano("R"), alto: -headY + M.R, cabeza: aMundo(st, 0, headY) };
+    // la cabeza sigue la inclinación del tronco (para la toalla, las gotas o los «zzz» de quien se inclina)
+    const rl = rad((st.lean || 0) + (st.correr ? 6 * amp : 0)),
+      hyy = headY - hipY;
+    return { manoL: mano("L"), manoR: mano("R"), alto: -headY + M.R, cabeza: aMundo(st, -hyy * Math.sin(rl), hyy * Math.cos(rl) + hipY) };
   }
   // piernas que siguen los pedales de una bici: st.pedal = { x, y, f, r } (eje de los pedales en el mundo, fase en radianes,
   // radio de la biela); cada pierna resuelve muslo y rodilla para llegar a su pedal (el de atrás va media vuelta por detrás)

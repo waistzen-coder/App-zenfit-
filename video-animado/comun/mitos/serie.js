@@ -53,7 +53,7 @@
       habla: rangos(a.habla),
       oculto: rangos(a.oculto),
       trota: rangos(a.trota),
-      bici: a.bici || null,
+      bici: a.bici ? { x: a.bici[0], y: a.bici[1], r: a.bici[2] } : null,
       pedal: rangos(a.pedal),
       cadencia: resolver(a.cadencia),
     };
@@ -75,7 +75,7 @@
       habla: dentro(A.habla, t), mx: mi ? mi[1] : 0.6, my: mi ? mi[2] ?? 0 : 0,
       temblor: Kd(t, A.temblor, 0), ojos: Kd(t, A.ojos, 1), globo: Kd(t, A.globo, 0), lean: Kd(t, A.lean, 0),
       oculto: dentro(A.oculto, t),
-      pedal: A.bici && dentro(A.pedal, t) ? { x: A.bici[0], y: A.bici[1], r: A.bici[2], f: fasePedal(A, t) } : null,
+      pedal: A.bici && dentro(A.pedal, t) ? { ...A.bici, f: fasePedal(A, t) } : null,
     };
   }
   // fase de los pedales: la integral de la cadencia (rad/s), para que cambie de ritmo sin saltos
@@ -139,8 +139,8 @@
       });
       if (r.saltos.some((v) => v == null || Number.isNaN(v))) throw new Error("bote: salto raro");
     }
-    if (["banco", "espejo", "mancuernavivo"].includes(o.tipo)) Object.assign(r, { hablaR: rangos(o.habla), cejasK: resolver(o.cejas), miraK: resolver(o.mira) });
-    if (o.tipo === "mancuernavivo") Object.assign(r, { xk: resolver(o.xk), yk: resolver(o.yk), rotK: resolver(o.rot), temblorK: resolver(o.temblor) });
+    if (["banco", "espejo", "mancuernavivo", "esterilla"].includes(o.tipo)) Object.assign(r, { hablaR: rangos(o.habla), cejasK: resolver(o.cejas), miraK: resolver(o.mira) });
+    if (o.tipo === "mancuernavivo" || o.tipo === "esterilla") Object.assign(r, { xk: resolver(o.xk), yk: resolver(o.yk), rotK: resolver(o.rot), temblorK: resolver(o.temblor) });
     if (o.tipo === "calendario") r.dias = resolver(o.dias);
     if (o.nivel) r.nivelK = resolver(o.nivel);
     if (o.alba) r.albaK = resolver(o.alba);
@@ -170,7 +170,7 @@
           g.b = {};
           for (const n of ["cuerpo", "sombra", "boca", "polvo", "telas", "ojoL", "ojoR", "pL", "pR", "cejaL", "cejaR", "brazoL", "brazoR"]) g.b[n] = $(`o${o.i}-${n}`);
         }
-        if (["banco", "espejo", "mancuernavivo"].includes(o.tipo)) g.b = { pad: sub("pad"), boca: sub("boca"), pL: sub("pL"), pR: sub("pR"), pa: sub("pa"), cejaL: sub("cejaL"), cejaR: sub("cejaR") };
+        if (["banco", "espejo", "mancuernavivo", "esterilla"].includes(o.tipo)) g.b = { pad: sub("pad"), boca: sub("boca"), pL: sub("pL"), pR: sub("pR"), pa: sub("pa"), cejaL: sub("cejaL"), cejaR: sub("cejaR") };
         g.discos = [0, 1, 2, 3, 4, 5].map((k) => sub("d" + k)).filter(Boolean);
         g.items = [0, 1, 2, 3, 4, 5].map((k) => sub("k" + k)).filter(Boolean);
         return g;
@@ -385,7 +385,7 @@
         // la hoja nueva cae desde arriba y el calendario se balancea en su clavo
         g.hoja.setAttribute("transform", `translate(0 -62) scale(1 ${f2(EZ.backS(u))}) translate(0 62)`);
         g.root.setAttribute("transform", `rotate(${f2(Math.sin(u * Math.PI * 3) * (1 - u) * 6)} ${o.x} ${o.y - 140})`);
-      } else if (["banco", "espejo", "mancuernavivo"].includes(o.tipo)) {
+      } else if (["banco", "espejo", "mancuernavivo", "esterilla"].includes(o.tipo)) {
         // el banco que habla: boca con la voz, parpadeo, cejas (-1 triste … 1 enfadado) y mirada (-1 … 1)
         setOp(g.root, t >= o.t0 && t < o.t1 ? 1 : 0);
         if (g.mov) {

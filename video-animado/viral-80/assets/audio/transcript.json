@@ -1,0 +1,410 @@
+[
+ {
+  "text": "Expectativa",
+  "start": 0.12,
+  "end": 1.046,
+  "frase": 1
+ },
+ {
+  "text": "vs",
+  "start": 1.056,
+  "end": 1.199,
+  "frase": 1
+ },
+ {
+  "text": "realidad:",
+  "start": 1.209,
+  "end": 2.02,
+  "frase": 1
+ },
+ {
+  "text": "tu",
+  "start": 2.03,
+  "end": 2.15,
+  "frase": 1
+ },
+ {
+  "text": "primera",
+  "start": 2.16,
+  "end": 2.57,
+  "frase": 1
+ },
+ {
+  "text": "clase",
+  "start": 2.58,
+  "end": 2.874,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 2.884,
+  "end": 2.991,
+  "frase": 1
+ },
+ {
+  "text": "spinning.",
+  "start": 3.001,
+  "end": 3.52,
+  "frase": 1
+ },
+ {
+  "text": "Expectativa:",
+  "start": 3.76,
+  "end": 4.65,
+  "frase": 2
+ },
+ {
+  "text": "me",
+  "start": 4.66,
+  "end": 4.82,
+  "frase": 2
+ },
+ {
+  "text": "pongo",
+  "start": 4.83,
+  "end": 5.081,
+  "frase": 2
+ },
+ {
+  "text": "en",
+  "start": 5.091,
+  "end": 5.2,
+  "frase": 2
+ },
+ {
+  "text": "primera",
+  "start": 5.21,
+  "end": 5.51,
+  "frase": 2
+ },
+ {
+  "text": "fila…",
+  "start": 5.52,
+  "end": 5.98,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 5.99,
+  "end": 6.12,
+  "frase": 2
+ },
+ {
+  "text": "pedaleo",
+  "start": 6.13,
+  "end": 6.625,
+  "frase": 2
+ },
+ {
+  "text": "al",
+  "start": 6.635,
+  "end": 6.756,
+  "frase": 2
+ },
+ {
+  "text": "ritmo",
+  "start": 6.766,
+  "end": 7.053,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 7.063,
+  "end": 7.174,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 7.184,
+  "end": 7.305,
+  "frase": 2
+ },
+ {
+  "text": "música.",
+  "start": 7.315,
+  "end": 7.8,
+  "frase": 2
+ },
+ {
+  "text": "Realidad:",
+  "start": 8.04,
+  "end": 8.641,
+  "frase": 3
+ },
+ {
+  "text": "a",
+  "start": 8.651,
+  "end": 8.711,
+  "frase": 3
+ },
+ {
+  "text": "los",
+  "start": 8.721,
+  "end": 8.898,
+  "frase": 3
+ },
+ {
+  "text": "cinco",
+  "start": 8.908,
+  "end": 9.209,
+  "frase": 3
+ },
+ {
+  "text": "minutos…",
+  "start": 9.219,
+  "end": 9.705,
+  "frase": 3
+ },
+ {
+  "text": "ya",
+  "start": 9.715,
+  "end": 9.953,
+  "frase": 3
+ },
+ {
+  "text": "estoy",
+  "start": 9.963,
+  "end": 10.318,
+  "frase": 3
+ },
+ {
+  "text": "buscando",
+  "start": 10.328,
+  "end": 10.816,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 10.826,
+  "end": 10.98,
+  "frase": 3
+ },
+ {
+  "text": "toalla.",
+  "start": 10.99,
+  "end": 11.44,
+  "frase": 3
+ },
+ {
+  "text": "Expectativa:",
+  "start": 11.68,
+  "end": 12.596,
+  "frase": 4
+ },
+ {
+  "text": "me",
+  "start": 12.606,
+  "end": 12.77,
+  "frase": 4
+ },
+ {
+  "text": "pongo",
+  "start": 12.78,
+  "end": 13.027,
+  "frase": 4
+ },
+ {
+  "text": "de",
+  "start": 13.037,
+  "end": 13.17,
+  "frase": 4
+ },
+ {
+  "text": "pie,",
+  "start": 13.18,
+  "end": 13.46,
+  "frase": 4
+ },
+ {
+  "text": "como",
+  "start": 13.47,
+  "end": 13.662,
+  "frase": 4
+ },
+ {
+  "text": "la",
+  "start": 13.672,
+  "end": 13.773,
+  "frase": 4
+ },
+ {
+  "text": "monitora,",
+  "start": 13.783,
+  "end": 14.32,
+  "frase": 4
+ },
+ {
+  "text": "sin",
+  "start": 14.33,
+  "end": 14.529,
+  "frase": 4
+ },
+ {
+  "text": "despeinarme.",
+  "start": 14.539,
+  "end": 15.26,
+  "frase": 4
+ },
+ {
+  "text": "Realidad:",
+  "start": 15.5,
+  "end": 16.036,
+  "frase": 5
+ },
+ {
+  "text": "de",
+  "start": 16.046,
+  "end": 16.17,
+  "frase": 5
+ },
+ {
+  "text": "pie…",
+  "start": 16.18,
+  "end": 16.364,
+  "frase": 5
+ },
+ {
+  "text": "diez",
+  "start": 16.374,
+  "end": 16.685,
+  "frase": 5
+ },
+ {
+  "text": "segundos.",
+  "start": 16.695,
+  "end": 17.246,
+  "frase": 5
+ },
+ {
+  "text": "Y",
+  "start": 17.256,
+  "end": 17.322,
+  "frase": 5
+ },
+ {
+  "text": "vuelta",
+  "start": 17.332,
+  "end": 17.78,
+  "frase": 5
+ },
+ {
+  "text": "al",
+  "start": 17.79,
+  "end": 17.95,
+  "frase": 5
+ },
+ {
+  "text": "sillín.",
+  "start": 17.96,
+  "end": 18.51,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 18.75,
+  "end": 19.493,
+  "frase": 6
+ },
+ {
+  "text": "ve",
+  "start": 19.503,
+  "end": 19.716,
+  "frase": 6
+ },
+ {
+  "text": "a",
+  "start": 19.726,
+  "end": 19.84,
+  "frase": 6
+ },
+ {
+  "text": "tu",
+  "start": 19.85,
+  "end": 19.938,
+  "frase": 6
+ },
+ {
+  "text": "ritmo,",
+  "start": 19.948,
+  "end": 20.353,
+  "frase": 6
+ },
+ {
+  "text": "ajusta",
+  "start": 20.363,
+  "end": 20.752,
+  "frase": 6
+ },
+ {
+  "text": "bien",
+  "start": 20.762,
+  "end": 20.984,
+  "frase": 6
+ },
+ {
+  "text": "el",
+  "start": 20.994,
+  "end": 21.12,
+  "frase": 6
+ },
+ {
+  "text": "sillín…",
+  "start": 21.13,
+  "end": 21.496,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 21.506,
+  "end": 21.567,
+  "frase": 6
+ },
+ {
+  "text": "bebe",
+  "start": 21.577,
+  "end": 21.876,
+  "frase": 6
+ },
+ {
+  "text": "agua.",
+  "start": 21.886,
+  "end": 22.2,
+  "frase": 6
+ },
+ {
+  "text": "¿Cuál",
+  "start": 22.44,
+  "end": 22.649,
+  "frase": 7
+ },
+ {
+  "text": "es",
+  "start": 22.659,
+  "end": 22.789,
+  "frase": 7
+ },
+ {
+  "text": "tu",
+  "start": 22.799,
+  "end": 22.95,
+  "frase": 7
+ },
+ {
+  "text": "clase",
+  "start": 22.96,
+  "end": 23.3,
+  "frase": 7
+ },
+ {
+  "text": "favorita?",
+  "start": 23.31,
+  "end": 23.95,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 23.96,
+  "end": 24.57,
+  "frase": 7
+ }
+]
