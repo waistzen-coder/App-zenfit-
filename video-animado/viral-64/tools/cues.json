@@ -1,0 +1,138 @@
+{
+  "duracion": 18.733333333333334,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 2.17,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 3.444,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "batido",
+      "dur": null
+    },
+    {
+      "t": 4.46,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "tortitas",
+      "dur": null
+    },
+    {
+      "t": 6.22,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "yogur",
+      "dur": null
+    },
+    {
+      "t": 7.81,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "café",
+      "dur": null
+    },
+    {
+      "t": 8.687,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "¿café?",
+      "dur": null
+    },
+    {
+      "t": 9.27,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 11.03,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -12,
+      "que": "¡pizza!",
+      "dur": null
+    },
+    {
+      "t": 11.59,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "recuerda",
+      "dur": null
+    },
+    {
+      "t": 13.38,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 14.45,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 15.279,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 16.04,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 17.648,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 17.798,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "lunes": 2.17,
+    "batido": 3.444,
+    "normal": 3.818,
+    "martes": 4.46,
+    "tortitas": 5.465,
+    "miercoles": 6.22,
+    "yogur": 7.27,
+    "jueves": 7.81,
+    "cafe": 8.687,
+    "viernes": 9.27,
+    "mira": 10.032,
+    "saca": 10.355,
+    "pizza": 11.03,
+    "recuerda": 11.59,
+    "complementa": 13.38,
+    "sustituye": 14.45,
+    "dieta": 15.279,
+    "y2": 16.34,
+    "comenta": 17.548,
+    "fin": 18.17
+  }
+}

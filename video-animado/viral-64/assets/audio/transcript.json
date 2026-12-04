@@ -1,0 +1,296 @@
+[
+ {
+  "text": "POV:",
+  "start": 0.12,
+  "end": 0.507,
+  "frase": 1
+ },
+ {
+  "text": "eres",
+  "start": 0.517,
+  "end": 0.774,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 0.784,
+  "end": 0.919,
+  "frase": 1
+ },
+ {
+  "text": "whey",
+  "start": 0.929,
+  "end": 1.217,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 1.227,
+  "end": 1.4,
+  "frase": 1
+ },
+ {
+  "text": "flaco.",
+  "start": 1.41,
+  "end": 1.93,
+  "frase": 1
+ },
+ {
+  "text": "Lunes:",
+  "start": 2.17,
+  "end": 2.728,
+  "frase": 2
+ },
+ {
+  "text": "me",
+  "start": 2.738,
+  "end": 2.86,
+  "frase": 2
+ },
+ {
+  "text": "echa",
+  "start": 2.87,
+  "end": 3.176,
+  "frase": 2
+ },
+ {
+  "text": "en",
+  "start": 3.186,
+  "end": 3.305,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 3.315,
+  "end": 3.434,
+  "frase": 2
+ },
+ {
+  "text": "batido.",
+  "start": 3.444,
+  "end": 3.808,
+  "frase": 2
+ },
+ {
+  "text": "Normal.",
+  "start": 3.818,
+  "end": 4.22,
+  "frase": 2
+ },
+ {
+  "text": "Martes:",
+  "start": 4.46,
+  "end": 5.141,
+  "frase": 3
+ },
+ {
+  "text": "en",
+  "start": 5.151,
+  "end": 5.259,
+  "frase": 3
+ },
+ {
+  "text": "las",
+  "start": 5.269,
+  "end": 5.455,
+  "frase": 3
+ },
+ {
+  "text": "tortitas.",
+  "start": 5.465,
+  "end": 5.98,
+  "frase": 3
+ },
+ {
+  "text": "Miércoles:",
+  "start": 6.22,
+  "end": 7.036,
+  "frase": 4
+ },
+ {
+  "text": "en",
+  "start": 7.046,
+  "end": 7.148,
+  "frase": 4
+ },
+ {
+  "text": "el",
+  "start": 7.158,
+  "end": 7.26,
+  "frase": 4
+ },
+ {
+  "text": "yogur.",
+  "start": 7.27,
+  "end": 7.57,
+  "frase": 4
+ },
+ {
+  "text": "Jueves:",
+  "start": 7.81,
+  "end": 8.424,
+  "frase": 5
+ },
+ {
+  "text": "en",
+  "start": 8.434,
+  "end": 8.551,
+  "frase": 5
+ },
+ {
+  "text": "el",
+  "start": 8.561,
+  "end": 8.677,
+  "frase": 5
+ },
+ {
+  "text": "café.",
+  "start": 8.687,
+  "end": 9.03,
+  "frase": 5
+ },
+ {
+  "text": "Viernes:",
+  "start": 9.27,
+  "end": 9.915,
+  "frase": 6
+ },
+ {
+  "text": "me",
+  "start": 9.925,
+  "end": 10.022,
+  "frase": 6
+ },
+ {
+  "text": "mira…",
+  "start": 10.032,
+  "end": 10.275,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 10.285,
+  "end": 10.345,
+  "frase": 6
+ },
+ {
+  "text": "saca",
+  "start": 10.355,
+  "end": 10.745,
+  "frase": 6
+ },
+ {
+  "text": "una",
+  "start": 10.755,
+  "end": 11.02,
+  "frase": 6
+ },
+ {
+  "text": "pizza.",
+  "start": 11.03,
+  "end": 11.35,
+  "frase": 6
+ },
+ {
+  "text": "Recuerda:",
+  "start": 11.59,
+  "end": 12.244,
+  "frase": 7
+ },
+ {
+  "text": "la",
+  "start": 12.254,
+  "end": 12.41,
+  "frase": 7
+ },
+ {
+  "text": "proteína",
+  "start": 12.42,
+  "end": 12.91,
+  "frase": 7
+ },
+ {
+  "text": "en",
+  "start": 12.92,
+  "end": 13.06,
+  "frase": 7
+ },
+ {
+  "text": "polvo",
+  "start": 13.07,
+  "end": 13.37,
+  "frase": 7
+ },
+ {
+  "text": "complementa,",
+  "start": 13.38,
+  "end": 14.297,
+  "frase": 7
+ },
+ {
+  "text": "no",
+  "start": 14.307,
+  "end": 14.44,
+  "frase": 7
+ },
+ {
+  "text": "sustituye",
+  "start": 14.45,
+  "end": 15.094,
+  "frase": 7
+ },
+ {
+  "text": "una",
+  "start": 15.104,
+  "end": 15.269,
+  "frase": 7
+ },
+ {
+  "text": "dieta",
+  "start": 15.279,
+  "end": 15.575,
+  "frase": 7
+ },
+ {
+  "text": "variada.",
+  "start": 15.585,
+  "end": 16.1,
+  "frase": 7
+ },
+ {
+  "text": "¿Y",
+  "start": 16.34,
+  "end": 16.51,
+  "frase": 8
+ },
+ {
+  "text": "tú",
+  "start": 16.52,
+  "end": 16.599,
+  "frase": 8
+ },
+ {
+  "text": "dónde",
+  "start": 16.609,
+  "end": 16.907,
+  "frase": 8
+ },
+ {
+  "text": "la",
+  "start": 16.917,
+  "end": 17.121,
+  "frase": 8
+ },
+ {
+  "text": "echas?",
+  "start": 17.131,
+  "end": 17.538,
+  "frase": 8
+ },
+ {
+  "text": "Comenta.",
+  "start": 17.548,
+  "end": 18.17,
+  "frase": 8
+ }
+]

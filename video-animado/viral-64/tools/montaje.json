@@ -1,0 +1,53 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "POV: eres el whey del flaco.",
+   "inicio": 0.12,
+   "fin": 1.93
+  },
+  {
+   "n": 2,
+   "texto": "Lunes: me echa en el batido. Normal.",
+   "inicio": 2.17,
+   "fin": 4.22
+  },
+  {
+   "n": 3,
+   "texto": "Martes: en las tortitas.",
+   "inicio": 4.46,
+   "fin": 5.98
+  },
+  {
+   "n": 4,
+   "texto": "Miércoles: en el yogur.",
+   "inicio": 6.22,
+   "fin": 7.57
+  },
+  {
+   "n": 5,
+   "texto": "Jueves: en el café.",
+   "inicio": 7.81,
+   "fin": 9.03
+  },
+  {
+   "n": 6,
+   "texto": "Viernes: me mira… y saca una pizza.",
+   "inicio": 9.27,
+   "fin": 11.35
+  },
+  {
+   "n": 7,
+   "texto": "Recuerda: la proteína en polvo complementa, no sustituye una dieta variada.",
+   "inicio": 11.59,
+   "fin": 16.1
+  },
+  {
+   "n": 8,
+   "texto": "¿Y tú dónde la echas? Comenta.",
+   "inicio": 16.34,
+   "fin": 18.17
+  }
+ ],
+ "duracion": 18.72
+}
