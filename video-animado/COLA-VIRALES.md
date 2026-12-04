@@ -52,8 +52,8 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 42 | viral-42 | El Armario · cap. 9: duelo de shakers | microdrama (resuelve el cap. 8) | hecho |
 | 43 | viral-43 | Tipos de gente del gym · Nº 9: el que reserva la máquina con la toalla | tipos de gente + documental | hecho |
 | 44 | viral-44 | POV: eres el espejo del gimnasio | objeto que habla | hecho |
-| 45 | viral-45 | Expectativa vs realidad: el batido de proteínas casero | expectativa/realidad | parado (guion y voz hechos; falta la escena) |
-| 46 | viral-46 | La creatina responde: «¿Hay que descansar de tomarla?» | responder comentarios | pendiente |
+| 45 | viral-45 | Expectativa vs realidad: el batido de proteínas casero | expectativa/realidad | hecho |
+| 46 | viral-46 | La creatina responde: «¿Hay que descansar de tomarla?» | responder comentarios | en curso |
 
 ## Reglas que no cambian
 
