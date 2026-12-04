@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Expectativa vs realidad: madrugar para entrenar.",
+   "inicio": 0.12,
+   "fin": 3.21
+  },
+  {
+   "n": 2,
+   "texto": "Expectativa: suena la alarma a las seis… y saltas de la cama con energía.",
+   "inicio": 3.45,
+   "fin": 7.5
+  },
+  {
+   "n": 3,
+   "texto": "Realidad: la pospones cinco veces.",
+   "inicio": 7.74,
+   "fin": 9.927
+  },
+  {
+   "n": 4,
+   "texto": "Expectativa: desayunas tranquilo y a las seis y media ya estás entrenando.",
+   "inicio": 10.167,
+   "fin": 14.427
+  },
+  {
+   "n": 5,
+   "texto": "Realidad: a las siete y media sigues buscando las zapatillas.",
+   "inicio": 14.667,
+   "fin": 18.177
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: deja la ropa preparada la noche antes y acuéstate un poco antes.",
+   "inicio": 18.417,
+   "fin": 22.757
+  },
+  {
+   "n": 7,
+   "texto": "¿Te ha pasado? Comenta.",
+   "inicio": 22.997,
+   "fin": 24.387
+  }
+ ],
+ "duracion": 24.937
+}

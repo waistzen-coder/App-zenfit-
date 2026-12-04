@@ -1,0 +1,386 @@
+[
+ {
+  "text": "Expectativa",
+  "start": 0.12,
+  "end": 0.942,
+  "frase": 1
+ },
+ {
+  "text": "vs",
+  "start": 0.952,
+  "end": 1.086,
+  "frase": 1
+ },
+ {
+  "text": "realidad:",
+  "start": 1.096,
+  "end": 2.05,
+  "frase": 1
+ },
+ {
+  "text": "madrugar",
+  "start": 2.06,
+  "end": 2.276,
+  "frase": 1
+ },
+ {
+  "text": "para",
+  "start": 2.286,
+  "end": 2.59,
+  "frase": 1
+ },
+ {
+  "text": "entrenar.",
+  "start": 2.6,
+  "end": 3.21,
+  "frase": 1
+ },
+ {
+  "text": "Expectativa:",
+  "start": 3.45,
+  "end": 4.31,
+  "frase": 2
+ },
+ {
+  "text": "suena",
+  "start": 4.32,
+  "end": 4.67,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 4.68,
+  "end": 4.869,
+  "frase": 2
+ },
+ {
+  "text": "alarma",
+  "start": 4.879,
+  "end": 5.291,
+  "frase": 2
+ },
+ {
+  "text": "a",
+  "start": 5.301,
+  "end": 5.361,
+  "frase": 2
+ },
+ {
+  "text": "las",
+  "start": 5.371,
+  "end": 5.54,
+  "frase": 2
+ },
+ {
+  "text": "seis…",
+  "start": 5.55,
+  "end": 5.909,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 5.919,
+  "end": 5.979,
+  "frase": 2
+ },
+ {
+  "text": "saltas",
+  "start": 5.989,
+  "end": 6.28,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 6.29,
+  "end": 6.377,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 6.387,
+  "end": 6.52,
+  "frase": 2
+ },
+ {
+  "text": "cama",
+  "start": 6.53,
+  "end": 6.81,
+  "frase": 2
+ },
+ {
+  "text": "con",
+  "start": 6.82,
+  "end": 6.983,
+  "frase": 2
+ },
+ {
+  "text": "energía.",
+  "start": 6.993,
+  "end": 7.5,
+  "frase": 2
+ },
+ {
+  "text": "Realidad:",
+  "start": 7.74,
+  "end": 8.351,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 8.361,
+  "end": 8.5,
+  "frase": 3
+ },
+ {
+  "text": "pospones",
+  "start": 8.51,
+  "end": 9.09,
+  "frase": 3
+ },
+ {
+  "text": "cinco",
+  "start": 9.1,
+  "end": 9.455,
+  "frase": 3
+ },
+ {
+  "text": "veces.",
+  "start": 9.465,
+  "end": 9.927,
+  "frase": 3
+ },
+ {
+  "text": "Expectativa:",
+  "start": 10.167,
+  "end": 11.06,
+  "frase": 4
+ },
+ {
+  "text": "desayunas",
+  "start": 11.07,
+  "end": 11.639,
+  "frase": 4
+ },
+ {
+  "text": "tranquilo",
+  "start": 11.649,
+  "end": 12.153,
+  "frase": 4
+ },
+ {
+  "text": "y",
+  "start": 12.163,
+  "end": 12.279,
+  "frase": 4
+ },
+ {
+  "text": "a",
+  "start": 12.289,
+  "end": 12.349,
+  "frase": 4
+ },
+ {
+  "text": "las",
+  "start": 12.359,
+  "end": 12.524,
+  "frase": 4
+ },
+ {
+  "text": "seis",
+  "start": 12.534,
+  "end": 12.814,
+  "frase": 4
+ },
+ {
+  "text": "y",
+  "start": 12.824,
+  "end": 12.886,
+  "frase": 4
+ },
+ {
+  "text": "media",
+  "start": 12.896,
+  "end": 13.211,
+  "frase": 4
+ },
+ {
+  "text": "ya",
+  "start": 13.221,
+  "end": 13.429,
+  "frase": 4
+ },
+ {
+  "text": "estás",
+  "start": 13.439,
+  "end": 13.78,
+  "frase": 4
+ },
+ {
+  "text": "entrenando.",
+  "start": 13.79,
+  "end": 14.427,
+  "frase": 4
+ },
+ {
+  "text": "Realidad:",
+  "start": 14.667,
+  "end": 15.314,
+  "frase": 5
+ },
+ {
+  "text": "a",
+  "start": 15.324,
+  "end": 15.384,
+  "frase": 5
+ },
+ {
+  "text": "las",
+  "start": 15.394,
+  "end": 15.586,
+  "frase": 5
+ },
+ {
+  "text": "siete",
+  "start": 15.596,
+  "end": 15.981,
+  "frase": 5
+ },
+ {
+  "text": "y",
+  "start": 15.991,
+  "end": 16.053,
+  "frase": 5
+ },
+ {
+  "text": "media",
+  "start": 16.063,
+  "end": 16.35,
+  "frase": 5
+ },
+ {
+  "text": "sigues",
+  "start": 16.36,
+  "end": 16.75,
+  "frase": 5
+ },
+ {
+  "text": "buscando",
+  "start": 16.76,
+  "end": 17.256,
+  "frase": 5
+ },
+ {
+  "text": "las",
+  "start": 17.266,
+  "end": 17.445,
+  "frase": 5
+ },
+ {
+  "text": "zapatillas.",
+  "start": 17.455,
+  "end": 18.177,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 18.417,
+  "end": 19.153,
+  "frase": 6
+ },
+ {
+  "text": "deja",
+  "start": 19.163,
+  "end": 19.46,
+  "frase": 6
+ },
+ {
+  "text": "la",
+  "start": 19.47,
+  "end": 19.602,
+  "frase": 6
+ },
+ {
+  "text": "ropa",
+  "start": 19.612,
+  "end": 19.91,
+  "frase": 6
+ },
+ {
+  "text": "preparada",
+  "start": 19.92,
+  "end": 20.363,
+  "frase": 6
+ },
+ {
+  "text": "la",
+  "start": 20.373,
+  "end": 20.485,
+  "frase": 6
+ },
+ {
+  "text": "noche",
+  "start": 20.495,
+  "end": 20.854,
+  "frase": 6
+ },
+ {
+  "text": "antes",
+  "start": 20.864,
+  "end": 21.27,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 21.28,
+  "end": 21.392,
+  "frase": 6
+ },
+ {
+  "text": "acuéstate",
+  "start": 21.402,
+  "end": 21.93,
+  "frase": 6
+ },
+ {
+  "text": "un",
+  "start": 21.94,
+  "end": 22.04,
+  "frase": 6
+ },
+ {
+  "text": "poco",
+  "start": 22.05,
+  "end": 22.341,
+  "frase": 6
+ },
+ {
+  "text": "antes.",
+  "start": 22.351,
+  "end": 22.757,
+  "frase": 6
+ },
+ {
+  "text": "¿Te",
+  "start": 22.997,
+  "end": 23.151,
+  "frase": 7
+ },
+ {
+  "text": "ha",
+  "start": 23.161,
+  "end": 23.23,
+  "frase": 7
+ },
+ {
+  "text": "pasado?",
+  "start": 23.24,
+  "end": 23.76,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 23.77,
+  "end": 24.387,
+  "frase": 7
+ }
+]

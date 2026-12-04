@@ -68,10 +68,10 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 58 | viral-58 | Tipos de gente del gym · Nº 12: el que viene a charlar | tipos de gente + documental | hecho |
 | 59 | viral-59 | POV: eres un bote de creatina recién abierto (¿y el cacito?) | objeto que habla + truco | hecho |
 | 60 | viral-60 | El Armario · cap. 12: llega la proteína vegetal | microdrama (sigue al cap. 11) | hecho |
-| 61 | viral-61 | Expectativa vs realidad: madrugar para entrenar | expectativa/realidad | en curso |
+| 61 | viral-61 | Expectativa vs realidad: madrugar para entrenar | expectativa/realidad | hecho |
 | 62 | viral-62 | La creatina responde: «¿Cómo la guardo en casa?» | responder comentarios (ejemplo del 57) | en curso |
 | 63 | viral-63 | Tipos de gente del gym · Nº 13: el que suelta las mancuernas desde arriba | tipos de gente + documental | en curso |
-| 64 | viral-64 | POV: eres el whey del flaco (te echa en todo) | objeto que habla | pendiente |
+| 64 | viral-64 | POV: eres el whey del flaco (te echa en todo) | objeto que habla | en curso |
 | 65 | viral-65 | El Armario · cap. 13: el whey y la vegetal hacen las paces | microdrama (sigue al cap. 12) | pendiente |
 | 66 | viral-66 | Expectativa vs realidad: el día después de pierna | expectativa/realidad | pendiente |
 

@@ -1,0 +1,161 @@
+{
+  "duracion": 24.933333333333334,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 3.45,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "expectativa",
+      "dur": null
+    },
+    {
+      "t": 4.32,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -12,
+      "que": "la alarma",
+      "dur": null
+    },
+    {
+      "t": 5.989,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "¡arriba!",
+      "dur": null
+    },
+    {
+      "t": 7.74,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -15,
+      "que": "realidad",
+      "dur": null
+    },
+    {
+      "t": 8.51,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -13,
+      "que": "posponer",
+      "dur": null
+    },
+    {
+      "t": 9.1,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -13,
+      "que": "cinco veces",
+      "dur": null
+    },
+    {
+      "t": 10.167,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "expectativa",
+      "dur": null
+    },
+    {
+      "t": 11.07,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "la taza",
+      "dur": null
+    },
+    {
+      "t": 13.79,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "entrenando",
+      "dur": null
+    },
+    {
+      "t": 14.667,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -15,
+      "que": "realidad",
+      "dur": null
+    },
+    {
+      "t": 15.596,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -12,
+      "que": "7:30",
+      "dur": null
+    },
+    {
+      "t": 17.455,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -14,
+      "que": "¿y las zapatillas?",
+      "dur": null
+    },
+    {
+      "t": 18.417,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 19.612,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila ropa",
+      "dur": null
+    },
+    {
+      "t": 21.402,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila acuéstate",
+      "dur": null
+    },
+    {
+      "t": 22.697,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 23.87,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 24.02,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "e1": 3.45,
+    "suena": 4.32,
+    "alarma": 4.879,
+    "saltas": 5.989,
+    "energia": 6.993,
+    "r1": 7.74,
+    "pospones": 8.51,
+    "cinco": 9.1,
+    "e2": 10.167,
+    "desayunas": 11.07,
+    "seis2": 12.534,
+    "entrenando": 13.79,
+    "r2": 14.667,
+    "siete": 15.596,
+    "buscando": 16.76,
+    "zapatillas": 17.455,
+    "consejo": 18.417,
+    "ropa": 19.612,
+    "acuestate": 21.402,
+    "te": 22.997,
+    "comenta": 23.77,
+    "fin": 24.387
+  }
+}
