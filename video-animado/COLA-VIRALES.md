@@ -77,8 +77,8 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 67 | viral-67 | La creatina responde: «¿La puedo tomar con zumo?» | responder comentarios (ejemplo del 62) | hecho |
 | 68 | viral-68 | Tipos de gente del gym · Nº 14: el que hace curl en el rack de sentadilla | tipos de gente + documental | hecho |
 | 69 | viral-69 | POV: eres la cinta de correr (todos andan mirando el móvil) | objeto que habla | hecho |
-| 70 | viral-70 | El Armario · cap. 14: se pierde el cacito | microdrama (ejemplo del 65) | en curso |
-| 71 | viral-71 | Expectativa vs realidad: la cena de Navidad | expectativa/realidad (temporada) | en curso |
+| 70 | viral-70 | El Armario · cap. 14: se pierde el cacito | microdrama (ejemplo del 65) | hecho |
+| 71 | viral-71 | Expectativa vs realidad: la cena de Navidad | expectativa/realidad (temporada) | hecho |
 | 72 | viral-72 | POV: eres el regalo de Navidad del flaco | objeto que habla (temporada) | pendiente |
 
 ## Reglas que no cambian

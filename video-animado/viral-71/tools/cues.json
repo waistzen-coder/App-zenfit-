@@ -1,0 +1,179 @@
+{
+  "duracion": 23.133333333333333,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 2.545,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "navidad",
+      "dur": null
+    },
+    {
+      "t": 3.24,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "expectativa",
+      "dur": null
+    },
+    {
+      "t": 4.356,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "cena ligera",
+      "dur": null
+    },
+    {
+      "t": 5.96,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "a primera hora",
+      "dur": null
+    },
+    {
+      "t": 6.95,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -15,
+      "que": "realidad",
+      "dur": null
+    },
+    {
+      "t": 7.56,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "plato 1",
+      "dur": null
+    },
+    {
+      "t": 7.767,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -13,
+      "que": "platos",
+      "dur": null
+    },
+    {
+      "t": 8.29,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "turrón",
+      "dur": null
+    },
+    {
+      "t": 9.23,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -14,
+      "que": "sofá",
+      "dur": null
+    },
+    {
+      "t": 9.95,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "expectativa",
+      "dur": null
+    },
+    {
+      "t": 11.433,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "mi batido",
+      "dur": null
+    },
+    {
+      "t": 13.07,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -15,
+      "que": "realidad",
+      "dur": null
+    },
+    {
+      "t": 14.255,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "¿y eso?",
+      "dur": null
+    },
+    {
+      "t": 15.68,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -13,
+      "que": "¡croquetas!",
+      "dur": null
+    },
+    {
+      "t": 16.62,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 17.255,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila cena",
+      "dur": null
+    },
+    {
+      "t": 19.386,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila rutina",
+      "dur": null
+    },
+    {
+      "t": 20.4,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 22.07,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 22.22,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "navidad": 2.545,
+    "e1": 3.24,
+    "ligero": 4.356,
+    "manana1": 4.877,
+    "gym": 5.639,
+    "primera": 5.96,
+    "r1": 6.95,
+    "tres": 7.56,
+    "platos": 7.767,
+    "turron": 8.29,
+    "sofa": 9.23,
+    "e2": 9.95,
+    "batido": 11.433,
+    "abuelo": 12.418,
+    "r2": 13.07,
+    "y3": 14.12,
+    "eso": 14.255,
+    "anda": 14.928,
+    "come": 15.42,
+    "croquetas": 15.68,
+    "consejo": 16.62,
+    "disfruta": 17.255,
+    "vuelve": 19.386,
+    "cual": 20.7,
+    "comenta": 21.97,
+    "fin": 22.59
+  }
+}

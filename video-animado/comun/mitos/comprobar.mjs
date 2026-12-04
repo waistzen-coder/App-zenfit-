@@ -82,8 +82,9 @@ for (const [que, id, attr, pal, tw] of CAMBIOS) {
   filas.push([ok, que, pal, tw, d]);
 }
 // zonas seguras: cajas reales en pantalla de lo importante mientras se ve del todo
+// (los objetos con deco: true son decorado: pueden salirse del encuadre)
 const IMPORTANTES = [
-  ...EP.objetos.map((o, i) => (["bocadillo", "nube", "pildora", "reloj", "comentario", "icono"].includes(o.tipo) ? [`${o.tipo} ${i}`, `o${i}${o.tipo === "nube" ? "-nube" : ""}`, Math.max(0, tk(o.t0) + 0.4), o.t1 == null ? D : tk(o.t1) - 0.25] : null)).filter(Boolean),
+  ...EP.objetos.map((o, i) => (!o.deco && ["bocadillo", "nube", "pildora", "reloj", "comentario", "icono"].includes(o.tipo) ? [`${o.tipo} ${i}`, `o${i}${o.tipo === "nube" ? "-nube" : ""}`, Math.max(0, tk(o.t0) + 0.4), o.t1 == null ? D : tk(o.t1) - 0.25] : null)).filter(Boolean),
   ...(EP.tarjeta ? [["tarjeta REALIDAD", "card-r", tk(EP.tarjeta.filas.at(-1).t) + 0.5, tk(EP.tarjeta.cierra) - 0.2]] : []),
   ...(EP.veredicto ? [["veredicto", "veredicto", tk(EP.veredicto.sello) + 0.2, tk(EP.cta.t) - 0.4]] : []),
   ["llamada", "cta", tk(EP.cta.t) + 0.45, D],
