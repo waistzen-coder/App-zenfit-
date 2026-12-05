@@ -113,7 +113,12 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 103 | viral-103 | POV: eres la mancuerna de 2 kg (nadie te coge… y eres la que enseña la técnica) | objeto que habla | hecho |
 | 104 | viral-104 | Expectativa vs realidad: ir al gym en hora punta | expectativa/realidad | hecho |
 | 105 | viral-105 | La creatina responde: «¿Puedo compartir el bote con mi pareja?» | responder comentarios (el ejemplo del 100 repetía el 57) | hecho |
-| 106 | viral-106 | Tipos de gente del gym · Nº 22: el que viene solo a hacerse la foto | tipos de gente + documental | en curso |
+| 106 | viral-106 | Tipos de gente del gym · Nº 22: el que viene solo a hacerse la foto | tipos de gente + documental | hecho |
+| 107 | viral-107 | El Armario · cap. 21: ¡que baile el whey! | microdrama (lo pidió la llamada del cap. 20) | en curso |
+| 108 | viral-108 | POV: eres la mancuerna de 20 kg (nadie te devuelve a tu sitio) | objeto que habla | pendiente |
+| 109 | viral-109 | Expectativa vs realidad: preparar la bolsa del gym | expectativa/realidad | pendiente |
+| 110 | viral-110 | La creatina responde: «¿Qué es el monohidrato?» | responder comentarios (ejemplo del 105) | pendiente |
+| 111 | viral-111 | Tipos de gente del gym · Nº 23: el que entrena con gafas de sol | tipos de gente + documental | pendiente |
 
 ## Reglas que no cambian
 

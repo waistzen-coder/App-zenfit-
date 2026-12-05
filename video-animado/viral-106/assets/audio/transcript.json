@@ -1,0 +1,452 @@
+[
+ {
+  "text": "Tipos",
+  "start": 0.12,
+  "end": 0.459,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.469,
+  "end": 0.581,
+  "frase": 1
+ },
+ {
+  "text": "gente",
+  "start": 0.591,
+  "end": 0.903,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 0.913,
+  "end": 1.092,
+  "frase": 1
+ },
+ {
+  "text": "gym,",
+  "start": 1.102,
+  "end": 1.528,
+  "frase": 1
+ },
+ {
+  "text": "número",
+  "start": 1.538,
+  "end": 1.913,
+  "frase": 1
+ },
+ {
+  "text": "veintidós:",
+  "start": 1.923,
+  "end": 3.0,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 3.01,
+  "end": 3.07,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 3.08,
+  "end": 3.14,
+  "frase": 1
+ },
+ {
+  "text": "viene",
+  "start": 3.15,
+  "end": 3.36,
+  "frase": 1
+ },
+ {
+  "text": "solo",
+  "start": 3.37,
+  "end": 3.778,
+  "frase": 1
+ },
+ {
+  "text": "a",
+  "start": 3.788,
+  "end": 3.948,
+  "frase": 1
+ },
+ {
+  "text": "hacerse",
+  "start": 3.958,
+  "end": 4.396,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 4.406,
+  "end": 4.5,
+  "frase": 1
+ },
+ {
+  "text": "foto.",
+  "start": 4.51,
+  "end": 4.92,
+  "frase": 1
+ },
+ {
+  "text": "Observen",
+  "start": 5.16,
+  "end": 5.742,
+  "frase": 2
+ },
+ {
+  "text": "al",
+  "start": 5.752,
+  "end": 5.902,
+  "frase": 2
+ },
+ {
+  "text": "ejemplar.",
+  "start": 5.912,
+  "end": 6.7,
+  "frase": 2
+ },
+ {
+  "text": "Coge",
+  "start": 6.71,
+  "end": 6.822,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 6.832,
+  "end": 6.969,
+  "frase": 2
+ },
+ {
+  "text": "mancuerna",
+  "start": 6.979,
+  "end": 7.535,
+  "frase": 2
+ },
+ {
+  "text": "más",
+  "start": 7.545,
+  "end": 7.743,
+  "frase": 2
+ },
+ {
+  "text": "pesada…",
+  "start": 7.753,
+  "end": 8.29,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 8.3,
+  "end": 8.36,
+  "frase": 2
+ },
+ {
+  "text": "saca",
+  "start": 8.37,
+  "end": 8.782,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 8.792,
+  "end": 8.905,
+  "frase": 2
+ },
+ {
+  "text": "móvil.",
+  "start": 8.915,
+  "end": 9.26,
+  "frase": 2
+ },
+ {
+  "text": "¡Espera,",
+  "start": 9.5,
+  "end": 10.069,
+  "frase": 3
+ },
+ {
+  "text": "una",
+  "start": 10.079,
+  "end": 10.282,
+  "frase": 3
+ },
+ {
+  "text": "más!",
+  "start": 10.292,
+  "end": 10.494,
+  "frase": 3
+ },
+ {
+  "text": "¡Que",
+  "start": 10.504,
+  "end": 10.65,
+  "frase": 3
+ },
+ {
+  "text": "he",
+  "start": 10.66,
+  "end": 10.81,
+  "frase": 3
+ },
+ {
+  "text": "salido",
+  "start": 10.82,
+  "end": 11.26,
+  "frase": 3
+ },
+ {
+  "text": "con",
+  "start": 11.27,
+  "end": 11.403,
+  "frase": 3
+ },
+ {
+  "text": "los",
+  "start": 11.413,
+  "end": 11.596,
+  "frase": 3
+ },
+ {
+  "text": "ojos",
+  "start": 11.606,
+  "end": 11.932,
+  "frase": 3
+ },
+ {
+  "text": "cerrados!",
+  "start": 11.942,
+  "end": 12.39,
+  "frase": 3
+ },
+ {
+  "text": "Cuarenta",
+  "start": 12.63,
+  "end": 13.098,
+  "frase": 4
+ },
+ {
+  "text": "minutos",
+  "start": 13.108,
+  "end": 13.639,
+  "frase": 4
+ },
+ {
+  "text": "en",
+  "start": 13.649,
+  "end": 13.785,
+  "frase": 4
+ },
+ {
+  "text": "el",
+  "start": 13.795,
+  "end": 13.93,
+  "frase": 4
+ },
+ {
+  "text": "gimnasio…",
+  "start": 13.94,
+  "end": 14.69,
+  "frase": 4
+ },
+ {
+  "text": "y",
+  "start": 14.7,
+  "end": 14.76,
+  "frase": 4
+ },
+ {
+  "text": "ni",
+  "start": 14.77,
+  "end": 14.911,
+  "frase": 4
+ },
+ {
+  "text": "una",
+  "start": 14.921,
+  "end": 15.08,
+  "frase": 4
+ },
+ {
+  "text": "sola",
+  "start": 15.09,
+  "end": 15.37,
+  "frase": 4
+ },
+ {
+  "text": "serie.",
+  "start": 15.38,
+  "end": 15.79,
+  "frase": 4
+ },
+ {
+  "text": "Y",
+  "start": 16.03,
+  "end": 16.109,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 16.119,
+  "end": 16.269,
+  "frase": 5
+ },
+ {
+  "text": "de",
+  "start": 16.279,
+  "end": 16.512,
+  "frase": 5
+ },
+ {
+  "text": "al",
+  "start": 16.522,
+  "end": 16.672,
+  "frase": 5
+ },
+ {
+  "text": "lado…",
+  "start": 16.682,
+  "end": 16.98,
+  "frase": 5
+ },
+ {
+  "text": "lleva",
+  "start": 16.99,
+  "end": 17.42,
+  "frase": 5
+ },
+ {
+  "text": "todo",
+  "start": 17.43,
+  "end": 17.685,
+  "frase": 5
+ },
+ {
+  "text": "ese",
+  "start": 17.695,
+  "end": 17.896,
+  "frase": 5
+ },
+ {
+  "text": "rato",
+  "start": 17.906,
+  "end": 18.15,
+  "frase": 5
+ },
+ {
+  "text": "esperando",
+  "start": 18.16,
+  "end": 18.742,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 18.752,
+  "end": 18.868,
+  "frase": 5
+ },
+ {
+  "text": "mancuerna.",
+  "start": 18.878,
+  "end": 19.47,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 19.71,
+  "end": 20.33,
+  "frase": 6
+ },
+ {
+  "text": "si",
+  "start": 20.34,
+  "end": 20.519,
+  "frase": 6
+ },
+ {
+  "text": "haces",
+  "start": 20.529,
+  "end": 20.815,
+  "frase": 6
+ },
+ {
+  "text": "fotos,",
+  "start": 20.825,
+  "end": 21.39,
+  "frase": 6
+ },
+ {
+  "text": "que",
+  "start": 21.4,
+  "end": 21.48,
+  "frase": 6
+ },
+ {
+  "text": "sean",
+  "start": 21.49,
+  "end": 21.864,
+  "frase": 6
+ },
+ {
+  "text": "rápidas…",
+  "start": 21.874,
+  "end": 22.431,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 22.441,
+  "end": 22.501,
+  "frase": 6
+ },
+ {
+  "text": "deja",
+  "start": 22.511,
+  "end": 22.766,
+  "frase": 6
+ },
+ {
+  "text": "libre",
+  "start": 22.776,
+  "end": 23.105,
+  "frase": 6
+ },
+ {
+  "text": "el",
+  "start": 23.115,
+  "end": 23.229,
+  "frase": 6
+ },
+ {
+  "text": "material.",
+  "start": 23.239,
+  "end": 23.82,
+  "frase": 6
+ },
+ {
+  "text": "¿Conoces",
+  "start": 24.06,
+  "end": 24.555,
+  "frase": 7
+ },
+ {
+  "text": "a",
+  "start": 24.565,
+  "end": 24.727,
+  "frase": 7
+ },
+ {
+  "text": "alguno?",
+  "start": 24.737,
+  "end": 25.22,
+  "frase": 7
+ },
+ {
+  "text": "Etiquétalo.",
+  "start": 25.23,
+  "end": 25.99,
+  "frase": 7
+ }
+]

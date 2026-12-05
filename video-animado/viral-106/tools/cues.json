@@ -1,0 +1,167 @@
+{
+  "duracion": 26.533333333333335,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.923,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "Nº 22",
+      "dur": null
+    },
+    {
+      "t": 5.16,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 9.5,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 12.63,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 16.03,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 6.71,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "la mancuerna",
+      "dur": null
+    },
+    {
+      "t": 7.953,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "saca bíceps",
+      "dur": null
+    },
+    {
+      "t": 8.87,
+      "archivo": "assets/sfx/camara.mp3",
+      "db": -9,
+      "que": "foto",
+      "dur": null
+    },
+    {
+      "t": 9.5,
+      "archivo": "assets/sfx/camara.mp3",
+      "db": -9,
+      "que": "foto",
+      "dur": null
+    },
+    {
+      "t": 10.079,
+      "archivo": "assets/sfx/camara.mp3",
+      "db": -9,
+      "que": "foto",
+      "dur": null
+    },
+    {
+      "t": 12.342,
+      "archivo": "assets/sfx/camara.mp3",
+      "db": -9,
+      "que": "foto",
+      "dur": null
+    },
+    {
+      "t": 14.77,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "0 series",
+      "dur": null
+    },
+    {
+      "t": 16.99,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "¿te queda mucho?",
+      "dur": null
+    },
+    {
+      "t": 19.71,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 20.529,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 22.511,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 24.16,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 25.33,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 25.48,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "veintidos": 1.923,
+    "observen": 5.16,
+    "coge": 6.71,
+    "pesada": 7.753,
+    "saca": 8.37,
+    "espera": 9.5,
+    "una": 10.079,
+    "ojos": 11.606,
+    "cerrados": 11.942,
+    "cuarenta": 12.63,
+    "ni": 14.77,
+    "y": 16.03,
+    "lado": 16.682,
+    "lleva": 16.99,
+    "esperando": 18.16,
+    "consejo": 19.71,
+    "haces": 20.529,
+    "deja": 22.511,
+    "conoces": 24.06,
+    "etiquetalo": 25.23,
+    "fin": 25.99
+  }
+}

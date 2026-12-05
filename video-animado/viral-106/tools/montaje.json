@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym, número veintidós: el que viene solo a hacerse la foto.",
+   "inicio": 0.12,
+   "fin": 4.92
+  },
+  {
+   "n": 2,
+   "texto": "Observen al ejemplar. Coge la mancuerna más pesada… y saca el móvil.",
+   "inicio": 5.16,
+   "fin": 9.26
+  },
+  {
+   "n": 3,
+   "texto": "¡Espera, una más! ¡Que he salido con los ojos cerrados!",
+   "inicio": 9.5,
+   "fin": 12.39
+  },
+  {
+   "n": 4,
+   "texto": "Cuarenta minutos en el gimnasio… y ni una sola serie.",
+   "inicio": 12.63,
+   "fin": 15.79
+  },
+  {
+   "n": 5,
+   "texto": "Y la de al lado… lleva todo ese rato esperando la mancuerna.",
+   "inicio": 16.03,
+   "fin": 19.47
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: si haces fotos, que sean rápidas… y deja libre el material.",
+   "inicio": 19.71,
+   "fin": 23.82
+  },
+  {
+   "n": 7,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 24.06,
+   "fin": 25.99
+  }
+ ],
+ "duracion": 26.54
+}
