@@ -1,0 +1,193 @@
+{
+  "duracion": 19.366666666666667,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.476,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -15,
+      "que": "te lo explico",
+      "dur": null
+    },
+    {
+      "t": 2.88,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 5.629,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 8.205,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 13.299,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 3.506,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "no es la forma",
+      "dur": null
+    },
+    {
+      "t": 4.46,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "son los gramos",
+      "dur": null
+    },
+    {
+      "t": 6.337,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -14,
+      "que": "el cacito",
+      "dur": null
+    },
+    {
+      "t": 6.995,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "lo mezclas",
+      "dur": null
+    },
+    {
+      "t": 7.523,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "y listo",
+      "dur": null
+    },
+    {
+      "t": 9.11,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "cómodas",
+      "dur": null
+    },
+    {
+      "t": 10.66,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -17,
+      "que": "cápsula",
+      "dur": null
+    },
+    {
+      "t": 11.138,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -17,
+      "que": "cápsula",
+      "dur": null
+    },
+    {
+      "t": 11.44,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -17,
+      "que": "cápsula",
+      "dur": null
+    },
+    {
+      "t": 11.88,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -17,
+      "que": "cápsula",
+      "dur": null
+    },
+    {
+      "t": 12.053,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -17,
+      "que": "cápsula",
+      "dur": null
+    },
+    {
+      "t": 12.42,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -17,
+      "que": "cápsula",
+      "dur": null
+    },
+    {
+      "t": 13.349,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -12,
+      "que": "tarjeta",
+      "dur": null
+    },
+    {
+      "t": 14.71,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "rendimiento",
+      "dur": null
+    },
+    {
+      "t": 17.279,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 18.31,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 18.46,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "te": 1.476,
+    "lo2": 2.88,
+    "no": 3.506,
+    "forma": 4,
+    "son": 4.46,
+    "gramos": 4.931,
+    "en3": 5.629,
+    "cacito": 6.337,
+    "mezclas": 6.995,
+    "listo": 7.523,
+    "en4": 8.205,
+    "comodas": 9.11,
+    "pero": 10.21,
+    "mira": 10.397,
+    "cuantas": 10.66,
+    "hacen": 11.138,
+    "falta": 11.44,
+    "para2": 11.88,
+    "llegar": 12.053,
+    "tres1": 12.42,
+    "tres2": 13.299,
+    "mas": 14.71,
+    "rendimiento": 14.78,
+    "otra": 17.579,
+    "comenta": 18.21,
+    "fin": 18.807
+  }
+}

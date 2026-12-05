@@ -1,0 +1,41 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿En polvo o en cápsulas? Te lo explico rápido.",
+   "inicio": 0.12,
+   "fin": 2.64
+  },
+  {
+   "n": 2,
+   "texto": "Lo que cuenta no es la forma… son los gramos.",
+   "inicio": 2.88,
+   "fin": 5.389
+  },
+  {
+   "n": 3,
+   "texto": "En polvo: un cacito, lo mezclas… y listo.",
+   "inicio": 5.629,
+   "fin": 7.965
+  },
+  {
+   "n": 4,
+   "texto": "En cápsulas: cómodas para llevar… pero mira cuántas hacen falta para llegar a tres gramos.",
+   "inicio": 8.205,
+   "fin": 13.059
+  },
+  {
+   "n": 5,
+   "texto": "Tres gramos al día: más rendimiento en esfuerzos cortos e intensos.",
+   "inicio": 13.299,
+   "fin": 17.339
+  },
+  {
+   "n": 6,
+   "texto": "¿Otra duda? Comenta.",
+   "inicio": 17.579,
+   "fin": 18.807
+  }
+ ],
+ "duracion": 19.357
+}
