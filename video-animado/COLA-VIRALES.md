@@ -139,11 +139,12 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 129 | viral-129 | Expectativa vs realidad: estirar después de entrenar | expectativa/realidad | hecho |
 | 130 | viral-130 | La creatina responde: «¿Y con zumo?» | responder comentarios (ejemplo del 125) | hecho |
 | 131 | viral-131 | Tipos de gente del gym · Nº 27: el que entrena en chanclas | tipos de gente + documental (el día de pierna ya salió en el 19 y el de descansar sin fin en el 9) | hecho |
-| 132 | viral-132 | El Armario · cap. 26: ¡la mudanza! | microdrama (lo pidió la llamada del cap. 25) | en curso |
-| 133 | viral-133 | POV: eres el disco de 20 kg (nadie te devuelve a tu sitio) | objeto que habla | pendiente |
+| 132 | viral-132 | El Armario · cap. 26: ¡la mudanza! | microdrama (lo pidió la llamada del cap. 25) | hecho |
+| 133 | viral-133 | POV: eres el disco de 20 kg (nadie te devuelve a tu sitio) | objeto que habla | en curso |
 | 134 | viral-134 | Expectativa vs realidad: tu primera clase de boxeo | expectativa/realidad | pendiente |
 | 135 | viral-135 | La creatina responde: «¿Y si un día se me olvida?» | responder comentarios (ejemplo del 130) | pendiente |
 | 136 | viral-136 | Tipos de gente del gym · Nº 28: el que cambia de rutina cada semana | tipos de gente + documental | pendiente |
+| 137 | viral-137 | El Armario · cap. 27: ¡llega un vecino! | microdrama (lo pidió la llamada del cap. 26) | pendiente |
 
 ## Reglas que no cambian
 

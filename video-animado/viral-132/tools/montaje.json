@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Anteriormente, en El Armario: se fue la luz… y el whey se escondió detrás de mí.",
+   "inicio": 0.12,
+   "fin": 4.41
+  },
+  {
+   "n": 2,
+   "texto": "Hoy: ¡la mudanza! Nos vamos a la balda de arriba.",
+   "inicio": 4.65,
+   "fin": 7.1
+  },
+  {
+   "n": 3,
+   "texto": "El pre-entreno, de un salto… ¡ya está arriba!",
+   "inicio": 7.34,
+   "fin": 9.76
+  },
+  {
+   "n": 4,
+   "texto": "¡Venga, que no es para tanto!",
+   "inicio": 10.0,
+   "fin": 11.48
+  },
+  {
+   "n": 5,
+   "texto": "El whey lo intenta… salta… y no llega.",
+   "inicio": 11.72,
+   "fin": 13.88
+  },
+  {
+   "n": 6,
+   "texto": "¿La solución? Lo empujamos entre los dos… y arriba.",
+   "inicio": 14.12,
+   "fin": 16.83
+  },
+  {
+   "n": 7,
+   "texto": "¿Qué pasa en el capítulo veintisiete? Comenta.",
+   "inicio": 17.07,
+   "fin": 19.57
+  }
+ ],
+ "duracion": 20.12
+}

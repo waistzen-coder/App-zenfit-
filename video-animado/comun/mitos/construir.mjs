@@ -355,6 +355,9 @@ export async function construir(RAIZ, EP) {
   const vasoSVG = (arena) => `<rect x="20" y="-215" width="10" height="190" rx="5" fill="#C9CDD3" transform="rotate(10)"/><path d="M-50 -170 L50 -170 L41 0 L-41 0 Z" fill="#E6F3FC" opacity="0.6"/>
     <path d="M-46 -128 L46 -128 L41 -5 L-41 -5 Z" fill="${arena ? "#8CCBF2" : "#B9DDF5"}" opacity="0.85"/>${arena ? `<path d="M-42 -30 Q-20 -44 0 -34 Q22 -46 42 -30 L41 -5 L-41 -5 Z" fill="#F7F3E8"/>${[-28, -12, 6, 22].map((x, k) => `<circle cx="${x}" cy="${-36 - (k % 2) * 6}" r="3.5" fill="#F7F3E8"/>`).join("")}` : ""}
     <path d="M-50 -170 L50 -170 L41 0 L-41 0 Z" fill="none" stroke="#9DBBD2" stroke-width="5" stroke-linejoin="round"/><rect x="-30" y="-160" width="9" height="120" rx="4" fill="#fff" opacity="0.5"/>`;
+  // disco de pesas de frente, con centro (cx, cy) y radio R: goma de color, aro, cubo metálico y etiqueta debajo
+  const discoFrente = (cx, cy, R, c, cs, kg) => `<g transform="translate(${cx} ${cy})"><circle r="${R}" fill="${c}"/><circle r="${R * 0.82}" fill="none" stroke="${cs}" stroke-width="${R * 0.05}" opacity="0.7"/><circle r="${R * 0.64}" fill="none" stroke="${cs}" stroke-width="${R * 0.03}" opacity="0.5"/>
+    <circle r="${R * 0.2}" fill="#C4CBD2" stroke="#7E8791" stroke-width="${R * 0.04}"/><circle r="${R * 0.09}" fill="#111317"/>${txt(0, R * 0.56, kg, R * 0.24, "#fff", 900, "middle", "data-layout-ignore")}</g>`;
   const cacito = (color) => `<path d="M-46 -10 Q-46 40 0 40 Q46 40 46 -10 Z" fill="#F4F5F7" stroke="#C9CDD3" stroke-width="5"/><ellipse cx="0" cy="-12" rx="46" ry="14" fill="${color}"/><rect x="40" y="-22" width="64" height="16" rx="8" fill="#F4F5F7" stroke="#C9CDD3" stroke-width="4"/>`;
   function objetoSVG(o) {
     const items = (arr) => arr.map((s, k) => `<g id="o${o.i}-k${k}" opacity="0">${s}</g>`).join("");
@@ -424,6 +427,8 @@ export async function construir(RAIZ, EP) {
           vaso: vasoSVG(false),
           // vaso de leche: el mismo vaso, con leche
           vasoLeche: vasoSVG(false).replace("#B9DDF5", "#FAFAF5"),
+          // balda de madera en la pared (origen arriba en el centro, 1100 de ancho), con dos escuadras
+          balda: `<rect x="-560" y="34" width="1120" height="14" fill="#000" opacity="0.18"/><path d="M-430 30 L-430 120 L-350 30 Z" fill="#8A5B3A"/><path d="M430 30 L430 120 L350 30 Z" fill="#8A5B3A"/><rect x="-550" y="0" width="1100" height="30" rx="6" fill="#B07A52"/><rect x="-550" y="24" width="1100" height="8" fill="#8A5B3A"/>`,
           // chancla suelta (origen abajo en el centro, de lado, la puntera a la derecha)
           chancla: `<rect x="-50" y="-11" width="100" height="11" rx="5" fill="#F59E0B"/><path d="M-50 -6 L50 -6" stroke="#B86E00" stroke-width="3"/><path d="M28 -11 Q12 -46 -10 -11" stroke="#B86E00" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M28 -11 Q30 -30 22 -36" stroke="#B86E00" stroke-width="7" fill="none" stroke-linecap="round"/>`,
           // vaso de zumo de naranja: el mismo vaso, naranja, con una rodaja en el borde
@@ -693,6 +698,34 @@ export async function construir(RAIZ, EP) {
             <path d="M-34 50 Q0 14 34 50" stroke="${c}" stroke-width="16" fill="none" stroke-linecap="round"/>
             ${cara(104, 1)}`;
         return `<g id="o${o.i}" opacity="0"><g id="o${o.i}-mov"><g transform="translate(${o.x} ${o.y}) scale(${o.s || 1})">${cuerpo}</g></g></g>`;
+      }
+      case "discovivo": {
+        // disco de pesas que habla, de frente (o.y = suelo; o.r = radio, 130 por defecto; o.kg = la etiqueta). La cara va
+        // encima del agujero; misma animación que el rodillo. Al rodar (xk + rot) gira sobre su centro (pivote = radio)
+        const R = o.r || 130, c = o.color || "#2563EB", cs = o.colorOscuro || "#1E3A8A", k = R / 130;
+        return `<g id="o${o.i}" opacity="0"><g id="o${o.i}-mov"><g transform="translate(${o.x} ${o.y}) scale(${o.s || 1})">
+          <ellipse cx="0" cy="0" rx="${R * 0.7}" ry="${R * 0.09}" fill="#000" opacity="0.25"/>
+          ${discoFrente(0, -R, R, c, cs, o.kg || "20 KG")}
+          <g transform="translate(0 ${-R - 0.55 * R - 46 * 0.7 * k}) scale(${0.7 * k})"><g id="o${o.i}-pad">
+            <circle cx="-70" cy="46" r="26" fill="#fff" stroke="${cs}" stroke-width="3"/><circle cx="70" cy="46" r="26" fill="#fff" stroke="${cs}" stroke-width="3"/>
+            <circle id="o${o.i}-pL" cx="-70" cy="48" r="12" fill="#111317"/><circle id="o${o.i}-pR" cx="70" cy="48" r="12" fill="#111317"/>
+            <rect id="o${o.i}-pa" x="-100" y="20" width="200" height="0" fill="${c}"/>
+            <rect id="o${o.i}-cejaL" x="-94" y="8" width="48" height="10" rx="5" fill="${cs}"/><rect id="o${o.i}-cejaR" x="46" y="8" width="48" height="10" rx="5" fill="${cs}"/>
+            <ellipse id="o${o.i}-boca" cx="0" cy="90" rx="26" ry="5" fill="#0B1533"/>
+          </g></g></g></g></g>`;
+      }
+      case "arbolDiscos": {
+        // árbol de discos de frente (o.x = el poste, suelo en 1800). o.pegs = [[dx, y, kg, radio, color, oscuro]]; con kg
+        // null el gancho queda vacío, con su cartel (o.vacio, «20 KG» por defecto) encima
+        const x = o.x;
+        const pegs = o.pegs || [[-150, 1420, "10 KG", 96, "#16A34A", "#14532D"], [150, 1420, "15 KG", 112, "#F59E0B", "#92400E"], [-150, 1640, "25 KG", 140, "#DC2626", "#7F1D1D"], [150, 1640, null, 130]];
+        let r = `<rect x="${x - 150}" y="1784" width="300" height="16" rx="6" fill="#363C45"/><rect x="${x - 16}" y="1180" width="32" height="610" rx="8" fill="#4B535E"/><rect x="${x - 16}" y="1180" width="10" height="610" rx="4" fill="#5E6773"/>`;
+        for (const [dx, y, kg, R, col, osc] of pegs) {
+          r += `<rect x="${Math.min(x, x + dx)}" y="${y - 10}" width="${Math.abs(dx)}" height="20" rx="6" fill="#4B535E"/>`;
+          if (kg) r += discoFrente(x + dx, y, R, col, osc, kg);
+          else r += `<circle cx="${x + dx}" cy="${y}" r="16" fill="#9AA3AD" stroke="#5E6773" stroke-width="4"/><g transform="translate(${x + dx} ${y - R - 40})"><rect x="-70" y="-26" width="140" height="52" rx="10" fill="#F4F5F7" stroke="#9AA3AD" stroke-width="4"/>${txt(0, 13, o.vacio || "20 KG", 34, "#1E3A8A", 900, "middle", "data-layout-ignore")}</g>`;
+        }
+        return `<g id="o${o.i}" opacity="0">${r}</g>`;
       }
       case "fitball": {
         // fitball (pelota grande de entrenar) con cara (o.y = suelo; o.r = radio, 100 por defecto); misma cara y
