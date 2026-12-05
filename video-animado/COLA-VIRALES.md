@@ -98,8 +98,8 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 88 | viral-88 | POV: eres el candado de la taquilla (nadie se acuerda de la combinación) | objeto que habla | hecho |
 | 89 | viral-89 | Expectativa vs realidad: saltar a la comba | expectativa/realidad | hecho |
 | 90 | viral-90 | La creatina responde: «¿Es apta para veganos?» | responder comentarios (ejemplo del 85) | hecho |
-| 91 | viral-91 | El Armario · cap. 18: el flaco los pilla de fiesta | microdrama (lo pidió la llamada del cap. 17) | en curso |
-| 92 | viral-92 | Tipos de gente del gym · Nº 19: el que descansa diez minutos entre series (con el móvil) | tipos de gente + documental | pendiente |
+| 91 | viral-91 | El Armario · cap. 18: el flaco los pilla de fiesta | microdrama (lo pidió la llamada del cap. 17) | hecho |
+| 92 | viral-92 | Tipos de gente del gym · Nº 19: el que calienta tanto que no le da tiempo a entrenar | tipos de gente + documental | en curso |
 | 93 | viral-93 | POV: eres el rodillo de espuma (todos te miran, nadie te usa) | objeto que habla | pendiente |
 | 94 | viral-94 | Expectativa vs realidad: tu primera clase de yoga | expectativa/realidad | pendiente |
 | 95 | viral-95 | La creatina responde: «¿Por qué se me apelmaza?» | responder comentarios (ejemplo del 90) | pendiente |

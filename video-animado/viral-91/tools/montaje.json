@@ -1,0 +1,53 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Anteriormente, en El Armario: fiesta de bienvenida… y el flaco casi nos pilla.",
+   "inicio": 0.12,
+   "fin": 4.49
+  },
+  {
+   "n": 2,
+   "texto": "Hoy, el flaco se va al gym… y se deja la toalla.",
+   "inicio": 4.73,
+   "fin": 7.39
+  },
+  {
+   "n": 3,
+   "texto": "¡Fiesta otra vez!",
+   "inicio": 7.63,
+   "fin": 8.61
+  },
+  {
+   "n": 4,
+   "texto": "El whey pincha… y el omega tres ya ni se esconde.",
+   "inicio": 8.85,
+   "fin": 11.42
+  },
+  {
+   "n": 5,
+   "texto": "Y entonces… se abre la puerta.",
+   "inicio": 11.66,
+   "fin": 13.463
+  },
+  {
+   "n": 6,
+   "texto": "Nos ha pillado.",
+   "inicio": 13.703,
+   "fin": 14.853
+  },
+  {
+   "n": 7,
+   "texto": "Silencio… y el flaco… se pone a bailar.",
+   "inicio": 15.093,
+   "fin": 17.302
+  },
+  {
+   "n": 8,
+   "texto": "¿Qué pasa en el capítulo diecinueve? Comenta.",
+   "inicio": 17.542,
+   "fin": 19.872
+  }
+ ],
+ "duracion": 20.422
+}

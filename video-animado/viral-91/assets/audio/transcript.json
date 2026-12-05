@@ -1,0 +1,380 @@
+[
+ {
+  "text": "Anteriormente,",
+  "start": 0.12,
+  "end": 1.0,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 1.01,
+  "end": 1.122,
+  "frase": 1
+ },
+ {
+  "text": "El",
+  "start": 1.132,
+  "end": 1.244,
+  "frase": 1
+ },
+ {
+  "text": "Armario:",
+  "start": 1.254,
+  "end": 2.05,
+  "frase": 1
+ },
+ {
+  "text": "fiesta",
+  "start": 2.06,
+  "end": 2.243,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 2.253,
+  "end": 2.353,
+  "frase": 1
+ },
+ {
+  "text": "bienvenida…",
+  "start": 2.363,
+  "end": 2.99,
+  "frase": 1
+ },
+ {
+  "text": "y",
+  "start": 3.0,
+  "end": 3.127,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 3.137,
+  "end": 3.23,
+  "frase": 1
+ },
+ {
+  "text": "flaco",
+  "start": 3.24,
+  "end": 3.61,
+  "frase": 1
+ },
+ {
+  "text": "casi",
+  "start": 3.62,
+  "end": 3.888,
+  "frase": 1
+ },
+ {
+  "text": "nos",
+  "start": 3.898,
+  "end": 4.081,
+  "frase": 1
+ },
+ {
+  "text": "pilla.",
+  "start": 4.091,
+  "end": 4.49,
+  "frase": 1
+ },
+ {
+  "text": "Hoy,",
+  "start": 4.73,
+  "end": 4.996,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 5.006,
+  "end": 5.066,
+  "frase": 2
+ },
+ {
+  "text": "flaco",
+  "start": 5.076,
+  "end": 5.44,
+  "frase": 2
+ },
+ {
+  "text": "se",
+  "start": 5.45,
+  "end": 5.621,
+  "frase": 2
+ },
+ {
+  "text": "va",
+  "start": 5.631,
+  "end": 5.837,
+  "frase": 2
+ },
+ {
+  "text": "al",
+  "start": 5.847,
+  "end": 5.979,
+  "frase": 2
+ },
+ {
+  "text": "gym…",
+  "start": 5.989,
+  "end": 6.194,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 6.204,
+  "end": 6.273,
+  "frase": 2
+ },
+ {
+  "text": "se",
+  "start": 6.283,
+  "end": 6.447,
+  "frase": 2
+ },
+ {
+  "text": "deja",
+  "start": 6.457,
+  "end": 6.752,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 6.762,
+  "end": 6.93,
+  "frase": 2
+ },
+ {
+  "text": "toalla.",
+  "start": 6.94,
+  "end": 7.39,
+  "frase": 2
+ },
+ {
+  "text": "¡Fiesta",
+  "start": 7.63,
+  "end": 8.073,
+  "frase": 3
+ },
+ {
+  "text": "otra",
+  "start": 8.083,
+  "end": 8.325,
+  "frase": 3
+ },
+ {
+  "text": "vez!",
+  "start": 8.335,
+  "end": 8.61,
+  "frase": 3
+ },
+ {
+  "text": "El",
+  "start": 8.85,
+  "end": 8.947,
+  "frase": 4
+ },
+ {
+  "text": "whey",
+  "start": 8.957,
+  "end": 9.21,
+  "frase": 4
+ },
+ {
+  "text": "pincha…",
+  "start": 9.22,
+  "end": 9.603,
+  "frase": 4
+ },
+ {
+  "text": "y",
+  "start": 9.613,
+  "end": 9.75,
+  "frase": 4
+ },
+ {
+  "text": "el",
+  "start": 9.76,
+  "end": 9.898,
+  "frase": 4
+ },
+ {
+  "text": "omega",
+  "start": 9.908,
+  "end": 10.27,
+  "frase": 4
+ },
+ {
+  "text": "tres",
+  "start": 10.28,
+  "end": 10.593,
+  "frase": 4
+ },
+ {
+  "text": "ya",
+  "start": 10.603,
+  "end": 10.701,
+  "frase": 4
+ },
+ {
+  "text": "ni",
+  "start": 10.711,
+  "end": 10.79,
+  "frase": 4
+ },
+ {
+  "text": "se",
+  "start": 10.8,
+  "end": 10.916,
+  "frase": 4
+ },
+ {
+  "text": "esconde.",
+  "start": 10.926,
+  "end": 11.42,
+  "frase": 4
+ },
+ {
+  "text": "Y",
+  "start": 11.66,
+  "end": 11.776,
+  "frase": 5
+ },
+ {
+  "text": "entonces…",
+  "start": 11.786,
+  "end": 12.29,
+  "frase": 5
+ },
+ {
+  "text": "se",
+  "start": 12.3,
+  "end": 12.588,
+  "frase": 5
+ },
+ {
+  "text": "abre",
+  "start": 12.598,
+  "end": 12.811,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 12.821,
+  "end": 12.98,
+  "frase": 5
+ },
+ {
+  "text": "puerta.",
+  "start": 12.99,
+  "end": 13.463,
+  "frase": 5
+ },
+ {
+  "text": "Nos",
+  "start": 13.703,
+  "end": 13.993,
+  "frase": 6
+ },
+ {
+  "text": "ha",
+  "start": 14.003,
+  "end": 14.16,
+  "frase": 6
+ },
+ {
+  "text": "pillado.",
+  "start": 14.17,
+  "end": 14.853,
+  "frase": 6
+ },
+ {
+  "text": "Silencio…",
+  "start": 15.093,
+  "end": 15.662,
+  "frase": 7
+ },
+ {
+  "text": "y",
+  "start": 15.672,
+  "end": 15.779,
+  "frase": 7
+ },
+ {
+  "text": "el",
+  "start": 15.789,
+  "end": 15.85,
+  "frase": 7
+ },
+ {
+  "text": "flaco…",
+  "start": 15.86,
+  "end": 16.34,
+  "frase": 7
+ },
+ {
+  "text": "se",
+  "start": 16.35,
+  "end": 16.56,
+  "frase": 7
+ },
+ {
+  "text": "pone",
+  "start": 16.57,
+  "end": 16.845,
+  "frase": 7
+ },
+ {
+  "text": "a",
+  "start": 16.855,
+  "end": 16.915,
+  "frase": 7
+ },
+ {
+  "text": "bailar.",
+  "start": 16.925,
+  "end": 17.302,
+  "frase": 7
+ },
+ {
+  "text": "¿Qué",
+  "start": 17.542,
+  "end": 17.67,
+  "frase": 8
+ },
+ {
+  "text": "pasa",
+  "start": 17.68,
+  "end": 17.971,
+  "frase": 8
+ },
+ {
+  "text": "en",
+  "start": 17.981,
+  "end": 18.049,
+  "frase": 8
+ },
+ {
+  "text": "el",
+  "start": 18.059,
+  "end": 18.14,
+  "frase": 8
+ },
+ {
+  "text": "capítulo",
+  "start": 18.15,
+  "end": 18.615,
+  "frase": 8
+ },
+ {
+  "text": "diecinueve?",
+  "start": 18.625,
+  "end": 19.29,
+  "frase": 8
+ },
+ {
+  "text": "Comenta.",
+  "start": 19.3,
+  "end": 19.872,
+  "frase": 8
+ }
+]
