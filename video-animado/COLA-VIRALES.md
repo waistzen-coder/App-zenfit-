@@ -128,7 +128,12 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 118 | viral-118 | POV: eres la toalla olvidada en el banco | objeto que habla | hecho |
 | 119 | viral-119 | Expectativa vs realidad: entrenar con un amigo | expectativa/realidad | hecho |
 | 120 | viral-120 | La creatina responde: «¿Con agua o con leche?» | responder comentarios (ejemplo del 115) | hecho |
-| 121 | viral-121 | Tipos de gente del gym · Nº 25: el que pasa más tiempo con el móvil que entrenando | tipos de gente + documental | en curso |
+| 121 | viral-121 | Tipos de gente del gym · Nº 25: el que pasa más tiempo con el móvil que entrenando | tipos de gente + documental | hecho |
+| 122 | viral-122 | El Armario · cap. 24: ¡noche de karaoke! | microdrama (lo pidió la llamada del cap. 23) | en curso |
+| 123 | viral-123 | POV: eres el fitball del gym (todos se sientan encima… nadie entrena contigo) | objeto que habla | pendiente |
+| 124 | viral-124 | Expectativa vs realidad: tu primera vez en la máquina de remo | expectativa/realidad | pendiente |
+| 125 | viral-125 | La creatina responde: «¿Y con yogur?» | responder comentarios (ejemplo del 120) | pendiente |
+| 126 | viral-126 | Tipos de gente del gym · Nº 26: el que carga la barra a tope… y baja dos centímetros | tipos de gente + documental | pendiente |
 
 ## Reglas que no cambian
 

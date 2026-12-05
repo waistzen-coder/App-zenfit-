@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym, número veinticinco: el que pasa más tiempo con el móvil que entrenando.",
+   "inicio": 0.12,
+   "fin": 5.8
+  },
+  {
+   "n": 2,
+   "texto": "Observen al ejemplar. Se sube a la bici… tres pedaladas… y saca el móvil.",
+   "inicio": 6.04,
+   "fin": 10.49
+  },
+  {
+   "n": 3,
+   "texto": "Un vídeo… otro vídeo… y los pedales, quietos desde hace veinte minutos.",
+   "inicio": 10.73,
+   "fin": 14.92
+  },
+  {
+   "n": 4,
+   "texto": "¿Te queda mucho?",
+   "inicio": 15.16,
+   "fin": 16.249
+  },
+  {
+   "n": 5,
+   "texto": "¡Si acabo de empezar!",
+   "inicio": 16.489,
+   "fin": 17.709
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: el móvil, para después… y si no la usas, deja la bici libre.",
+   "inicio": 17.949,
+   "fin": 22.009
+  },
+  {
+   "n": 7,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 22.249,
+   "fin": 24.179
+  }
+ ],
+ "duracion": 24.729
+}

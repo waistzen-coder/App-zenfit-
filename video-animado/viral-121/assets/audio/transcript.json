@@ -1,0 +1,410 @@
+[
+ {
+  "text": "Tipos",
+  "start": 0.12,
+  "end": 0.464,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.474,
+  "end": 0.586,
+  "frase": 1
+ },
+ {
+  "text": "gente",
+  "start": 0.596,
+  "end": 0.912,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 0.922,
+  "end": 1.108,
+  "frase": 1
+ },
+ {
+  "text": "gym,",
+  "start": 1.118,
+  "end": 1.58,
+  "frase": 1
+ },
+ {
+  "text": "número",
+  "start": 1.59,
+  "end": 1.957,
+  "frase": 1
+ },
+ {
+  "text": "veinticinco:",
+  "start": 1.967,
+  "end": 3.18,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 3.19,
+  "end": 3.33,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 3.34,
+  "end": 3.51,
+  "frase": 1
+ },
+ {
+  "text": "pasa",
+  "start": 3.52,
+  "end": 3.787,
+  "frase": 1
+ },
+ {
+  "text": "más",
+  "start": 3.797,
+  "end": 4.012,
+  "frase": 1
+ },
+ {
+  "text": "tiempo",
+  "start": 4.022,
+  "end": 4.43,
+  "frase": 1
+ },
+ {
+  "text": "con",
+  "start": 4.44,
+  "end": 4.601,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 4.611,
+  "end": 4.733,
+  "frase": 1
+ },
+ {
+  "text": "móvil",
+  "start": 4.743,
+  "end": 5.07,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 5.08,
+  "end": 5.185,
+  "frase": 1
+ },
+ {
+  "text": "entrenando.",
+  "start": 5.195,
+  "end": 5.8,
+  "frase": 1
+ },
+ {
+  "text": "Observen",
+  "start": 6.04,
+  "end": 6.618,
+  "frase": 2
+ },
+ {
+  "text": "al",
+  "start": 6.628,
+  "end": 6.774,
+  "frase": 2
+ },
+ {
+  "text": "ejemplar.",
+  "start": 6.784,
+  "end": 7.387,
+  "frase": 2
+ },
+ {
+  "text": "Se",
+  "start": 7.397,
+  "end": 7.58,
+  "frase": 2
+ },
+ {
+  "text": "sube",
+  "start": 7.59,
+  "end": 7.962,
+  "frase": 2
+ },
+ {
+  "text": "a",
+  "start": 7.972,
+  "end": 8.039,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 8.049,
+  "end": 8.176,
+  "frase": 2
+ },
+ {
+  "text": "bici…",
+  "start": 8.186,
+  "end": 8.59,
+  "frase": 2
+ },
+ {
+  "text": "tres",
+  "start": 8.6,
+  "end": 8.844,
+  "frase": 2
+ },
+ {
+  "text": "pedaladas…",
+  "start": 8.854,
+  "end": 9.516,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 9.526,
+  "end": 9.6,
+  "frase": 2
+ },
+ {
+  "text": "saca",
+  "start": 9.61,
+  "end": 10.012,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 10.022,
+  "end": 10.135,
+  "frase": 2
+ },
+ {
+  "text": "móvil.",
+  "start": 10.145,
+  "end": 10.49,
+  "frase": 2
+ },
+ {
+  "text": "Un",
+  "start": 10.73,
+  "end": 10.882,
+  "frase": 3
+ },
+ {
+  "text": "vídeo…",
+  "start": 10.892,
+  "end": 11.34,
+  "frase": 3
+ },
+ {
+  "text": "otro",
+  "start": 11.35,
+  "end": 11.611,
+  "frase": 3
+ },
+ {
+  "text": "vídeo…",
+  "start": 11.621,
+  "end": 12.061,
+  "frase": 3
+ },
+ {
+  "text": "y",
+  "start": 12.071,
+  "end": 12.145,
+  "frase": 3
+ },
+ {
+  "text": "los",
+  "start": 12.155,
+  "end": 12.385,
+  "frase": 3
+ },
+ {
+  "text": "pedales,",
+  "start": 12.395,
+  "end": 13.08,
+  "frase": 3
+ },
+ {
+  "text": "quietos",
+  "start": 13.09,
+  "end": 13.451,
+  "frase": 3
+ },
+ {
+  "text": "desde",
+  "start": 13.461,
+  "end": 13.744,
+  "frase": 3
+ },
+ {
+  "text": "hace",
+  "start": 13.754,
+  "end": 13.94,
+  "frase": 3
+ },
+ {
+  "text": "veinte",
+  "start": 13.95,
+  "end": 14.335,
+  "frase": 3
+ },
+ {
+  "text": "minutos.",
+  "start": 14.345,
+  "end": 14.92,
+  "frase": 3
+ },
+ {
+  "text": "¿Te",
+  "start": 15.16,
+  "end": 15.35,
+  "frase": 4
+ },
+ {
+  "text": "queda",
+  "start": 15.36,
+  "end": 15.651,
+  "frase": 4
+ },
+ {
+  "text": "mucho?",
+  "start": 15.661,
+  "end": 16.249,
+  "frase": 4
+ },
+ {
+  "text": "¡Si",
+  "start": 16.489,
+  "end": 16.651,
+  "frase": 5
+ },
+ {
+  "text": "acabo",
+  "start": 16.661,
+  "end": 16.912,
+  "frase": 5
+ },
+ {
+  "text": "de",
+  "start": 16.922,
+  "end": 17.08,
+  "frase": 5
+ },
+ {
+  "text": "empezar!",
+  "start": 17.09,
+  "end": 17.709,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 17.949,
+  "end": 18.451,
+  "frase": 6
+ },
+ {
+  "text": "el",
+  "start": 18.461,
+  "end": 18.567,
+  "frase": 6
+ },
+ {
+  "text": "móvil,",
+  "start": 18.577,
+  "end": 19.06,
+  "frase": 6
+ },
+ {
+  "text": "para",
+  "start": 19.07,
+  "end": 19.223,
+  "frase": 6
+ },
+ {
+  "text": "después…",
+  "start": 19.233,
+  "end": 19.817,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 19.827,
+  "end": 19.94,
+  "frase": 6
+ },
+ {
+  "text": "si",
+  "start": 19.95,
+  "end": 20.096,
+  "frase": 6
+ },
+ {
+  "text": "no",
+  "start": 20.106,
+  "end": 20.209,
+  "frase": 6
+ },
+ {
+  "text": "la",
+  "start": 20.219,
+  "end": 20.389,
+  "frase": 6
+ },
+ {
+  "text": "usas,",
+  "start": 20.399,
+  "end": 20.95,
+  "frase": 6
+ },
+ {
+  "text": "deja",
+  "start": 20.96,
+  "end": 21.213,
+  "frase": 6
+ },
+ {
+  "text": "la",
+  "start": 21.223,
+  "end": 21.336,
+  "frase": 6
+ },
+ {
+  "text": "bici",
+  "start": 21.346,
+  "end": 21.62,
+  "frase": 6
+ },
+ {
+  "text": "libre.",
+  "start": 21.63,
+  "end": 22.009,
+  "frase": 6
+ },
+ {
+  "text": "¿Conoces",
+  "start": 22.249,
+  "end": 22.745,
+  "frase": 7
+ },
+ {
+  "text": "a",
+  "start": 22.755,
+  "end": 22.915,
+  "frase": 7
+ },
+ {
+  "text": "alguno?",
+  "start": 22.925,
+  "end": 23.41,
+  "frase": 7
+ },
+ {
+  "text": "Etiquétalo.",
+  "start": 23.42,
+  "end": 24.179,
+  "frase": 7
+ }
+]
