@@ -1,0 +1,127 @@
+{
+  "duracion": 16.333333333333332,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.25,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -14,
+      "que": "calculadora",
+      "dur": null
+    },
+    {
+      "t": 2.345,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 8.352,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 12.162,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 2.767,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 4.42,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 5.91,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -14,
+      "que": "100 días",
+      "dur": null
+    },
+    {
+      "t": 6.842,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "más de 3 meses",
+      "dur": null
+    },
+    {
+      "t": 8.836,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "el cacito",
+      "dur": null
+    },
+    {
+      "t": 9.99,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "apunta",
+      "dur": null
+    },
+    {
+      "t": 12.232,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -12,
+      "que": "cierra la tapa",
+      "dur": null
+    },
+    {
+      "t": 14.248,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 15.28,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 15.43,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "cuanto": 0.26,
+    "haz": 1.25,
+    "si": 2.345,
+    "tres": 2.767,
+    "trescientos": 4.42,
+    "cien": 5.91,
+    "mas": 6.842,
+    "truco": 8.352,
+    "mide": 8.836,
+    "cacito": 9.36,
+    "apunta": 9.99,
+    "y2": 12.162,
+    "cierrame": 12.232,
+    "otra": 14.548,
+    "comenta": 15.18,
+    "fin": 15.775
+  }
+}

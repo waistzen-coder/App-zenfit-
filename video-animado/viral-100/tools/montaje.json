@@ -1,0 +1,41 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Que cuánto te duro? Haz la cuenta.",
+   "inicio": 0.12,
+   "fin": 2.105
+  },
+  {
+   "n": 2,
+   "texto": "Si tomas tres gramos al día… un bote de trescientos gramos… te dura cien días.",
+   "inicio": 2.345,
+   "fin": 6.602
+  },
+  {
+   "n": 3,
+   "texto": "¡Más de tres meses!",
+   "inicio": 6.842,
+   "fin": 8.112
+  },
+  {
+   "n": 4,
+   "texto": "Truco: mide con el cacito… y apunta en la tapa el día que me abres.",
+   "inicio": 8.352,
+   "fin": 11.922
+  },
+  {
+   "n": 5,
+   "texto": "Y ciérrame bien después de cada uso.",
+   "inicio": 12.162,
+   "fin": 14.308
+  },
+  {
+   "n": 6,
+   "texto": "¿Otra duda? Comenta.",
+   "inicio": 14.548,
+   "fin": 15.775
+  }
+ ],
+ "duracion": 16.325
+}

@@ -1,0 +1,308 @@
+[
+ {
+  "text": "¿Que",
+  "start": 0.12,
+  "end": 0.25,
+  "frase": 1
+ },
+ {
+  "text": "cuánto",
+  "start": 0.26,
+  "end": 0.64,
+  "frase": 1
+ },
+ {
+  "text": "te",
+  "start": 0.65,
+  "end": 0.811,
+  "frase": 1
+ },
+ {
+  "text": "duro?",
+  "start": 0.821,
+  "end": 1.24,
+  "frase": 1
+ },
+ {
+  "text": "Haz",
+  "start": 1.25,
+  "end": 1.453,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 1.463,
+  "end": 1.62,
+  "frase": 1
+ },
+ {
+  "text": "cuenta.",
+  "start": 1.63,
+  "end": 2.105,
+  "frase": 1
+ },
+ {
+  "text": "Si",
+  "start": 2.345,
+  "end": 2.46,
+  "frase": 2
+ },
+ {
+  "text": "tomas",
+  "start": 2.47,
+  "end": 2.757,
+  "frase": 2
+ },
+ {
+  "text": "tres",
+  "start": 2.767,
+  "end": 3.026,
+  "frase": 2
+ },
+ {
+  "text": "gramos",
+  "start": 3.036,
+  "end": 3.416,
+  "frase": 2
+ },
+ {
+  "text": "al",
+  "start": 3.426,
+  "end": 3.554,
+  "frase": 2
+ },
+ {
+  "text": "día…",
+  "start": 3.564,
+  "end": 3.841,
+  "frase": 2
+ },
+ {
+  "text": "un",
+  "start": 3.851,
+  "end": 3.98,
+  "frase": 2
+ },
+ {
+  "text": "bote",
+  "start": 3.99,
+  "end": 4.251,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 4.261,
+  "end": 4.41,
+  "frase": 2
+ },
+ {
+  "text": "trescientos",
+  "start": 4.42,
+  "end": 5.137,
+  "frase": 2
+ },
+ {
+  "text": "gramos…",
+  "start": 5.147,
+  "end": 5.564,
+  "frase": 2
+ },
+ {
+  "text": "te",
+  "start": 5.574,
+  "end": 5.699,
+  "frase": 2
+ },
+ {
+  "text": "dura",
+  "start": 5.709,
+  "end": 5.9,
+  "frase": 2
+ },
+ {
+  "text": "cien",
+  "start": 5.91,
+  "end": 6.243,
+  "frase": 2
+ },
+ {
+  "text": "días.",
+  "start": 6.253,
+  "end": 6.602,
+  "frase": 2
+ },
+ {
+  "text": "¡Más",
+  "start": 6.842,
+  "end": 7.094,
+  "frase": 3
+ },
+ {
+  "text": "de",
+  "start": 7.104,
+  "end": 7.28,
+  "frase": 3
+ },
+ {
+  "text": "tres",
+  "start": 7.29,
+  "end": 7.558,
+  "frase": 3
+ },
+ {
+  "text": "meses!",
+  "start": 7.568,
+  "end": 8.112,
+  "frase": 3
+ },
+ {
+  "text": "Truco:",
+  "start": 8.352,
+  "end": 8.826,
+  "frase": 4
+ },
+ {
+  "text": "mide",
+  "start": 8.836,
+  "end": 9.09,
+  "frase": 4
+ },
+ {
+  "text": "con",
+  "start": 9.1,
+  "end": 9.227,
+  "frase": 4
+ },
+ {
+  "text": "el",
+  "start": 9.237,
+  "end": 9.35,
+  "frase": 4
+ },
+ {
+  "text": "cacito…",
+  "start": 9.36,
+  "end": 9.848,
+  "frase": 4
+ },
+ {
+  "text": "y",
+  "start": 9.858,
+  "end": 9.98,
+  "frase": 4
+ },
+ {
+  "text": "apunta",
+  "start": 9.99,
+  "end": 10.35,
+  "frase": 4
+ },
+ {
+  "text": "en",
+  "start": 10.36,
+  "end": 10.507,
+  "frase": 4
+ },
+ {
+  "text": "la",
+  "start": 10.517,
+  "end": 10.67,
+  "frase": 4
+ },
+ {
+  "text": "tapa",
+  "start": 10.68,
+  "end": 10.961,
+  "frase": 4
+ },
+ {
+  "text": "el",
+  "start": 10.971,
+  "end": 11.071,
+  "frase": 4
+ },
+ {
+  "text": "día",
+  "start": 11.081,
+  "end": 11.26,
+  "frase": 4
+ },
+ {
+  "text": "que",
+  "start": 11.27,
+  "end": 11.361,
+  "frase": 4
+ },
+ {
+  "text": "me",
+  "start": 11.371,
+  "end": 11.558,
+  "frase": 4
+ },
+ {
+  "text": "abres.",
+  "start": 11.568,
+  "end": 11.922,
+  "frase": 4
+ },
+ {
+  "text": "Y",
+  "start": 12.162,
+  "end": 12.222,
+  "frase": 5
+ },
+ {
+  "text": "ciérrame",
+  "start": 12.232,
+  "end": 12.758,
+  "frase": 5
+ },
+ {
+  "text": "bien",
+  "start": 12.768,
+  "end": 13.028,
+  "frase": 5
+ },
+ {
+  "text": "después",
+  "start": 13.038,
+  "end": 13.533,
+  "frase": 5
+ },
+ {
+  "text": "de",
+  "start": 13.543,
+  "end": 13.65,
+  "frase": 5
+ },
+ {
+  "text": "cada",
+  "start": 13.66,
+  "end": 13.96,
+  "frase": 5
+ },
+ {
+  "text": "uso.",
+  "start": 13.97,
+  "end": 14.308,
+  "frase": 5
+ },
+ {
+  "text": "¿Otra",
+  "start": 14.548,
+  "end": 14.822,
+  "frase": 6
+ },
+ {
+  "text": "duda?",
+  "start": 14.832,
+  "end": 15.17,
+  "frase": 6
+ },
+ {
+  "text": "Comenta.",
+  "start": 15.18,
+  "end": 15.775,
+  "frase": 6
+ }
+]
