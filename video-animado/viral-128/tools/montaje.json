@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "POV: eres la comba del gym.",
+   "inicio": 0.12,
+   "fin": 1.68
+  },
+  {
+   "n": 2,
+   "texto": "Llevo meses colgada… esperando a que alguien salte conmigo.",
+   "inicio": 1.92,
+   "fin": 5.15
+  },
+  {
+   "n": 3,
+   "texto": "Por fin viene uno. Me coge… da un salto… y se enreda.",
+   "inicio": 5.39,
+   "fin": 8.3
+  },
+  {
+   "n": 4,
+   "texto": "¡Que no es culpa mía!",
+   "inicio": 8.54,
+   "fin": 9.78
+  },
+  {
+   "n": 5,
+   "texto": "Me deja en el suelo, hecha un lío… y se va a la cinta.",
+   "inicio": 10.02,
+   "fin": 12.78
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: ajusta la comba a tu altura… y empieza con saltos bajitos.",
+   "inicio": 13.02,
+   "fin": 16.77
+  },
+  {
+   "n": 7,
+   "texto": "¿Te has enredado alguna vez? Comenta.",
+   "inicio": 17.01,
+   "fin": 19.007
+  }
+ ],
+ "duracion": 19.557
+}

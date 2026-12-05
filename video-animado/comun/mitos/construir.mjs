@@ -659,6 +659,34 @@ export async function construir(RAIZ, EP) {
           </g></g>
         </g></g></g>`;
       }
+      case "combaviva": {
+        // comba que habla, en dos formas: «colgada» (enrollada en su gancho de la pared; o.y = el gancho) o «lio» (enredada
+        // en el suelo; o.y = suelo). Misma cara y animación que el rodillo. Se mueve con xk / yk / rot (pivote 120)
+        const c = o.color || "#E4572E", cs = o.colorOscuro || "#A8341A", m = "#111317";
+        const cara = (y, k) => `<g transform="translate(0 ${y}) scale(${k})"><g id="o${o.i}-pad">
+            <circle cx="-70" cy="46" r="26" fill="#fff" stroke="${cs}" stroke-width="3"/><circle cx="70" cy="46" r="26" fill="#fff" stroke="${cs}" stroke-width="3"/>
+            <circle id="o${o.i}-pL" cx="-70" cy="48" r="12" fill="#111317"/><circle id="o${o.i}-pR" cx="70" cy="48" r="12" fill="#111317"/>
+            <rect id="o${o.i}-pa" x="-100" y="20" width="200" height="0" fill="${c}"/>
+            <rect id="o${o.i}-cejaL" x="-94" y="8" width="48" height="10" rx="5" fill="${cs}"/><rect id="o${o.i}-cejaR" x="46" y="8" width="48" height="10" rx="5" fill="${cs}"/>
+            <ellipse id="o${o.i}-boca" cx="0" cy="90" rx="26" ry="5" fill="#0B1533"/>
+          </g></g>`;
+        const mango = (x, y, rot) => `<g transform="translate(${x} ${y}) rotate(${rot})"><rect x="-15" y="0" width="30" height="92" rx="12" fill="${m}"/><rect x="-9" y="10" width="6" height="70" rx="3" fill="#2E333A"/></g>`;
+        const cuerpo = o.forma === "lio"
+          ? `<ellipse cx="0" cy="0" rx="210" ry="14" fill="#000" opacity="0.22"/>
+            <path d="M-160 -40 Q-230 -30 -246 -14" stroke="${c}" stroke-width="13" fill="none" stroke-linecap="round"/><path d="M160 -60 Q220 -80 236 -112" stroke="${c}" stroke-width="13" fill="none" stroke-linecap="round"/>
+            ${mango(-246, -14, 70)}${mango(236, -112, -150)}
+            <ellipse cx="0" cy="-74" rx="178" ry="76" fill="${c}"/>
+            <path d="M-160 -64 Q-110 -150 -46 -84 T72 -92 T166 -70" stroke="${cs}" stroke-width="8" fill="none" opacity="0.7"/><path d="M-140 -30 Q-60 -6 0 -40 T150 -36" stroke="${cs}" stroke-width="8" fill="none" opacity="0.7"/>
+            <path d="M-120 -120 Q-30 -170 40 -128 T150 -110" stroke="${cs}" stroke-width="8" fill="none" opacity="0.55"/>
+            ${cara(-122, 0.78)}`
+          : `<rect x="-18" y="-26" width="36" height="20" rx="6" fill="#6B7280"/><path d="M0 -10 L0 22 Q0 40 -18 40" stroke="#9AA3AD" stroke-width="11" fill="none" stroke-linecap="round"/>
+            <path d="M-56 282 Q-70 312 -72 330" stroke="${c}" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M50 284 Q66 316 64 334" stroke="${c}" stroke-width="12" fill="none" stroke-linecap="round"/>
+            ${mango(-72, 330, 4)}${mango(64, 334, -6)}
+            <circle cx="0" cy="168" r="136" fill="${c}"/>${[118, 96, 74].map((r) => `<circle cx="0" cy="168" r="${r}" fill="none" stroke="${cs}" stroke-width="6" opacity="0.5"/>`).join("")}
+            <path d="M-34 50 Q0 14 34 50" stroke="${c}" stroke-width="16" fill="none" stroke-linecap="round"/>
+            ${cara(104, 1)}`;
+        return `<g id="o${o.i}" opacity="0"><g id="o${o.i}-mov"><g transform="translate(${o.x} ${o.y}) scale(${o.s || 1})">${cuerpo}</g></g></g>`;
+      }
       case "fitball": {
         // fitball (pelota grande de entrenar) con cara (o.y = suelo; o.r = radio, 100 por defecto); misma cara y
         // animación que el rodillo. Al rodar (xk + rot) gira sobre su centro (pivote = radio)
