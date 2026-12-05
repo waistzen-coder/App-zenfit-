@@ -1,0 +1,428 @@
+[
+ {
+  "text": "Tipos",
+  "start": 0.12,
+  "end": 0.464,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.474,
+  "end": 0.586,
+  "frase": 1
+ },
+ {
+  "text": "gente",
+  "start": 0.596,
+  "end": 0.903,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 0.913,
+  "end": 1.086,
+  "frase": 1
+ },
+ {
+  "text": "gym,",
+  "start": 1.096,
+  "end": 1.505,
+  "frase": 1
+ },
+ {
+  "text": "número",
+  "start": 1.515,
+  "end": 1.874,
+  "frase": 1
+ },
+ {
+  "text": "veintitrés:",
+  "start": 1.884,
+  "end": 2.89,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 2.9,
+  "end": 2.96,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 2.97,
+  "end": 3.04,
+  "frase": 1
+ },
+ {
+  "text": "entrena",
+  "start": 3.05,
+  "end": 3.63,
+  "frase": 1
+ },
+ {
+  "text": "con",
+  "start": 3.64,
+  "end": 3.838,
+  "frase": 1
+ },
+ {
+  "text": "gafas",
+  "start": 3.848,
+  "end": 4.241,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 4.251,
+  "end": 4.311,
+  "frase": 1
+ },
+ {
+  "text": "sol.",
+  "start": 4.321,
+  "end": 4.7,
+  "frase": 1
+ },
+ {
+  "text": "Observen",
+  "start": 4.94,
+  "end": 5.513,
+  "frase": 2
+ },
+ {
+  "text": "al",
+  "start": 5.523,
+  "end": 5.669,
+  "frase": 2
+ },
+ {
+  "text": "ejemplar.",
+  "start": 5.679,
+  "end": 6.283,
+  "frase": 2
+ },
+ {
+  "text": "Dentro",
+  "start": 6.293,
+  "end": 6.693,
+  "frase": 2
+ },
+ {
+  "text": "del",
+  "start": 6.703,
+  "end": 6.908,
+  "frase": 2
+ },
+ {
+  "text": "gimnasio…",
+  "start": 6.918,
+  "end": 7.648,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 7.658,
+  "end": 7.77,
+  "frase": 2
+ },
+ {
+  "text": "con",
+  "start": 7.78,
+  "end": 7.968,
+  "frase": 2
+ },
+ {
+  "text": "gafas",
+  "start": 7.978,
+  "end": 8.356,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 8.366,
+  "end": 8.426,
+  "frase": 2
+ },
+ {
+  "text": "sol.",
+  "start": 8.436,
+  "end": 8.82,
+  "frase": 2
+ },
+ {
+  "text": "¿Qué",
+  "start": 9.06,
+  "end": 9.22,
+  "frase": 3
+ },
+ {
+  "text": "pasa?",
+  "start": 9.23,
+  "end": 9.627,
+  "frase": 3
+ },
+ {
+  "text": "Es",
+  "start": 9.637,
+  "end": 9.806,
+  "frase": 3
+ },
+ {
+  "text": "que",
+  "start": 9.816,
+  "end": 9.99,
+  "frase": 3
+ },
+ {
+  "text": "aquí",
+  "start": 10.0,
+  "end": 10.3,
+  "frase": 3
+ },
+ {
+  "text": "hay",
+  "start": 10.31,
+  "end": 10.439,
+  "frase": 3
+ },
+ {
+  "text": "mucha",
+  "start": 10.449,
+  "end": 10.693,
+  "frase": 3
+ },
+ {
+  "text": "luz.",
+  "start": 10.703,
+  "end": 10.89,
+  "frase": 3
+ },
+ {
+  "text": "Va",
+  "start": 11.13,
+  "end": 11.315,
+  "frase": 4
+ },
+ {
+  "text": "a",
+  "start": 11.325,
+  "end": 11.42,
+  "frase": 4
+ },
+ {
+  "text": "por",
+  "start": 11.43,
+  "end": 11.596,
+  "frase": 4
+ },
+ {
+  "text": "la",
+  "start": 11.606,
+  "end": 11.771,
+  "frase": 4
+ },
+ {
+  "text": "barra…",
+  "start": 11.781,
+  "end": 12.18,
+  "frase": 4
+ },
+ {
+  "text": "y",
+  "start": 12.19,
+  "end": 12.26,
+  "frase": 4
+ },
+ {
+  "text": "se",
+  "start": 12.27,
+  "end": 12.46,
+  "frase": 4
+ },
+ {
+  "text": "choca",
+  "start": 12.47,
+  "end": 12.89,
+  "frase": 4
+ },
+ {
+  "text": "con",
+  "start": 12.9,
+  "end": 13.036,
+  "frase": 4
+ },
+ {
+  "text": "el",
+  "start": 13.046,
+  "end": 13.14,
+  "frase": 4
+ },
+ {
+  "text": "soporte.",
+  "start": 13.15,
+  "end": 13.78,
+  "frase": 4
+ },
+ {
+  "text": "Y",
+  "start": 14.02,
+  "end": 14.137,
+  "frase": 5
+ },
+ {
+  "text": "al",
+  "start": 14.147,
+  "end": 14.23,
+  "frase": 5
+ },
+ {
+  "text": "salir",
+  "start": 14.24,
+  "end": 14.562,
+  "frase": 5
+ },
+ {
+  "text": "a",
+  "start": 14.572,
+  "end": 14.635,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 14.645,
+  "end": 14.81,
+  "frase": 5
+ },
+ {
+  "text": "calle,",
+  "start": 14.82,
+  "end": 15.362,
+  "frase": 5
+ },
+ {
+  "text": "de",
+  "start": 15.372,
+  "end": 15.497,
+  "frase": 5
+ },
+ {
+  "text": "noche…",
+  "start": 15.507,
+  "end": 15.89,
+  "frase": 5
+ },
+ {
+  "text": "¡se",
+  "start": 15.9,
+  "end": 16.027,
+  "frase": 5
+ },
+ {
+  "text": "las",
+  "start": 16.037,
+  "end": 16.216,
+  "frase": 5
+ },
+ {
+  "text": "quita!",
+  "start": 16.226,
+  "end": 16.62,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 16.86,
+  "end": 17.566,
+  "frase": 6
+ },
+ {
+  "text": "en",
+  "start": 17.576,
+  "end": 17.698,
+  "frase": 6
+ },
+ {
+  "text": "el",
+  "start": 17.708,
+  "end": 17.831,
+  "frase": 6
+ },
+ {
+  "text": "gym,",
+  "start": 17.841,
+  "end": 18.248,
+  "frase": 6
+ },
+ {
+  "text": "gafas",
+  "start": 18.258,
+  "end": 18.662,
+  "frase": 6
+ },
+ {
+  "text": "fuera…",
+  "start": 18.672,
+  "end": 19.09,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 19.1,
+  "end": 19.224,
+  "frase": 6
+ },
+ {
+  "text": "así",
+  "start": 19.234,
+  "end": 19.478,
+  "frase": 6
+ },
+ {
+  "text": "ves",
+  "start": 19.488,
+  "end": 19.751,
+  "frase": 6
+ },
+ {
+  "text": "por",
+  "start": 19.761,
+  "end": 19.963,
+  "frase": 6
+ },
+ {
+  "text": "dónde",
+  "start": 19.973,
+  "end": 20.348,
+  "frase": 6
+ },
+ {
+  "text": "vas.",
+  "start": 20.358,
+  "end": 20.68,
+  "frase": 6
+ },
+ {
+  "text": "¿Conoces",
+  "start": 20.92,
+  "end": 21.415,
+  "frase": 7
+ },
+ {
+  "text": "a",
+  "start": 21.425,
+  "end": 21.587,
+  "frase": 7
+ },
+ {
+  "text": "alguno?",
+  "start": 21.597,
+  "end": 22.08,
+  "frase": 7
+ },
+ {
+  "text": "Etiquétalo.",
+  "start": 22.09,
+  "end": 22.85,
+  "frase": 7
+ }
+]

@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym, número veintitrés: el que entrena con gafas de sol.",
+   "inicio": 0.12,
+   "fin": 4.7
+  },
+  {
+   "n": 2,
+   "texto": "Observen al ejemplar. Dentro del gimnasio… y con gafas de sol.",
+   "inicio": 4.94,
+   "fin": 8.82
+  },
+  {
+   "n": 3,
+   "texto": "¿Qué pasa? Es que aquí hay mucha luz.",
+   "inicio": 9.06,
+   "fin": 10.89
+  },
+  {
+   "n": 4,
+   "texto": "Va a por la barra… y se choca con el soporte.",
+   "inicio": 11.13,
+   "fin": 13.78
+  },
+  {
+   "n": 5,
+   "texto": "Y al salir a la calle, de noche… ¡se las quita!",
+   "inicio": 14.02,
+   "fin": 16.62
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: en el gym, gafas fuera… y así ves por dónde vas.",
+   "inicio": 16.86,
+   "fin": 20.68
+  },
+  {
+   "n": 7,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 20.92,
+   "fin": 22.85
+  }
+ ],
+ "duracion": 23.4
+}
