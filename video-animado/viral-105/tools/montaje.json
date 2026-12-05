@@ -1,0 +1,35 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Que si me puedes compartir con tu pareja? ¡Claro que sí!",
+   "inicio": 0.12,
+   "fin": 3.09
+  },
+  {
+   "n": 2,
+   "texto": "Eso sí: cada uno, sus tres gramos al día.",
+   "inicio": 3.33,
+   "fin": 5.81
+  },
+  {
+   "n": 3,
+   "texto": "Así que un bote de trescientos gramos… os dura la mitad: cincuenta días.",
+   "inicio": 6.05,
+   "fin": 9.752
+  },
+  {
+   "n": 4,
+   "texto": "Truco: dejadme a la vista… y así no se le olvida a nadie.",
+   "inicio": 9.992,
+   "fin": 13.132
+  },
+  {
+   "n": 5,
+   "texto": "¿Otra duda? Comenta.",
+   "inicio": 13.372,
+   "fin": 14.599
+  }
+ ],
+ "duracion": 15.149
+}

@@ -1,0 +1,110 @@
+{
+  "duracion": 15.133333333333333,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 2.32,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -14,
+      "que": "¡claro que sí!",
+      "dur": null
+    },
+    {
+      "t": 3.33,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 10.43,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 9.992,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -14,
+      "que": "truco",
+      "dur": null
+    },
+    {
+      "t": 3.78,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 6.86,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 8.84,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -14,
+      "que": "50 días",
+      "dur": null
+    },
+    {
+      "t": 11.06,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "a la vista",
+      "dur": null
+    },
+    {
+      "t": 11.828,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -14,
+      "que": "que no se olvide",
+      "dur": null
+    },
+    {
+      "t": 13.072,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 14.1,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 14.25,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "claro": 2.32,
+    "eso": 3.33,
+    "cada": 3.78,
+    "tres": 4.662,
+    "trescientos": 6.86,
+    "cincuenta": 8.84,
+    "truco": 9.992,
+    "dejadme": 10.43,
+    "vista": 11.06,
+    "no": 11.828,
+    "otra": 13.372,
+    "comenta": 14,
+    "fin": 14.599
+  }
+}
