@@ -1,0 +1,392 @@
+[
+ {
+  "text": "Expectativa",
+  "start": 0.12,
+  "end": 1.07,
+  "frase": 1
+ },
+ {
+  "text": "vs",
+  "start": 1.08,
+  "end": 1.224,
+  "frase": 1
+ },
+ {
+  "text": "realidad:",
+  "start": 1.234,
+  "end": 2.07,
+  "frase": 1
+ },
+ {
+  "text": "tu",
+  "start": 2.08,
+  "end": 2.2,
+  "frase": 1
+ },
+ {
+  "text": "primera",
+  "start": 2.21,
+  "end": 2.671,
+  "frase": 1
+ },
+ {
+  "text": "vez",
+  "start": 2.681,
+  "end": 2.917,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 2.927,
+  "end": 3.03,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 3.04,
+  "end": 3.11,
+  "frase": 1
+ },
+ {
+  "text": "cinta",
+  "start": 3.12,
+  "end": 3.481,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 3.491,
+  "end": 3.59,
+  "frase": 1
+ },
+ {
+  "text": "correr.",
+  "start": 3.6,
+  "end": 3.96,
+  "frase": 1
+ },
+ {
+  "text": "Expectativa:",
+  "start": 4.2,
+  "end": 5.12,
+  "frase": 2
+ },
+ {
+  "text": "corro",
+  "start": 5.13,
+  "end": 5.36,
+  "frase": 2
+ },
+ {
+  "text": "como",
+  "start": 5.37,
+  "end": 5.56,
+  "frase": 2
+ },
+ {
+  "text": "en",
+  "start": 5.57,
+  "end": 5.64,
+  "frase": 2
+ },
+ {
+  "text": "las",
+  "start": 5.65,
+  "end": 5.789,
+  "frase": 2
+ },
+ {
+  "text": "películas…",
+  "start": 5.799,
+  "end": 6.441,
+  "frase": 2
+ },
+ {
+  "text": "con",
+  "start": 6.451,
+  "end": 6.621,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 6.631,
+  "end": 6.79,
+  "frase": 2
+ },
+ {
+  "text": "pelo",
+  "start": 6.8,
+  "end": 7.058,
+  "frase": 2
+ },
+ {
+  "text": "al",
+  "start": 7.068,
+  "end": 7.178,
+  "frase": 2
+ },
+ {
+  "text": "viento.",
+  "start": 7.188,
+  "end": 7.63,
+  "frase": 2
+ },
+ {
+  "text": "Realidad:",
+  "start": 7.87,
+  "end": 8.557,
+  "frase": 3
+ },
+ {
+  "text": "le",
+  "start": 8.567,
+  "end": 8.689,
+  "frase": 3
+ },
+ {
+  "text": "doy",
+  "start": 8.699,
+  "end": 8.964,
+  "frase": 3
+ },
+ {
+  "text": "al",
+  "start": 8.974,
+  "end": 9.097,
+  "frase": 3
+ },
+ {
+  "text": "botón",
+  "start": 9.107,
+  "end": 9.416,
+  "frase": 3
+ },
+ {
+  "text": "de",
+  "start": 9.426,
+  "end": 9.538,
+  "frase": 3
+ },
+ {
+  "text": "más…",
+  "start": 9.548,
+  "end": 9.793,
+  "frase": 3
+ },
+ {
+  "text": "y",
+  "start": 9.803,
+  "end": 9.93,
+  "frase": 3
+ },
+ {
+  "text": "salgo",
+  "start": 9.94,
+  "end": 10.273,
+  "frase": 3
+ },
+ {
+  "text": "disparado",
+  "start": 10.283,
+  "end": 10.856,
+  "frase": 3
+ },
+ {
+  "text": "hacia",
+  "start": 10.866,
+  "end": 11.16,
+  "frase": 3
+ },
+ {
+  "text": "atrás.",
+  "start": 11.17,
+  "end": 11.508,
+  "frase": 3
+ },
+ {
+  "text": "Expectativa:",
+  "start": 11.748,
+  "end": 12.52,
+  "frase": 4
+ },
+ {
+  "text": "sprint",
+  "start": 12.53,
+  "end": 12.85,
+  "frase": 4
+ },
+ {
+  "text": "final…",
+  "start": 12.86,
+  "end": 13.35,
+  "frase": 4
+ },
+ {
+  "text": "con",
+  "start": 13.36,
+  "end": 13.515,
+  "frase": 4
+ },
+ {
+  "text": "música",
+  "start": 13.525,
+  "end": 13.997,
+  "frase": 4
+ },
+ {
+  "text": "épica.",
+  "start": 14.007,
+  "end": 14.458,
+  "frase": 4
+ },
+ {
+  "text": "Realidad:",
+  "start": 14.698,
+  "end": 15.318,
+  "frase": 5
+ },
+ {
+  "text": "diez",
+  "start": 15.328,
+  "end": 15.58,
+  "frase": 5
+ },
+ {
+  "text": "minutos",
+  "start": 15.59,
+  "end": 16.064,
+  "frase": 5
+ },
+ {
+  "text": "andando…",
+  "start": 16.074,
+  "end": 16.578,
+  "frase": 5
+ },
+ {
+  "text": "y",
+  "start": 16.588,
+  "end": 16.73,
+  "frase": 5
+ },
+ {
+  "text": "agarrado",
+  "start": 16.74,
+  "end": 17.248,
+  "frase": 5
+ },
+ {
+  "text": "a",
+  "start": 17.258,
+  "end": 17.32,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 17.33,
+  "end": 17.45,
+  "frase": 5
+ },
+ {
+  "text": "barra.",
+  "start": 17.46,
+  "end": 17.768,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 18.008,
+  "end": 18.622,
+  "frase": 6
+ },
+ {
+  "text": "empieza",
+  "start": 18.632,
+  "end": 19.042,
+  "frase": 6
+ },
+ {
+  "text": "despacio…",
+  "start": 19.052,
+  "end": 19.82,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 19.83,
+  "end": 19.9,
+  "frase": 6
+ },
+ {
+  "text": "sube",
+  "start": 19.91,
+  "end": 20.167,
+  "frase": 6
+ },
+ {
+  "text": "la",
+  "start": 20.177,
+  "end": 20.282,
+  "frase": 6
+ },
+ {
+  "text": "velocidad",
+  "start": 20.292,
+  "end": 20.93,
+  "frase": 6
+ },
+ {
+  "text": "poco",
+  "start": 20.94,
+  "end": 21.169,
+  "frase": 6
+ },
+ {
+  "text": "a",
+  "start": 21.179,
+  "end": 21.24,
+  "frase": 6
+ },
+ {
+  "text": "poco.",
+  "start": 21.25,
+  "end": 21.588,
+  "frase": 6
+ },
+ {
+  "text": "¿Cuál",
+  "start": 21.828,
+  "end": 22.02,
+  "frase": 7
+ },
+ {
+  "text": "fue",
+  "start": 22.03,
+  "end": 22.31,
+  "frase": 7
+ },
+ {
+  "text": "tu",
+  "start": 22.32,
+  "end": 22.46,
+  "frase": 7
+ },
+ {
+  "text": "primera",
+  "start": 22.47,
+  "end": 22.91,
+  "frase": 7
+ },
+ {
+  "text": "máquina?",
+  "start": 22.92,
+  "end": 23.47,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 23.48,
+  "end": 24.058,
+  "frase": 7
+ }
+]

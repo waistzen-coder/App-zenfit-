@@ -57,6 +57,7 @@
       sinGafas: rangos(a.sinGafas), // se quita las gafas de sol (EP.ropa: { quien: { gafasSol: true } })
       sinPasos: rangos(a.sinPasos), // se desplaza sin mover las piernas al paso (saltos a la pata coja, deslizarse…)
       trota: rangos(a.trota),
+      anda: rangos(a.anda), // andar en el sitio (en la cinta): como «trota», pero andando
       bici: a.bici ? { x: a.bici[0], y: a.bici[1], r: a.bici[2] } : null,
       pedal: rangos(a.pedal),
       cadencia: resolver(a.cadencia),
@@ -71,6 +72,8 @@
     const x = Kd(t, A.x, 0);
     let v = A.x.length ? vel(A.x, t) : 0;
     const trota = dentro(A.trota, t);
+    const anda = !trota && dentro(A.anda, t);
+    if (anda) v = 300;
     if (trota) v = 650;
     if (dentro(A.sinPasos, t)) v = 0;
     const mi = ultimo(A.mira, t);
@@ -78,7 +81,7 @@
     const ge = ultimo(A.gesto, t);
     return {
       x, y: Kd(t, A.y, SUELO), s: A.s, face: fa ? fa[1] : 1, m: Kd(t, A.mK, A.m), mp: A.piernas, v,
-      fase: trota ? t * 9 : 0, correr: trota || Math.abs(v) > 700,
+      fase: trota ? t * 9 : anda ? t * 4.6 : 0, correr: trota || Math.abs(v) > 700,
       pose: A.pose.length ? K(t, A.pose) : POSES.reposo, gesto: GESTOS[ge ? ge[1] : "neutro"],
       habla: dentro(A.habla, t), mx: mi ? mi[1] : 0.6, my: mi ? mi[2] ?? 0 : 0,
       temblor: Kd(t, A.temblor, 0), ojos: Kd(t, A.ojos, 1), globo: Kd(t, A.globo, 0), lean: Kd(t, A.lean, 0), gira: Kd(t, A.gira, 0),

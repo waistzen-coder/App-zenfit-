@@ -1,0 +1,209 @@
+{
+  "duracion": 24.6,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27,
+    "curva": [
+      [
+        0,
+        -26
+      ],
+      [
+        11.728,
+        -26
+      ],
+      [
+        12.048,
+        -18
+      ],
+      [
+        14.678,
+        -18
+      ],
+      [
+        14.898,
+        -28
+      ],
+      [
+        18.008,
+        -28
+      ],
+      [
+        18.408,
+        -26
+      ]
+    ]
+  },
+  "efectos": [
+    {
+      "t": 2.08,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "primera vez",
+      "dur": null
+    },
+    {
+      "t": 4.2,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 7.87,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 11.748,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 14.698,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 5.13,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -16,
+      "que": "corro",
+      "dur": null
+    },
+    {
+      "t": 6.451,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -16,
+      "que": "el pelo al viento",
+      "dur": null
+    },
+    {
+      "t": 9.548,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -10,
+      "que": "el botón de más",
+      "dur": null
+    },
+    {
+      "t": 9.94,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -12,
+      "que": "sale disparado",
+      "dur": null
+    },
+    {
+      "t": 11.22,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -12,
+      "que": "aterriza",
+      "dur": null
+    },
+    {
+      "t": 12.53,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "sprint",
+      "dur": null
+    },
+    {
+      "t": 13.575,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -14,
+      "que": "música épica",
+      "dur": null
+    },
+    {
+      "t": 15.328,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "diez minutos",
+      "dur": null
+    },
+    {
+      "t": 16.74,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "agarrado",
+      "dur": null
+    },
+    {
+      "t": 18.008,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 18.632,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 19.91,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 21.528,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 23.58,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 23.73,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "tu": 2.08,
+    "e1": 4.2,
+    "corro": 5.13,
+    "con1": 6.451,
+    "viento": 7.188,
+    "r1": 7.87,
+    "doy": 8.699,
+    "boton": 9.107,
+    "mas": 9.548,
+    "y1": 9.803,
+    "salgo": 9.94,
+    "atras": 11.17,
+    "e2": 11.748,
+    "sprint": 12.53,
+    "con2": 13.36,
+    "musica": 13.525,
+    "r2": 14.698,
+    "diez": 15.328,
+    "y2": 16.588,
+    "agarrado": 16.74,
+    "consejo": 18.008,
+    "empieza": 18.632,
+    "sube": 19.91,
+    "cual": 21.828,
+    "comenta": 23.48,
+    "fin": 24.058
+  }
+}

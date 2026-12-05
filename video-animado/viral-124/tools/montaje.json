@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Expectativa vs realidad: tu primera vez en la cinta de correr.",
+   "inicio": 0.12,
+   "fin": 3.96
+  },
+  {
+   "n": 2,
+   "texto": "Expectativa: corro como en las películas… con el pelo al viento.",
+   "inicio": 4.2,
+   "fin": 7.63
+  },
+  {
+   "n": 3,
+   "texto": "Realidad: le doy al botón de más… y salgo disparado hacia atrás.",
+   "inicio": 7.87,
+   "fin": 11.508
+  },
+  {
+   "n": 4,
+   "texto": "Expectativa: sprint final… con música épica.",
+   "inicio": 11.748,
+   "fin": 14.458
+  },
+  {
+   "n": 5,
+   "texto": "Realidad: diez minutos andando… y agarrado a la barra.",
+   "inicio": 14.698,
+   "fin": 17.768
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: empieza despacio… y sube la velocidad poco a poco.",
+   "inicio": 18.008,
+   "fin": 21.588
+  },
+  {
+   "n": 7,
+   "texto": "¿Cuál fue tu primera máquina? Comenta.",
+   "inicio": 21.828,
+   "fin": 24.058
+  }
+ ],
+ "duracion": 24.608
+}
