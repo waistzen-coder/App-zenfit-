@@ -1,0 +1,234 @@
+{
+  "duracion": 20,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27,
+    "curva": [
+      [
+        0,
+        -26
+      ],
+      [
+        3.487,
+        -26
+      ],
+      [
+        3.707,
+        -22
+      ],
+      [
+        6.737,
+        -22
+      ],
+      [
+        7.057,
+        -30
+      ],
+      [
+        10.651,
+        -30
+      ],
+      [
+        10.871,
+        -18
+      ],
+      [
+        14.059,
+        -18
+      ],
+      [
+        14.379,
+        -28
+      ],
+      [
+        17.14,
+        -28
+      ],
+      [
+        17.54,
+        -26
+      ]
+    ]
+  },
+  "efectos": [
+    {
+      "t": 0.12,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -14,
+      "que": "anteriormente",
+      "dur": null
+    },
+    {
+      "t": 4.601,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 9.441,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 10.671,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 14.079,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 1.902,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "estatuas y empate",
+      "dur": null
+    },
+    {
+      "t": 4.14,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -13,
+      "que": "¡karaoke!",
+      "dur": null
+    },
+    {
+      "t": 6.171,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -14,
+      "que": "el whey",
+      "dur": null
+    },
+    {
+      "t": 6.757,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "coge el micro",
+      "dur": null
+    },
+    {
+      "t": 7.619,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -17,
+      "que": "respira hondo",
+      "dur": null
+    },
+    {
+      "t": 8.534,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -12,
+      "que": "desafina",
+      "dur": null
+    },
+    {
+      "t": 8.834,
+      "archivo": "assets/sfx/crujido.mp3",
+      "db": -15,
+      "que": "desafina",
+      "dur": null
+    },
+    {
+      "t": 9.441,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "¡subid!",
+      "dur": null
+    },
+    {
+      "t": 12.61,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -14,
+      "que": "tiembla el armario",
+      "dur": 1
+    },
+    {
+      "t": 13.409,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -16,
+      "que": "todo el armario",
+      "dur": null
+    },
+    {
+      "t": 14.681,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -13,
+      "que": "¡yo!",
+      "dur": null
+    },
+    {
+      "t": 15.398,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -15,
+      "que": "una nota",
+      "dur": null
+    },
+    {
+      "t": 16.16,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "bien afinada",
+      "dur": null
+    },
+    {
+      "t": 16.84,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 18.99,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 19.14,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "anteriormente": 0.12,
+    "estatuas": 1.902,
+    "hoy": 3.507,
+    "karaoke": 4.09,
+    "y2": 4.601,
+    "primero": 4.99,
+    "whey": 6.171,
+    "coge": 6.757,
+    "respira": 7.619,
+    "y3": 8.461,
+    "desafina": 8.534,
+    "subid": 9.441,
+    "volumen": 9.915,
+    "el6": 10.671,
+    "canta": 11.36,
+    "que1": 12.47,
+    "tiembla": 12.61,
+    "armario2": 13.409,
+    "y4": 14.079,
+    "gana": 14.394,
+    "yo": 14.631,
+    "una": 14.86,
+    "nota": 15.398,
+    "y5": 15.76,
+    "afinada": 16.16,
+    "pasa": 17.14,
+    "comenta": 18.89,
+    "fin": 19.443
+  }
+}

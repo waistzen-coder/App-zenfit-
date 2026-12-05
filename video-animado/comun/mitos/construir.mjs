@@ -422,6 +422,8 @@ export async function construir(RAIZ, EP) {
           vaso: vasoSVG(false),
           // vaso de leche: el mismo vaso, con leche
           vasoLeche: vasoSVG(false).replace("#B9DDF5", "#FAFAF5"),
+          // micro de karaoke en su pie (origen abajo en el centro, 300 de alto); el micro mira a la izquierda
+          micro: `<ellipse cx="0" cy="-8" rx="62" ry="14" fill="#111317"/><rect x="-7" y="-236" width="14" height="230" rx="7" fill="#6B7280"/><g transform="translate(0 -244) rotate(-35)"><rect x="-13" y="0" width="26" height="74" rx="10" fill="#1F2937"/><ellipse cx="0" cy="-10" rx="28" ry="32" fill="#C9CED6" stroke="#6B7280" stroke-width="5"/><path d="M-20 -22 H20 M-26 -8 H26 M-20 6 H20" stroke="#6B7280" stroke-width="4"/></g>`,
           vasoArena: vasoSVG(true),
           // altavoz portátil con asa (se coge como la bolsa: el asa llega a y −40; el cuerpo, de 0 a 130)
           altavoz: `<path d="M-30 0 Q-30 -40 0 -40 Q30 -40 30 0" stroke="#1A1C20" stroke-width="8" fill="none"/><rect x="-60" y="0" width="120" height="130" rx="18" fill="#111317"/><circle cx="0" cy="46" r="30" fill="#2A2E35" stroke="#4B5563" stroke-width="5"/><circle cx="0" cy="46" r="11" fill="#6B7280"/><circle cx="0" cy="102" r="16" fill="#2A2E35" stroke="#4B5563" stroke-width="4"/><rect x="-46" y="8" width="22" height="6" rx="3" fill="#22D3EE"/>`,
@@ -648,6 +650,25 @@ export async function construir(RAIZ, EP) {
             <rect id="o${o.i}-pa" x="-100" y="16" width="200" height="0" fill="${c}"/>
             <rect id="o${o.i}-cejaL" x="-96" y="2" width="52" height="11" rx="5" fill="${cs}"/><rect id="o${o.i}-cejaR" x="44" y="2" width="52" height="11" rx="5" fill="${cs}"/>
             <ellipse id="o${o.i}-boca" cx="0" cy="94" rx="30" ry="4" fill="#0B1533"/>
+          </g></g>
+        </g></g></g>`;
+      }
+      case "fitball": {
+        // fitball (pelota grande de entrenar) con cara (o.y = suelo; o.r = radio, 100 por defecto); misma cara y
+        // animación que el rodillo. Al rodar (xk + rot) gira sobre su centro (pivote = radio)
+        const c = o.color || "#8B5CF6", cs = o.colorOscuro || "#5B21B6", R = o.r || 100, k = R / 100;
+        return `<g id="o${o.i}" opacity="0"><g id="o${o.i}-mov"><g transform="translate(${o.x} ${o.y}) scale(${o.s || 1})">
+          <ellipse cx="0" cy="0" rx="${R * 0.9}" ry="${R * 0.1}" fill="#000" opacity="0.25"/>
+          <circle cx="0" cy="${-R}" r="${R}" fill="${c}"/>
+          <path d="M${-R * 0.98} ${-R * 1.12} Q0 ${-R * 0.7} ${R * 0.98} ${-R * 1.12}" stroke="${cs}" stroke-width="${6 * k}" fill="none" opacity="0.6"/>
+          <ellipse cx="${-R * 0.42}" cy="${-R * 1.55}" rx="${R * 0.3}" ry="${R * 0.16}" fill="#fff" opacity="0.28" transform="rotate(-30 ${-R * 0.42} ${-R * 1.55})"/>
+          <path d="M${-R * 0.7} ${-R * 0.25} Q0 ${R * 0.05} ${R * 0.7} ${-R * 0.25}" stroke="#000" stroke-width="${10 * k}" fill="none" opacity="0.15"/>
+          <g transform="translate(0 ${-R * 1.5}) scale(${0.7 * k})"><g id="o${o.i}-pad">
+            <circle cx="-62" cy="46" r="26" fill="#fff"/><circle cx="62" cy="46" r="26" fill="#fff"/>
+            <circle id="o${o.i}-pL" cx="-62" cy="48" r="12" fill="#111317"/><circle id="o${o.i}-pR" cx="62" cy="48" r="12" fill="#111317"/>
+            <rect id="o${o.i}-pa" x="-92" y="18" width="184" height="0" fill="${c}"/>
+            <rect id="o${o.i}-cejaL" x="-88" y="4" width="52" height="11" rx="5" fill="${cs}"/><rect id="o${o.i}-cejaR" x="36" y="4" width="52" height="11" rx="5" fill="${cs}"/>
+            <ellipse id="o${o.i}-boca" cx="0" cy="96" rx="30" ry="4" fill="#2E1065"/>
           </g></g>
         </g></g></g>`;
       }

@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Anteriormente, en El Armario: estatuas… y otro empate.",
+   "inicio": 0.12,
+   "fin": 3.267
+  },
+  {
+   "n": 2,
+   "texto": "Hoy: ¡noche de karaoke! Y el primero en cantar… es el whey.",
+   "inicio": 3.507,
+   "fin": 6.517
+  },
+  {
+   "n": 3,
+   "texto": "Coge el micro, respira hondo… y desafina.",
+   "inicio": 6.757,
+   "fin": 9.201
+  },
+  {
+   "n": 4,
+   "texto": "¡Subid el volumen!",
+   "inicio": 9.441,
+   "fin": 10.431
+  },
+  {
+   "n": 5,
+   "texto": "El pre-entreno canta tan fuerte… que tiembla todo el armario.",
+   "inicio": 10.671,
+   "fin": 13.839
+  },
+  {
+   "n": 6,
+   "texto": "¿Y quién gana? ¡Yo! Una sola nota… y bien afinada.",
+   "inicio": 14.079,
+   "fin": 16.759
+  },
+  {
+   "n": 7,
+   "texto": "¿Qué pasa en el capítulo veinticinco? Comenta.",
+   "inicio": 16.999,
+   "fin": 19.443
+  }
+ ],
+ "duracion": 19.993
+}
