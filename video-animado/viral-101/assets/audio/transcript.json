@@ -1,0 +1,350 @@
+[
+ {
+  "text": "Tipos",
+  "start": 0.12,
+  "end": 0.464,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.474,
+  "end": 0.586,
+  "frase": 1
+ },
+ {
+  "text": "gente",
+  "start": 0.596,
+  "end": 0.917,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 0.927,
+  "end": 1.123,
+  "frase": 1
+ },
+ {
+  "text": "gym,",
+  "start": 1.133,
+  "end": 1.596,
+  "frase": 1
+ },
+ {
+  "text": "número",
+  "start": 1.606,
+  "end": 2.013,
+  "frase": 1
+ },
+ {
+  "text": "veintiuno:",
+  "start": 2.023,
+  "end": 3.08,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 3.09,
+  "end": 3.15,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 3.16,
+  "end": 3.23,
+  "frase": 1
+ },
+ {
+  "text": "cuenta",
+  "start": 3.24,
+  "end": 3.704,
+  "frase": 1
+ },
+ {
+  "text": "las",
+  "start": 3.714,
+  "end": 3.888,
+  "frase": 1
+ },
+ {
+  "text": "repeticiones",
+  "start": 3.897,
+  "end": 4.647,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 4.657,
+  "end": 4.788,
+  "frase": 1
+ },
+ {
+  "text": "voz",
+  "start": 4.798,
+  "end": 5.023,
+  "frase": 1
+ },
+ {
+  "text": "alta.",
+  "start": 5.033,
+  "end": 5.46,
+  "frase": 1
+ },
+ {
+  "text": "Observen",
+  "start": 5.7,
+  "end": 6.18,
+  "frase": 2
+ },
+ {
+  "text": "al",
+  "start": 6.19,
+  "end": 6.307,
+  "frase": 2
+ },
+ {
+  "text": "ejemplar.",
+  "start": 6.317,
+  "end": 7.09,
+  "frase": 2
+ },
+ {
+  "text": "Coge",
+  "start": 7.1,
+  "end": 7.275,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 7.285,
+  "end": 7.421,
+  "frase": 2
+ },
+ {
+  "text": "mancuerna…",
+  "start": 7.431,
+  "end": 8.078,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 8.088,
+  "end": 8.227,
+  "frase": 2
+ },
+ {
+  "text": "empieza.",
+  "start": 8.237,
+  "end": 8.82,
+  "frase": 2
+ },
+ {
+  "text": "¡Uno!",
+  "start": 9.06,
+  "end": 9.288,
+  "frase": 3
+ },
+ {
+  "text": "¡Dos!",
+  "start": 9.298,
+  "end": 9.548,
+  "frase": 3
+ },
+ {
+  "text": "¡Tres!…",
+  "start": 9.558,
+  "end": 9.9,
+  "frase": 3
+ },
+ {
+  "text": "¡Ocho!",
+  "start": 9.91,
+  "end": 10.118,
+  "frase": 3
+ },
+ {
+  "text": "¡Nueve!",
+  "start": 10.128,
+  "end": 10.569,
+  "frase": 3
+ },
+ {
+  "text": "¡Diez!",
+  "start": 10.579,
+  "end": 11.05,
+  "frase": 3
+ },
+ {
+  "text": "Del",
+  "start": 11.29,
+  "end": 11.51,
+  "frase": 4
+ },
+ {
+  "text": "tres",
+  "start": 11.52,
+  "end": 11.847,
+  "frase": 4
+ },
+ {
+  "text": "al",
+  "start": 11.857,
+  "end": 12.034,
+  "frase": 4
+ },
+ {
+  "text": "ocho…",
+  "start": 12.044,
+  "end": 12.327,
+  "frase": 4
+ },
+ {
+  "text": "se",
+  "start": 12.337,
+  "end": 12.549,
+  "frase": 4
+ },
+ {
+  "text": "los",
+  "start": 12.559,
+  "end": 12.843,
+  "frase": 4
+ },
+ {
+  "text": "ha",
+  "start": 12.853,
+  "end": 12.93,
+  "frase": 4
+ },
+ {
+  "text": "saltado.",
+  "start": 12.94,
+  "end": 13.63,
+  "frase": 4
+ },
+ {
+  "text": "Y",
+  "start": 13.87,
+  "end": 13.944,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 13.954,
+  "end": 14.096,
+  "frase": 5
+ },
+ {
+  "text": "de",
+  "start": 14.106,
+  "end": 14.326,
+  "frase": 5
+ },
+ {
+  "text": "al",
+  "start": 14.336,
+  "end": 14.478,
+  "frase": 5
+ },
+ {
+  "text": "lado…",
+  "start": 14.488,
+  "end": 14.87,
+  "frase": 5
+ },
+ {
+  "text": "ha",
+  "start": 14.88,
+  "end": 15.04,
+  "frase": 5
+ },
+ {
+  "text": "perdido",
+  "start": 15.05,
+  "end": 15.429,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 15.439,
+  "end": 15.61,
+  "frase": 5
+ },
+ {
+  "text": "cuenta.",
+  "start": 15.62,
+  "end": 16.1,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 16.34,
+  "end": 17.03,
+  "frase": 6
+ },
+ {
+  "text": "cuenta",
+  "start": 17.04,
+  "end": 17.37,
+  "frase": 6
+ },
+ {
+  "text": "por",
+  "start": 17.38,
+  "end": 17.54,
+  "frase": 6
+ },
+ {
+  "text": "dentro…",
+  "start": 17.55,
+  "end": 18.08,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 18.09,
+  "end": 18.21,
+  "frase": 6
+ },
+ {
+  "text": "cada",
+  "start": 18.22,
+  "end": 18.48,
+  "frase": 6
+ },
+ {
+  "text": "repetición,",
+  "start": 18.49,
+  "end": 19.38,
+  "frase": 6
+ },
+ {
+  "text": "completa.",
+  "start": 19.39,
+  "end": 19.82,
+  "frase": 6
+ },
+ {
+  "text": "¿Conoces",
+  "start": 20.06,
+  "end": 20.555,
+  "frase": 7
+ },
+ {
+  "text": "a",
+  "start": 20.565,
+  "end": 20.727,
+  "frase": 7
+ },
+ {
+  "text": "alguno?",
+  "start": 20.737,
+  "end": 21.22,
+  "frase": 7
+ },
+ {
+  "text": "Etiquétalo.",
+  "start": 21.23,
+  "end": 21.99,
+  "frase": 7
+ }
+]

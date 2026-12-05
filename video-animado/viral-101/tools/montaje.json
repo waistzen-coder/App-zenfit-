@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym, número veintiuno: el que cuenta las repeticiones en voz alta.",
+   "inicio": 0.12,
+   "fin": 5.46
+  },
+  {
+   "n": 2,
+   "texto": "Observen al ejemplar. Coge la mancuerna… y empieza.",
+   "inicio": 5.7,
+   "fin": 8.82
+  },
+  {
+   "n": 3,
+   "texto": "¡Uno! ¡Dos! ¡Tres!… ¡Ocho! ¡Nueve! ¡Diez!",
+   "inicio": 9.06,
+   "fin": 11.05
+  },
+  {
+   "n": 4,
+   "texto": "Del tres al ocho… se los ha saltado.",
+   "inicio": 11.29,
+   "fin": 13.63
+  },
+  {
+   "n": 5,
+   "texto": "Y la de al lado… ha perdido la cuenta.",
+   "inicio": 13.87,
+   "fin": 16.1
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: cuenta por dentro… y cada repetición, completa.",
+   "inicio": 16.34,
+   "fin": 19.82
+  },
+  {
+   "n": 7,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 20.06,
+   "fin": 21.99
+  }
+ ],
+ "duracion": 22.54
+}
