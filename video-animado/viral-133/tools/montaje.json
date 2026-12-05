@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "POV: eres el disco de veinte kilos.",
+   "inicio": 0.12,
+   "fin": 2.255
+  },
+  {
+   "n": 2,
+   "texto": "Alguien me usa para su sentadilla… y me deja tirado en el suelo.",
+   "inicio": 2.495,
+   "fin": 6.005
+  },
+  {
+   "n": 3,
+   "texto": "Mi sitio está ahí, en el soporte. A dos metros.",
+   "inicio": 6.245,
+   "fin": 8.835
+  },
+  {
+   "n": 4,
+   "texto": "¡Que estoy aquí abajo!",
+   "inicio": 9.075,
+   "fin": 10.474
+  },
+  {
+   "n": 5,
+   "texto": "Pasa uno… me mira… y se va.",
+   "inicio": 10.714,
+   "fin": 12.554
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: al acabar, recoge los discos… cada uno a su sitio.",
+   "inicio": 12.794,
+   "fin": 16.204
+  },
+  {
+   "n": 7,
+   "texto": "¿Tú los recoges siempre? Comenta.",
+   "inicio": 16.444,
+   "fin": 18.334
+  }
+ ],
+ "duracion": 18.884
+}

@@ -32,7 +32,7 @@
       ant: 102 + 6 * m,
       aw: 25 + 48 * m,
       fw: 22 + 32 * m,
-      mano: 16 + 8 * m,
+      mano: (16 + 8 * m) * (p.guantes ? 2.3 : 1), // con guantes de boxeo (EP.ropa: { quien: { guantes: "#color" } }), puños grandes
       lw: 34 + 28 * mpi,
       sw: 29 + 17 * mpi,
       cw: 30 + 40 * m,

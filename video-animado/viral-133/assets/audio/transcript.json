@@ -1,0 +1,344 @@
+[
+ {
+  "text": "POV:",
+  "start": 0.12,
+  "end": 0.481,
+  "frase": 1
+ },
+ {
+  "text": "eres",
+  "start": 0.491,
+  "end": 0.732,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 0.742,
+  "end": 0.873,
+  "frase": 1
+ },
+ {
+  "text": "disco",
+  "start": 0.883,
+  "end": 1.229,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 1.239,
+  "end": 1.35,
+  "frase": 1
+ },
+ {
+  "text": "veinte",
+  "start": 1.36,
+  "end": 1.77,
+  "frase": 1
+ },
+ {
+  "text": "kilos.",
+  "start": 1.78,
+  "end": 2.255,
+  "frase": 1
+ },
+ {
+  "text": "Alguien",
+  "start": 2.495,
+  "end": 2.848,
+  "frase": 2
+ },
+ {
+  "text": "me",
+  "start": 2.858,
+  "end": 3.045,
+  "frase": 2
+ },
+ {
+  "text": "usa",
+  "start": 3.055,
+  "end": 3.32,
+  "frase": 2
+ },
+ {
+  "text": "para",
+  "start": 3.33,
+  "end": 3.47,
+  "frase": 2
+ },
+ {
+  "text": "su",
+  "start": 3.48,
+  "end": 3.6,
+  "frase": 2
+ },
+ {
+  "text": "sentadilla…",
+  "start": 3.61,
+  "end": 4.46,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 4.47,
+  "end": 4.53,
+  "frase": 2
+ },
+ {
+  "text": "me",
+  "start": 4.54,
+  "end": 4.677,
+  "frase": 2
+ },
+ {
+  "text": "deja",
+  "start": 4.687,
+  "end": 5.03,
+  "frase": 2
+ },
+ {
+  "text": "tirado",
+  "start": 5.04,
+  "end": 5.385,
+  "frase": 2
+ },
+ {
+  "text": "en",
+  "start": 5.395,
+  "end": 5.501,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 5.511,
+  "end": 5.58,
+  "frase": 2
+ },
+ {
+  "text": "suelo.",
+  "start": 5.59,
+  "end": 6.005,
+  "frase": 2
+ },
+ {
+  "text": "Mi",
+  "start": 6.245,
+  "end": 6.34,
+  "frase": 3
+ },
+ {
+  "text": "sitio",
+  "start": 6.35,
+  "end": 6.681,
+  "frase": 3
+ },
+ {
+  "text": "está",
+  "start": 6.691,
+  "end": 6.81,
+  "frase": 3
+ },
+ {
+  "text": "ahí,",
+  "start": 6.82,
+  "end": 7.117,
+  "frase": 3
+ },
+ {
+  "text": "en",
+  "start": 7.127,
+  "end": 7.223,
+  "frase": 3
+ },
+ {
+  "text": "el",
+  "start": 7.233,
+  "end": 7.32,
+  "frase": 3
+ },
+ {
+  "text": "soporte.",
+  "start": 7.33,
+  "end": 7.97,
+  "frase": 3
+ },
+ {
+  "text": "A",
+  "start": 7.98,
+  "end": 8.071,
+  "frase": 3
+ },
+ {
+  "text": "dos",
+  "start": 8.081,
+  "end": 8.313,
+  "frase": 3
+ },
+ {
+  "text": "metros.",
+  "start": 8.323,
+  "end": 8.835,
+  "frase": 3
+ },
+ {
+  "text": "¡Que",
+  "start": 9.075,
+  "end": 9.227,
+  "frase": 4
+ },
+ {
+  "text": "estoy",
+  "start": 9.237,
+  "end": 9.636,
+  "frase": 4
+ },
+ {
+  "text": "aquí",
+  "start": 9.646,
+  "end": 9.96,
+  "frase": 4
+ },
+ {
+  "text": "abajo!",
+  "start": 9.97,
+  "end": 10.474,
+  "frase": 4
+ },
+ {
+  "text": "Pasa",
+  "start": 10.714,
+  "end": 11.117,
+  "frase": 5
+ },
+ {
+  "text": "uno…",
+  "start": 11.127,
+  "end": 11.381,
+  "frase": 5
+ },
+ {
+  "text": "me",
+  "start": 11.391,
+  "end": 11.551,
+  "frase": 5
+ },
+ {
+  "text": "mira…",
+  "start": 11.561,
+  "end": 11.954,
+  "frase": 5
+ },
+ {
+  "text": "y",
+  "start": 11.964,
+  "end": 12.04,
+  "frase": 5
+ },
+ {
+  "text": "se",
+  "start": 12.05,
+  "end": 12.278,
+  "frase": 5
+ },
+ {
+  "text": "va.",
+  "start": 12.288,
+  "end": 12.554,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 12.794,
+  "end": 13.38,
+  "frase": 6
+ },
+ {
+  "text": "al",
+  "start": 13.39,
+  "end": 13.484,
+  "frase": 6
+ },
+ {
+  "text": "acabar,",
+  "start": 13.494,
+  "end": 14.019,
+  "frase": 6
+ },
+ {
+  "text": "recoge",
+  "start": 14.029,
+  "end": 14.355,
+  "frase": 6
+ },
+ {
+  "text": "los",
+  "start": 14.365,
+  "end": 14.563,
+  "frase": 6
+ },
+ {
+  "text": "discos…",
+  "start": 14.573,
+  "end": 15.037,
+  "frase": 6
+ },
+ {
+  "text": "cada",
+  "start": 15.047,
+  "end": 15.322,
+  "frase": 6
+ },
+ {
+  "text": "uno",
+  "start": 15.332,
+  "end": 15.561,
+  "frase": 6
+ },
+ {
+  "text": "a",
+  "start": 15.571,
+  "end": 15.631,
+  "frase": 6
+ },
+ {
+  "text": "su",
+  "start": 15.641,
+  "end": 15.75,
+  "frase": 6
+ },
+ {
+  "text": "sitio.",
+  "start": 15.76,
+  "end": 16.204,
+  "frase": 6
+ },
+ {
+  "text": "¿Tú",
+  "start": 16.444,
+  "end": 16.57,
+  "frase": 7
+ },
+ {
+  "text": "los",
+  "start": 16.58,
+  "end": 16.789,
+  "frase": 7
+ },
+ {
+  "text": "recoges",
+  "start": 16.799,
+  "end": 17.18,
+  "frase": 7
+ },
+ {
+  "text": "siempre?",
+  "start": 17.19,
+  "end": 17.73,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 17.74,
+  "end": 18.334,
+  "frase": 7
+ }
+]

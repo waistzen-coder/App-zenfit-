@@ -306,7 +306,7 @@ export async function construir(RAIZ, EP) {
     const pierna = (lado) =>
       `<g id="${id}-pierna${lado}"><path id="${id}-muslo${lado}" fill="${p.pantalon}"/><g id="${id}-esp${lado}"><path id="${id}-tibia${lado}" fill="${tib}"/>${zap(lado)}</g></g>`;
     const brazo = (lado) =>
-      `<g id="${id}-brazo${lado}"><path id="${id}-hum${lado}" fill="${brazoCol}"/>${p.sinMangas ? "" : `<path id="${id}-manga${lado}" fill="${p.ropa}"/>`}<g id="${id}-ant${lado}"><path id="${id}-rad${lado}" fill="${p.mangaLarga ? p.ropa : p.piel}"/><circle id="${id}-mano${lado}" fill="${p.piel}"/></g></g>`;
+      `<g id="${id}-brazo${lado}"><path id="${id}-hum${lado}" fill="${brazoCol}"/>${p.sinMangas ? "" : `<path id="${id}-manga${lado}" fill="${p.ropa}"/>`}<g id="${id}-ant${lado}"><path id="${id}-rad${lado}" fill="${p.mangaLarga ? p.ropa : p.piel}"/><circle id="${id}-mano${lado}" fill="${p.guantes || p.piel}"${p.guantes ? ` stroke="${oscurece(p.guantes, 0.7)}" stroke-width="6"` : ""}/></g></g>`;
     const ojo = (lado) =>
       `<g id="${id}-ojo${lado}"><ellipse rx="13" ry="16" fill="#fff"/><circle id="${id}-pup${lado}" r="7.5" fill="#1B1B1F"/></g>`;
     const ceja = (lado) => `<g id="${id}-ceja${lado}"><rect x="-15" y="-4" width="30" height="9" rx="4.5" fill="${p.pelo}"/></g>`;
@@ -431,6 +431,9 @@ export async function construir(RAIZ, EP) {
           balda: `<rect x="-560" y="34" width="1120" height="14" fill="#000" opacity="0.18"/><path d="M-430 30 L-430 120 L-350 30 Z" fill="#8A5B3A"/><path d="M430 30 L430 120 L350 30 Z" fill="#8A5B3A"/><rect x="-550" y="0" width="1100" height="30" rx="6" fill="#B07A52"/><rect x="-550" y="24" width="1100" height="8" fill="#8A5B3A"/>`,
           // chancla suelta (origen abajo en el centro, de lado, la puntera a la derecha)
           chancla: `<rect x="-50" y="-11" width="100" height="11" rx="5" fill="#F59E0B"/><path d="M-50 -6 L50 -6" stroke="#B86E00" stroke-width="3"/><path d="M28 -11 Q12 -46 -10 -11" stroke="#B86E00" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M28 -11 Q30 -30 22 -36" stroke="#B86E00" stroke-width="7" fill="none" stroke-linecap="round"/>`,
+          // saco de boxeo colgado (origen = el enganche del techo; cadena de 120 y saco de 190 × 540 debajo). Con rot
+          // (grados) se balancea sobre el enganche: negativo, el saco se va a la derecha
+          saco: `<rect x="-70" y="-14" width="140" height="18" rx="6" fill="#1B2028"/>${[-46, 0, 46].map((dx) => `<line x1="0" y1="0" x2="${dx}" y2="120" stroke="#9AA3AD" stroke-width="7" stroke-linecap="round"/>`).join("")}<rect x="-70" y="112" width="140" height="22" rx="8" fill="#1B2028"/><rect x="-95" y="128" width="190" height="540" rx="44" fill="#C62828"/><rect x="-95" y="128" width="190" height="64" rx="30" fill="#1B2028"/><rect x="-95" y="604" width="190" height="64" rx="30" fill="#1B2028"/><rect x="-66" y="210" width="30" height="370" rx="15" fill="#fff" opacity="0.16"/><rect x="-95" y="380" width="190" height="16" fill="#8E1B1B" opacity="0.6"/>`,
           // vaso de zumo de naranja: el mismo vaso, naranja, con una rodaja en el borde
           vasoZumo: vasoSVG(false).replace("#B9DDF5", "#FFA62B").replace('opacity="0.85"', 'opacity="0.95"') +
             `<g transform="translate(-44 -172)"><path d="M-34 0 A34 34 0 0 1 34 0 Z" fill="#FFB547" stroke="#F08A00" stroke-width="6" stroke-linejoin="round"/>${[-50, -90, -130].map((a) => `<line x1="0" y1="-3" x2="${(26 * Math.cos((a * Math.PI) / 180)).toFixed(1)}" y2="${(26 * Math.sin((a * Math.PI) / 180)).toFixed(1)}" stroke="#FFE2A8" stroke-width="4"/>`).join("")}</g>`,
@@ -701,18 +704,19 @@ export async function construir(RAIZ, EP) {
       }
       case "discovivo": {
         // disco de pesas que habla, de frente (o.y = suelo; o.r = radio, 130 por defecto; o.kg = la etiqueta). La cara va
-        // encima del agujero; misma animación que el rodillo. Al rodar (xk + rot) gira sobre su centro (pivote = radio)
+        // encima del agujero; misma animación que el rodillo. Al rodar (xk + rot) gira sobre su centro (pivote = radio), pero la
+        // cara (o{i}-cara) gira al revés para quedarse siempre derecha
         const R = o.r || 130, c = o.color || "#2563EB", cs = o.colorOscuro || "#1E3A8A", k = R / 130;
         return `<g id="o${o.i}" opacity="0"><g id="o${o.i}-mov"><g transform="translate(${o.x} ${o.y}) scale(${o.s || 1})">
           <ellipse cx="0" cy="0" rx="${R * 0.7}" ry="${R * 0.09}" fill="#000" opacity="0.25"/>
           ${discoFrente(0, -R, R, c, cs, o.kg || "20 KG")}
-          <g transform="translate(0 ${-R - 0.55 * R - 46 * 0.7 * k}) scale(${0.7 * k})"><g id="o${o.i}-pad">
+          <g id="o${o.i}-cara"><g transform="translate(0 ${-R - 0.55 * R - 46 * 0.7 * k}) scale(${0.7 * k})"><g id="o${o.i}-pad">
             <circle cx="-70" cy="46" r="26" fill="#fff" stroke="${cs}" stroke-width="3"/><circle cx="70" cy="46" r="26" fill="#fff" stroke="${cs}" stroke-width="3"/>
             <circle id="o${o.i}-pL" cx="-70" cy="48" r="12" fill="#111317"/><circle id="o${o.i}-pR" cx="70" cy="48" r="12" fill="#111317"/>
             <rect id="o${o.i}-pa" x="-100" y="20" width="200" height="0" fill="${c}"/>
             <rect id="o${o.i}-cejaL" x="-94" y="8" width="48" height="10" rx="5" fill="${cs}"/><rect id="o${o.i}-cejaR" x="46" y="8" width="48" height="10" rx="5" fill="${cs}"/>
             <ellipse id="o${o.i}-boca" cx="0" cy="90" rx="26" ry="5" fill="#0B1533"/>
-          </g></g></g></g></g>`;
+          </g></g></g></g></g></g>`;
       }
       case "arbolDiscos": {
         // árbol de discos de frente (o.x = el poste, suelo en 1800). o.pegs = [[dx, y, kg, radio, color, oscuro]]; con kg

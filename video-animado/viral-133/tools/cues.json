@@ -1,0 +1,192 @@
+{
+  "duracion": 18.9,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.12,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -14,
+      "que": "POV",
+      "dur": null
+    },
+    {
+      "t": 2.495,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 6.245,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 9.075,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 10.714,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 3.455,
+      "archivo": "assets/sfx/crujido.mp3",
+      "db": -17,
+      "que": "la sentadilla",
+      "dur": null
+    },
+    {
+      "t": 4.52,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -14,
+      "que": "la barra al soporte",
+      "dur": null
+    },
+    {
+      "t": 4.987,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -11,
+      "que": "el disco cae",
+      "dur": null
+    },
+    {
+      "t": 5.087,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -18,
+      "que": "rueda",
+      "dur": null
+    },
+    {
+      "t": 7.98,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "dos metros",
+      "dur": null
+    },
+    {
+      "t": 9.97,
+      "archivo": "assets/sfx/punch.mp3",
+      "db": -16,
+      "que": "¡aquí abajo!",
+      "dur": null
+    },
+    {
+      "t": 11.561,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "me mira",
+      "dur": null
+    },
+    {
+      "t": 12.288,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -17,
+      "que": "se va",
+      "dur": null
+    },
+    {
+      "t": 12.794,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 14.029,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 14.129,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -17,
+      "que": "rueda a su sitio",
+      "dur": null
+    },
+    {
+      "t": 15.047,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 15.91,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -13,
+      "que": "en su gancho",
+      "dur": null
+    },
+    {
+      "t": 16.01,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "¡en su sitio!",
+      "dur": null
+    },
+    {
+      "t": 16.144,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 17.84,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 17.99,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "pov": 0.12,
+    "alguien": 2.495,
+    "usa": 3.055,
+    "para": 3.33,
+    "sentadilla": 3.61,
+    "y1": 4.47,
+    "deja": 4.687,
+    "suelo": 5.59,
+    "mi": 6.245,
+    "soporte": 7.33,
+    "a1": 7.98,
+    "que1": 9.075,
+    "abajo": 9.97,
+    "pasa": 10.714,
+    "uno1": 11.127,
+    "mira": 11.561,
+    "y2": 11.964,
+    "va": 12.288,
+    "consejo": 12.794,
+    "recoge": 14.029,
+    "cada": 15.047,
+    "sitio2": 15.76,
+    "tu": 16.444,
+    "comenta": 17.74,
+    "fin": 18.334
+  }
+}
