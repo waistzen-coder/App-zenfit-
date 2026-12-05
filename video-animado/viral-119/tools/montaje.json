@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Expectativa vs realidad: entrenar con un amigo.",
+   "inicio": 0.12,
+   "fin": 3.24
+  },
+  {
+   "n": 2,
+   "texto": "Expectativa: nos motivamos el uno al otro… ¡y choca esos cinco!",
+   "inicio": 3.48,
+   "fin": 7.04
+  },
+  {
+   "n": 3,
+   "texto": "Realidad: cuarenta minutos hablando… y una serie.",
+   "inicio": 7.28,
+   "fin": 10.01
+  },
+  {
+   "n": 4,
+   "texto": "Expectativa: vamos los dos, todos los días.",
+   "inicio": 10.25,
+   "fin": 12.82
+  },
+  {
+   "n": 5,
+   "texto": "Realidad: «Tío, hoy no puedo»… y voy yo solo.",
+   "inicio": 13.06,
+   "fin": 15.31
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: busca a alguien con tu mismo horario… y quedad a una hora fija.",
+   "inicio": 15.55,
+   "fin": 19.33
+  },
+  {
+   "n": 7,
+   "texto": "¿Con quién entrenas tú? Etiquétalo.",
+   "inicio": 19.57,
+   "fin": 21.439
+  }
+ ],
+ "duracion": 21.989
+}

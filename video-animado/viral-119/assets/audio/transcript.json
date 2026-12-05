@@ -1,0 +1,362 @@
+[
+ {
+  "text": "Expectativa",
+  "start": 0.12,
+  "end": 1.022,
+  "frase": 1
+ },
+ {
+  "text": "vs",
+  "start": 1.032,
+  "end": 1.179,
+  "frase": 1
+ },
+ {
+  "text": "realidad:",
+  "start": 1.189,
+  "end": 1.951,
+  "frase": 1
+ },
+ {
+  "text": "entrenar",
+  "start": 1.961,
+  "end": 2.52,
+  "frase": 1
+ },
+ {
+  "text": "con",
+  "start": 2.53,
+  "end": 2.685,
+  "frase": 1
+ },
+ {
+  "text": "un",
+  "start": 2.695,
+  "end": 2.824,
+  "frase": 1
+ },
+ {
+  "text": "amigo.",
+  "start": 2.834,
+  "end": 3.24,
+  "frase": 1
+ },
+ {
+  "text": "Expectativa:",
+  "start": 3.48,
+  "end": 4.315,
+  "frase": 2
+ },
+ {
+  "text": "nos",
+  "start": 4.325,
+  "end": 4.502,
+  "frase": 2
+ },
+ {
+  "text": "motivamos",
+  "start": 4.512,
+  "end": 5.051,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 5.061,
+  "end": 5.175,
+  "frase": 2
+ },
+ {
+  "text": "uno",
+  "start": 5.185,
+  "end": 5.44,
+  "frase": 2
+ },
+ {
+  "text": "al",
+  "start": 5.45,
+  "end": 5.564,
+  "frase": 2
+ },
+ {
+  "text": "otro…",
+  "start": 5.574,
+  "end": 5.877,
+  "frase": 2
+ },
+ {
+  "text": "¡y",
+  "start": 5.887,
+  "end": 5.98,
+  "frase": 2
+ },
+ {
+  "text": "choca",
+  "start": 5.99,
+  "end": 6.21,
+  "frase": 2
+ },
+ {
+  "text": "esos",
+  "start": 6.22,
+  "end": 6.611,
+  "frase": 2
+ },
+ {
+  "text": "cinco!",
+  "start": 6.62,
+  "end": 7.04,
+  "frase": 2
+ },
+ {
+  "text": "Realidad:",
+  "start": 7.28,
+  "end": 7.94,
+  "frase": 3
+ },
+ {
+  "text": "cuarenta",
+  "start": 7.95,
+  "end": 8.312,
+  "frase": 3
+ },
+ {
+  "text": "minutos",
+  "start": 8.322,
+  "end": 8.767,
+  "frase": 3
+ },
+ {
+  "text": "hablando…",
+  "start": 8.777,
+  "end": 9.258,
+  "frase": 3
+ },
+ {
+  "text": "y",
+  "start": 9.268,
+  "end": 9.38,
+  "frase": 3
+ },
+ {
+  "text": "una",
+  "start": 9.39,
+  "end": 9.63,
+  "frase": 3
+ },
+ {
+  "text": "serie.",
+  "start": 9.64,
+  "end": 10.01,
+  "frase": 3
+ },
+ {
+  "text": "Expectativa:",
+  "start": 10.25,
+  "end": 11.093,
+  "frase": 4
+ },
+ {
+  "text": "vamos",
+  "start": 11.103,
+  "end": 11.391,
+  "frase": 4
+ },
+ {
+  "text": "los",
+  "start": 11.401,
+  "end": 11.597,
+  "frase": 4
+ },
+ {
+  "text": "dos,",
+  "start": 11.607,
+  "end": 12.039,
+  "frase": 4
+ },
+ {
+  "text": "todos",
+  "start": 12.049,
+  "end": 12.36,
+  "frase": 4
+ },
+ {
+  "text": "los",
+  "start": 12.37,
+  "end": 12.532,
+  "frase": 4
+ },
+ {
+  "text": "días.",
+  "start": 12.542,
+  "end": 12.82,
+  "frase": 4
+ },
+ {
+  "text": "Realidad:",
+  "start": 13.06,
+  "end": 13.62,
+  "frase": 5
+ },
+ {
+  "text": "«Tío,",
+  "start": 13.63,
+  "end": 13.875,
+  "frase": 5
+ },
+ {
+  "text": "hoy",
+  "start": 13.885,
+  "end": 13.982,
+  "frase": 5
+ },
+ {
+  "text": "no",
+  "start": 13.992,
+  "end": 14.11,
+  "frase": 5
+ },
+ {
+  "text": "puedo»…",
+  "start": 14.12,
+  "end": 14.483,
+  "frase": 5
+ },
+ {
+  "text": "y",
+  "start": 14.493,
+  "end": 14.557,
+  "frase": 5
+ },
+ {
+  "text": "voy",
+  "start": 14.567,
+  "end": 14.753,
+  "frase": 5
+ },
+ {
+  "text": "yo",
+  "start": 14.763,
+  "end": 14.86,
+  "frase": 5
+ },
+ {
+  "text": "solo.",
+  "start": 14.87,
+  "end": 15.31,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 15.55,
+  "end": 16.168,
+  "frase": 6
+ },
+ {
+  "text": "busca",
+  "start": 16.178,
+  "end": 16.35,
+  "frase": 6
+ },
+ {
+  "text": "a",
+  "start": 16.36,
+  "end": 16.51,
+  "frase": 6
+ },
+ {
+  "text": "alguien",
+  "start": 16.52,
+  "end": 16.86,
+  "frase": 6
+ },
+ {
+  "text": "con",
+  "start": 16.87,
+  "end": 17.07,
+  "frase": 6
+ },
+ {
+  "text": "tu",
+  "start": 17.08,
+  "end": 17.179,
+  "frase": 6
+ },
+ {
+  "text": "mismo",
+  "start": 17.189,
+  "end": 17.611,
+  "frase": 6
+ },
+ {
+  "text": "horario…",
+  "start": 17.621,
+  "end": 17.99,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 18.0,
+  "end": 18.11,
+  "frase": 6
+ },
+ {
+  "text": "quedad",
+  "start": 18.12,
+  "end": 18.356,
+  "frase": 6
+ },
+ {
+  "text": "a",
+  "start": 18.366,
+  "end": 18.492,
+  "frase": 6
+ },
+ {
+  "text": "una",
+  "start": 18.502,
+  "end": 18.747,
+  "frase": 6
+ },
+ {
+  "text": "hora",
+  "start": 18.757,
+  "end": 18.905,
+  "frase": 6
+ },
+ {
+  "text": "fija.",
+  "start": 18.915,
+  "end": 19.33,
+  "frase": 6
+ },
+ {
+  "text": "¿Con",
+  "start": 19.57,
+  "end": 19.72,
+  "frase": 7
+ },
+ {
+  "text": "quién",
+  "start": 19.73,
+  "end": 19.933,
+  "frase": 7
+ },
+ {
+  "text": "entrenas",
+  "start": 19.943,
+  "end": 20.466,
+  "frase": 7
+ },
+ {
+  "text": "tú?",
+  "start": 20.476,
+  "end": 20.716,
+  "frase": 7
+ },
+ {
+  "text": "Etiquétalo.",
+  "start": 20.726,
+  "end": 21.439,
+  "frase": 7
+ }
+]

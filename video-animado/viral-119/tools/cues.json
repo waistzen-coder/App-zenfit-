@@ -1,0 +1,176 @@
+{
+  "duracion": 22,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.961,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -15,
+      "que": "entrenar con un amigo",
+      "dur": null
+    },
+    {
+      "t": 3.48,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 7.28,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 10.25,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 13.06,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 4.512,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "nos motivamos",
+      "dur": null
+    },
+    {
+      "t": 6.11,
+      "archivo": "assets/sfx/choque-manos.mp3",
+      "db": -12,
+      "que": "choca esos cinco",
+      "dur": null
+    },
+    {
+      "t": 7.95,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "cuarenta minutos",
+      "dur": null
+    },
+    {
+      "t": 9.268,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "y una serie",
+      "dur": null
+    },
+    {
+      "t": 11.103,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "los dos",
+      "dur": null
+    },
+    {
+      "t": 12.049,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "todos los días",
+      "dur": null
+    },
+    {
+      "t": 13.63,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "el mensaje",
+      "dur": null
+    },
+    {
+      "t": 14.493,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "voy yo solo",
+      "dur": null
+    },
+    {
+      "t": 15.55,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 16.178,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 18.12,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 18.42,
+      "archivo": "assets/sfx/choque-manos.mp3",
+      "db": -14,
+      "que": "chocan otra vez",
+      "dur": null
+    },
+    {
+      "t": 19.82,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 20.826,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 20.976,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "entrenar": 1.961,
+    "amigo": 2.834,
+    "e1": 3.48,
+    "motivamos": 4.512,
+    "choca": 5.99,
+    "r1": 7.28,
+    "cuarenta": 7.95,
+    "hablando": 8.777,
+    "y2": 9.268,
+    "serie": 9.64,
+    "e2": 10.25,
+    "vamos": 11.103,
+    "todos": 12.049,
+    "r2": 13.06,
+    "tio": 13.63,
+    "y3": 14.493,
+    "voy": 14.567,
+    "consejo": 15.55,
+    "busca": 16.178,
+    "quedad": 18.12,
+    "con3": 19.57,
+    "etiquetalo": 20.726,
+    "fin": 21.439
+  }
+}
