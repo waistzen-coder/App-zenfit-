@@ -1,0 +1,203 @@
+{
+  "duracion": 20.033333333333335,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27,
+    "curva": [
+      [
+        0,
+        -26
+      ],
+      [
+        4.75,
+        -26
+      ],
+      [
+        5.07,
+        -30
+      ],
+      [
+        5.766,
+        -30
+      ],
+      [
+        6.066,
+        -34
+      ],
+      [
+        16.064,
+        -34
+      ],
+      [
+        16.464,
+        -26
+      ]
+    ]
+  },
+  "efectos": [
+    {
+      "t": 0.12,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -14,
+      "que": "anteriormente",
+      "dur": null
+    },
+    {
+      "t": 6.32,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 9.87,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 11.36,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 1.907,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "karaoke",
+      "dur": null
+    },
+    {
+      "t": 2.545,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -14,
+      "que": "¡y gané yo!",
+      "dur": null
+    },
+    {
+      "t": 3.21,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -15,
+      "que": "hoy",
+      "dur": null
+    },
+    {
+      "t": 4.79,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -12,
+      "que": "el trueno",
+      "dur": 1
+    },
+    {
+      "t": 5.07,
+      "archivo": "assets/sfx/crujido.mp3",
+      "db": -14,
+      "que": "el trueno",
+      "dur": null
+    },
+    {
+      "t": 5.796,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -10,
+      "que": "se va la luz",
+      "dur": null
+    },
+    {
+      "t": 6.64,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "tiembla",
+      "dur": null
+    },
+    {
+      "t": 7.376,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -16,
+      "que": "se esconde",
+      "dur": null
+    },
+    {
+      "t": 8.469,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -14,
+      "que": "lo intenta",
+      "dur": null
+    },
+    {
+      "t": 12.51,
+      "archivo": "assets/sfx/crujido.mp3",
+      "db": -15,
+      "que": "temblando",
+      "dur": null
+    },
+    {
+      "t": 14.784,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -10,
+      "que": "la linterna",
+      "dur": null
+    },
+    {
+      "t": 16.114,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -14,
+      "que": "¡ya nos vemos!",
+      "dur": null
+    },
+    {
+      "t": 16.93,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 18.96,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 19.11,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "anteriormente": 0.12,
+    "karaoke": 1.907,
+    "gane": 2.495,
+    "yo": 2.761,
+    "hoy": 3.21,
+    "tormenta": 4.22,
+    "trueno": 4.77,
+    "se1": 5.298,
+    "luz": 5.766,
+    "el2": 6.32,
+    "tiembla": 6.64,
+    "y3": 7.14,
+    "esconde": 7.376,
+    "bueno": 8.469,
+    "intenta": 9.054,
+    "que1": 9.87,
+    "panico": 10.64,
+    "grita": 11.36,
+    "temblando": 12.51,
+    "la2": 14.043,
+    "linterna": 14.884,
+    "y4": 15.985,
+    "ya": 16.064,
+    "vemos": 16.456,
+    "pasa": 17.23,
+    "comenta": 18.86,
+    "fin": 19.469
+  }
+}

@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Anteriormente, en El Armario: karaoke… y gané yo.",
+   "inicio": 0.12,
+   "fin": 2.97
+  },
+  {
+   "n": 2,
+   "texto": "Hoy: noche de tormenta. Un trueno… y… ¡se va la luz!",
+   "inicio": 3.21,
+   "fin": 6.08
+  },
+  {
+   "n": 3,
+   "texto": "El whey tiembla… y se esconde detrás de mí. Bueno… lo intenta.",
+   "inicio": 6.32,
+   "fin": 9.63
+  },
+  {
+   "n": 4,
+   "texto": "¡Que no cunda el pánico!",
+   "inicio": 9.87,
+   "fin": 11.12
+  },
+  {
+   "n": 5,
+   "texto": "Grita el pre-entreno… temblando más que nadie.",
+   "inicio": 11.36,
+   "fin": 13.803
+  },
+  {
+   "n": 6,
+   "texto": "¿La solución? La linterna del móvil… y ya nos vemos.",
+   "inicio": 14.043,
+   "fin": 16.849
+  },
+  {
+   "n": 7,
+   "texto": "¿Qué pasa en el capítulo veintiséis? Comenta.",
+   "inicio": 17.089,
+   "fin": 19.469
+  }
+ ],
+ "duracion": 20.019
+}
