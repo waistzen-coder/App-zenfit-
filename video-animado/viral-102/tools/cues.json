@@ -1,0 +1,188 @@
+{
+  "duracion": 17.2,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27,
+    "curva": [
+      [
+        0,
+        -21
+      ],
+      [
+        2.868,
+        -21
+      ],
+      [
+        2.968,
+        -40
+      ],
+      [
+        8.58,
+        -40
+      ],
+      [
+        8.68,
+        -20
+      ],
+      [
+        11.14,
+        -20
+      ],
+      [
+        11.64,
+        -30
+      ],
+      [
+        14.343,
+        -30
+      ],
+      [
+        14.743,
+        -25
+      ]
+    ]
+  },
+  "efectos": [
+    {
+      "t": 0.12,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -14,
+      "que": "anteriormente",
+      "dur": null
+    },
+    {
+      "t": 2.888,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -10,
+      "que": "el timbre (ding)",
+      "dur": null
+    },
+    {
+      "t": 3.168,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -12,
+      "que": "el timbre (dong)",
+      "dur": null
+    },
+    {
+      "t": 2.938,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -15,
+      "que": "se corta la música",
+      "dur": 0.5
+    },
+    {
+      "t": 4.26,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 6.22,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 7.91,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 12.79,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 4.727,
+      "archivo": "assets/sfx/portazo.mp3",
+      "db": -16,
+      "que": "abre la puerta",
+      "dur": null
+    },
+    {
+      "t": 5.1,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -14,
+      "que": "¡es la vecina!",
+      "dur": null
+    },
+    {
+      "t": 6.22,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -17,
+      "que": "¿viene a quejarse?",
+      "dur": null
+    },
+    {
+      "t": 8.63,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -14,
+      "que": "el altavoz, a tope",
+      "dur": 1
+    },
+    {
+      "t": 9.83,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "eso sí",
+      "dur": null
+    },
+    {
+      "t": 11.14,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -12,
+      "que": "baja el volumen",
+      "dur": null
+    },
+    {
+      "t": 14.043,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 16.18,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 16.33,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "anteriormente": 0.12,
+    "fiesta": 1.98,
+    "llaman": 2.888,
+    "flaco": 4.26,
+    "abre": 4.727,
+    "es": 5.1,
+    "vecina": 5.446,
+    "viene": 6.22,
+    "no": 7.91,
+    "trae": 8.23,
+    "altavoz": 9.13,
+    "eso": 9.83,
+    "volumen": 11.14,
+    "fiesta2": 12.79,
+    "bajito": 13.515,
+    "que": 14.343,
+    "comenta": 16.08,
+    "fin": 16.639
+  }
+}

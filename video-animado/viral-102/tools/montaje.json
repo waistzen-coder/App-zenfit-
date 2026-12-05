@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Anteriormente, en El Armario: fiesta oficial… y llaman a la puerta.",
+   "inicio": 0.12,
+   "fin": 3.92
+  },
+  {
+   "n": 2,
+   "texto": "El flaco abre… y es la vecina.",
+   "inicio": 4.16,
+   "fin": 5.98
+  },
+  {
+   "n": 3,
+   "texto": "¿Viene a quejarse del ruido?",
+   "inicio": 6.22,
+   "fin": 7.67
+  },
+  {
+   "n": 4,
+   "texto": "No… ¡trae su propio altavoz!",
+   "inicio": 7.91,
+   "fin": 9.59
+  },
+  {
+   "n": 5,
+   "texto": "Eso sí: la música, a volumen de buen vecino.",
+   "inicio": 9.83,
+   "fin": 12.337
+  },
+  {
+   "n": 6,
+   "texto": "Y la fiesta sigue… bajito.",
+   "inicio": 12.577,
+   "fin": 14.103
+  },
+  {
+   "n": 7,
+   "texto": "¿Qué pasa en el capítulo veintiuno? Comenta.",
+   "inicio": 14.343,
+   "fin": 16.639
+  }
+ ],
+ "duracion": 17.189
+}

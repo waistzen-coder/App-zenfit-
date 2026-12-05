@@ -1,0 +1,296 @@
+[
+ {
+  "text": "Anteriormente,",
+  "start": 0.12,
+  "end": 1.109,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 1.119,
+  "end": 1.236,
+  "frase": 1
+ },
+ {
+  "text": "El",
+  "start": 1.246,
+  "end": 1.363,
+  "frase": 1
+ },
+ {
+  "text": "Armario:",
+  "start": 1.373,
+  "end": 1.97,
+  "frase": 1
+ },
+ {
+  "text": "fiesta",
+  "start": 1.98,
+  "end": 2.23,
+  "frase": 1
+ },
+ {
+  "text": "oficial…",
+  "start": 2.24,
+  "end": 2.806,
+  "frase": 1
+ },
+ {
+  "text": "y",
+  "start": 2.816,
+  "end": 2.878,
+  "frase": 1
+ },
+ {
+  "text": "llaman",
+  "start": 2.888,
+  "end": 3.254,
+  "frase": 1
+ },
+ {
+  "text": "a",
+  "start": 3.264,
+  "end": 3.326,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 3.336,
+  "end": 3.5,
+  "frase": 1
+ },
+ {
+  "text": "puerta.",
+  "start": 3.51,
+  "end": 3.92,
+  "frase": 1
+ },
+ {
+  "text": "El",
+  "start": 4.16,
+  "end": 4.25,
+  "frase": 2
+ },
+ {
+  "text": "flaco",
+  "start": 4.26,
+  "end": 4.717,
+  "frase": 2
+ },
+ {
+  "text": "abre…",
+  "start": 4.727,
+  "end": 4.989,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 4.999,
+  "end": 5.09,
+  "frase": 2
+ },
+ {
+  "text": "es",
+  "start": 5.1,
+  "end": 5.33,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 5.34,
+  "end": 5.436,
+  "frase": 2
+ },
+ {
+  "text": "vecina.",
+  "start": 5.446,
+  "end": 5.98,
+  "frase": 2
+ },
+ {
+  "text": "¿Viene",
+  "start": 6.22,
+  "end": 6.493,
+  "frase": 3
+ },
+ {
+  "text": "a",
+  "start": 6.503,
+  "end": 6.563,
+  "frase": 3
+ },
+ {
+  "text": "quejarse",
+  "start": 6.573,
+  "end": 7.065,
+  "frase": 3
+ },
+ {
+  "text": "del",
+  "start": 7.075,
+  "end": 7.265,
+  "frase": 3
+ },
+ {
+  "text": "ruido?",
+  "start": 7.275,
+  "end": 7.67,
+  "frase": 3
+ },
+ {
+  "text": "No…",
+  "start": 7.91,
+  "end": 8.22,
+  "frase": 4
+ },
+ {
+  "text": "¡trae",
+  "start": 8.23,
+  "end": 8.49,
+  "frase": 4
+ },
+ {
+  "text": "su",
+  "start": 8.5,
+  "end": 8.7,
+  "frase": 4
+ },
+ {
+  "text": "propio",
+  "start": 8.71,
+  "end": 9.12,
+  "frase": 4
+ },
+ {
+  "text": "altavoz!",
+  "start": 9.13,
+  "end": 9.59,
+  "frase": 4
+ },
+ {
+  "text": "Eso",
+  "start": 9.83,
+  "end": 9.98,
+  "frase": 5
+ },
+ {
+  "text": "sí:",
+  "start": 9.99,
+  "end": 10.354,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 10.364,
+  "end": 10.474,
+  "frase": 5
+ },
+ {
+  "text": "música,",
+  "start": 10.484,
+  "end": 11.06,
+  "frase": 5
+ },
+ {
+  "text": "a",
+  "start": 11.07,
+  "end": 11.13,
+  "frase": 5
+ },
+ {
+  "text": "volumen",
+  "start": 11.14,
+  "end": 11.513,
+  "frase": 5
+ },
+ {
+  "text": "de",
+  "start": 11.523,
+  "end": 11.621,
+  "frase": 5
+ },
+ {
+  "text": "buen",
+  "start": 11.631,
+  "end": 11.847,
+  "frase": 5
+ },
+ {
+  "text": "vecino.",
+  "start": 11.857,
+  "end": 12.337,
+  "frase": 5
+ },
+ {
+  "text": "Y",
+  "start": 12.577,
+  "end": 12.643,
+  "frase": 6
+ },
+ {
+  "text": "la",
+  "start": 12.653,
+  "end": 12.78,
+  "frase": 6
+ },
+ {
+  "text": "fiesta",
+  "start": 12.79,
+  "end": 13.16,
+  "frase": 6
+ },
+ {
+  "text": "sigue…",
+  "start": 13.17,
+  "end": 13.505,
+  "frase": 6
+ },
+ {
+  "text": "bajito.",
+  "start": 13.515,
+  "end": 14.103,
+  "frase": 6
+ },
+ {
+  "text": "¿Qué",
+  "start": 14.343,
+  "end": 14.47,
+  "frase": 7
+ },
+ {
+  "text": "pasa",
+  "start": 14.48,
+  "end": 14.754,
+  "frase": 7
+ },
+ {
+  "text": "en",
+  "start": 14.764,
+  "end": 14.831,
+  "frase": 7
+ },
+ {
+  "text": "el",
+  "start": 14.841,
+  "end": 14.92,
+  "frase": 7
+ },
+ {
+  "text": "capítulo",
+  "start": 14.93,
+  "end": 15.416,
+  "frase": 7
+ },
+ {
+  "text": "veintiuno?",
+  "start": 15.426,
+  "end": 16.07,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 16.08,
+  "end": 16.639,
+  "frase": 7
+ }
+]
