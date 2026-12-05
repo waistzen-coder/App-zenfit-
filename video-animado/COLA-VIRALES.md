@@ -144,7 +144,7 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 134 | viral-134 | Expectativa vs realidad: tu primera clase de boxeo | expectativa/realidad | hecho |
 | 135 | viral-135 | La creatina responde: «¿Y si se me olvida?» (tres trucos para no olvidarla) | responder comentarios (ejemplo del 130) | hecho |
 | 136 | viral-136 | Tipos de gente del gym · Nº 28: el que cambia de rutina cada semana | tipos de gente + documental | hecho |
-| 137 | viral-137 | El Armario · cap. 27: ¡llega un vecino! | microdrama (lo pidió la llamada del cap. 26) | en curso |
+| 137 | viral-137 | El Armario · cap. 27: ¡llega un vecino! | microdrama (lo pidió la llamada del cap. 26) | hecho |
 | 138 | viral-138 | POV: eres la pesa rusa (todos te balancean con los brazos) | objeto que habla | pendiente |
 | 139 | viral-139 | Expectativa vs realidad: entrenar en el parque | expectativa/realidad | pendiente |
 | 140 | viral-140 | La creatina responde: «¿Y en dos tomas?» | responder comentarios (ejemplo del 135) | pendiente |

@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Anteriormente, en El Armario: nos mudamos a la balda de arriba.",
+   "inicio": 0.12,
+   "fin": 3.6
+  },
+  {
+   "n": 2,
+   "texto": "Hoy: ¡llega un vecino!",
+   "inicio": 3.84,
+   "fin": 5.06
+  },
+  {
+   "n": 3,
+   "texto": "Es… ¡la crema de cacahuete!",
+   "inicio": 5.3,
+   "fin": 6.783
+  },
+  {
+   "n": 4,
+   "texto": "¡Hola, vecinos! ¿Hay sitio para uno más?",
+   "inicio": 7.023,
+   "fin": 9.293
+  },
+  {
+   "n": 5,
+   "texto": "El pre-entreno, celoso… no le deja pasar.",
+   "inicio": 9.533,
+   "fin": 11.953
+  },
+  {
+   "n": 6,
+   "texto": "Pero el whey… ¡se enamora!",
+   "inicio": 12.193,
+   "fin": 13.503
+  },
+  {
+   "n": 7,
+   "texto": "¿Qué pasa en el capítulo veintiocho? Comenta.",
+   "inicio": 13.743,
+   "fin": 16.165
+  }
+ ],
+ "duracion": 16.715
+}

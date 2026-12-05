@@ -1,0 +1,168 @@
+{
+  "duracion": 16.7,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.12,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -14,
+      "que": "anteriormente",
+      "dur": null
+    },
+    {
+      "t": 5.3,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 9.533,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 12.193,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 2.218,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "la mudanza",
+      "dur": null
+    },
+    {
+      "t": 3.84,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -14,
+      "que": "hoy",
+      "dur": null
+    },
+    {
+      "t": 4.165,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -16,
+      "que": "entra el vecino",
+      "dur": null
+    },
+    {
+      "t": 5.15,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -17,
+      "que": "el salto",
+      "dur": null
+    },
+    {
+      "t": 5.57,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -15,
+      "que": "cae en la balda",
+      "dur": null
+    },
+    {
+      "t": 5.521,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "¡la crema de cacahuete!",
+      "dur": null
+    },
+    {
+      "t": 7.023,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "¡hola!",
+      "dur": null
+    },
+    {
+      "t": 11.171,
+      "archivo": "assets/sfx/crujido.mp3",
+      "db": -15,
+      "que": "no le deja pasar",
+      "dur": null
+    },
+    {
+      "t": 11.154,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "rebota",
+      "dur": null
+    },
+    {
+      "t": 13.023,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -13,
+      "que": "se enamora",
+      "dur": null
+    },
+    {
+      "t": 13.173,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -17,
+      "que": "corazón",
+      "dur": null
+    },
+    {
+      "t": 13.323,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -18,
+      "que": "corazón",
+      "dur": null
+    },
+    {
+      "t": 13.59,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 15.7,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 15.85,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "anteriormente": 0.12,
+    "mudamos": 2.218,
+    "hoy": 3.84,
+    "llega": 4.165,
+    "vecino": 4.634,
+    "es": 5.3,
+    "la2": 5.521,
+    "cacahuete": 6.11,
+    "hola": 7.023,
+    "hay": 7.939,
+    "mas": 9.037,
+    "el2": 9.533,
+    "celoso": 10.36,
+    "no": 10.871,
+    "deja": 11.154,
+    "pasar": 11.49,
+    "pero": 12.193,
+    "se": 12.77,
+    "enamora": 13.023,
+    "pasa": 13.89,
+    "comenta": 15.6,
+    "fin": 16.165
+  }
+}
