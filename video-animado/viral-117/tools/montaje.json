@@ -1,0 +1,53 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Anteriormente, en El Armario: concurso de baile… y empate.",
+   "inicio": 0.12,
+   "fin": 3.53
+  },
+  {
+   "n": 2,
+   "texto": "Hoy: ¡la revancha! Y esta vez, el juego lo elige el pre-entreno.",
+   "inicio": 3.77,
+   "fin": 7.05
+  },
+  {
+   "n": 3,
+   "texto": "¡Estatuas! Cuando pare la música… ¡nadie se mueve!",
+   "inicio": 7.29,
+   "fin": 9.69
+  },
+  {
+   "n": 4,
+   "texto": "La música para… Nadie se mueve… Nadie respira…",
+   "inicio": 9.93,
+   "fin": 12.54
+  },
+  {
+   "n": 5,
+   "texto": "Y el whey… ¡estornuda!",
+   "inicio": 12.78,
+   "fin": 14.11
+  },
+  {
+   "n": 6,
+   "texto": "El pre-entreno se ríe… ¡y también se mueve!",
+   "inicio": 14.35,
+   "fin": 16.62
+  },
+  {
+   "n": 7,
+   "texto": "¿Resultado? Otro empate. Este armario no tiene remedio.",
+   "inicio": 16.86,
+   "fin": 20.029
+  },
+  {
+   "n": 8,
+   "texto": "¿Qué pasa en el capítulo veinticuatro? Comenta.",
+   "inicio": 20.269,
+   "fin": 22.755
+  }
+ ],
+ "duracion": 23.305
+}

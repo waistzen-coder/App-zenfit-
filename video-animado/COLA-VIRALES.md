@@ -124,10 +124,10 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 114 | viral-114 | Expectativa vs realidad: volver al gym después de las vacaciones | expectativa/realidad | hecho |
 | 115 | viral-115 | La creatina responde: «¿En polvo o en cápsulas?» | responder comentarios (ejemplo del 110) | hecho |
 | 116 | viral-116 | Tipos de gente del gym · Nº 24: el que hace las repeticiones a toda velocidad | tipos de gente + documental | hecho |
-| 117 | viral-117 | El Armario · cap. 23: ¡la revancha! (concurso de estatuas) | microdrama (lo pidió la llamada del cap. 22) | en curso |
-| 118 | viral-118 | POV: eres la toalla olvidada en el banco | objeto que habla | en curso |
-| 119 | viral-119 | Expectativa vs realidad: entrenar con un amigo | expectativa/realidad | en curso |
-| 120 | viral-120 | La creatina responde: «¿Con agua o con leche?» | responder comentarios (ejemplo del 115) | pendiente |
+| 117 | viral-117 | El Armario · cap. 23: ¡la revancha! (concurso de estatuas) | microdrama (lo pidió la llamada del cap. 22) | hecho |
+| 118 | viral-118 | POV: eres la toalla olvidada en el banco | objeto que habla | hecho |
+| 119 | viral-119 | Expectativa vs realidad: entrenar con un amigo | expectativa/realidad | hecho |
+| 120 | viral-120 | La creatina responde: «¿Con agua o con leche?» | responder comentarios (ejemplo del 115) | en curso |
 | 121 | viral-121 | Tipos de gente del gym · Nº 25: el que pasa más tiempo con el móvil que entrenando | tipos de gente + documental | pendiente |
 
 ## Reglas que no cambian

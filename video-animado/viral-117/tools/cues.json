@@ -1,0 +1,240 @@
+{
+  "duracion": 23.3,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27,
+    "curva": [
+      [
+        0,
+        -24
+      ],
+      [
+        4.537,
+        -24
+      ],
+      [
+        4.657,
+        -30
+      ],
+      [
+        7.723,
+        -30
+      ],
+      [
+        7.893,
+        -21
+      ],
+      [
+        10.4,
+        -21
+      ],
+      [
+        10.46,
+        -80
+      ],
+      [
+        16.84,
+        -80
+      ],
+      [
+        17.26,
+        -28
+      ],
+      [
+        20.44,
+        -28
+      ],
+      [
+        20.84,
+        -26
+      ]
+    ]
+  },
+  "efectos": [
+    {
+      "t": 0.12,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -14,
+      "que": "anteriormente",
+      "dur": null
+    },
+    {
+      "t": 4.557,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 7.743,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 12.78,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 14.35,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 16.86,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 2.03,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "baile y empate",
+      "dur": null
+    },
+    {
+      "t": 4.211,
+      "archivo": "assets/sfx/punch.mp3",
+      "db": -13,
+      "que": "¡la revancha!",
+      "dur": null
+    },
+    {
+      "t": 5.36,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "el juego lo elige él",
+      "dur": null
+    },
+    {
+      "t": 7.29,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "¡estatuas!",
+      "dur": null
+    },
+    {
+      "t": 8.786,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "nadie se mueve",
+      "dur": null
+    },
+    {
+      "t": 10.42,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -12,
+      "que": "la música para",
+      "dur": null
+    },
+    {
+      "t": 13.395,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -12,
+      "que": "¡estornuda!",
+      "dur": null
+    },
+    {
+      "t": 13.445,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -15,
+      "que": "el aire del estornudo",
+      "dur": null
+    },
+    {
+      "t": 15.174,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "se ríe",
+      "dur": null
+    },
+    {
+      "t": 16.225,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -14,
+      "que": "y también se mueve",
+      "dur": null
+    },
+    {
+      "t": 17.421,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "otro",
+      "dur": null
+    },
+    {
+      "t": 17.7,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -14,
+      "que": "¡empate!",
+      "dur": 1
+    },
+    {
+      "t": 19.156,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -15,
+      "que": "no tiene remedio",
+      "dur": null
+    },
+    {
+      "t": 20.14,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 22.28,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 22.43,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "anteriormente": 0.12,
+    "concurso": 2.03,
+    "hoy": 3.77,
+    "revancha": 4.161,
+    "y2": 4.557,
+    "juego": 5.36,
+    "estatuas": 7.29,
+    "cuando": 7.743,
+    "nadie1": 8.786,
+    "musica2": 10.02,
+    "para": 10.42,
+    "nadie2": 10.671,
+    "nadie3": 11.615,
+    "y3": 12.78,
+    "estornuda": 13.395,
+    "el5": 14.35,
+    "rie": 15.174,
+    "y4": 15.452,
+    "mueve3": 16.225,
+    "resultado": 16.86,
+    "otro": 17.421,
+    "empate2": 17.65,
+    "este": 18.43,
+    "no": 19.156,
+    "pasa": 20.44,
+    "comenta": 22.18,
+    "fin": 22.755
+  }
+}

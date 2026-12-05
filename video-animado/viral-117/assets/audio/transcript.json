@@ -1,0 +1,386 @@
+[
+ {
+  "text": "Anteriormente,",
+  "start": 0.12,
+  "end": 1.096,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 1.106,
+  "end": 1.23,
+  "frase": 1
+ },
+ {
+  "text": "El",
+  "start": 1.24,
+  "end": 1.363,
+  "frase": 1
+ },
+ {
+  "text": "Armario:",
+  "start": 1.373,
+  "end": 2.02,
+  "frase": 1
+ },
+ {
+  "text": "concurso",
+  "start": 2.03,
+  "end": 2.351,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 2.361,
+  "end": 2.467,
+  "frase": 1
+ },
+ {
+  "text": "baile…",
+  "start": 2.477,
+  "end": 2.853,
+  "frase": 1
+ },
+ {
+  "text": "y",
+  "start": 2.863,
+  "end": 2.997,
+  "frase": 1
+ },
+ {
+  "text": "empate.",
+  "start": 3.007,
+  "end": 3.53,
+  "frase": 1
+ },
+ {
+  "text": "Hoy:",
+  "start": 3.77,
+  "end": 4.047,
+  "frase": 2
+ },
+ {
+  "text": "¡la",
+  "start": 4.057,
+  "end": 4.151,
+  "frase": 2
+ },
+ {
+  "text": "revancha!",
+  "start": 4.161,
+  "end": 4.547,
+  "frase": 2
+ },
+ {
+  "text": "Y",
+  "start": 4.557,
+  "end": 4.667,
+  "frase": 2
+ },
+ {
+  "text": "esta",
+  "start": 4.677,
+  "end": 4.903,
+  "frase": 2
+ },
+ {
+  "text": "vez,",
+  "start": 4.913,
+  "end": 5.264,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 5.274,
+  "end": 5.35,
+  "frase": 2
+ },
+ {
+  "text": "juego",
+  "start": 5.36,
+  "end": 5.707,
+  "frase": 2
+ },
+ {
+  "text": "lo",
+  "start": 5.717,
+  "end": 5.9,
+  "frase": 2
+ },
+ {
+  "text": "elige",
+  "start": 5.91,
+  "end": 6.272,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 6.282,
+  "end": 6.43,
+  "frase": 2
+ },
+ {
+  "text": "pre-entreno.",
+  "start": 6.44,
+  "end": 7.05,
+  "frase": 2
+ },
+ {
+  "text": "¡Estatuas!",
+  "start": 7.29,
+  "end": 7.733,
+  "frase": 3
+ },
+ {
+  "text": "Cuando",
+  "start": 7.743,
+  "end": 8.06,
+  "frase": 3
+ },
+ {
+  "text": "pare",
+  "start": 8.07,
+  "end": 8.245,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 8.255,
+  "end": 8.367,
+  "frase": 3
+ },
+ {
+  "text": "música…",
+  "start": 8.377,
+  "end": 8.776,
+  "frase": 3
+ },
+ {
+  "text": "¡nadie",
+  "start": 8.786,
+  "end": 9.14,
+  "frase": 3
+ },
+ {
+  "text": "se",
+  "start": 9.15,
+  "end": 9.308,
+  "frase": 3
+ },
+ {
+  "text": "mueve!",
+  "start": 9.318,
+  "end": 9.69,
+  "frase": 3
+ },
+ {
+  "text": "La",
+  "start": 9.93,
+  "end": 10.01,
+  "frase": 4
+ },
+ {
+  "text": "música",
+  "start": 10.02,
+  "end": 10.41,
+  "frase": 4
+ },
+ {
+  "text": "para…",
+  "start": 10.42,
+  "end": 10.661,
+  "frase": 4
+ },
+ {
+  "text": "Nadie",
+  "start": 10.671,
+  "end": 11.08,
+  "frase": 4
+ },
+ {
+  "text": "se",
+  "start": 11.09,
+  "end": 11.263,
+  "frase": 4
+ },
+ {
+  "text": "mueve…",
+  "start": 11.273,
+  "end": 11.605,
+  "frase": 4
+ },
+ {
+  "text": "Nadie",
+  "start": 11.615,
+  "end": 11.947,
+  "frase": 4
+ },
+ {
+  "text": "respira…",
+  "start": 11.957,
+  "end": 12.54,
+  "frase": 4
+ },
+ {
+  "text": "Y",
+  "start": 12.78,
+  "end": 12.918,
+  "frase": 5
+ },
+ {
+  "text": "el",
+  "start": 12.928,
+  "end": 13.047,
+  "frase": 5
+ },
+ {
+  "text": "whey…",
+  "start": 13.057,
+  "end": 13.385,
+  "frase": 5
+ },
+ {
+  "text": "¡estornuda!",
+  "start": 13.395,
+  "end": 14.11,
+  "frase": 5
+ },
+ {
+  "text": "El",
+  "start": 14.35,
+  "end": 14.48,
+  "frase": 6
+ },
+ {
+  "text": "pre-entreno",
+  "start": 14.49,
+  "end": 14.98,
+  "frase": 6
+ },
+ {
+  "text": "se",
+  "start": 14.99,
+  "end": 15.164,
+  "frase": 6
+ },
+ {
+  "text": "ríe…",
+  "start": 15.174,
+  "end": 15.442,
+  "frase": 6
+ },
+ {
+  "text": "¡y",
+  "start": 15.452,
+  "end": 15.57,
+  "frase": 6
+ },
+ {
+  "text": "también",
+  "start": 15.58,
+  "end": 16.04,
+  "frase": 6
+ },
+ {
+  "text": "se",
+  "start": 16.05,
+  "end": 16.215,
+  "frase": 6
+ },
+ {
+  "text": "mueve!",
+  "start": 16.225,
+  "end": 16.62,
+  "frase": 6
+ },
+ {
+  "text": "¿Resultado?",
+  "start": 16.86,
+  "end": 17.411,
+  "frase": 7
+ },
+ {
+  "text": "Otro",
+  "start": 17.421,
+  "end": 17.64,
+  "frase": 7
+ },
+ {
+  "text": "empate.",
+  "start": 17.65,
+  "end": 18.42,
+  "frase": 7
+ },
+ {
+  "text": "Este",
+  "start": 18.43,
+  "end": 18.793,
+  "frase": 7
+ },
+ {
+  "text": "armario",
+  "start": 18.803,
+  "end": 19.146,
+  "frase": 7
+ },
+ {
+  "text": "no",
+  "start": 19.156,
+  "end": 19.29,
+  "frase": 7
+ },
+ {
+  "text": "tiene",
+  "start": 19.3,
+  "end": 19.571,
+  "frase": 7
+ },
+ {
+  "text": "remedio.",
+  "start": 19.581,
+  "end": 20.029,
+  "frase": 7
+ },
+ {
+  "text": "¿Qué",
+  "start": 20.269,
+  "end": 20.43,
+  "frase": 8
+ },
+ {
+  "text": "pasa",
+  "start": 20.44,
+  "end": 20.689,
+  "frase": 8
+ },
+ {
+  "text": "en",
+  "start": 20.699,
+  "end": 20.795,
+  "frase": 8
+ },
+ {
+  "text": "el",
+  "start": 20.805,
+  "end": 20.92,
+  "frase": 8
+ },
+ {
+  "text": "capítulo",
+  "start": 20.93,
+  "end": 21.4,
+  "frase": 8
+ },
+ {
+  "text": "veinticuatro?",
+  "start": 21.41,
+  "end": 22.17,
+  "frase": 8
+ },
+ {
+  "text": "Comenta.",
+  "start": 22.18,
+  "end": 22.755,
+  "frase": 8
+ }
+]
