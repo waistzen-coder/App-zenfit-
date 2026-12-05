@@ -28,26 +28,26 @@
    "n": 5,
    "texto": "El whey pincha, el pre-entreno baila… y el omega tres, por fin, sale a la pista.",
    "inicio": 10.92,
-   "fin": 15.2
+   "fin": 15.25
   },
   {
    "n": 6,
    "texto": "¡Cuidado, que vuelve!",
-   "inicio": 15.44,
-   "fin": 16.62
+   "inicio": 15.49,
+   "fin": 16.67
   },
   {
    "n": 7,
    "texto": "Todos a su sitio… y aquí no ha pasado nada.",
-   "inicio": 16.86,
-   "fin": 19.282
+   "inicio": 16.91,
+   "fin": 19.332
   },
   {
    "n": 8,
    "texto": "¿Qué pasa en el capítulo dieciocho? Comenta.",
-   "inicio": 19.522,
-   "fin": 21.872
+   "inicio": 19.572,
+   "fin": 21.922
   }
  ],
- "duracion": 22.422
+ "duracion": 22.472
 }

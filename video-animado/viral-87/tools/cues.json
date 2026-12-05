@@ -1,0 +1,175 @@
+{
+  "duracion": 24.466666666666665,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.94,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "Nº 18",
+      "dur": null
+    },
+    {
+      "t": 5.16,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 7.465,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "serie de bíceps",
+      "dur": null
+    },
+    {
+      "t": 8.16,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -15,
+      "que": "corre",
+      "dur": null
+    },
+    {
+      "t": 8.71,
+      "archivo": "assets/sfx/datafono.mp3",
+      "db": -17,
+      "que": "pitido de la báscula",
+      "dur": null
+    },
+    {
+      "t": 9.38,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 10.83,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "sin cambios",
+      "dur": null
+    },
+    {
+      "t": 12.027,
+      "archivo": "assets/sfx/datafono.mp3",
+      "db": -17,
+      "que": "pitido de la báscula",
+      "dur": null
+    },
+    {
+      "t": 11.867,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "×2",
+      "dur": null
+    },
+    {
+      "t": 13.371,
+      "archivo": "assets/sfx/datafono.mp3",
+      "db": -17,
+      "que": "pitido de la báscula",
+      "dur": null
+    },
+    {
+      "t": 13.211,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "×3",
+      "dur": null
+    },
+    {
+      "t": 14.02,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 15.32,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "cola",
+      "dur": null
+    },
+    {
+      "t": 16.74,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 17.522,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 20.02,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 21.207,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 21.68,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 23.25,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 23.4,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "dieciocho": 1.94,
+    "observen": 5.16,
+    "ejemplar": 5.805,
+    "biceps": 7.465,
+    "corre": 8.16,
+    "bascula1": 8.613,
+    "ha": 9.38,
+    "algo": 10.216,
+    "nada": 10.83,
+    "otra1": 11.204,
+    "bascula2": 11.867,
+    "otra2": 12.55,
+    "bascula3": 13.211,
+    "mientras": 14.02,
+    "cola": 15.32,
+    "consejo": 16.74,
+    "bascula4": 17.522,
+    "tecnica": 20.02,
+    "rutina": 21.207,
+    "conoces": 21.98,
+    "etiquetalo": 23.15,
+    "fin": 23.91
+  }
+}

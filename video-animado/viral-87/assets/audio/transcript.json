@@ -1,0 +1,386 @@
+[
+ {
+  "text": "Tipos",
+  "start": 0.12,
+  "end": 0.459,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.469,
+  "end": 0.581,
+  "frase": 1
+ },
+ {
+  "text": "gente",
+  "start": 0.591,
+  "end": 0.905,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 0.915,
+  "end": 1.097,
+  "frase": 1
+ },
+ {
+  "text": "gym,",
+  "start": 1.107,
+  "end": 1.54,
+  "frase": 1
+ },
+ {
+  "text": "número",
+  "start": 1.55,
+  "end": 1.93,
+  "frase": 1
+ },
+ {
+  "text": "dieciocho:",
+  "start": 1.94,
+  "end": 2.707,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 2.717,
+  "end": 2.97,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 2.98,
+  "end": 3.04,
+  "frase": 1
+ },
+ {
+  "text": "se",
+  "start": 3.05,
+  "end": 3.12,
+  "frase": 1
+ },
+ {
+  "text": "pesa",
+  "start": 3.13,
+  "end": 3.46,
+  "frase": 1
+ },
+ {
+  "text": "entre",
+  "start": 3.47,
+  "end": 3.97,
+  "frase": 1
+ },
+ {
+  "text": "serie",
+  "start": 3.98,
+  "end": 4.386,
+  "frase": 1
+ },
+ {
+  "text": "y",
+  "start": 4.396,
+  "end": 4.456,
+  "frase": 1
+ },
+ {
+  "text": "serie.",
+  "start": 4.466,
+  "end": 4.92,
+  "frase": 1
+ },
+ {
+  "text": "Observen",
+  "start": 5.16,
+  "end": 5.666,
+  "frase": 2
+ },
+ {
+  "text": "al",
+  "start": 5.676,
+  "end": 5.795,
+  "frase": 2
+ },
+ {
+  "text": "ejemplar.",
+  "start": 5.805,
+  "end": 6.287,
+  "frase": 2
+ },
+ {
+  "text": "Hace",
+  "start": 6.297,
+  "end": 6.71,
+  "frase": 2
+ },
+ {
+  "text": "una",
+  "start": 6.72,
+  "end": 6.81,
+  "frase": 2
+ },
+ {
+  "text": "serie",
+  "start": 6.82,
+  "end": 7.279,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 7.289,
+  "end": 7.455,
+  "frase": 2
+ },
+ {
+  "text": "bíceps…",
+  "start": 7.465,
+  "end": 8.011,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 8.021,
+  "end": 8.15,
+  "frase": 2
+ },
+ {
+  "text": "corre",
+  "start": 8.16,
+  "end": 8.421,
+  "frase": 2
+ },
+ {
+  "text": "a",
+  "start": 8.431,
+  "end": 8.491,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 8.501,
+  "end": 8.603,
+  "frase": 2
+ },
+ {
+  "text": "báscula.",
+  "start": 8.613,
+  "end": 9.14,
+  "frase": 2
+ },
+ {
+  "text": "¿Ha",
+  "start": 9.38,
+  "end": 9.54,
+  "frase": 3
+ },
+ {
+  "text": "cambiado",
+  "start": 9.55,
+  "end": 10.206,
+  "frase": 3
+ },
+ {
+  "text": "algo?",
+  "start": 10.216,
+  "end": 10.59,
+  "frase": 3
+ },
+ {
+  "text": "Nada.",
+  "start": 10.83,
+  "end": 11.194,
+  "frase": 4
+ },
+ {
+  "text": "Otra",
+  "start": 11.204,
+  "end": 11.44,
+  "frase": 4
+ },
+ {
+  "text": "serie…",
+  "start": 11.45,
+  "end": 11.857,
+  "frase": 4
+ },
+ {
+  "text": "báscula.",
+  "start": 11.867,
+  "end": 12.54,
+  "frase": 4
+ },
+ {
+  "text": "Otra",
+  "start": 12.55,
+  "end": 12.79,
+  "frase": 4
+ },
+ {
+  "text": "serie…",
+  "start": 12.8,
+  "end": 13.201,
+  "frase": 4
+ },
+ {
+  "text": "báscula.",
+  "start": 13.211,
+  "end": 13.78,
+  "frase": 4
+ },
+ {
+  "text": "Mientras",
+  "start": 14.02,
+  "end": 14.424,
+  "frase": 5
+ },
+ {
+  "text": "tanto,",
+  "start": 14.434,
+  "end": 14.969,
+  "frase": 5
+ },
+ {
+  "text": "ya",
+  "start": 14.979,
+  "end": 15.153,
+  "frase": 5
+ },
+ {
+  "text": "hay",
+  "start": 15.163,
+  "end": 15.31,
+  "frase": 5
+ },
+ {
+  "text": "cola",
+  "start": 15.32,
+  "end": 15.61,
+  "frase": 5
+ },
+ {
+  "text": "para",
+  "start": 15.62,
+  "end": 15.84,
+  "frase": 5
+ },
+ {
+  "text": "pesarse.",
+  "start": 15.85,
+  "end": 16.5,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 16.74,
+  "end": 17.399,
+  "frase": 6
+ },
+ {
+  "text": "la",
+  "start": 17.409,
+  "end": 17.512,
+  "frase": 6
+ },
+ {
+  "text": "báscula",
+  "start": 17.522,
+  "end": 17.962,
+  "frase": 6
+ },
+ {
+  "text": "no",
+  "start": 17.972,
+  "end": 18.14,
+  "frase": 6
+ },
+ {
+  "text": "cambia",
+  "start": 18.15,
+  "end": 18.491,
+  "frase": 6
+ },
+ {
+  "text": "entre",
+  "start": 18.501,
+  "end": 18.72,
+  "frase": 6
+ },
+ {
+  "text": "series.",
+  "start": 18.73,
+  "end": 19.15,
+  "frase": 6
+ },
+ {
+  "text": "Céntrate",
+  "start": 19.16,
+  "end": 19.749,
+  "frase": 6
+ },
+ {
+  "text": "en",
+  "start": 19.759,
+  "end": 19.869,
+  "frase": 6
+ },
+ {
+  "text": "la",
+  "start": 19.879,
+  "end": 20.01,
+  "frase": 6
+ },
+ {
+  "text": "técnica",
+  "start": 20.02,
+  "end": 20.67,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 20.68,
+  "end": 20.877,
+  "frase": 6
+ },
+ {
+  "text": "en",
+  "start": 20.887,
+  "end": 21.06,
+  "frase": 6
+ },
+ {
+  "text": "tu",
+  "start": 21.07,
+  "end": 21.197,
+  "frase": 6
+ },
+ {
+  "text": "rutina.",
+  "start": 21.207,
+  "end": 21.74,
+  "frase": 6
+ },
+ {
+  "text": "¿Conoces",
+  "start": 21.98,
+  "end": 22.475,
+  "frase": 7
+ },
+ {
+  "text": "a",
+  "start": 22.485,
+  "end": 22.647,
+  "frase": 7
+ },
+ {
+  "text": "alguno?",
+  "start": 22.657,
+  "end": 23.14,
+  "frase": 7
+ },
+ {
+  "text": "Etiquétalo.",
+  "start": 23.15,
+  "end": 23.91,
+  "frase": 7
+ }
+]

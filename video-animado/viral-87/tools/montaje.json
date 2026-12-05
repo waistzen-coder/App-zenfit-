@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym, número dieciocho: el que se pesa entre serie y serie.",
+   "inicio": 0.12,
+   "fin": 4.92
+  },
+  {
+   "n": 2,
+   "texto": "Observen al ejemplar. Hace una serie de bíceps… y corre a la báscula.",
+   "inicio": 5.16,
+   "fin": 9.14
+  },
+  {
+   "n": 3,
+   "texto": "¿Ha cambiado algo?",
+   "inicio": 9.38,
+   "fin": 10.59
+  },
+  {
+   "n": 4,
+   "texto": "Nada. Otra serie… báscula. Otra serie… báscula.",
+   "inicio": 10.83,
+   "fin": 13.78
+  },
+  {
+   "n": 5,
+   "texto": "Mientras tanto, ya hay cola para pesarse.",
+   "inicio": 14.02,
+   "fin": 16.5
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: la báscula no cambia entre series. Céntrate en la técnica y en tu rutina.",
+   "inicio": 16.74,
+   "fin": 21.74
+  },
+  {
+   "n": 7,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 21.98,
+   "fin": 23.91
+  }
+ ],
+ "duracion": 24.46
+}

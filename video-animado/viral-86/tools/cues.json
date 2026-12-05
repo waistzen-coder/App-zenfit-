@@ -1,5 +1,5 @@
 {
-  "duracion": 22.433333333333334,
+  "duracion": 22.466666666666665,
   "voz": "assets/audio/voz.wav",
   "musica": {
     "archivo": "assets/music/basketball-training.mp3",
@@ -11,27 +11,27 @@
         -27
       ],
       [
-        10.899,
+        10.906,
         -27
       ],
       [
-        11.019,
+        11.026,
         -21
       ],
       [
-        15.39,
+        15.44,
         -21
       ],
       [
-        15.56,
+        15.61,
         -36
       ],
       [
-        17.06,
+        17.11,
         -36
       ],
       [
-        17.56,
+        17.61,
         -27
       ]
     ]
@@ -66,14 +66,14 @@
       "dur": null
     },
     {
-      "t": 13.093,
+      "t": 13.16,
       "archivo": "assets/sfx/whoosh-3.mp3",
       "db": -19,
       "que": "corte",
       "dur": null
     },
     {
-      "t": 16.86,
+      "t": 16.91,
       "archivo": "assets/sfx/whoosh-3.mp3",
       "db": -19,
       "que": "corte",
@@ -115,84 +115,84 @@
       "dur": null
     },
     {
-      "t": 10.919,
+      "t": 10.926,
       "archivo": "assets/sfx/golpe-climax.mp3",
       "db": -14,
       "que": "luces de fiesta",
       "dur": 1
     },
     {
-      "t": 11.26,
+      "t": 11.33,
       "archivo": "assets/sfx/rebobinado.mp3",
       "db": -18,
       "que": "scratch del DJ",
       "dur": 0.5
     },
     {
-      "t": 12.418,
+      "t": 12.524,
       "archivo": "assets/sfx/pop-2.mp3",
       "db": -15,
       "que": "¡a bailar!",
       "dur": null
     },
     {
-      "t": 14.35,
+      "t": 14.38,
       "archivo": "assets/sfx/boing.mp3",
       "db": -15,
       "que": "sale a la pista",
       "dur": null
     },
     {
-      "t": 14.86,
+      "t": 14.9,
       "archivo": "assets/sfx/campanilla.mp3",
       "db": -16,
       "que": "a la pista",
       "dur": null
     },
     {
-      "t": 15.44,
+      "t": 15.49,
       "archivo": "assets/sfx/punch.mp3",
       "db": -13,
       "que": "¡cuidado!",
       "dur": null
     },
     {
-      "t": 16.91,
+      "t": 16.96,
       "archivo": "assets/sfx/whoosh-1.mp3",
       "db": -15,
       "que": "todos a su sitio",
       "dur": null
     },
     {
-      "t": 17.561,
+      "t": 17.611,
       "archivo": "assets/sfx/portazo.mp3",
       "db": -16,
       "que": "vuelve el flaco",
       "dur": null
     },
     {
-      "t": 18.961,
+      "t": 19.011,
       "archivo": "assets/sfx/pop-2.mp3",
       "db": -16,
       "que": "no ha pasado nada",
       "dur": null
     },
     {
-      "t": 19.222,
+      "t": 19.272,
       "archivo": "assets/sfx/whoosh-3.mp3",
       "db": -13,
       "que": "llamada",
       "dur": null
     },
     {
-      "t": 21.41,
+      "t": 21.46,
       "archivo": "assets/sfx/pop-1.mp3",
       "db": -13,
       "que": "la mano",
       "dur": null
     },
     {
-      "t": 21.56,
+      "t": 21.61,
       "archivo": "assets/sfx/click-1.mp3",
       "db": -8,
       "que": "ENVIAR",
@@ -212,20 +212,20 @@
     "yo": 9.54,
     "porto": 9.92,
     "bien": 10.274,
-    "whey": 11.019,
-    "pincha": 11.21,
-    "baila": 12.418,
-    "omega": 13.093,
-    "sale": 14.3,
-    "pista": 14.81,
-    "cuidado": 15.44,
-    "vuelve": 16.207,
-    "todos": 16.86,
-    "sitio": 17.36,
-    "aqui": 18.061,
-    "nada": 18.961,
-    "que2": 19.522,
-    "comenta": 21.31,
-    "fin": 21.872
+    "whey": 11.026,
+    "pincha": 11.28,
+    "baila": 12.524,
+    "omega": 13.16,
+    "sale": 14.33,
+    "pista": 14.85,
+    "cuidado": 15.49,
+    "vuelve": 16.257,
+    "todos": 16.91,
+    "sitio": 17.41,
+    "aqui": 18.111,
+    "nada": 19.011,
+    "que2": 19.572,
+    "comenta": 21.36,
+    "fin": 21.922
   }
 }
