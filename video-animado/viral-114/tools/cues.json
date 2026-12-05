@@ -1,0 +1,210 @@
+{
+  "duracion": 23.666666666666668,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.892,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -15,
+      "que": "volver",
+      "dur": null
+    },
+    {
+      "t": 3.417,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "vacaciones",
+      "dur": null
+    },
+    {
+      "t": 4.56,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 8.36,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 10.75,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 13.6,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 6.235,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "como si nada",
+      "dur": null
+    },
+    {
+      "t": 6.887,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "mismo peso",
+      "dur": null
+    },
+    {
+      "t": 9,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "con la mitad",
+      "dur": null
+    },
+    {
+      "t": 9.605,
+      "archivo": "assets/sfx/crujido.mp3",
+      "db": -15,
+      "que": "ya le cuesta",
+      "dur": null
+    },
+    {
+      "t": 11.94,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "cinco días",
+      "dur": null
+    },
+    {
+      "t": 11.611,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -17,
+      "que": "hoja del calendario",
+      "dur": null
+    },
+    {
+      "t": 12.011,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -17,
+      "que": "hoja del calendario",
+      "dur": null
+    },
+    {
+      "t": 12.411,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -17,
+      "que": "hoja del calendario",
+      "dur": null
+    },
+    {
+      "t": 12.89,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -17,
+      "que": "hoja del calendario",
+      "dur": null
+    },
+    {
+      "t": 14.715,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "el lunes sí",
+      "dur": null
+    },
+    {
+      "t": 15.037,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -16,
+      "que": "martes",
+      "dur": null
+    },
+    {
+      "t": 15.572,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "ya si eso",
+      "dur": null
+    },
+    {
+      "t": 16.86,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 17.516,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 18.628,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 20.95,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 22.66,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 22.81,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "volver": 1.892,
+    "vacaciones": 3.417,
+    "e1": 4.56,
+    "vuelvo": 5.431,
+    "como": 5.783,
+    "nada": 6.235,
+    "mismo": 6.887,
+    "r1": 8.36,
+    "con2": 9,
+    "mitad": 9.246,
+    "ya": 9.605,
+    "cuesta": 10.04,
+    "e2": 10.75,
+    "voy": 11.611,
+    "cinco": 11.94,
+    "dias": 12.367,
+    "semana": 12.89,
+    "r2": 13.6,
+    "lunes": 14.296,
+    "si2": 14.715,
+    "martes": 15.037,
+    "ya2": 15.572,
+    "consejo": 16.86,
+    "vuelve": 17.516,
+    "apunta": 18.628,
+    "calendario": 19.85,
+    "cuanto": 20.7,
+    "comenta": 22.56,
+    "fin": 23.11
+  }
+}

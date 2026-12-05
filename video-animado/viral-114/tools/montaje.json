@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Expectativa vs realidad: volver al gym después de las vacaciones.",
+   "inicio": 0.12,
+   "fin": 4.32
+  },
+  {
+   "n": 2,
+   "texto": "Expectativa: vuelvo como si nada… con el mismo peso que antes.",
+   "inicio": 4.56,
+   "fin": 8.12
+  },
+  {
+   "n": 3,
+   "texto": "Realidad: con la mitad… ya me cuesta.",
+   "inicio": 8.36,
+   "fin": 10.51
+  },
+  {
+   "n": 4,
+   "texto": "Expectativa: voy los cinco días de la semana.",
+   "inicio": 10.75,
+   "fin": 13.36
+  },
+  {
+   "n": 5,
+   "texto": "Realidad: el lunes, sí… y el martes: «ya si eso, mañana».",
+   "inicio": 13.6,
+   "fin": 16.62
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: vuelve poco a poco… y apunta tus días en el calendario.",
+   "inicio": 16.86,
+   "fin": 20.46
+  },
+  {
+   "n": 7,
+   "texto": "¿Cuánto tardas tú en coger el ritmo? Comenta.",
+   "inicio": 20.7,
+   "fin": 23.11
+  }
+ ],
+ "duracion": 23.66
+}
