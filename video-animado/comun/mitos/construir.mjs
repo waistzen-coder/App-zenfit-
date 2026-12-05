@@ -401,6 +401,8 @@ export async function construir(RAIZ, EP) {
           bascula: `<rect x="-100" y="-62" width="200" height="14" rx="7" fill="#C9CDD3"/><rect x="-92" y="-50" width="184" height="50" rx="12" fill="#F4F5F7" stroke="#C9CDD3" stroke-width="4"/><rect x="-42" y="-42" width="84" height="34" rx="6" fill="#1B2430"/><path d="M-14 -36 H6 V-25 H-8 M6 -25 V-14 H-14" stroke="#3CFF8F" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="-15" r="3" fill="#3CFF8F"/>`,
           vaso: vasoSVG(false),
           vasoArena: vasoSVG(true),
+          // bote de cápsulas y tres cápsulas sueltas en la encimera (origen abajo en el centro)
+          capsulas: `<ellipse cx="0" cy="2" rx="170" ry="8" fill="#000" opacity="0.2"/><rect x="-160" y="-130" width="92" height="130" rx="14" fill="#C2410C"/><rect x="-166" y="-158" width="104" height="34" rx="8" fill="#F4F5F7"/><rect x="-150" y="-96" width="72" height="56" rx="6" fill="#FFF7ED"/><rect x="-140" y="-82" width="52" height="8" rx="4" fill="#C2410C" opacity="0.5"/><rect x="-140" y="-66" width="36" height="8" rx="4" fill="#C2410C" opacity="0.5"/>${[[-14, -4], [58, 9], [126, -7]].map(([x, r]) => `<g transform="translate(${x} -16) rotate(${r})"><rect x="-36" y="-15" width="72" height="30" rx="15" fill="#F4F5F7"/><path d="M0 -15 H21 A15 15 0 0 1 21 15 H0 Z" fill="#E4572E"/><rect x="-26" y="-9" width="40" height="6" rx="3" fill="#fff" opacity="0.6"/></g>`).join("")}`,
           // fregona: el palo baja desde la mano hasta el suelo (o.largo, en unidades del personaje)
           fregona: `<rect x="-8" y="-90" width="16" height="${(o.largo || 300) + 94}" rx="8" fill="#3D7BD9"/><rect x="-50" y="${(o.largo || 300) - 6}" width="100" height="22" rx="9" fill="#6B7280"/>${[-42, -26, -10, 6, 22, 38].map((x, k) => `<rect x="${x - 2}" y="${(o.largo || 300) + 10}" width="14" height="${30 + (k % 2) * 10}" rx="7" fill="#E5E7EB"/>`).join("")}`,
           toalla: `<path d="M-70 -30 Q0 30 70 -30 L82 40 Q70 70 56 40 L50 0 Q0 40 -50 0 L-56 40 Q-70 70 -82 40 Z" fill="#F4F6F8" stroke="#C9CED6" stroke-width="5"/><path d="M-62 30 h20 M42 30 h20" stroke="${C.azul}" stroke-width="8"/>`,
@@ -825,6 +827,15 @@ ${motor}
       const largo = g.reduce((a, x) => a + x.text.length, 0);
       if (!sig || fin || pausa || g.length >= 4 || (g.length >= 3 && largo > 14) || largo > 18) cerrar();
     });
+    // una palabra suelta que solo duraría un instante (menos de 0,3 s hasta el grupo siguiente) se une al grupo
+    // anterior si la frase sigue, o si no al siguiente; así dos grupos nunca se pisan en pantalla
+    for (let i = out.length - 1; i >= 0; i--) {
+      const g1 = out[i], sig = out[i + 1], prev = out[i - 1];
+      if (g1.length !== 1 || !sig || sig[0].start - g1[0].start >= 0.34) continue;
+      if (prev && prev.length < 5 && !/[.:!?]$/.test(prev[prev.length - 1].text)) prev.push(g1[0]);
+      else sig.unshift(g1[0]);
+      out.splice(i, 1);
+    }
     return out;
   }
   const G = grupos();

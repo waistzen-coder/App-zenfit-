@@ -1,0 +1,278 @@
+{
+  "duracion": 20.866666666666667,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.95,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "título",
+      "dur": null
+    },
+    {
+      "t": 3.25,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 6.91,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 9.465,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 11.845,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 3.905,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -22,
+      "que": "la cuerda en el suelo",
+      "dur": null
+    },
+    {
+      "t": 4.359,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -22,
+      "que": "la cuerda en el suelo",
+      "dur": null
+    },
+    {
+      "t": 4.814,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -22,
+      "que": "la cuerda en el suelo",
+      "dur": null
+    },
+    {
+      "t": 5.268,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -22,
+      "que": "la cuerda en el suelo",
+      "dur": null
+    },
+    {
+      "t": 5.723,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -22,
+      "que": "la cuerda en el suelo",
+      "dur": null
+    },
+    {
+      "t": 6.177,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -22,
+      "que": "la cuerda en el suelo",
+      "dur": null
+    },
+    {
+      "t": 6.632,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -22,
+      "que": "la cuerda en el suelo",
+      "dur": null
+    },
+    {
+      "t": 7.63,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -22,
+      "que": "la cuerda en el suelo",
+      "dur": null
+    },
+    {
+      "t": 9.952,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -22,
+      "que": "la cuerda en el suelo",
+      "dur": null
+    },
+    {
+      "t": 10.288,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -22,
+      "que": "la cuerda en el suelo",
+      "dur": null
+    },
+    {
+      "t": 10.625,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -22,
+      "que": "la cuerda en el suelo",
+      "dur": null
+    },
+    {
+      "t": 10.962,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -22,
+      "que": "la cuerda en el suelo",
+      "dur": null
+    },
+    {
+      "t": 11.299,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -22,
+      "que": "la cuerda en el suelo",
+      "dur": null
+    },
+    {
+      "t": 11.635,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -22,
+      "que": "la cuerda en el suelo",
+      "dur": null
+    },
+    {
+      "t": 12.35,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -22,
+      "que": "la cuerda en el suelo",
+      "dur": null
+    },
+    {
+      "t": 12.804,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -22,
+      "que": "la cuerda en el suelo",
+      "dur": null
+    },
+    {
+      "t": 13.259,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -22,
+      "que": "la cuerda en el suelo",
+      "dur": null
+    },
+    {
+      "t": 5.54,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "como en las pelis",
+      "dur": null
+    },
+    {
+      "t": 8.34,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -15,
+      "que": "se engancha",
+      "dur": null
+    },
+    {
+      "t": 8.831,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -14,
+      "que": "en los pies",
+      "dur": null
+    },
+    {
+      "t": 10.3,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -13,
+      "que": "×100",
+      "dur": null
+    },
+    {
+      "t": 12.513,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "3 saltos",
+      "dur": null
+    },
+    {
+      "t": 13.779,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -16,
+      "que": "sin aire",
+      "dur": null
+    },
+    {
+      "t": 14.295,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 14.94,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 16.473,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 17.071,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 17.916,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 19.82,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 19.97,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "saltar": 1.95,
+    "e1": 3.25,
+    "rapido": 4.578,
+    "como": 5.54,
+    "r1": 6.91,
+    "salto2": 7.63,
+    "comba2": 8.29,
+    "pies": 8.831,
+    "e2": 9.465,
+    "cien": 10.3,
+    "r2": 11.845,
+    "tres": 12.513,
+    "aire": 13.779,
+    "consejo": 14.295,
+    "comba3": 14.94,
+    "bajitos": 16.473,
+    "series": 17.071,
+    "cuantos": 18.216,
+    "comenta": 19.72,
+    "fin": 20.306
+  }
+}

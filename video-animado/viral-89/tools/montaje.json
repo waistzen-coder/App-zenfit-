@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Expectativa vs realidad: saltar a la comba.",
+   "inicio": 0.12,
+   "fin": 3.01
+  },
+  {
+   "n": 2,
+   "texto": "Expectativa: salto rápido y ligero… como en las películas.",
+   "inicio": 3.25,
+   "fin": 6.67
+  },
+  {
+   "n": 3,
+   "texto": "Realidad: un salto… y la comba en los pies.",
+   "inicio": 6.91,
+   "fin": 9.225
+  },
+  {
+   "n": 4,
+   "texto": "Expectativa: cien saltos seguidos.",
+   "inicio": 9.465,
+   "fin": 11.605
+  },
+  {
+   "n": 5,
+   "texto": "Realidad: tres… y ya me falta el aire.",
+   "inicio": 11.845,
+   "fin": 14.055
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: comba a tu medida, saltos bajitos y series cortas.",
+   "inicio": 14.295,
+   "fin": 17.976
+  },
+  {
+   "n": 7,
+   "texto": "¿Cuántos saltos aguantas tú? Comenta.",
+   "inicio": 18.216,
+   "fin": 20.306
+  }
+ ],
+ "duracion": 20.856
+}

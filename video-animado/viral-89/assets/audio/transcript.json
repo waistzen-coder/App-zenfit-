@@ -1,0 +1,314 @@
+[
+ {
+  "text": "Expectativa",
+  "start": 0.12,
+  "end": 1.045,
+  "frase": 1
+ },
+ {
+  "text": "vs",
+  "start": 1.055,
+  "end": 1.202,
+  "frase": 1
+ },
+ {
+  "text": "realidad:",
+  "start": 1.212,
+  "end": 1.94,
+  "frase": 1
+ },
+ {
+  "text": "saltar",
+  "start": 1.95,
+  "end": 2.326,
+  "frase": 1
+ },
+ {
+  "text": "a",
+  "start": 2.336,
+  "end": 2.399,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 2.409,
+  "end": 2.57,
+  "frase": 1
+ },
+ {
+  "text": "comba.",
+  "start": 2.58,
+  "end": 3.01,
+  "frase": 1
+ },
+ {
+  "text": "Expectativa:",
+  "start": 3.25,
+  "end": 4.11,
+  "frase": 2
+ },
+ {
+  "text": "salto",
+  "start": 4.12,
+  "end": 4.568,
+  "frase": 2
+ },
+ {
+  "text": "rápido",
+  "start": 4.578,
+  "end": 5.065,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 5.075,
+  "end": 5.14,
+  "frase": 2
+ },
+ {
+  "text": "ligero…",
+  "start": 5.15,
+  "end": 5.53,
+  "frase": 2
+ },
+ {
+  "text": "como",
+  "start": 5.54,
+  "end": 5.793,
+  "frase": 2
+ },
+ {
+  "text": "en",
+  "start": 5.803,
+  "end": 5.9,
+  "frase": 2
+ },
+ {
+  "text": "las",
+  "start": 5.91,
+  "end": 6.078,
+  "frase": 2
+ },
+ {
+  "text": "películas.",
+  "start": 6.088,
+  "end": 6.67,
+  "frase": 2
+ },
+ {
+  "text": "Realidad:",
+  "start": 6.91,
+  "end": 7.53,
+  "frase": 3
+ },
+ {
+  "text": "un",
+  "start": 7.54,
+  "end": 7.62,
+  "frase": 3
+ },
+ {
+  "text": "salto…",
+  "start": 7.63,
+  "end": 8.081,
+  "frase": 3
+ },
+ {
+  "text": "y",
+  "start": 8.091,
+  "end": 8.151,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 8.161,
+  "end": 8.28,
+  "frase": 3
+ },
+ {
+  "text": "comba",
+  "start": 8.29,
+  "end": 8.539,
+  "frase": 3
+ },
+ {
+  "text": "en",
+  "start": 8.549,
+  "end": 8.638,
+  "frase": 3
+ },
+ {
+  "text": "los",
+  "start": 8.648,
+  "end": 8.821,
+  "frase": 3
+ },
+ {
+  "text": "pies.",
+  "start": 8.831,
+  "end": 9.225,
+  "frase": 3
+ },
+ {
+  "text": "Expectativa:",
+  "start": 9.465,
+  "end": 10.29,
+  "frase": 4
+ },
+ {
+  "text": "cien",
+  "start": 10.3,
+  "end": 10.61,
+  "frase": 4
+ },
+ {
+  "text": "saltos",
+  "start": 10.62,
+  "end": 11.077,
+  "frase": 4
+ },
+ {
+  "text": "seguidos.",
+  "start": 11.087,
+  "end": 11.605,
+  "frase": 4
+ },
+ {
+  "text": "Realidad:",
+  "start": 11.845,
+  "end": 12.503,
+  "frase": 5
+ },
+ {
+  "text": "tres…",
+  "start": 12.513,
+  "end": 12.762,
+  "frase": 5
+ },
+ {
+  "text": "y",
+  "start": 12.772,
+  "end": 12.856,
+  "frase": 5
+ },
+ {
+  "text": "ya",
+  "start": 12.866,
+  "end": 13.038,
+  "frase": 5
+ },
+ {
+  "text": "me",
+  "start": 13.048,
+  "end": 13.21,
+  "frase": 5
+ },
+ {
+  "text": "falta",
+  "start": 13.22,
+  "end": 13.651,
+  "frase": 5
+ },
+ {
+  "text": "el",
+  "start": 13.661,
+  "end": 13.769,
+  "frase": 5
+ },
+ {
+  "text": "aire.",
+  "start": 13.779,
+  "end": 14.055,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 14.295,
+  "end": 14.93,
+  "frase": 6
+ },
+ {
+  "text": "comba",
+  "start": 14.94,
+  "end": 15.208,
+  "frase": 6
+ },
+ {
+  "text": "a",
+  "start": 15.218,
+  "end": 15.29,
+  "frase": 6
+ },
+ {
+  "text": "tu",
+  "start": 15.3,
+  "end": 15.402,
+  "frase": 6
+ },
+ {
+  "text": "medida,",
+  "start": 15.412,
+  "end": 16.01,
+  "frase": 6
+ },
+ {
+  "text": "saltos",
+  "start": 16.02,
+  "end": 16.463,
+  "frase": 6
+ },
+ {
+  "text": "bajitos",
+  "start": 16.473,
+  "end": 16.991,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 17.001,
+  "end": 17.061,
+  "frase": 6
+ },
+ {
+  "text": "series",
+  "start": 17.071,
+  "end": 17.486,
+  "frase": 6
+ },
+ {
+  "text": "cortas.",
+  "start": 17.496,
+  "end": 17.976,
+  "frase": 6
+ },
+ {
+  "text": "¿Cuántos",
+  "start": 18.216,
+  "end": 18.577,
+  "frase": 7
+ },
+ {
+  "text": "saltos",
+  "start": 18.587,
+  "end": 18.972,
+  "frase": 7
+ },
+ {
+  "text": "aguantas",
+  "start": 18.982,
+  "end": 19.513,
+  "frase": 7
+ },
+ {
+  "text": "tú?",
+  "start": 19.523,
+  "end": 19.71,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 19.72,
+  "end": 20.306,
+  "frase": 7
+ }
+]

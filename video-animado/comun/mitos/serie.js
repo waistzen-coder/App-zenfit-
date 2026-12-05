@@ -391,7 +391,7 @@
           setOp(g.root, (o.lado === "detras" ? z < 0.03 : z > -0.03) ? 1 : 0);
           const a = h.manoL, b = h.manoR, s = h.st.s || 1;
           const hy = (a.y + b.y) / 2;
-          const my = hy - (c > 0 ? o.arriba ?? 440 : o.abajo ?? 330) * s * c;
+          const my = Math.min(hy - (c > 0 ? o.arriba ?? 440 : o.abajo ?? 330) * s * c, (h.st.y ?? 1800) + 6); // nunca por debajo del suelo
           const ky = (my - 0.25 * hy) / 0.75;
           const w = (30 + 80 * Math.abs(c)) * s;
           const [l, r] = a.x < b.x ? [a, b] : [b, a];
