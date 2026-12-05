@@ -1,0 +1,53 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "POV: eres el rodillo de espuma del gym.",
+   "inicio": 0.12,
+   "fin": 2.39
+  },
+  {
+   "n": 2,
+   "texto": "Todos me miran… nadie me usa.",
+   "inicio": 2.63,
+   "fin": 4.52
+  },
+  {
+   "n": 3,
+   "texto": "Uno se acerca. ¡Por fin!",
+   "inicio": 4.76,
+   "fin": 6.32
+  },
+  {
+   "n": 4,
+   "texto": "…Me aparta con el pie. Le estorbaba.",
+   "inicio": 6.56,
+   "fin": 8.64
+  },
+  {
+   "n": 5,
+   "texto": "Otra se sienta encima… a mirar el móvil.",
+   "inicio": 8.88,
+   "fin": 11.36
+  },
+  {
+   "n": 6,
+   "texto": "Y yo aquí, esperando mi momento.",
+   "inicio": 11.6,
+   "fin": 13.6
+  },
+  {
+   "n": 7,
+   "texto": "Consejo: si no sabes usarlo, pide que te enseñen… y empieza suave.",
+   "inicio": 13.84,
+   "fin": 17.88
+  },
+  {
+   "n": 8,
+   "texto": "¿Lo has usado alguna vez? Comenta.",
+   "inicio": 18.12,
+   "fin": 20.09
+  }
+ ],
+ "duracion": 20.64
+}

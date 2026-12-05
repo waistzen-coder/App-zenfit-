@@ -1,0 +1,350 @@
+[
+ {
+  "text": "POV:",
+  "start": 0.12,
+  "end": 0.484,
+  "frase": 1
+ },
+ {
+  "text": "eres",
+  "start": 0.494,
+  "end": 0.739,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 0.749,
+  "end": 0.888,
+  "frase": 1
+ },
+ {
+  "text": "rodillo",
+  "start": 0.898,
+  "end": 1.354,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 1.364,
+  "end": 1.57,
+  "frase": 1
+ },
+ {
+  "text": "espuma",
+  "start": 1.58,
+  "end": 1.983,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 1.993,
+  "end": 2.156,
+  "frase": 1
+ },
+ {
+  "text": "gym.",
+  "start": 2.166,
+  "end": 2.39,
+  "frase": 1
+ },
+ {
+  "text": "Todos",
+  "start": 2.63,
+  "end": 2.965,
+  "frase": 2
+ },
+ {
+  "text": "me",
+  "start": 2.975,
+  "end": 3.129,
+  "frase": 2
+ },
+ {
+  "text": "miran…",
+  "start": 3.139,
+  "end": 3.494,
+  "frase": 2
+ },
+ {
+  "text": "nadie",
+  "start": 3.504,
+  "end": 3.902,
+  "frase": 2
+ },
+ {
+  "text": "me",
+  "start": 3.912,
+  "end": 4.164,
+  "frase": 2
+ },
+ {
+  "text": "usa.",
+  "start": 4.174,
+  "end": 4.52,
+  "frase": 2
+ },
+ {
+  "text": "Uno",
+  "start": 4.76,
+  "end": 4.95,
+  "frase": 3
+ },
+ {
+  "text": "se",
+  "start": 4.96,
+  "end": 5.153,
+  "frase": 3
+ },
+ {
+  "text": "acerca.",
+  "start": 5.163,
+  "end": 5.67,
+  "frase": 3
+ },
+ {
+  "text": "¡Por",
+  "start": 5.68,
+  "end": 5.81,
+  "frase": 3
+ },
+ {
+  "text": "fin!",
+  "start": 5.82,
+  "end": 6.32,
+  "frase": 3
+ },
+ {
+  "text": "…Me",
+  "start": 6.56,
+  "end": 6.715,
+  "frase": 4
+ },
+ {
+  "text": "aparta",
+  "start": 6.725,
+  "end": 7.17,
+  "frase": 4
+ },
+ {
+  "text": "con",
+  "start": 7.18,
+  "end": 7.335,
+  "frase": 4
+ },
+ {
+  "text": "el",
+  "start": 7.345,
+  "end": 7.51,
+  "frase": 4
+ },
+ {
+  "text": "pie.",
+  "start": 7.52,
+  "end": 7.686,
+  "frase": 4
+ },
+ {
+  "text": "Le",
+  "start": 7.696,
+  "end": 7.913,
+  "frase": 4
+ },
+ {
+  "text": "estorbaba.",
+  "start": 7.923,
+  "end": 8.64,
+  "frase": 4
+ },
+ {
+  "text": "Otra",
+  "start": 8.88,
+  "end": 9.12,
+  "frase": 5
+ },
+ {
+  "text": "se",
+  "start": 9.13,
+  "end": 9.27,
+  "frase": 5
+ },
+ {
+  "text": "sienta",
+  "start": 9.28,
+  "end": 9.781,
+  "frase": 5
+ },
+ {
+  "text": "encima…",
+  "start": 9.791,
+  "end": 10.36,
+  "frase": 5
+ },
+ {
+  "text": "a",
+  "start": 10.37,
+  "end": 10.43,
+  "frase": 5
+ },
+ {
+  "text": "mirar",
+  "start": 10.44,
+  "end": 10.746,
+  "frase": 5
+ },
+ {
+  "text": "el",
+  "start": 10.756,
+  "end": 10.905,
+  "frase": 5
+ },
+ {
+  "text": "móvil.",
+  "start": 10.915,
+  "end": 11.36,
+  "frase": 5
+ },
+ {
+  "text": "Y",
+  "start": 11.6,
+  "end": 11.667,
+  "frase": 6
+ },
+ {
+  "text": "yo",
+  "start": 11.677,
+  "end": 11.897,
+  "frase": 6
+ },
+ {
+  "text": "aquí,",
+  "start": 11.907,
+  "end": 12.243,
+  "frase": 6
+ },
+ {
+  "text": "esperando",
+  "start": 12.253,
+  "end": 12.847,
+  "frase": 6
+ },
+ {
+  "text": "mi",
+  "start": 12.857,
+  "end": 12.993,
+  "frase": 6
+ },
+ {
+  "text": "momento.",
+  "start": 13.003,
+  "end": 13.6,
+  "frase": 6
+ },
+ {
+  "text": "Consejo:",
+  "start": 13.84,
+  "end": 14.44,
+  "frase": 7
+ },
+ {
+  "text": "si",
+  "start": 14.45,
+  "end": 14.595,
+  "frase": 7
+ },
+ {
+  "text": "no",
+  "start": 14.605,
+  "end": 14.69,
+  "frase": 7
+ },
+ {
+  "text": "sabes",
+  "start": 14.7,
+  "end": 15.08,
+  "frase": 7
+ },
+ {
+  "text": "usarlo,",
+  "start": 15.09,
+  "end": 15.78,
+  "frase": 7
+ },
+ {
+  "text": "pide",
+  "start": 15.79,
+  "end": 16.02,
+  "frase": 7
+ },
+ {
+  "text": "que",
+  "start": 16.03,
+  "end": 16.17,
+  "frase": 7
+ },
+ {
+  "text": "te",
+  "start": 16.18,
+  "end": 16.309,
+  "frase": 7
+ },
+ {
+  "text": "enseñen…",
+  "start": 16.319,
+  "end": 16.785,
+  "frase": 7
+ },
+ {
+  "text": "y",
+  "start": 16.795,
+  "end": 16.954,
+  "frase": 7
+ },
+ {
+  "text": "empieza",
+  "start": 16.964,
+  "end": 17.42,
+  "frase": 7
+ },
+ {
+  "text": "suave.",
+  "start": 17.43,
+  "end": 17.88,
+  "frase": 7
+ },
+ {
+  "text": "¿Lo",
+  "start": 18.12,
+  "end": 18.274,
+  "frase": 8
+ },
+ {
+  "text": "has",
+  "start": 18.284,
+  "end": 18.413,
+  "frase": 8
+ },
+ {
+  "text": "usado",
+  "start": 18.423,
+  "end": 18.852,
+  "frase": 8
+ },
+ {
+  "text": "alguna",
+  "start": 18.862,
+  "end": 19.232,
+  "frase": 8
+ },
+ {
+  "text": "vez?",
+  "start": 19.242,
+  "end": 19.446,
+  "frase": 8
+ },
+ {
+  "text": "Comenta.",
+  "start": 19.456,
+  "end": 20.09,
+  "frase": 8
+ }
+]

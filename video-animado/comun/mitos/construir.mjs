@@ -401,6 +401,8 @@ export async function construir(RAIZ, EP) {
           bascula: `<rect x="-100" y="-62" width="200" height="14" rx="7" fill="#C9CDD3"/><rect x="-92" y="-50" width="184" height="50" rx="12" fill="#F4F5F7" stroke="#C9CDD3" stroke-width="4"/><rect x="-42" y="-42" width="84" height="34" rx="6" fill="#1B2430"/><path d="M-14 -36 H6 V-25 H-8 M6 -25 V-14 H-14" stroke="#3CFF8F" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="-15" r="3" fill="#3CFF8F"/>`,
           vaso: vasoSVG(false),
           vasoArena: vasoSVG(true),
+          // esterilla de yoga extendida en el suelo (origen abajo en el centro), con el extremo un poco enrollado
+          esterillaYoga: `<ellipse cx="0" cy="2" rx="236" ry="7" fill="#000" opacity="0.22"/><rect x="-230" y="-14" width="460" height="14" rx="7" fill="${o.color || "#8B5CF6"}"/><rect x="-224" y="-13" width="448" height="4" rx="2" fill="#fff" opacity="0.28"/><circle cx="222" cy="-17" r="17" fill="${o.color || "#8B5CF6"}"/><circle cx="222" cy="-17" r="8" fill="#000" opacity="0.18"/>`,
           // toalla doblada (origen abajo en el centro), para dejarla en una encimera o un banco
           toallaDoblada: `<ellipse cx="0" cy="2" rx="78" ry="6" fill="#000" opacity="0.2"/><rect x="-72" y="-46" width="144" height="46" rx="12" fill="#F4F6F8" stroke="#C9CED6" stroke-width="4"/><rect x="-72" y="-32" width="144" height="9" fill="${C.azul}"/><path d="M-60 -10 H60" stroke="#C9CED6" stroke-width="4" stroke-linecap="round"/><rect x="-64" y="-66" width="128" height="22" rx="9" fill="#F4F6F8" stroke="#C9CED6" stroke-width="4"/>`,
           // bote de cápsulas y tres cápsulas sueltas en la encimera (origen abajo en el centro)
@@ -575,6 +577,27 @@ export async function construir(RAIZ, EP) {
             <rect id="o${o.i}-pa" x="-100" y="16" width="200" height="0" fill="${c}"/>
             <rect id="o${o.i}-cejaL" x="-96" y="2" width="52" height="11" rx="5" fill="${cs}"/><rect id="o${o.i}-cejaR" x="44" y="2" width="52" height="11" rx="5" fill="${cs}"/>
             <ellipse id="o${o.i}-boca" cx="0" cy="94" rx="34" ry="4" fill="#2A0718"/>
+          </g></g>
+        </g></g></g>`;
+      }
+      case "rodillo": {
+        // rodillo de espuma tumbado en el suelo (o.y = suelo; 480 de largo y 170 de grueso) con cara en el costado;
+        // misma cara y animación que la esterilla. Al rodar (xk + rot) gira sobre su centro (pivote 85)
+        const c = o.color || "#2563EB", cs = o.colorOscuro || "#1E3A8A";
+        const bultos = [];
+        for (let fx = -190; fx <= 170; fx += 40) for (const fy of [-150, -30]) bultos.push(`<rect x="${fx}" y="${fy}" width="22" height="14" rx="6" fill="${cs}" opacity="0.55"/>`);
+        return `<g id="o${o.i}" opacity="0"><g id="o${o.i}-mov"><g transform="translate(${o.x} ${o.y}) scale(${o.s || 1})">
+          <ellipse cx="0" cy="0" rx="250" ry="16" fill="#000" opacity="0.25"/>
+          <rect x="-240" y="-170" width="480" height="170" rx="40" fill="${c}"/>
+          ${bultos.join("")}
+          <rect x="-228" y="-160" width="456" height="22" rx="11" fill="#fff" opacity="0.16"/><rect x="-228" y="-30" width="456" height="22" rx="11" fill="#000" opacity="0.16"/>
+          <ellipse cx="236" cy="-85" rx="26" ry="85" fill="${cs}"/><ellipse cx="236" cy="-85" rx="12" ry="38" fill="#111317" opacity="0.5"/>
+          <g transform="translate(-20 -136)"><g id="o${o.i}-pad">
+            <circle cx="-70" cy="44" r="26" fill="#fff"/><circle cx="70" cy="44" r="26" fill="#fff"/>
+            <circle id="o${o.i}-pL" cx="-70" cy="46" r="12" fill="#111317"/><circle id="o${o.i}-pR" cx="70" cy="46" r="12" fill="#111317"/>
+            <rect id="o${o.i}-pa" x="-100" y="16" width="200" height="0" fill="${c}"/>
+            <rect id="o${o.i}-cejaL" x="-96" y="2" width="52" height="11" rx="5" fill="${cs}"/><rect id="o${o.i}-cejaR" x="44" y="2" width="52" height="11" rx="5" fill="${cs}"/>
+            <ellipse id="o${o.i}-boca" cx="0" cy="94" rx="30" ry="4" fill="#0B1533"/>
           </g></g>
         </g></g></g>`;
       }

@@ -39,6 +39,7 @@
       s: a.s || 1.04,
       m: a.m ?? PJ[id].m0,
       piernas: a.piernas ?? null,
+      patas: resolver(a.patas), // piernas a mano: [t, { L, R, kL, kR }] (muslo hacia delante y rodilla doblada, en grados)
       x: resolver(a.x),
       y: resolver(a.y),
       face: resolver(a.face),
@@ -52,6 +53,7 @@
       lean: resolver(a.lean),
       habla: rangos(a.habla),
       oculto: rangos(a.oculto),
+      sinPasos: rangos(a.sinPasos), // se desplaza sin mover las piernas al paso (saltos a la pata coja, deslizarse…)
       trota: rangos(a.trota),
       bici: a.bici ? { x: a.bici[0], y: a.bici[1], r: a.bici[2] } : null,
       pedal: rangos(a.pedal),
@@ -68,6 +70,7 @@
     let v = A.x.length ? vel(A.x, t) : 0;
     const trota = dentro(A.trota, t);
     if (trota) v = 650;
+    if (dentro(A.sinPasos, t)) v = 0;
     const mi = ultimo(A.mira, t);
     const fa = ultimo(A.face, t);
     const ge = ultimo(A.gesto, t);
@@ -79,6 +82,7 @@
       temblor: Kd(t, A.temblor, 0), ojos: Kd(t, A.ojos, 1), globo: Kd(t, A.globo, 0), lean: Kd(t, A.lean, 0),
       oculto: dentro(A.oculto, t),
       agacha: Kd(t, A.agacha, 0),
+      piernas: A.patas.length ? K(t, A.patas) : undefined,
       pedal: A.bici && dentro(A.pedal, t) ? { ...A.bici, f: fasePedal(A, t) } : null,
     };
   }
@@ -143,10 +147,10 @@
       });
       if (r.saltos.some((v) => v == null || Number.isNaN(v))) throw new Error("bote: salto raro");
     }
-    if (["banco", "espejo", "mancuernavivo", "esterilla", "candado"].includes(o.tipo)) Object.assign(r, { hablaR: rangos(o.habla), cejasK: resolver(o.cejas), miraK: resolver(o.mira) });
+    if (["banco", "espejo", "mancuernavivo", "esterilla", "candado", "rodillo"].includes(o.tipo)) Object.assign(r, { hablaR: rangos(o.habla), cejasK: resolver(o.cejas), miraK: resolver(o.mira) });
     if (o.tipo === "comba") r.vueltasK = resolver(o.vueltas || [[0, 0]]);
     if (o.tipo === "candado") Object.assign(r, { combos: resolver(o.combos || [[0, "000"]]), abre: o.abre == null ? 1e9 : tkx(o.abre) });
-    if (o.tipo === "mancuernavivo" || o.tipo === "esterilla" || o.tipo === "candado") Object.assign(r, { xk: resolver(o.xk), yk: resolver(o.yk), rotK: resolver(o.rot), temblorK: resolver(o.temblor) });
+    if (o.tipo === "mancuernavivo" || o.tipo === "esterilla" || o.tipo === "candado" || o.tipo === "rodillo") Object.assign(r, { xk: resolver(o.xk), yk: resolver(o.yk), rotK: resolver(o.rot), temblorK: resolver(o.temblor) });
     if (o.tipo === "calendario") r.dias = resolver(o.dias);
     if (o.nivel) r.nivelK = resolver(o.nivel);
     if (o.alba) r.albaK = resolver(o.alba);
@@ -176,7 +180,7 @@
           g.b = {};
           for (const n of ["cuerpo", "sombra", "boca", "polvo", "telas", "ojoL", "ojoR", "pL", "pR", "cejaL", "cejaR", "brazoL", "brazoR"]) g.b[n] = $(`o${o.i}-${n}`);
         }
-        if (["banco", "espejo", "mancuernavivo", "esterilla", "candado"].includes(o.tipo)) g.b = { pad: sub("pad"), boca: sub("boca"), pL: sub("pL"), pR: sub("pR"), pa: sub("pa"), cejaL: sub("cejaL"), cejaR: sub("cejaR") };
+        if (["banco", "espejo", "mancuernavivo", "esterilla", "candado", "rodillo"].includes(o.tipo)) g.b = { pad: sub("pad"), boca: sub("boca"), pL: sub("pL"), pR: sub("pR"), pa: sub("pa"), cejaL: sub("cejaL"), cejaR: sub("cejaR") };
         g.discos = [0, 1, 2, 3, 4, 5].map((k) => sub("d" + k)).filter(Boolean);
         g.items = [0, 1, 2, 3, 4, 5].map((k) => sub("k" + k)).filter(Boolean);
         return g;
@@ -416,13 +420,13 @@
         // la hoja nueva cae desde arriba y el calendario se balancea en su clavo
         g.hoja.setAttribute("transform", `translate(0 -62) scale(1 ${f2(EZ.backS(u))}) translate(0 62)`);
         g.root.setAttribute("transform", `rotate(${f2(Math.sin(u * Math.PI * 3) * (1 - u) * 6)} ${o.x} ${o.y - 140})`);
-      } else if (["banco", "espejo", "mancuernavivo", "esterilla", "candado"].includes(o.tipo)) {
+      } else if (["banco", "espejo", "mancuernavivo", "esterilla", "candado", "rodillo"].includes(o.tipo)) {
         // el banco que habla: boca con la voz, parpadeo, cejas (-1 triste … 1 enfadado) y mirada (-1 … 1)
         setOp(g.root, t >= o.t0 && t < o.t1 ? 1 : 0);
         if (g.mov) {
           // la mancuerna se puede mover (xk, yk: desplazamiento), girar (rot, grados) y temblar (temblor)
           const tb = Kd(t, o.temblorK, 0);
-          g.mov.setAttribute("transform", `translate(${f2(Kd(t, o.xk, 0) + Math.sin(t * 71) * tb * 8)} ${f2(Kd(t, o.yk, 0))}) rotate(${f2(Kd(t, o.rotK, 0))} ${o.x} ${f2(o.y - 130 * (o.s || 1))})`);
+          g.mov.setAttribute("transform", `translate(${f2(Kd(t, o.xk, 0) + Math.sin(t * 71) * tb * 8)} ${f2(Kd(t, o.yk, 0))}) rotate(${f2(Kd(t, o.rotK, 0))} ${o.x} ${f2(o.y - (o.pivote ?? (o.tipo === "rodillo" ? 85 : 130)) * (o.s || 1))})`);
         }
         if (o.tipo === "candado") {
           // las tres ruedas enseñan la última combinación probada; el arco sube cuando se abre
