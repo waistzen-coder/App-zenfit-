@@ -1,0 +1,169 @@
+{
+  "duracion": 15.2,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.89,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -15,
+      "que": "¡pues claro!",
+      "dur": null
+    },
+    {
+      "t": 1.79,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 5.44,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 8.908,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 1.91,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "el yogur",
+      "dur": null
+    },
+    {
+      "t": 2.52,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "el cacito",
+      "dur": null
+    },
+    {
+      "t": 3.893,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -17,
+      "que": "remover",
+      "dur": null
+    },
+    {
+      "t": 4.764,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -14,
+      "que": "¡listo!",
+      "dur": null
+    },
+    {
+      "t": 5.49,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "los cereales",
+      "dur": null
+    },
+    {
+      "t": 6.73,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -14,
+      "que": "¡también!",
+      "dur": null
+    },
+    {
+      "t": 7.64,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "la sartén",
+      "dur": null
+    },
+    {
+      "t": 8.958,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -14,
+      "que": "eh…",
+      "dur": null
+    },
+    {
+      "t": 9.017,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "¡mejor no!",
+      "dur": null
+    },
+    {
+      "t": 10.068,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -12,
+      "que": "tarjeta",
+      "dur": null
+    },
+    {
+      "t": 10.91,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 12.23,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 13.127,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 14.15,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 14.3,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "pues": 0.89,
+    "un": 1.79,
+    "yogur2": 1.91,
+    "mi": 2.373,
+    "cacito": 2.52,
+    "lo1": 3.763,
+    "remueves": 3.893,
+    "y2": 4.684,
+    "listo": 4.764,
+    "y3": 5.44,
+    "cereales": 5.74,
+    "tambien": 6.73,
+    "y4": 7.59,
+    "tortilla": 7.96,
+    "eh": 8.908,
+    "mejor": 9.017,
+    "no1": 9.495,
+    "lo2": 10.018,
+    "tres2": 10.91,
+    "que2": 12.23,
+    "otra": 13.427,
+    "comenta": 14.05,
+    "fin": 14.654
+  }
+}

@@ -1,0 +1,53 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Y con yogur? ¡Pues claro!",
+   "inicio": 0.12,
+   "fin": 1.55
+  },
+  {
+   "n": 2,
+   "texto": "Un yogur, mi cacito de tres gramos… lo remueves bien… y listo.",
+   "inicio": 1.79,
+   "fin": 5.2
+  },
+  {
+   "n": 3,
+   "texto": "¿Y con cereales?",
+   "inicio": 5.44,
+   "fin": 6.49
+  },
+  {
+   "n": 4,
+   "texto": "También.",
+   "inicio": 6.73,
+   "fin": 7.35
+  },
+  {
+   "n": 5,
+   "texto": "¿Y en la tortilla?",
+   "inicio": 7.59,
+   "fin": 8.668
+  },
+  {
+   "n": 6,
+   "texto": "Eh… mejor no.",
+   "inicio": 8.908,
+   "fin": 9.778
+  },
+  {
+   "n": 7,
+   "texto": "Lo que cuenta: tres gramos cada día… y que no se te olvide.",
+   "inicio": 10.018,
+   "fin": 13.187
+  },
+  {
+   "n": 8,
+   "texto": "¿Otra duda? Comenta.",
+   "inicio": 13.427,
+   "fin": 14.654
+  }
+ ],
+ "duracion": 15.204
+}

@@ -1,0 +1,266 @@
+[
+ {
+  "text": "¿Y",
+  "start": 0.12,
+  "end": 0.21,
+  "frase": 1
+ },
+ {
+  "text": "con",
+  "start": 0.22,
+  "end": 0.436,
+  "frase": 1
+ },
+ {
+  "text": "yogur?",
+  "start": 0.446,
+  "end": 0.88,
+  "frase": 1
+ },
+ {
+  "text": "¡Pues",
+  "start": 0.89,
+  "end": 1.09,
+  "frase": 1
+ },
+ {
+  "text": "claro!",
+  "start": 1.1,
+  "end": 1.55,
+  "frase": 1
+ },
+ {
+  "text": "Un",
+  "start": 1.79,
+  "end": 1.9,
+  "frase": 2
+ },
+ {
+  "text": "yogur,",
+  "start": 1.91,
+  "end": 2.363,
+  "frase": 2
+ },
+ {
+  "text": "mi",
+  "start": 2.373,
+  "end": 2.51,
+  "frase": 2
+ },
+ {
+  "text": "cacito",
+  "start": 2.52,
+  "end": 2.895,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 2.905,
+  "end": 3.02,
+  "frase": 2
+ },
+ {
+  "text": "tres",
+  "start": 3.03,
+  "end": 3.274,
+  "frase": 2
+ },
+ {
+  "text": "gramos…",
+  "start": 3.284,
+  "end": 3.753,
+  "frase": 2
+ },
+ {
+  "text": "lo",
+  "start": 3.763,
+  "end": 3.883,
+  "frase": 2
+ },
+ {
+  "text": "remueves",
+  "start": 3.893,
+  "end": 4.398,
+  "frase": 2
+ },
+ {
+  "text": "bien…",
+  "start": 4.408,
+  "end": 4.674,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 4.684,
+  "end": 4.754,
+  "frase": 2
+ },
+ {
+  "text": "listo.",
+  "start": 4.764,
+  "end": 5.2,
+  "frase": 2
+ },
+ {
+  "text": "¿Y",
+  "start": 5.44,
+  "end": 5.52,
+  "frase": 3
+ },
+ {
+  "text": "con",
+  "start": 5.53,
+  "end": 5.73,
+  "frase": 3
+ },
+ {
+  "text": "cereales?",
+  "start": 5.74,
+  "end": 6.49,
+  "frase": 3
+ },
+ {
+  "text": "También.",
+  "start": 6.73,
+  "end": 7.35,
+  "frase": 4
+ },
+ {
+  "text": "¿Y",
+  "start": 7.59,
+  "end": 7.706,
+  "frase": 5
+ },
+ {
+  "text": "en",
+  "start": 7.716,
+  "end": 7.816,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 7.826,
+  "end": 7.95,
+  "frase": 5
+ },
+ {
+  "text": "tortilla?",
+  "start": 7.96,
+  "end": 8.668,
+  "frase": 5
+ },
+ {
+  "text": "Eh…",
+  "start": 8.908,
+  "end": 9.007,
+  "frase": 6
+ },
+ {
+  "text": "mejor",
+  "start": 9.017,
+  "end": 9.485,
+  "frase": 6
+ },
+ {
+  "text": "no.",
+  "start": 9.495,
+  "end": 9.778,
+  "frase": 6
+ },
+ {
+  "text": "Lo",
+  "start": 10.018,
+  "end": 10.12,
+  "frase": 7
+ },
+ {
+  "text": "que",
+  "start": 10.13,
+  "end": 10.29,
+  "frase": 7
+ },
+ {
+  "text": "cuenta:",
+  "start": 10.3,
+  "end": 10.9,
+  "frase": 7
+ },
+ {
+  "text": "tres",
+  "start": 10.91,
+  "end": 11.111,
+  "frase": 7
+ },
+ {
+  "text": "gramos",
+  "start": 11.121,
+  "end": 11.467,
+  "frase": 7
+ },
+ {
+  "text": "cada",
+  "start": 11.477,
+  "end": 11.776,
+  "frase": 7
+ },
+ {
+  "text": "día…",
+  "start": 11.786,
+  "end": 12.103,
+  "frase": 7
+ },
+ {
+  "text": "y",
+  "start": 12.113,
+  "end": 12.22,
+  "frase": 7
+ },
+ {
+  "text": "que",
+  "start": 12.23,
+  "end": 12.35,
+  "frase": 7
+ },
+ {
+  "text": "no",
+  "start": 12.36,
+  "end": 12.5,
+  "frase": 7
+ },
+ {
+  "text": "se",
+  "start": 12.51,
+  "end": 12.68,
+  "frase": 7
+ },
+ {
+  "text": "te",
+  "start": 12.69,
+  "end": 12.832,
+  "frase": 7
+ },
+ {
+  "text": "olvide.",
+  "start": 12.842,
+  "end": 13.187,
+  "frase": 7
+ },
+ {
+  "text": "¿Otra",
+  "start": 13.427,
+  "end": 13.708,
+  "frase": 8
+ },
+ {
+  "text": "duda?",
+  "start": 13.718,
+  "end": 14.04,
+  "frase": 8
+ },
+ {
+  "text": "Comenta.",
+  "start": 14.05,
+  "end": 14.654,
+  "frase": 8
+ }
+]
