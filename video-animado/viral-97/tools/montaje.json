@@ -1,0 +1,53 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Anteriormente, en El Armario: el flaco nos pilló de fiesta… y se puso a bailar.",
+   "inicio": 0.12,
+   "fin": 4.63
+  },
+  {
+   "n": 2,
+   "texto": "Hoy, el flaco vuelve del gym… con un altavoz.",
+   "inicio": 4.87,
+   "fin": 7.44
+  },
+  {
+   "n": 3,
+   "texto": "¿Fiesta oficial?",
+   "inicio": 7.68,
+   "fin": 8.62
+  },
+  {
+   "n": 4,
+   "texto": "¡Fiesta oficial!",
+   "inicio": 8.86,
+   "fin": 9.97
+  },
+  {
+   "n": 5,
+   "texto": "Pero primero, lo de siempre: sus tres gramos de creatina, en el batido.",
+   "inicio": 10.21,
+   "fin": 14.04
+  },
+  {
+   "n": 6,
+   "texto": "Y ahora sí… ¡que suene la música!",
+   "inicio": 14.28,
+   "fin": 16.08
+  },
+  {
+   "n": 7,
+   "texto": "Y entonces… llaman a la puerta.",
+   "inicio": 16.32,
+   "fin": 18.113
+  },
+  {
+   "n": 8,
+   "texto": "¿Quién será? Comenta.",
+   "inicio": 18.353,
+   "fin": 19.593
+  }
+ ],
+ "duracion": 20.143
+}

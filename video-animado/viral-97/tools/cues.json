@@ -1,0 +1,216 @@
+{
+  "duracion": 20.133333333333333,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27,
+    "curva": [
+      [
+        0,
+        -27
+      ],
+      [
+        15.06,
+        -27
+      ],
+      [
+        15.18,
+        -21
+      ],
+      [
+        17.023,
+        -21
+      ],
+      [
+        17.123,
+        -40
+      ],
+      [
+        18.353,
+        -40
+      ],
+      [
+        18.753,
+        -25
+      ]
+    ]
+  },
+  "efectos": [
+    {
+      "t": 0.12,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -14,
+      "que": "anteriormente",
+      "dur": null
+    },
+    {
+      "t": 4.87,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 7.68,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 8.86,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 10.21,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 13.579,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 14.438,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 2.734,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -16,
+      "que": "nos pilló",
+      "dur": null
+    },
+    {
+      "t": 4.307,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -14,
+      "que": "se puso a bailar",
+      "dur": null
+    },
+    {
+      "t": 6.166,
+      "archivo": "assets/sfx/portazo.mp3",
+      "db": -16,
+      "que": "entra en casa",
+      "dur": null
+    },
+    {
+      "t": 6.836,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "el altavoz",
+      "dur": null
+    },
+    {
+      "t": 7.73,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "¿fiesta oficial?",
+      "dur": null
+    },
+    {
+      "t": 8.91,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "¡fiesta oficial!",
+      "dur": null
+    },
+    {
+      "t": 12.073,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "3 g",
+      "dur": null
+    },
+    {
+      "t": 13.579,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "el batido",
+      "dur": null
+    },
+    {
+      "t": 15.08,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -14,
+      "que": "luces de fiesta",
+      "dur": 1
+    },
+    {
+      "t": 17.043,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -10,
+      "que": "el timbre (ding)",
+      "dur": null
+    },
+    {
+      "t": 17.323,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -12,
+      "que": "el timbre (dong)",
+      "dur": null
+    },
+    {
+      "t": 17.093,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -15,
+      "que": "se corta la música",
+      "dur": 0.5
+    },
+    {
+      "t": 18.053,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 19.08,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 19.23,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "anteriormente": 0.12,
+    "pillo": 2.734,
+    "bailar": 4.307,
+    "hoy": 4.87,
+    "vuelve": 5.666,
+    "altavoz": 6.836,
+    "fiesta2": 7.68,
+    "fiesta3": 8.86,
+    "oficial2": 9.376,
+    "pero": 10.21,
+    "tres": 12.073,
+    "batido": 13.579,
+    "ahora": 14.438,
+    "suene": 15.13,
+    "entonces": 16.441,
+    "llaman": 17.043,
+    "quien": 18.353,
+    "comenta": 18.98,
+    "fin": 19.593
+  }
+}
