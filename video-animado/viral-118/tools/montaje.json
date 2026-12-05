@@ -1,0 +1,53 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "POV: eres la toalla olvidada en el banco.",
+   "inicio": 0.12,
+   "fin": 2.37
+  },
+  {
+   "n": 2,
+   "texto": "Mi dueño terminó hace una hora… y se fue sin mí.",
+   "inicio": 2.61,
+   "fin": 5.14
+  },
+  {
+   "n": 3,
+   "texto": "Viene uno, sudando… y me mira.",
+   "inicio": 5.38,
+   "fin": 7.11
+  },
+  {
+   "n": 4,
+   "texto": "¡Uy, una toalla! Justo lo que necesitaba.",
+   "inicio": 7.35,
+   "fin": 9.69
+  },
+  {
+   "n": 5,
+   "texto": "¡No! ¡No! ¡Que no soy tuya!",
+   "inicio": 9.93,
+   "fin": 11.26
+  },
+  {
+   "n": 6,
+   "texto": "Se seca la cara… y me deja otra vez en el banco.",
+   "inicio": 11.5,
+   "fin": 14.135
+  },
+  {
+   "n": 7,
+   "texto": "Consejo: entrena con tu propia toalla… y llévatela al terminar.",
+   "inicio": 14.375,
+   "fin": 17.925
+  },
+  {
+   "n": 8,
+   "texto": "¿Te ha pasado? Comenta.",
+   "inicio": 18.165,
+   "fin": 19.468
+  }
+ ],
+ "duracion": 20.018
+}

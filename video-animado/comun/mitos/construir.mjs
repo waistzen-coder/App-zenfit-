@@ -420,6 +420,8 @@ export async function construir(RAIZ, EP) {
           basculaSuelo: `<ellipse cx="0" cy="2" rx="112" ry="10" fill="#000" opacity="0.25"/><rect x="-104" y="-32" width="208" height="32" rx="12" fill="#E9ECEF" stroke="#AEB6BF" stroke-width="4"/><rect x="-96" y="-30" width="192" height="8" rx="4" fill="#fff" opacity="0.7"/><rect x="-40" y="-26" width="80" height="20" rx="5" fill="#1B2430"/>${[-26, -8, 10].map((x) => `<rect x="${x}" y="-17" width="${x === 10 ? 8 : 14}" height="4" rx="2" fill="#3CFF8F"/>`).join("")}<circle cx="5" cy="-10" r="2" fill="#3CFF8F"/>`,
           bascula: `<rect x="-100" y="-62" width="200" height="14" rx="7" fill="#C9CDD3"/><rect x="-92" y="-50" width="184" height="50" rx="12" fill="#F4F5F7" stroke="#C9CDD3" stroke-width="4"/><rect x="-42" y="-42" width="84" height="34" rx="6" fill="#1B2430"/><path d="M-14 -36 H6 V-25 H-8 M6 -25 V-14 H-14" stroke="#3CFF8F" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="-15" r="3" fill="#3CFF8F"/>`,
           vaso: vasoSVG(false),
+          // vaso de leche: el mismo vaso, con leche
+          vasoLeche: vasoSVG(false).replace("#B9DDF5", "#FAFAF5"),
           vasoArena: vasoSVG(true),
           // altavoz portátil con asa (se coge como la bolsa: el asa llega a y −40; el cuerpo, de 0 a 130)
           altavoz: `<path d="M-30 0 Q-30 -40 0 -40 Q30 -40 30 0" stroke="#1A1C20" stroke-width="8" fill="none"/><rect x="-60" y="0" width="120" height="130" rx="18" fill="#111317"/><circle cx="0" cy="46" r="30" fill="#2A2E35" stroke="#4B5563" stroke-width="5"/><circle cx="0" cy="46" r="11" fill="#6B7280"/><circle cx="0" cy="102" r="16" fill="#2A2E35" stroke="#4B5563" stroke-width="4"/><rect x="-46" y="8" width="22" height="6" rx="3" fill="#22D3EE"/>`,
@@ -646,6 +648,25 @@ export async function construir(RAIZ, EP) {
             <rect id="o${o.i}-pa" x="-100" y="16" width="200" height="0" fill="${c}"/>
             <rect id="o${o.i}-cejaL" x="-96" y="2" width="52" height="11" rx="5" fill="${cs}"/><rect id="o${o.i}-cejaR" x="44" y="2" width="52" height="11" rx="5" fill="${cs}"/>
             <ellipse id="o${o.i}-boca" cx="0" cy="94" rx="30" ry="4" fill="#0B1533"/>
+          </g></g>
+        </g></g></g>`;
+      }
+      case "toallaviva": {
+        // toalla doblada que habla (o.y = donde se apoya, p. ej. el acolchado del banco; 350 de ancho y 150 de alto),
+        // con la cara delante; misma cara y animación que el rodillo. Se mueve con xk / yk / rot (pivote 75)
+        const c = o.color || "#F4F6F8", cb = o.colorBorde || "#C9CED6", cs = o.colorOscuro || "#8B95A3", r = o.raya || "#1D6BFF";
+        return `<g id="o${o.i}" opacity="0"><g id="o${o.i}-mov"><g transform="translate(${o.x} ${o.y}) scale(${o.s || 1})">
+          <ellipse cx="0" cy="0" rx="186" ry="12" fill="#000" opacity="0.22"/>
+          <rect x="-175" y="-150" width="350" height="150" rx="28" fill="${c}" stroke="${cb}" stroke-width="5"/>
+          <path d="M146 -148 Q178 -146 178 -114 L178 -36 Q178 -2 146 -2 Z" fill="${cb}" opacity="0.7"/>
+          <rect x="-172" y="-40" width="344" height="16" fill="${r}"/><rect x="-172" y="-18" width="344" height="7" fill="${r}" opacity="0.6"/>
+          <rect x="-150" y="-140" width="280" height="14" rx="7" fill="#fff" opacity="0.7"/>
+          <g transform="translate(-10 -150)"><g id="o${o.i}-pad">
+            <circle cx="-62" cy="46" r="24" fill="#fff" stroke="${cb}" stroke-width="3"/><circle cx="62" cy="46" r="24" fill="#fff" stroke="${cb}" stroke-width="3"/>
+            <circle id="o${o.i}-pL" cx="-62" cy="48" r="11" fill="#111317"/><circle id="o${o.i}-pR" cx="62" cy="48" r="11" fill="#111317"/>
+            <rect id="o${o.i}-pa" x="-90" y="20" width="180" height="0" fill="${c}"/>
+            <rect id="o${o.i}-cejaL" x="-86" y="10" width="48" height="10" rx="5" fill="${cs}"/><rect id="o${o.i}-cejaR" x="38" y="10" width="48" height="10" rx="5" fill="${cs}"/>
+            <ellipse id="o${o.i}-boca" cx="0" cy="88" rx="26" ry="4" fill="#0B1533"/>
           </g></g>
         </g></g></g>`;
       }
