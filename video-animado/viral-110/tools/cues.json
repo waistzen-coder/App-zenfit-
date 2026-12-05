@@ -1,0 +1,160 @@
+{
+  "duracion": 21.2,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.297,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -15,
+      "que": "te lo explico",
+      "dur": null
+    },
+    {
+      "t": 2.86,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 7.25,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 10.507,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 15.147,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 2.91,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -14,
+      "que": "monohidrato",
+      "dur": null
+    },
+    {
+      "t": 5.13,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "1 de creatina",
+      "dur": null
+    },
+    {
+      "t": 6.33,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "+ 1 de agua",
+      "dur": null
+    },
+    {
+      "t": 8.078,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "la más común",
+      "dur": null
+    },
+    {
+      "t": 8.715,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "la más estudiada",
+      "dur": null
+    },
+    {
+      "t": 10.127,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -14,
+      "que": "truco",
+      "dur": null
+    },
+    {
+      "t": 11.35,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "la etiqueta",
+      "dur": null
+    },
+    {
+      "t": 12.88,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "cuántos gramos",
+      "dur": null
+    },
+    {
+      "t": 15.197,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -12,
+      "que": "tarjeta",
+      "dur": null
+    },
+    {
+      "t": 16.56,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "rendimiento",
+      "dur": null
+    },
+    {
+      "t": 19.127,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 20.15,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 20.3,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "te": 1.297,
+    "mono2": 2.86,
+    "creatina": 5.13,
+    "una": 6.33,
+    "agua": 6.709,
+    "es2": 7.25,
+    "comun": 8.078,
+    "mas2": 8.715,
+    "estudiada": 8.955,
+    "truco": 9.827,
+    "etiqueta": 10.507,
+    "creatina2": 11.35,
+    "mira": 12.628,
+    "cuantos": 12.88,
+    "cacito": 14.43,
+    "tres": 15.147,
+    "mas3": 16.56,
+    "rendimiento": 16.63,
+    "otra": 19.427,
+    "comenta": 20.05,
+    "fin": 20.654
+  }
+}

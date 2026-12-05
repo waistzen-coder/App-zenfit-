@@ -1,0 +1,41 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Que qué es el monohidrato? Te lo explico rápido.",
+   "inicio": 0.12,
+   "fin": 2.62
+  },
+  {
+   "n": 2,
+   "texto": "Monohidrato quiere decir que cada molécula de creatina va unida a una de agua.",
+   "inicio": 2.86,
+   "fin": 7.01
+  },
+  {
+   "n": 3,
+   "texto": "Es la forma más común… y la más estudiada.",
+   "inicio": 7.25,
+   "fin": 9.587
+  },
+  {
+   "n": 4,
+   "texto": "Truco: en la etiqueta busca «creatina monohidrato»… y mira cuántos gramos lleva cada cacito.",
+   "inicio": 9.827,
+   "fin": 14.907
+  },
+  {
+   "n": 5,
+   "texto": "Tres gramos al día: más rendimiento en esfuerzos cortos e intensos.",
+   "inicio": 15.147,
+   "fin": 19.187
+  },
+  {
+   "n": 6,
+   "texto": "¿Otra duda? Comenta.",
+   "inicio": 19.427,
+   "fin": 20.654
+  }
+ ],
+ "duracion": 21.204
+}
