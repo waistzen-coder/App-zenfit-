@@ -1,0 +1,368 @@
+[
+ {
+  "text": "Expectativa",
+  "start": 0.12,
+  "end": 1.055,
+  "frase": 1
+ },
+ {
+  "text": "vs",
+  "start": 1.065,
+  "end": 1.216,
+  "frase": 1
+ },
+ {
+  "text": "realidad:",
+  "start": 1.226,
+  "end": 2.07,
+  "frase": 1
+ },
+ {
+  "text": "ir",
+  "start": 2.08,
+  "end": 2.14,
+  "frase": 1
+ },
+ {
+  "text": "al",
+  "start": 2.15,
+  "end": 2.282,
+  "frase": 1
+ },
+ {
+  "text": "gym",
+  "start": 2.292,
+  "end": 2.513,
+  "frase": 1
+ },
+ {
+  "text": "a",
+  "start": 2.523,
+  "end": 2.597,
+  "frase": 1
+ },
+ {
+  "text": "las",
+  "start": 2.607,
+  "end": 2.82,
+  "frase": 1
+ },
+ {
+  "text": "siete",
+  "start": 2.83,
+  "end": 3.202,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 3.212,
+  "end": 3.3,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 3.31,
+  "end": 3.44,
+  "frase": 1
+ },
+ {
+  "text": "tarde.",
+  "start": 3.45,
+  "end": 3.85,
+  "frase": 1
+ },
+ {
+  "text": "Expectativa:",
+  "start": 4.09,
+  "end": 5.007,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 5.017,
+  "end": 5.145,
+  "frase": 2
+ },
+ {
+  "text": "gym",
+  "start": 5.155,
+  "end": 5.356,
+  "frase": 2
+ },
+ {
+  "text": "vacío…",
+  "start": 5.366,
+  "end": 5.93,
+  "frase": 2
+ },
+ {
+  "text": "todas",
+  "start": 5.94,
+  "end": 6.242,
+  "frase": 2
+ },
+ {
+  "text": "las",
+  "start": 6.252,
+  "end": 6.417,
+  "frase": 2
+ },
+ {
+  "text": "máquinas",
+  "start": 6.427,
+  "end": 6.88,
+  "frase": 2
+ },
+ {
+  "text": "para",
+  "start": 6.89,
+  "end": 7.125,
+  "frase": 2
+ },
+ {
+  "text": "mí.",
+  "start": 7.135,
+  "end": 7.33,
+  "frase": 2
+ },
+ {
+  "text": "Realidad:",
+  "start": 7.57,
+  "end": 8.194,
+  "frase": 3
+ },
+ {
+  "text": "hay",
+  "start": 8.204,
+  "end": 8.37,
+  "frase": 3
+ },
+ {
+  "text": "cola…",
+  "start": 8.38,
+  "end": 8.669,
+  "frase": 3
+ },
+ {
+  "text": "y",
+  "start": 8.679,
+  "end": 8.78,
+  "frase": 3
+ },
+ {
+  "text": "alguien",
+  "start": 8.79,
+  "end": 9.251,
+  "frase": 3
+ },
+ {
+  "text": "en",
+  "start": 9.261,
+  "end": 9.43,
+  "frase": 3
+ },
+ {
+  "text": "cada",
+  "start": 9.44,
+  "end": 9.691,
+  "frase": 3
+ },
+ {
+  "text": "máquina.",
+  "start": 9.701,
+  "end": 10.13,
+  "frase": 3
+ },
+ {
+  "text": "Expectativa:",
+  "start": 10.37,
+  "end": 11.242,
+  "frase": 4
+ },
+ {
+  "text": "entreno",
+  "start": 11.252,
+  "end": 11.711,
+  "frase": 4
+ },
+ {
+  "text": "en",
+  "start": 11.721,
+  "end": 11.831,
+  "frase": 4
+ },
+ {
+  "text": "cuarenta",
+  "start": 11.841,
+  "end": 12.3,
+  "frase": 4
+ },
+ {
+  "text": "minutos.",
+  "start": 12.31,
+  "end": 12.899,
+  "frase": 4
+ },
+ {
+  "text": "Realidad:",
+  "start": 13.139,
+  "end": 13.807,
+  "frase": 5
+ },
+ {
+  "text": "hora",
+  "start": 13.817,
+  "end": 14.055,
+  "frase": 5
+ },
+ {
+  "text": "y",
+  "start": 14.065,
+  "end": 14.127,
+  "frase": 5
+ },
+ {
+  "text": "media…",
+  "start": 14.137,
+  "end": 14.49,
+  "frase": 5
+ },
+ {
+  "text": "y",
+  "start": 14.5,
+  "end": 14.574,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 14.584,
+  "end": 14.678,
+  "frase": 5
+ },
+ {
+  "text": "mitad,",
+  "start": 14.688,
+  "end": 15.137,
+  "frase": 5
+ },
+ {
+  "text": "esperando.",
+  "start": 15.147,
+  "end": 15.719,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 15.959,
+  "end": 16.48,
+  "frase": 6
+ },
+ {
+  "text": "si",
+  "start": 16.49,
+  "end": 16.71,
+  "frase": 6
+ },
+ {
+  "text": "puedes,",
+  "start": 16.72,
+  "end": 17.277,
+  "frase": 6
+ },
+ {
+  "text": "ve",
+  "start": 17.287,
+  "end": 17.425,
+  "frase": 6
+ },
+ {
+  "text": "en",
+  "start": 17.435,
+  "end": 17.522,
+  "frase": 6
+ },
+ {
+  "text": "horas",
+  "start": 17.532,
+  "end": 17.715,
+  "frase": 6
+ },
+ {
+  "text": "tranquilas…",
+  "start": 17.725,
+  "end": 18.278,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 18.288,
+  "end": 18.357,
+  "frase": 6
+ },
+ {
+  "text": "lleva",
+  "start": 18.367,
+  "end": 18.78,
+  "frase": 6
+ },
+ {
+  "text": "un",
+  "start": 18.79,
+  "end": 18.96,
+  "frase": 6
+ },
+ {
+  "text": "plan",
+  "start": 18.97,
+  "end": 19.24,
+  "frase": 6
+ },
+ {
+  "text": "con",
+  "start": 19.25,
+  "end": 19.374,
+  "frase": 6
+ },
+ {
+  "text": "alternativas.",
+  "start": 19.384,
+  "end": 20.194,
+  "frase": 6
+ },
+ {
+  "text": "¿A",
+  "start": 20.434,
+  "end": 20.54,
+  "frase": 7
+ },
+ {
+  "text": "qué",
+  "start": 20.55,
+  "end": 20.696,
+  "frase": 7
+ },
+ {
+  "text": "hora",
+  "start": 20.706,
+  "end": 20.915,
+  "frase": 7
+ },
+ {
+  "text": "entrenas",
+  "start": 20.925,
+  "end": 21.453,
+  "frase": 7
+ },
+ {
+  "text": "tú?",
+  "start": 21.463,
+  "end": 21.65,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 21.66,
+  "end": 22.254,
+  "frase": 7
+ }
+]

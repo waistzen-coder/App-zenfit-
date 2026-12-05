@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Expectativa vs realidad: ir al gym a las siete de la tarde.",
+   "inicio": 0.12,
+   "fin": 3.85
+  },
+  {
+   "n": 2,
+   "texto": "Expectativa: el gym vacío… todas las máquinas para mí.",
+   "inicio": 4.09,
+   "fin": 7.33
+  },
+  {
+   "n": 3,
+   "texto": "Realidad: hay cola… y alguien en cada máquina.",
+   "inicio": 7.57,
+   "fin": 10.13
+  },
+  {
+   "n": 4,
+   "texto": "Expectativa: entreno en cuarenta minutos.",
+   "inicio": 10.37,
+   "fin": 12.899
+  },
+  {
+   "n": 5,
+   "texto": "Realidad: hora y media… y la mitad, esperando.",
+   "inicio": 13.139,
+   "fin": 15.719
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: si puedes, ve en horas tranquilas… y lleva un plan con alternativas.",
+   "inicio": 15.959,
+   "fin": 20.194
+  },
+  {
+   "n": 7,
+   "texto": "¿A qué hora entrenas tú? Comenta.",
+   "inicio": 20.434,
+   "fin": 22.254
+  }
+ ],
+ "duracion": 22.804
+}

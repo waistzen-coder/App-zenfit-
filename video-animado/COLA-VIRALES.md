@@ -111,8 +111,8 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 101 | viral-101 | Tipos de gente del gym · Nº 21: el que cuenta las repeticiones en voz alta | tipos de gente + documental | hecho |
 | 102 | viral-102 | El Armario · cap. 20: abren la puerta… y es la vecina | microdrama (lo pidió la llamada del cap. 19) | hecho |
 | 103 | viral-103 | POV: eres la mancuerna de 2 kg (nadie te coge… y eres la que enseña la técnica) | objeto que habla | hecho |
-| 104 | viral-104 | Expectativa vs realidad: ir al gym en hora punta | expectativa/realidad | en curso |
-| 105 | viral-105 | La creatina responde: «¿Puedo llevarte de viaje?» | responder comentarios (ejemplo del 100) | pendiente |
+| 104 | viral-104 | Expectativa vs realidad: ir al gym en hora punta | expectativa/realidad | hecho |
+| 105 | viral-105 | La creatina responde: «¿Puedo compartir el bote con mi pareja?» | responder comentarios (el ejemplo del 100 repetía el 57) | en curso |
 | 106 | viral-106 | Tipos de gente del gym · Nº 22: el que viene solo a hacerse la foto | tipos de gente + documental | pendiente |
 
 ## Reglas que no cambian
