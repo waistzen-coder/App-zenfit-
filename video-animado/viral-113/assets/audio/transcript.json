@@ -1,0 +1,332 @@
+[
+ {
+  "text": "POV:",
+  "start": 0.12,
+  "end": 0.491,
+  "frase": 1
+ },
+ {
+  "text": "eres",
+  "start": 0.501,
+  "end": 0.737,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 0.747,
+  "end": 0.83,
+  "frase": 1
+ },
+ {
+  "text": "spray",
+  "start": 0.84,
+  "end": 1.17,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 1.18,
+  "end": 1.294,
+  "frase": 1
+ },
+ {
+  "text": "limpiar",
+  "start": 1.304,
+  "end": 1.762,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 1.772,
+  "end": 1.975,
+  "frase": 1
+ },
+ {
+  "text": "gym.",
+  "start": 1.985,
+  "end": 2.29,
+  "frase": 1
+ },
+ {
+  "text": "Estoy",
+  "start": 2.53,
+  "end": 2.816,
+  "frase": 2
+ },
+ {
+  "text": "aquí,",
+  "start": 2.826,
+  "end": 3.159,
+  "frase": 2
+ },
+ {
+  "text": "justo",
+  "start": 3.169,
+  "end": 3.548,
+  "frase": 2
+ },
+ {
+  "text": "al",
+  "start": 3.558,
+  "end": 3.658,
+  "frase": 2
+ },
+ {
+  "text": "lado",
+  "start": 3.668,
+  "end": 3.872,
+  "frase": 2
+ },
+ {
+  "text": "del",
+  "start": 3.882,
+  "end": 4.024,
+  "frase": 2
+ },
+ {
+  "text": "banco…",
+  "start": 4.034,
+  "end": 4.419,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 4.429,
+  "end": 4.55,
+  "frase": 2
+ },
+ {
+  "text": "todos",
+  "start": 4.56,
+  "end": 4.843,
+  "frase": 2
+ },
+ {
+  "text": "pasan",
+  "start": 4.853,
+  "end": 5.208,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 5.218,
+  "end": 5.324,
+  "frase": 2
+ },
+ {
+  "text": "largo.",
+  "start": 5.334,
+  "end": 5.66,
+  "frase": 2
+ },
+ {
+  "text": "Uno",
+  "start": 5.9,
+  "end": 6.06,
+  "frase": 3
+ },
+ {
+  "text": "termina,",
+  "start": 6.07,
+  "end": 6.675,
+  "frase": 3
+ },
+ {
+  "text": "deja",
+  "start": 6.685,
+  "end": 7.0,
+  "frase": 3
+ },
+ {
+  "text": "el",
+  "start": 7.01,
+  "end": 7.108,
+  "frase": 3
+ },
+ {
+  "text": "banco",
+  "start": 7.118,
+  "end": 7.38,
+  "frase": 3
+ },
+ {
+  "text": "sudado…",
+  "start": 7.39,
+  "end": 7.929,
+  "frase": 3
+ },
+ {
+  "text": "y",
+  "start": 7.939,
+  "end": 8.0,
+  "frase": 3
+ },
+ {
+  "text": "se",
+  "start": 8.01,
+  "end": 8.198,
+  "frase": 3
+ },
+ {
+  "text": "va.",
+  "start": 8.208,
+  "end": 8.42,
+  "frase": 3
+ },
+ {
+  "text": "¿Hay",
+  "start": 8.66,
+  "end": 8.893,
+  "frase": 4
+ },
+ {
+  "text": "algo",
+  "start": 8.903,
+  "end": 9.2,
+  "frase": 4
+ },
+ {
+  "text": "para",
+  "start": 9.21,
+  "end": 9.376,
+  "frase": 4
+ },
+ {
+  "text": "limpiar",
+  "start": 9.386,
+  "end": 9.804,
+  "frase": 4
+ },
+ {
+  "text": "esto?",
+  "start": 9.814,
+  "end": 10.25,
+  "frase": 4
+ },
+ {
+  "text": "¡Yo!",
+  "start": 10.49,
+  "end": 10.684,
+  "frase": 5
+ },
+ {
+  "text": "¡Yo!",
+  "start": 10.694,
+  "end": 10.94,
+  "frase": 5
+ },
+ {
+  "text": "¡Por",
+  "start": 10.95,
+  "end": 11.06,
+  "frase": 5
+ },
+ {
+  "text": "fin",
+  "start": 11.07,
+  "end": 11.292,
+  "frase": 5
+ },
+ {
+  "text": "alguien",
+  "start": 11.302,
+  "end": 11.67,
+  "frase": 5
+ },
+ {
+  "text": "me",
+  "start": 11.68,
+  "end": 11.875,
+  "frase": 5
+ },
+ {
+  "text": "usa!",
+  "start": 11.885,
+  "end": 12.26,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 12.5,
+  "end": 13.07,
+  "frase": 6
+ },
+ {
+  "text": "cuando",
+  "start": 13.08,
+  "end": 13.36,
+  "frase": 6
+ },
+ {
+  "text": "termines,",
+  "start": 13.37,
+  "end": 14.109,
+  "frase": 6
+ },
+ {
+  "text": "limpia",
+  "start": 14.119,
+  "end": 14.477,
+  "frase": 6
+ },
+ {
+  "text": "la",
+  "start": 14.487,
+  "end": 14.607,
+  "frase": 6
+ },
+ {
+  "text": "máquina…",
+  "start": 14.617,
+  "end": 15.05,
+  "frase": 6
+ },
+ {
+  "text": "para",
+  "start": 15.06,
+  "end": 15.202,
+  "frase": 6
+ },
+ {
+  "text": "el",
+  "start": 15.212,
+  "end": 15.272,
+  "frase": 6
+ },
+ {
+  "text": "siguiente.",
+  "start": 15.282,
+  "end": 15.85,
+  "frase": 6
+ },
+ {
+  "text": "¿Tú",
+  "start": 16.09,
+  "end": 16.2,
+  "frase": 7
+ },
+ {
+  "text": "la",
+  "start": 16.21,
+  "end": 16.317,
+  "frase": 7
+ },
+ {
+  "text": "limpias",
+  "start": 16.327,
+  "end": 16.743,
+  "frase": 7
+ },
+ {
+  "text": "siempre?",
+  "start": 16.753,
+  "end": 17.18,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 17.19,
+  "end": 17.755,
+  "frase": 7
+ }
+]

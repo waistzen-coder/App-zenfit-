@@ -1,0 +1,197 @@
+{
+  "duracion": 18.3,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.84,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "el spray",
+      "dur": null
+    },
+    {
+      "t": 2.53,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 5.9,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 8.66,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 10.49,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 10.95,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 3.169,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -15,
+      "que": "al lado del banco",
+      "dur": null
+    },
+    {
+      "t": 4.56,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "pasan de largo",
+      "dur": null
+    },
+    {
+      "t": 7.39,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "sudado",
+      "dur": null
+    },
+    {
+      "t": 7.939,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -16,
+      "que": "y se va",
+      "dur": null
+    },
+    {
+      "t": 8.66,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -15,
+      "que": "¿algo para limpiar?",
+      "dur": null
+    },
+    {
+      "t": 10.49,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "¡yo!",
+      "dur": null
+    },
+    {
+      "t": 10.694,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -16,
+      "que": "¡yo!",
+      "dur": null
+    },
+    {
+      "t": 11.885,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -14,
+      "que": "pssst",
+      "dur": null
+    },
+    {
+      "t": 12.135,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -15,
+      "que": "pssst",
+      "dur": null
+    },
+    {
+      "t": 12.185,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "limpio",
+      "dur": null
+    },
+    {
+      "t": 12.5,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 13.08,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 14.119,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 15.06,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 16.34,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 17.29,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 17.44,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "spray": 0.84,
+    "estoy": 2.53,
+    "justo": 3.169,
+    "y1": 4.429,
+    "todos": 4.56,
+    "largo": 5.334,
+    "uno": 5.9,
+    "deja": 6.685,
+    "sudado": 7.39,
+    "y2": 7.939,
+    "va": 8.208,
+    "hay": 8.66,
+    "yo1": 10.49,
+    "yo2": 10.694,
+    "por": 10.95,
+    "usa": 11.885,
+    "consejo": 12.5,
+    "cuando": 13.08,
+    "limpia": 14.119,
+    "para2": 15.06,
+    "tu": 16.09,
+    "comenta": 17.19,
+    "fin": 17.755
+  }
+}

@@ -120,7 +120,7 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 110 | viral-110 | La creatina responde: «¿Qué es el monohidrato?» | responder comentarios (ejemplo del 105) | hecho |
 | 111 | viral-111 | Tipos de gente del gym · Nº 23: el que entrena con gafas de sol | tipos de gente + documental | hecho |
 | 112 | viral-112 | El Armario · cap. 22: ¡concurso de baile! | microdrama (lo pidió la llamada del cap. 21) | hecho |
-| 113 | viral-113 | POV: eres el spray de limpiar del gym (todos pasan de largo) | objeto que habla | en curso |
+| 113 | viral-113 | POV: eres el spray de limpiar del gym (todos pasan de largo) | objeto que habla | hecho |
 | 114 | viral-114 | Expectativa vs realidad: volver al gym después de las vacaciones | expectativa/realidad | en curso |
 | 115 | viral-115 | La creatina responde: «¿En polvo o en cápsulas?» | responder comentarios (ejemplo del 110) | en curso |
 | 116 | viral-116 | Tipos de gente del gym · Nº 24: el que hace las repeticiones a toda velocidad | tipos de gente + documental | en curso |

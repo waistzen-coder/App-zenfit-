@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "POV: eres el spray de limpiar del gym.",
+   "inicio": 0.12,
+   "fin": 2.29
+  },
+  {
+   "n": 2,
+   "texto": "Estoy aquí, justo al lado del banco… y todos pasan de largo.",
+   "inicio": 2.53,
+   "fin": 5.66
+  },
+  {
+   "n": 3,
+   "texto": "Uno termina, deja el banco sudado… y se va.",
+   "inicio": 5.9,
+   "fin": 8.42
+  },
+  {
+   "n": 4,
+   "texto": "¿Hay algo para limpiar esto?",
+   "inicio": 8.66,
+   "fin": 10.25
+  },
+  {
+   "n": 5,
+   "texto": "¡Yo! ¡Yo! ¡Por fin alguien me usa!",
+   "inicio": 10.49,
+   "fin": 12.26
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: cuando termines, limpia la máquina… para el siguiente.",
+   "inicio": 12.5,
+   "fin": 15.85
+  },
+  {
+   "n": 7,
+   "texto": "¿Tú la limpias siempre? Comenta.",
+   "inicio": 16.09,
+   "fin": 17.755
+  }
+ ],
+ "duracion": 18.305
+}
