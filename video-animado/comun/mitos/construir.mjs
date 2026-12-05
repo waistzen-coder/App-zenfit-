@@ -299,8 +299,10 @@ export async function construir(RAIZ, EP) {
     const tib = p.tibia === "piel" ? p.piel : p.pantalon;
     const brazoCol = p.mangaLarga ? p.ropa : p.piel;
     const { atras, delante } = cabezaExtras(id, p);
-    const zap = (lado) =>
-      `<g id="${id}-zap${lado}"><path d="M-18 -8 Q-20 18 0 20 L58 20 Q70 20 68 6 Q64 -10 32 -12 L-12 -14 Z" fill="${p.zapato}"/><rect x="-18" y="14" width="86" height="8" rx="4" fill="${oscurece(p.zapato, 0.7)}"/>${p.raya ? `<path d="M8 2 L40 -2" stroke="${p.raya}" stroke-width="6" stroke-linecap="round"/>` : ""}</g>`;
+    // con «chanclas: color», el pie va descalzo sobre una suela fina con tira (el grupo -chan se puede quitar en serie.js)
+    const zap = (lado) => p.chanclas
+      ? `<g id="${id}-zap${lado}"><path d="M-14 -4 Q-16 14 0 14 L54 14 Q66 14 64 4 Q60 -8 32 -10 L-10 -12 Z" fill="${p.piel}"/><path d="M40 -6 Q48 -10 54 -6 M50 -2 Q58 -6 62 -1" stroke="${oscurece(p.piel, 0.8)}" stroke-width="3" fill="none" stroke-linecap="round"/><g id="${id}-chan${lado}"><rect x="-20" y="12" width="92" height="11" rx="5" fill="${p.chanclas}"/><path d="M44 12 Q36 -4 24 -8 M44 12 Q50 -2 46 -10" stroke="${oscurece(p.chanclas, 0.75)}" stroke-width="7" fill="none" stroke-linecap="round"/></g></g>`
+      : `<g id="${id}-zap${lado}"><path d="M-18 -8 Q-20 18 0 20 L58 20 Q70 20 68 6 Q64 -10 32 -12 L-12 -14 Z" fill="${p.zapato}"/><rect x="-18" y="14" width="86" height="8" rx="4" fill="${oscurece(p.zapato, 0.7)}"/>${p.raya ? `<path d="M8 2 L40 -2" stroke="${p.raya}" stroke-width="6" stroke-linecap="round"/>` : ""}</g>`;
     const pierna = (lado) =>
       `<g id="${id}-pierna${lado}"><path id="${id}-muslo${lado}" fill="${p.pantalon}"/><g id="${id}-esp${lado}"><path id="${id}-tibia${lado}" fill="${tib}"/>${zap(lado)}</g></g>`;
     const brazo = (lado) =>
@@ -422,6 +424,11 @@ export async function construir(RAIZ, EP) {
           vaso: vasoSVG(false),
           // vaso de leche: el mismo vaso, con leche
           vasoLeche: vasoSVG(false).replace("#B9DDF5", "#FAFAF5"),
+          // chancla suelta (origen abajo en el centro, de lado, la puntera a la derecha)
+          chancla: `<rect x="-50" y="-11" width="100" height="11" rx="5" fill="#F59E0B"/><path d="M-50 -6 L50 -6" stroke="#B86E00" stroke-width="3"/><path d="M28 -11 Q12 -46 -10 -11" stroke="#B86E00" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M28 -11 Q30 -30 22 -36" stroke="#B86E00" stroke-width="7" fill="none" stroke-linecap="round"/>`,
+          // vaso de zumo de naranja: el mismo vaso, naranja, con una rodaja en el borde
+          vasoZumo: vasoSVG(false).replace("#B9DDF5", "#FFA62B").replace('opacity="0.85"', 'opacity="0.95"') +
+            `<g transform="translate(-44 -172)"><path d="M-34 0 A34 34 0 0 1 34 0 Z" fill="#FFB547" stroke="#F08A00" stroke-width="6" stroke-linejoin="round"/>${[-50, -90, -130].map((a) => `<line x1="0" y1="-3" x2="${(26 * Math.cos((a * Math.PI) / 180)).toFixed(1)}" y2="${(26 * Math.sin((a * Math.PI) / 180)).toFixed(1)}" stroke="#FFE2A8" stroke-width="4"/>`).join("")}</g>`,
           // tarrina de yogur abierta (origen abajo en el centro, 120 de alto), con la tapa levantada
           yogur: `<ellipse cx="0" cy="2" rx="78" ry="8" fill="#000" opacity="0.2"/><path d="M-70 -120 L70 -120 L56 0 L-56 0 Z" fill="#F4F6F8" stroke="#C9CED6" stroke-width="5" stroke-linejoin="round"/><path d="M-65.8 -84 L65.8 -84 L61.1 -44 L-61.1 -44 Z" fill="#E85D75"/><circle cx="-24" cy="-64" r="9" fill="#fff" opacity="0.8"/><circle cx="4" cy="-62" r="7" fill="#fff" opacity="0.8"/><circle cx="28" cy="-66" r="9" fill="#fff" opacity="0.8"/><path d="M30 -124 Q70 -200 118 -170 L66 -118 Z" fill="#C9CED6" stroke="#9AA3AD" stroke-width="4" stroke-linejoin="round"/><ellipse cx="0" cy="-120" rx="70" ry="16" fill="#FAFAF5" stroke="#C9CED6" stroke-width="5"/>`,
           // bol de cereales con leche (origen abajo en el centro, 112 de alto)

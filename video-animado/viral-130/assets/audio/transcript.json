@@ -1,0 +1,308 @@
+[
+ {
+  "text": "¿Y",
+  "start": 0.12,
+  "end": 0.21,
+  "frase": 1
+ },
+ {
+  "text": "con",
+  "start": 0.22,
+  "end": 0.38,
+  "frase": 1
+ },
+ {
+  "text": "zumo?",
+  "start": 0.39,
+  "end": 0.83,
+  "frase": 1
+ },
+ {
+  "text": "¡Pues",
+  "start": 0.84,
+  "end": 1.036,
+  "frase": 1
+ },
+ {
+  "text": "claro!",
+  "start": 1.046,
+  "end": 1.497,
+  "frase": 1
+ },
+ {
+  "text": "Un",
+  "start": 1.737,
+  "end": 1.852,
+  "frase": 2
+ },
+ {
+  "text": "vaso",
+  "start": 1.862,
+  "end": 2.113,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 2.123,
+  "end": 2.2,
+  "frase": 2
+ },
+ {
+  "text": "zumo,",
+  "start": 2.21,
+  "end": 2.79,
+  "frase": 2
+ },
+ {
+  "text": "mi",
+  "start": 2.8,
+  "end": 2.93,
+  "frase": 2
+ },
+ {
+  "text": "cacito",
+  "start": 2.94,
+  "end": 3.32,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 3.33,
+  "end": 3.44,
+  "frase": 2
+ },
+ {
+  "text": "tres",
+  "start": 3.45,
+  "end": 3.697,
+  "frase": 2
+ },
+ {
+  "text": "gramos…",
+  "start": 3.707,
+  "end": 4.166,
+  "frase": 2
+ },
+ {
+  "text": "lo",
+  "start": 4.176,
+  "end": 4.304,
+  "frase": 2
+ },
+ {
+  "text": "remueves…",
+  "start": 4.314,
+  "end": 4.859,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 4.869,
+  "end": 5.0,
+  "frase": 2
+ },
+ {
+  "text": "te",
+  "start": 5.01,
+  "end": 5.097,
+  "frase": 2
+ },
+ {
+  "text": "lo",
+  "start": 5.107,
+  "end": 5.222,
+  "frase": 2
+ },
+ {
+  "text": "bebes.",
+  "start": 5.232,
+  "end": 5.588,
+  "frase": 2
+ },
+ {
+  "text": "¿Y",
+  "start": 5.828,
+  "end": 5.888,
+  "frase": 3
+ },
+ {
+  "text": "si",
+  "start": 5.898,
+  "end": 6.05,
+  "frase": 3
+ },
+ {
+  "text": "lo",
+  "start": 6.06,
+  "end": 6.196,
+  "frase": 3
+ },
+ {
+  "text": "dejo",
+  "start": 6.206,
+  "end": 6.55,
+  "frase": 3
+ },
+ {
+  "text": "preparado",
+  "start": 6.56,
+  "end": 7.11,
+  "frase": 3
+ },
+ {
+  "text": "para",
+  "start": 7.12,
+  "end": 7.328,
+  "frase": 3
+ },
+ {
+  "text": "mañana?",
+  "start": 7.338,
+  "end": 7.798,
+  "frase": 3
+ },
+ {
+  "text": "Eh…",
+  "start": 8.038,
+  "end": 8.137,
+  "frase": 4
+ },
+ {
+  "text": "mejor",
+  "start": 8.147,
+  "end": 8.615,
+  "frase": 4
+ },
+ {
+  "text": "no.",
+  "start": 8.625,
+  "end": 8.908,
+  "frase": 4
+ },
+ {
+  "text": "Prepáralo…",
+  "start": 9.148,
+  "end": 9.87,
+  "frase": 5
+ },
+ {
+  "text": "y",
+  "start": 9.88,
+  "end": 9.962,
+  "frase": 5
+ },
+ {
+  "text": "bébetelo",
+  "start": 9.972,
+  "end": 10.622,
+  "frase": 5
+ },
+ {
+  "text": "en",
+  "start": 10.632,
+  "end": 10.762,
+  "frase": 5
+ },
+ {
+  "text": "el",
+  "start": 10.772,
+  "end": 10.902,
+  "frase": 5
+ },
+ {
+  "text": "momento.",
+  "start": 10.912,
+  "end": 11.308,
+  "frase": 5
+ },
+ {
+  "text": "Lo",
+  "start": 11.548,
+  "end": 11.63,
+  "frase": 6
+ },
+ {
+  "text": "que",
+  "start": 11.64,
+  "end": 11.79,
+  "frase": 6
+ },
+ {
+  "text": "cuenta:",
+  "start": 11.8,
+  "end": 12.4,
+  "frase": 6
+ },
+ {
+  "text": "tres",
+  "start": 12.41,
+  "end": 12.616,
+  "frase": 6
+ },
+ {
+  "text": "gramos",
+  "start": 12.626,
+  "end": 12.964,
+  "frase": 6
+ },
+ {
+  "text": "cada",
+  "start": 12.974,
+  "end": 13.225,
+  "frase": 6
+ },
+ {
+  "text": "día…",
+  "start": 13.235,
+  "end": 13.423,
+  "frase": 6
+ },
+ {
+  "text": "con",
+  "start": 13.433,
+  "end": 13.62,
+  "frase": 6
+ },
+ {
+  "text": "agua,",
+  "start": 13.63,
+  "end": 14.107,
+  "frase": 6
+ },
+ {
+  "text": "leche",
+  "start": 14.117,
+  "end": 14.42,
+  "frase": 6
+ },
+ {
+  "text": "o",
+  "start": 14.43,
+  "end": 14.49,
+  "frase": 6
+ },
+ {
+  "text": "zumo.",
+  "start": 14.5,
+  "end": 14.898,
+  "frase": 6
+ },
+ {
+  "text": "¿Otra",
+  "start": 15.138,
+  "end": 15.412,
+  "frase": 7
+ },
+ {
+  "text": "duda?",
+  "start": 15.422,
+  "end": 15.76,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 15.77,
+  "end": 16.365,
+  "frase": 7
+ }
+]

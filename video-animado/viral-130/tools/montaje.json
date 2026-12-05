@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Y con zumo? ¡Pues claro!",
+   "inicio": 0.12,
+   "fin": 1.497
+  },
+  {
+   "n": 2,
+   "texto": "Un vaso de zumo, mi cacito de tres gramos… lo remueves… y te lo bebes.",
+   "inicio": 1.737,
+   "fin": 5.588
+  },
+  {
+   "n": 3,
+   "texto": "¿Y si lo dejo preparado para mañana?",
+   "inicio": 5.828,
+   "fin": 7.798
+  },
+  {
+   "n": 4,
+   "texto": "Eh… mejor no.",
+   "inicio": 8.038,
+   "fin": 8.908
+  },
+  {
+   "n": 5,
+   "texto": "Prepáralo… y bébetelo en el momento.",
+   "inicio": 9.148,
+   "fin": 11.308
+  },
+  {
+   "n": 6,
+   "texto": "Lo que cuenta: tres gramos cada día… con agua, leche o zumo.",
+   "inicio": 11.548,
+   "fin": 14.898
+  },
+  {
+   "n": 7,
+   "texto": "¿Otra duda? Comenta.",
+   "inicio": 15.138,
+   "fin": 16.365
+  }
+ ],
+ "duracion": 16.915
+}
