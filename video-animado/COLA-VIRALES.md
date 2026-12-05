@@ -136,9 +136,14 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 126 | viral-126 | Tipos de gente del gym · Nº 26: el que carga la barra a tope… y baja dos centímetros | tipos de gente + documental | hecho |
 | 127 | viral-127 | El Armario · cap. 25: ¡se va la luz! | microdrama (lo pidió la llamada del cap. 24) | hecho |
 | 128 | viral-128 | POV: eres la comba del gym (todos se enredan contigo) | objeto que habla | hecho |
-| 129 | viral-129 | Expectativa vs realidad: estirar después de entrenar | expectativa/realidad | en curso |
-| 130 | viral-130 | La creatina responde: «¿Y con zumo?» | responder comentarios (ejemplo del 125) | pendiente |
-| 131 | viral-131 | Tipos de gente del gym · Nº 27: el que nunca entrena pierna | tipos de gente + documental | pendiente |
+| 129 | viral-129 | Expectativa vs realidad: estirar después de entrenar | expectativa/realidad | hecho |
+| 130 | viral-130 | La creatina responde: «¿Y con zumo?» | responder comentarios (ejemplo del 125) | en curso |
+| 131 | viral-131 | Tipos de gente del gym · Nº 27: el que descansa diez minutos entre serie y serie | tipos de gente + documental (el día de pierna ya salió en el 19) | en curso |
+| 132 | viral-132 | El Armario · cap. 26: ¡la mudanza! | microdrama (lo pidió la llamada del cap. 25) | pendiente |
+| 133 | viral-133 | POV: eres el disco de 20 kg (nadie te devuelve a tu sitio) | objeto que habla | pendiente |
+| 134 | viral-134 | Expectativa vs realidad: tu primera clase de boxeo | expectativa/realidad | pendiente |
+| 135 | viral-135 | La creatina responde: «¿Y si un día se me olvida?» | responder comentarios (ejemplo del 130) | pendiente |
+| 136 | viral-136 | Tipos de gente del gym · Nº 28: el que cambia de rutina cada semana | tipos de gente + documental | pendiente |
 
 ## Reglas que no cambian
 

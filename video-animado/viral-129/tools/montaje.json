@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Expectativa vs realidad: estirar después de entrenar.",
+   "inicio": 0.12,
+   "fin": 3.46
+  },
+  {
+   "n": 2,
+   "texto": "Expectativa: diez minutos de estiramientos… como un bailarín.",
+   "inicio": 3.7,
+   "fin": 7.23
+  },
+  {
+   "n": 3,
+   "texto": "Realidad: intento tocarme los pies… y llego a las rodillas.",
+   "inicio": 7.47,
+   "fin": 10.809
+  },
+  {
+   "n": 4,
+   "texto": "Expectativa: estiro todo… sin prisa y respirando.",
+   "inicio": 11.049,
+   "fin": 14.029
+  },
+  {
+   "n": 5,
+   "texto": "Realidad: dos segundos por brazo… y a la ducha.",
+   "inicio": 14.269,
+   "fin": 17.075
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: estira suave, sin rebotes… y sin forzar.",
+   "inicio": 17.315,
+   "fin": 20.345
+  },
+  {
+   "n": 7,
+   "texto": "¿Tú estiras al acabar? Comenta.",
+   "inicio": 20.585,
+   "fin": 22.445
+  }
+ ],
+ "duracion": 22.995
+}

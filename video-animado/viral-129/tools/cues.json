@@ -1,0 +1,214 @@
+{
+  "duracion": 23,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27,
+    "curva": [
+      [
+        0,
+        -26
+      ],
+      [
+        6.349,
+        -26
+      ],
+      [
+        6.669,
+        -20
+      ],
+      [
+        7.45,
+        -20
+      ],
+      [
+        7.67,
+        -27
+      ],
+      [
+        17.315,
+        -27
+      ],
+      [
+        17.715,
+        -26
+      ]
+    ]
+  },
+  "efectos": [
+    {
+      "t": 1.638,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "estirar",
+      "dur": null
+    },
+    {
+      "t": 3.7,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 7.47,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 11.049,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 14.269,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 4.6,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -12,
+      "que": "diez minutos",
+      "dur": null
+    },
+    {
+      "t": 6.419,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -14,
+      "que": "como un bailarín",
+      "dur": null
+    },
+    {
+      "t": 8.57,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -17,
+      "que": "se agacha",
+      "dur": null
+    },
+    {
+      "t": 9.577,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -14,
+      "que": "a las rodillas",
+      "dur": null
+    },
+    {
+      "t": 11.898,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -17,
+      "que": "estira",
+      "dur": null
+    },
+    {
+      "t": 13.347,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "respira",
+      "dur": null
+    },
+    {
+      "t": 14.96,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "un brazo",
+      "dur": null
+    },
+    {
+      "t": 15.67,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "el otro",
+      "dur": null
+    },
+    {
+      "t": 16.395,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -14,
+      "que": "la toalla",
+      "dur": null
+    },
+    {
+      "t": 16.643,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -16,
+      "que": "se va",
+      "dur": null
+    },
+    {
+      "t": 17.315,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 17.92,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 18.8,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 20.285,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 21.96,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 22.11,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "estirar": 1.638,
+    "e1": 3.7,
+    "diez": 4.6,
+    "como": 6.369,
+    "r1": 7.47,
+    "intento": 8.066,
+    "tocarme": 8.57,
+    "y1": 9.507,
+    "llego": 9.577,
+    "e2": 11.049,
+    "estiro": 11.898,
+    "sin1": 12.59,
+    "respirando": 13.347,
+    "r2": 14.269,
+    "dos": 14.96,
+    "segundos": 15.17,
+    "y3": 16.295,
+    "ducha": 16.643,
+    "consejo": 17.315,
+    "estira": 17.92,
+    "sin2": 18.8,
+    "tu": 20.585,
+    "comenta": 21.86,
+    "fin": 22.445
+  }
+}

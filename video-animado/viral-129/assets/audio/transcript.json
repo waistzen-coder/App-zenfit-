@@ -1,0 +1,326 @@
+[
+ {
+  "text": "Expectativa",
+  "start": 0.12,
+  "end": 0.795,
+  "frase": 1
+ },
+ {
+  "text": "vs",
+  "start": 0.805,
+  "end": 0.932,
+  "frase": 1
+ },
+ {
+  "text": "realidad:",
+  "start": 0.942,
+  "end": 1.628,
+  "frase": 1
+ },
+ {
+  "text": "estirar",
+  "start": 1.638,
+  "end": 2.059,
+  "frase": 1
+ },
+ {
+  "text": "después",
+  "start": 2.069,
+  "end": 2.644,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 2.654,
+  "end": 2.869,
+  "frase": 1
+ },
+ {
+  "text": "entrenar.",
+  "start": 2.879,
+  "end": 3.46,
+  "frase": 1
+ },
+ {
+  "text": "Expectativa:",
+  "start": 3.7,
+  "end": 4.59,
+  "frase": 2
+ },
+ {
+  "text": "diez",
+  "start": 4.6,
+  "end": 4.857,
+  "frase": 2
+ },
+ {
+  "text": "minutos",
+  "start": 4.867,
+  "end": 5.371,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 5.381,
+  "end": 5.52,
+  "frase": 2
+ },
+ {
+  "text": "estiramientos…",
+  "start": 5.53,
+  "end": 6.359,
+  "frase": 2
+ },
+ {
+  "text": "como",
+  "start": 6.369,
+  "end": 6.65,
+  "frase": 2
+ },
+ {
+  "text": "un",
+  "start": 6.66,
+  "end": 6.761,
+  "frase": 2
+ },
+ {
+  "text": "bailarín.",
+  "start": 6.771,
+  "end": 7.23,
+  "frase": 2
+ },
+ {
+  "text": "Realidad:",
+  "start": 7.47,
+  "end": 8.056,
+  "frase": 3
+ },
+ {
+  "text": "intento",
+  "start": 8.066,
+  "end": 8.56,
+  "frase": 3
+ },
+ {
+  "text": "tocarme",
+  "start": 8.57,
+  "end": 8.946,
+  "frase": 3
+ },
+ {
+  "text": "los",
+  "start": 8.956,
+  "end": 9.161,
+  "frase": 3
+ },
+ {
+  "text": "pies…",
+  "start": 9.171,
+  "end": 9.497,
+  "frase": 3
+ },
+ {
+  "text": "y",
+  "start": 9.507,
+  "end": 9.567,
+  "frase": 3
+ },
+ {
+  "text": "llego",
+  "start": 9.577,
+  "end": 9.935,
+  "frase": 3
+ },
+ {
+  "text": "a",
+  "start": 9.945,
+  "end": 10.005,
+  "frase": 3
+ },
+ {
+  "text": "las",
+  "start": 10.015,
+  "end": 10.217,
+  "frase": 3
+ },
+ {
+  "text": "rodillas.",
+  "start": 10.227,
+  "end": 10.809,
+  "frase": 3
+ },
+ {
+  "text": "Expectativa:",
+  "start": 11.049,
+  "end": 11.888,
+  "frase": 4
+ },
+ {
+  "text": "estiro",
+  "start": 11.898,
+  "end": 12.34,
+  "frase": 4
+ },
+ {
+  "text": "todo…",
+  "start": 12.35,
+  "end": 12.58,
+  "frase": 4
+ },
+ {
+  "text": "sin",
+  "start": 12.59,
+  "end": 12.87,
+  "frase": 4
+ },
+ {
+  "text": "prisa",
+  "start": 12.88,
+  "end": 13.267,
+  "frase": 4
+ },
+ {
+  "text": "y",
+  "start": 13.277,
+  "end": 13.337,
+  "frase": 4
+ },
+ {
+  "text": "respirando.",
+  "start": 13.347,
+  "end": 14.029,
+  "frase": 4
+ },
+ {
+  "text": "Realidad:",
+  "start": 14.269,
+  "end": 14.95,
+  "frase": 5
+ },
+ {
+  "text": "dos",
+  "start": 14.96,
+  "end": 15.16,
+  "frase": 5
+ },
+ {
+  "text": "segundos",
+  "start": 15.17,
+  "end": 15.725,
+  "frase": 5
+ },
+ {
+  "text": "por",
+  "start": 15.735,
+  "end": 15.895,
+  "frase": 5
+ },
+ {
+  "text": "brazo…",
+  "start": 15.905,
+  "end": 16.285,
+  "frase": 5
+ },
+ {
+  "text": "y",
+  "start": 16.295,
+  "end": 16.433,
+  "frase": 5
+ },
+ {
+  "text": "a",
+  "start": 16.443,
+  "end": 16.504,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 16.514,
+  "end": 16.633,
+  "frase": 5
+ },
+ {
+  "text": "ducha.",
+  "start": 16.643,
+  "end": 17.075,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 17.315,
+  "end": 17.91,
+  "frase": 6
+ },
+ {
+  "text": "estira",
+  "start": 17.92,
+  "end": 18.31,
+  "frase": 6
+ },
+ {
+  "text": "suave,",
+  "start": 18.32,
+  "end": 18.79,
+  "frase": 6
+ },
+ {
+  "text": "sin",
+  "start": 18.8,
+  "end": 19.039,
+  "frase": 6
+ },
+ {
+  "text": "rebotes…",
+  "start": 19.049,
+  "end": 19.551,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 19.561,
+  "end": 19.65,
+  "frase": 6
+ },
+ {
+  "text": "sin",
+  "start": 19.66,
+  "end": 19.88,
+  "frase": 6
+ },
+ {
+  "text": "forzar.",
+  "start": 19.89,
+  "end": 20.345,
+  "frase": 6
+ },
+ {
+  "text": "¿Tú",
+  "start": 20.585,
+  "end": 20.74,
+  "frase": 7
+ },
+ {
+  "text": "estiras",
+  "start": 20.75,
+  "end": 21.242,
+  "frase": 7
+ },
+ {
+  "text": "al",
+  "start": 21.252,
+  "end": 21.353,
+  "frase": 7
+ },
+ {
+  "text": "acabar?",
+  "start": 21.363,
+  "end": 21.85,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 21.86,
+  "end": 22.445,
+  "frase": 7
+ }
+]
