@@ -89,7 +89,11 @@
   }
   // transforma un punto local del personaje a coordenadas del mundo
   function aMundo(st, lx, ly) {
-    return { x: st.x + st.face * st.s * lx, y: st.y + st.s * ly };
+    const dx = st.face * st.s * lx, dy = st.s * ly;
+    if (!st.gira) return { x: st.x + dx, y: st.y + dy };
+    // con el cuerpo girado (gira), el punto gira con él alrededor de los pies
+    const r = (st.gira * Math.PI) / 180, c = Math.cos(r), s = Math.sin(r);
+    return { x: st.x + dx * c - dy * s, y: st.y + dx * s + dy * c };
   }
   function dibujarPJ(id, st, t) {
     const p = PJ[id],
@@ -111,7 +115,7 @@
     const agache = (st.agache || 0) + ag * 0.42 * (M.muslo + M.tibia);
     const inclina = (st.lean || 0) + ag * 30 + (st.correr ? 6 * amp : 0);
     const atras = ag * 64; // en la sentadilla la cadera va hacia atrás y los pies no se mueven
-    tr(e.root, st.x, st.y, st.s, 0, st.face * (st.sqx ?? 1));
+    tr(e.root, st.x, st.y, st.s, st.gira || 0, st.face * (st.sqx ?? 1));
     e.root.setAttribute("opacity", st.oculto ? 0 : 1);
     e.cuerpo.setAttribute("transform", `translate(${f2(temblor - atras)} ${f2(bob + agache)})`);
     e.superior.setAttribute(

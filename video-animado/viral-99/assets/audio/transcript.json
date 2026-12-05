@@ -1,0 +1,332 @@
+[
+ {
+  "text": "Expectativa",
+  "start": 0.12,
+  "end": 1.069,
+  "frase": 1
+ },
+ {
+  "text": "vs",
+  "start": 1.079,
+  "end": 1.228,
+  "frase": 1
+ },
+ {
+  "text": "realidad:",
+  "start": 1.238,
+  "end": 2.04,
+  "frase": 1
+ },
+ {
+  "text": "aguantar",
+  "start": 2.05,
+  "end": 2.507,
+  "frase": 1
+ },
+ {
+  "text": "un",
+  "start": 2.517,
+  "end": 2.645,
+  "frase": 1
+ },
+ {
+  "text": "minuto",
+  "start": 2.655,
+  "end": 3.037,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 3.047,
+  "end": 3.17,
+  "frase": 1
+ },
+ {
+  "text": "plancha.",
+  "start": 3.18,
+  "end": 3.68,
+  "frase": 1
+ },
+ {
+  "text": "Expectativa:",
+  "start": 3.92,
+  "end": 4.83,
+  "frase": 2
+ },
+ {
+  "text": "un",
+  "start": 4.84,
+  "end": 4.935,
+  "frase": 2
+ },
+ {
+  "text": "minuto",
+  "start": 4.945,
+  "end": 5.33,
+  "frase": 2
+ },
+ {
+  "text": "firme…",
+  "start": 5.34,
+  "end": 5.686,
+  "frase": 2
+ },
+ {
+  "text": "mientras",
+  "start": 5.696,
+  "end": 6.22,
+  "frase": 2
+ },
+ {
+  "text": "miro",
+  "start": 6.23,
+  "end": 6.504,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 6.514,
+  "end": 6.624,
+  "frase": 2
+ },
+ {
+  "text": "móvil",
+  "start": 6.634,
+  "end": 6.94,
+  "frase": 2
+ },
+ {
+  "text": "tan",
+  "start": 6.95,
+  "end": 7.17,
+  "frase": 2
+ },
+ {
+  "text": "tranquilo.",
+  "start": 7.18,
+  "end": 7.76,
+  "frase": 2
+ },
+ {
+  "text": "Realidad:",
+  "start": 8.0,
+  "end": 8.619,
+  "frase": 3
+ },
+ {
+  "text": "a",
+  "start": 8.629,
+  "end": 8.689,
+  "frase": 3
+ },
+ {
+  "text": "los",
+  "start": 8.699,
+  "end": 8.887,
+  "frase": 3
+ },
+ {
+  "text": "diez",
+  "start": 8.897,
+  "end": 9.158,
+  "frase": 3
+ },
+ {
+  "text": "segundos…",
+  "start": 9.168,
+  "end": 9.707,
+  "frase": 3
+ },
+ {
+  "text": "empiezo",
+  "start": 9.717,
+  "end": 10.251,
+  "frase": 3
+ },
+ {
+  "text": "a",
+  "start": 10.261,
+  "end": 10.321,
+  "frase": 3
+ },
+ {
+  "text": "temblar.",
+  "start": 10.331,
+  "end": 10.78,
+  "frase": 3
+ },
+ {
+  "text": "Expectativa:",
+  "start": 11.02,
+  "end": 11.907,
+  "frase": 4
+ },
+ {
+  "text": "el",
+  "start": 11.917,
+  "end": 12.037,
+  "frase": 4
+ },
+ {
+  "text": "minuto",
+  "start": 12.047,
+  "end": 12.5,
+  "frase": 4
+ },
+ {
+  "text": "pasa",
+  "start": 12.51,
+  "end": 12.785,
+  "frase": 4
+ },
+ {
+  "text": "volando.",
+  "start": 12.795,
+  "end": 13.32,
+  "frase": 4
+ },
+ {
+  "text": "Realidad:",
+  "start": 13.56,
+  "end": 14.19,
+  "frase": 5
+ },
+ {
+  "text": "miro",
+  "start": 14.2,
+  "end": 14.446,
+  "frase": 5
+ },
+ {
+  "text": "el",
+  "start": 14.456,
+  "end": 14.59,
+  "frase": 5
+ },
+ {
+  "text": "cronómetro…",
+  "start": 14.6,
+  "end": 15.26,
+  "frase": 5
+ },
+ {
+  "text": "y",
+  "start": 15.27,
+  "end": 15.358,
+  "frase": 5
+ },
+ {
+  "text": "llevo",
+  "start": 15.368,
+  "end": 15.671,
+  "frase": 5
+ },
+ {
+  "text": "veinte",
+  "start": 15.681,
+  "end": 16.04,
+  "frase": 5
+ },
+ {
+  "text": "segundos.",
+  "start": 16.05,
+  "end": 16.7,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 16.94,
+  "end": 17.55,
+  "frase": 6
+ },
+ {
+  "text": "espalda",
+  "start": 17.56,
+  "end": 18.041,
+  "frase": 6
+ },
+ {
+  "text": "recta,",
+  "start": 18.051,
+  "end": 18.59,
+  "frase": 6
+ },
+ {
+  "text": "sin",
+  "start": 18.6,
+  "end": 18.799,
+  "frase": 6
+ },
+ {
+  "text": "hundir",
+  "start": 18.809,
+  "end": 19.054,
+  "frase": 6
+ },
+ {
+  "text": "la",
+  "start": 19.064,
+  "end": 19.2,
+  "frase": 6
+ },
+ {
+  "text": "cadera…",
+  "start": 19.21,
+  "end": 19.577,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 19.587,
+  "end": 19.717,
+  "frase": 6
+ },
+ {
+  "text": "empieza",
+  "start": 19.727,
+  "end": 20.23,
+  "frase": 6
+ },
+ {
+  "text": "por",
+  "start": 20.24,
+  "end": 20.36,
+  "frase": 6
+ },
+ {
+  "text": "series",
+  "start": 20.37,
+  "end": 20.806,
+  "frase": 6
+ },
+ {
+  "text": "cortas.",
+  "start": 20.816,
+  "end": 21.3,
+  "frase": 6
+ },
+ {
+  "text": "¿Cuánto",
+  "start": 21.54,
+  "end": 21.936,
+  "frase": 7
+ },
+ {
+  "text": "aguantas",
+  "start": 21.946,
+  "end": 22.449,
+  "frase": 7
+ },
+ {
+  "text": "tú?",
+  "start": 22.459,
+  "end": 22.65,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 22.66,
+  "end": 23.29,
+  "frase": 7
+ }
+]

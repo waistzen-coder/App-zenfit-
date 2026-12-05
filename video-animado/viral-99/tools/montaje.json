@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Expectativa vs realidad: aguantar un minuto de plancha.",
+   "inicio": 0.12,
+   "fin": 3.68
+  },
+  {
+   "n": 2,
+   "texto": "Expectativa: un minuto firme… mientras miro el móvil tan tranquilo.",
+   "inicio": 3.92,
+   "fin": 7.76
+  },
+  {
+   "n": 3,
+   "texto": "Realidad: a los diez segundos… empiezo a temblar.",
+   "inicio": 8.0,
+   "fin": 10.78
+  },
+  {
+   "n": 4,
+   "texto": "Expectativa: el minuto pasa volando.",
+   "inicio": 11.02,
+   "fin": 13.32
+  },
+  {
+   "n": 5,
+   "texto": "Realidad: miro el cronómetro… y llevo veinte segundos.",
+   "inicio": 13.56,
+   "fin": 16.7
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: espalda recta, sin hundir la cadera… y empieza por series cortas.",
+   "inicio": 16.94,
+   "fin": 21.3
+  },
+  {
+   "n": 7,
+   "texto": "¿Cuánto aguantas tú? Comenta.",
+   "inicio": 21.54,
+   "fin": 23.29
+  }
+ ],
+ "duracion": 23.84
+}

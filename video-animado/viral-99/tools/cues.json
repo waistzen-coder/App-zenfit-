@@ -1,0 +1,178 @@
+{
+  "duracion": 23.833333333333332,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 2.655,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "título",
+      "dur": null
+    },
+    {
+      "t": 3.92,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 8,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 11.02,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 13.56,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 4.84,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -16,
+      "que": "un minuto firme",
+      "dur": null
+    },
+    {
+      "t": 5.696,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "el móvil",
+      "dur": null
+    },
+    {
+      "t": 8.897,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -14,
+      "que": "10 segundos",
+      "dur": null
+    },
+    {
+      "t": 9.717,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "a temblar",
+      "dur": null
+    },
+    {
+      "t": 12.047,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -15,
+      "que": "pasa volando",
+      "dur": null
+    },
+    {
+      "t": 14.2,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -14,
+      "que": "el cronómetro",
+      "dur": null
+    },
+    {
+      "t": 15.368,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "20 segundos",
+      "dur": null
+    },
+    {
+      "t": 16.25,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -13,
+      "que": "se derrumba",
+      "dur": null
+    },
+    {
+      "t": 16.94,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 17.56,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 18.6,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 19.727,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 21.24,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 22.76,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 22.91,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "minuto": 2.655,
+    "e1": 3.92,
+    "un": 4.84,
+    "mientras": 5.696,
+    "miro": 6.23,
+    "movil": 6.634,
+    "r1": 8,
+    "diez": 8.897,
+    "empiezo": 9.717,
+    "temblar": 10.331,
+    "e2": 11.02,
+    "minuto3": 12.047,
+    "volando": 12.795,
+    "r2": 13.56,
+    "miro2": 14.2,
+    "cronometro": 14.6,
+    "llevo": 15.368,
+    "segundos2": 16.05,
+    "consejo": 16.94,
+    "espalda": 17.56,
+    "sin": 18.6,
+    "empieza": 19.727,
+    "cuanto": 21.54,
+    "comenta": 22.66,
+    "fin": 23.29
+  }
+}
