@@ -1,0 +1,362 @@
+[
+ {
+  "text": "Tipos",
+  "start": 0.12,
+  "end": 0.459,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.469,
+  "end": 0.581,
+  "frase": 1
+ },
+ {
+  "text": "gente",
+  "start": 0.591,
+  "end": 0.903,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 0.913,
+  "end": 1.093,
+  "frase": 1
+ },
+ {
+  "text": "gym,",
+  "start": 1.103,
+  "end": 1.503,
+  "frase": 1
+ },
+ {
+  "text": "número",
+  "start": 1.513,
+  "end": 1.888,
+  "frase": 1
+ },
+ {
+  "text": "veintiocho:",
+  "start": 1.898,
+  "end": 3.03,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 3.04,
+  "end": 3.1,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 3.11,
+  "end": 3.17,
+  "frase": 1
+ },
+ {
+  "text": "cambia",
+  "start": 3.18,
+  "end": 3.615,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 3.625,
+  "end": 3.764,
+  "frase": 1
+ },
+ {
+  "text": "rutina",
+  "start": 3.774,
+  "end": 4.21,
+  "frase": 1
+ },
+ {
+  "text": "cada",
+  "start": 4.22,
+  "end": 4.45,
+  "frase": 1
+ },
+ {
+  "text": "semana.",
+  "start": 4.46,
+  "end": 5.03,
+  "frase": 1
+ },
+ {
+  "text": "Observen",
+  "start": 5.27,
+  "end": 5.756,
+  "frase": 2
+ },
+ {
+  "text": "al",
+  "start": 5.766,
+  "end": 5.885,
+  "frase": 2
+ },
+ {
+  "text": "ejemplar.",
+  "start": 5.895,
+  "end": 6.492,
+  "frase": 2
+ },
+ {
+  "text": "Lunes:",
+  "start": 6.502,
+  "end": 7.188,
+  "frase": 2
+ },
+ {
+  "text": "rutina",
+  "start": 7.198,
+  "end": 7.604,
+  "frase": 2
+ },
+ {
+  "text": "nueva,",
+  "start": 7.614,
+  "end": 8.16,
+  "frase": 2
+ },
+ {
+  "text": "sacada",
+  "start": 8.17,
+  "end": 8.648,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 8.658,
+  "end": 8.83,
+  "frase": 2
+ },
+ {
+  "text": "internet.",
+  "start": 8.84,
+  "end": 9.22,
+  "frase": 2
+ },
+ {
+  "text": "Lunes",
+  "start": 9.46,
+  "end": 9.7,
+  "frase": 3
+ },
+ {
+  "text": "siguiente…",
+  "start": 9.71,
+  "end": 10.321,
+  "frase": 3
+ },
+ {
+  "text": "otra.",
+  "start": 10.331,
+  "end": 10.642,
+  "frase": 3
+ },
+ {
+  "text": "Y",
+  "start": 10.652,
+  "end": 10.8,
+  "frase": 3
+ },
+ {
+  "text": "al",
+  "start": 10.81,
+  "end": 11.01,
+  "frase": 3
+ },
+ {
+  "text": "siguiente…",
+  "start": 11.02,
+  "end": 11.69,
+  "frase": 3
+ },
+ {
+  "text": "otra",
+  "start": 11.7,
+  "end": 11.982,
+  "frase": 3
+ },
+ {
+  "text": "más.",
+  "start": 11.992,
+  "end": 12.3,
+  "frase": 3
+ },
+ {
+  "text": "¿Qué",
+  "start": 12.54,
+  "end": 12.75,
+  "frase": 4
+ },
+ {
+  "text": "tal",
+  "start": 12.76,
+  "end": 12.909,
+  "frase": 4
+ },
+ {
+  "text": "la",
+  "start": 12.919,
+  "end": 13.055,
+  "frase": 4
+ },
+ {
+  "text": "de",
+  "start": 13.065,
+  "end": 13.19,
+  "frase": 4
+ },
+ {
+  "text": "la",
+  "start": 13.2,
+  "end": 13.33,
+  "frase": 4
+ },
+ {
+  "text": "semana",
+  "start": 13.34,
+  "end": 13.79,
+  "frase": 4
+ },
+ {
+  "text": "pasada?",
+  "start": 13.8,
+  "end": 14.376,
+  "frase": 4
+ },
+ {
+  "text": "¡Esa",
+  "start": 14.616,
+  "end": 14.819,
+  "frase": 5
+ },
+ {
+  "text": "ya",
+  "start": 14.829,
+  "end": 14.957,
+  "frase": 5
+ },
+ {
+  "text": "no!",
+  "start": 14.967,
+  "end": 15.162,
+  "frase": 5
+ },
+ {
+  "text": "¡Esta",
+  "start": 15.172,
+  "end": 15.5,
+  "frase": 5
+ },
+ {
+  "text": "es",
+  "start": 15.51,
+  "end": 15.679,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 15.689,
+  "end": 15.803,
+  "frase": 5
+ },
+ {
+  "text": "buena!",
+  "start": 15.813,
+  "end": 16.176,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 16.416,
+  "end": 17.153,
+  "frase": 6
+ },
+ {
+  "text": "elige",
+  "start": 17.163,
+  "end": 17.571,
+  "frase": 6
+ },
+ {
+  "text": "una",
+  "start": 17.581,
+  "end": 17.782,
+  "frase": 6
+ },
+ {
+  "text": "rutina…",
+  "start": 17.792,
+  "end": 18.32,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 18.33,
+  "end": 18.39,
+  "frase": 6
+ },
+ {
+  "text": "dale",
+  "start": 18.4,
+  "end": 18.626,
+  "frase": 6
+ },
+ {
+  "text": "unas",
+  "start": 18.636,
+  "end": 18.88,
+  "frase": 6
+ },
+ {
+  "text": "semanas",
+  "start": 18.89,
+  "end": 19.415,
+  "frase": 6
+ },
+ {
+  "text": "antes",
+  "start": 19.425,
+  "end": 19.77,
+  "frase": 6
+ },
+ {
+  "text": "de",
+  "start": 19.78,
+  "end": 19.85,
+  "frase": 6
+ },
+ {
+  "text": "cambiarla.",
+  "start": 19.86,
+  "end": 20.406,
+  "frase": 6
+ },
+ {
+  "text": "¿Conoces",
+  "start": 20.646,
+  "end": 21.14,
+  "frase": 7
+ },
+ {
+  "text": "a",
+  "start": 21.15,
+  "end": 21.312,
+  "frase": 7
+ },
+ {
+  "text": "alguno?",
+  "start": 21.322,
+  "end": 21.81,
+  "frase": 7
+ },
+ {
+  "text": "Etiquétalo.",
+  "start": 21.82,
+  "end": 22.576,
+  "frase": 7
+ }
+]

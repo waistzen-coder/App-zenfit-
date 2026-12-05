@@ -1,0 +1,188 @@
+{
+  "duracion": 23.133333333333333,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.898,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "Nº 28",
+      "dur": null
+    },
+    {
+      "t": 5.27,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 9.46,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 12.54,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 6.502,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "rutina nueva",
+      "dur": null
+    },
+    {
+      "t": 8.17,
+      "archivo": "assets/sfx/teclado-1.mp3",
+      "db": -16,
+      "que": "internet",
+      "dur": null
+    },
+    {
+      "t": 9.51,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "otra",
+      "dur": null
+    },
+    {
+      "t": 9.86,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -19,
+      "que": "sentadilla",
+      "dur": null
+    },
+    {
+      "t": 10.652,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "otra más",
+      "dur": null
+    },
+    {
+      "t": 11.122,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -20,
+      "que": "salto",
+      "dur": null
+    },
+    {
+      "t": 11.572,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -20,
+      "que": "salto",
+      "dur": null
+    },
+    {
+      "t": 12.022,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -20,
+      "que": "salto",
+      "dur": null
+    },
+    {
+      "t": 12.472,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -20,
+      "que": "salto",
+      "dur": null
+    },
+    {
+      "t": 12.54,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "¿qué tal?",
+      "dur": null
+    },
+    {
+      "t": 14.616,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "¡esa ya no!",
+      "dur": null
+    },
+    {
+      "t": 15.813,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "la buena",
+      "dur": null
+    },
+    {
+      "t": 16.416,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 17.163,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 18.4,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 20.746,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 21.92,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 22.07,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "veintiocho": 1.898,
+    "cada": 4.22,
+    "observen": 5.27,
+    "lunes1": 6.502,
+    "sacada": 8.17,
+    "internet": 8.84,
+    "lunes2": 9.46,
+    "otra1": 10.331,
+    "y1": 10.652,
+    "mas": 11.992,
+    "que": 12.54,
+    "pasada": 13.8,
+    "esa": 14.616,
+    "esta": 15.172,
+    "buena": 15.813,
+    "consejo": 16.416,
+    "elige": 17.163,
+    "dale": 18.4,
+    "conoces": 20.646,
+    "etiquetalo": 21.82,
+    "fin": 22.576
+  }
+}

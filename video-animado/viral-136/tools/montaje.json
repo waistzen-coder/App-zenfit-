@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym, número veintiocho: el que cambia de rutina cada semana.",
+   "inicio": 0.12,
+   "fin": 5.03
+  },
+  {
+   "n": 2,
+   "texto": "Observen al ejemplar. Lunes: rutina nueva, sacada de internet.",
+   "inicio": 5.27,
+   "fin": 9.22
+  },
+  {
+   "n": 3,
+   "texto": "Lunes siguiente… otra. Y al siguiente… otra más.",
+   "inicio": 9.46,
+   "fin": 12.3
+  },
+  {
+   "n": 4,
+   "texto": "¿Qué tal la de la semana pasada?",
+   "inicio": 12.54,
+   "fin": 14.376
+  },
+  {
+   "n": 5,
+   "texto": "¡Esa ya no! ¡Esta es la buena!",
+   "inicio": 14.616,
+   "fin": 16.176
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: elige una rutina… y dale unas semanas antes de cambiarla.",
+   "inicio": 16.416,
+   "fin": 20.406
+  },
+  {
+   "n": 7,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 20.646,
+   "fin": 22.576
+  }
+ ],
+ "duracion": 23.126
+}
