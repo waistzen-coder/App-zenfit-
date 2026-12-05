@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym, número veintiséis: el que carga la barra a tope… y baja dos centímetros.",
+   "inicio": 0.12,
+   "fin": 6.03
+  },
+  {
+   "n": 2,
+   "texto": "Observen al ejemplar. Un disco… otro disco… y otro más.",
+   "inicio": 6.27,
+   "fin": 9.74
+  },
+  {
+   "n": 3,
+   "texto": "Respira hondo, se concentra… y baja… dos centímetros.",
+   "inicio": 9.98,
+   "fin": 13.42
+  },
+  {
+   "n": 4,
+   "texto": "¿Eso es una sentadilla?",
+   "inicio": 13.66,
+   "fin": 15.09
+  },
+  {
+   "n": 5,
+   "texto": "¡Es una sentadilla corta!",
+   "inicio": 15.33,
+   "fin": 16.87
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: quita peso… y baja hasta donde controles.",
+   "inicio": 17.11,
+   "fin": 20.301
+  },
+  {
+   "n": 7,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 20.541,
+   "fin": 22.471
+  }
+ ],
+ "duracion": 23.021
+}

@@ -1,0 +1,338 @@
+[
+ {
+  "text": "Tipos",
+  "start": 0.12,
+  "end": 0.454,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.464,
+  "end": 0.578,
+  "frase": 1
+ },
+ {
+  "text": "gente",
+  "start": 0.588,
+  "end": 0.899,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 0.909,
+  "end": 1.082,
+  "frase": 1
+ },
+ {
+  "text": "gym,",
+  "start": 1.092,
+  "end": 1.477,
+  "frase": 1
+ },
+ {
+  "text": "número",
+  "start": 1.487,
+  "end": 1.848,
+  "frase": 1
+ },
+ {
+  "text": "veintiséis:",
+  "start": 1.858,
+  "end": 3.03,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 3.04,
+  "end": 3.17,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 3.18,
+  "end": 3.33,
+  "frase": 1
+ },
+ {
+  "text": "carga",
+  "start": 3.34,
+  "end": 3.583,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 3.593,
+  "end": 3.718,
+  "frase": 1
+ },
+ {
+  "text": "barra",
+  "start": 3.728,
+  "end": 4.056,
+  "frase": 1
+ },
+ {
+  "text": "a",
+  "start": 4.066,
+  "end": 4.19,
+  "frase": 1
+ },
+ {
+  "text": "tope…",
+  "start": 4.2,
+  "end": 4.572,
+  "frase": 1
+ },
+ {
+  "text": "y",
+  "start": 4.582,
+  "end": 4.651,
+  "frase": 1
+ },
+ {
+  "text": "baja",
+  "start": 4.661,
+  "end": 4.959,
+  "frase": 1
+ },
+ {
+  "text": "dos",
+  "start": 4.969,
+  "end": 5.17,
+  "frase": 1
+ },
+ {
+  "text": "centímetros.",
+  "start": 5.18,
+  "end": 6.03,
+  "frase": 1
+ },
+ {
+  "text": "Observen",
+  "start": 6.27,
+  "end": 6.838,
+  "frase": 2
+ },
+ {
+  "text": "al",
+  "start": 6.848,
+  "end": 7.0,
+  "frase": 2
+ },
+ {
+  "text": "ejemplar.",
+  "start": 7.01,
+  "end": 7.638,
+  "frase": 2
+ },
+ {
+  "text": "Un",
+  "start": 7.648,
+  "end": 7.8,
+  "frase": 2
+ },
+ {
+  "text": "disco…",
+  "start": 7.81,
+  "end": 8.234,
+  "frase": 2
+ },
+ {
+  "text": "otro",
+  "start": 8.244,
+  "end": 8.506,
+  "frase": 2
+ },
+ {
+  "text": "disco…",
+  "start": 8.516,
+  "end": 9.004,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 9.014,
+  "end": 9.13,
+  "frase": 2
+ },
+ {
+  "text": "otro",
+  "start": 9.14,
+  "end": 9.422,
+  "frase": 2
+ },
+ {
+  "text": "más.",
+  "start": 9.432,
+  "end": 9.74,
+  "frase": 2
+ },
+ {
+  "text": "Respira",
+  "start": 9.98,
+  "end": 10.479,
+  "frase": 3
+ },
+ {
+  "text": "hondo,",
+  "start": 10.489,
+  "end": 10.94,
+  "frase": 3
+ },
+ {
+  "text": "se",
+  "start": 10.95,
+  "end": 11.13,
+  "frase": 3
+ },
+ {
+  "text": "concentra…",
+  "start": 11.14,
+  "end": 11.873,
+  "frase": 3
+ },
+ {
+  "text": "y",
+  "start": 11.883,
+  "end": 11.963,
+  "frase": 3
+ },
+ {
+  "text": "baja…",
+  "start": 11.973,
+  "end": 12.309,
+  "frase": 3
+ },
+ {
+  "text": "dos",
+  "start": 12.319,
+  "end": 12.56,
+  "frase": 3
+ },
+ {
+  "text": "centímetros.",
+  "start": 12.57,
+  "end": 13.42,
+  "frase": 3
+ },
+ {
+  "text": "¿Eso",
+  "start": 13.66,
+  "end": 13.961,
+  "frase": 4
+ },
+ {
+  "text": "es",
+  "start": 13.971,
+  "end": 14.098,
+  "frase": 4
+ },
+ {
+  "text": "una",
+  "start": 14.108,
+  "end": 14.27,
+  "frase": 4
+ },
+ {
+  "text": "sentadilla?",
+  "start": 14.28,
+  "end": 15.09,
+  "frase": 4
+ },
+ {
+  "text": "¡Es",
+  "start": 15.33,
+  "end": 15.47,
+  "frase": 5
+ },
+ {
+  "text": "una",
+  "start": 15.48,
+  "end": 15.64,
+  "frase": 5
+ },
+ {
+  "text": "sentadilla",
+  "start": 15.65,
+  "end": 16.39,
+  "frase": 5
+ },
+ {
+  "text": "corta!",
+  "start": 16.4,
+  "end": 16.87,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 17.11,
+  "end": 17.78,
+  "frase": 6
+ },
+ {
+  "text": "quita",
+  "start": 17.79,
+  "end": 18.15,
+  "frase": 6
+ },
+ {
+  "text": "peso…",
+  "start": 18.16,
+  "end": 18.573,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 18.583,
+  "end": 18.666,
+  "frase": 6
+ },
+ {
+  "text": "baja",
+  "start": 18.676,
+  "end": 19.09,
+  "frase": 6
+ },
+ {
+  "text": "hasta",
+  "start": 19.1,
+  "end": 19.371,
+  "frase": 6
+ },
+ {
+  "text": "donde",
+  "start": 19.381,
+  "end": 19.64,
+  "frase": 6
+ },
+ {
+  "text": "controles.",
+  "start": 19.65,
+  "end": 20.301,
+  "frase": 6
+ },
+ {
+  "text": "¿Conoces",
+  "start": 20.541,
+  "end": 21.035,
+  "frase": 7
+ },
+ {
+  "text": "a",
+  "start": 21.045,
+  "end": 21.209,
+  "frase": 7
+ },
+ {
+  "text": "alguno?",
+  "start": 21.219,
+  "end": 21.71,
+  "frase": 7
+ },
+ {
+  "text": "Etiquétalo.",
+  "start": 21.72,
+  "end": 22.471,
+  "frase": 7
+ }
+]

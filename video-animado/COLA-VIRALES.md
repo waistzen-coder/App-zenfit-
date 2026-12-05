@@ -133,7 +133,12 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 123 | viral-123 | POV: eres el fitball del gym (todos se sientan encima… nadie entrena contigo) | objeto que habla | hecho |
 | 124 | viral-124 | Expectativa vs realidad: tu primera vez en la cinta de correr | expectativa/realidad | hecho |
 | 125 | viral-125 | La creatina responde: «¿Y con yogur?» | responder comentarios (ejemplo del 120) | hecho |
-| 126 | viral-126 | Tipos de gente del gym · Nº 26: el que carga la barra a tope… y baja dos centímetros | tipos de gente + documental | en curso |
+| 126 | viral-126 | Tipos de gente del gym · Nº 26: el que carga la barra a tope… y baja dos centímetros | tipos de gente + documental | hecho |
+| 127 | viral-127 | El Armario · cap. 25: ¡se va la luz! | microdrama (lo pidió la llamada del cap. 24) | en curso |
+| 128 | viral-128 | POV: eres la comba del gym (todos se enredan contigo) | objeto que habla | pendiente |
+| 129 | viral-129 | Expectativa vs realidad: estirar después de entrenar | expectativa/realidad | pendiente |
+| 130 | viral-130 | La creatina responde: «¿Y con zumo?» | responder comentarios (ejemplo del 125) | pendiente |
+| 131 | viral-131 | Tipos de gente del gym · Nº 27: el que nunca entrena pierna | tipos de gente + documental | pendiente |
 
 ## Reglas que no cambian
 
