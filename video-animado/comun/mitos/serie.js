@@ -587,7 +587,7 @@
           el.setAttribute("transform", `translate(${f2([-90, -30, 30, 90][k] + 12 * Math.sin(t * 3 + k))} ${f2(-40 - 160 * u)})`);
           setOp(el, Math.sin(Math.PI * u));
         });
-      } else if (o.tipo === "discosSuelo" || o.tipo === "tripode" || o.tipo === "mochila") {
+      } else if (o.tipo === "discosSuelo" || o.tipo === "tripode" || o.tipo === "mochila" || o.tipo === "mancuernero") {
         setOp(g.root, visible(o, t, 0.3, 0.2));
       } else if (o.tipo === "telarana") {
         setOp(g.root, visible(o, t, 0.8, 0.2));

@@ -546,6 +546,28 @@ export async function construir(RAIZ, EP) {
         const pl = (x, r, tumbado) => tumbado ? `<g transform="translate(${x} 1786)"><ellipse rx="${r}" ry="${r * 0.22}" fill="#4A515C" stroke="#7E8791" stroke-width="4"/><ellipse rx="${r * 0.35}" ry="${r * 0.08}" fill="#262B32"/></g>` : `<g transform="translate(${x} ${1800 - r}) rotate(-12)"><rect x="-16" y="${-r}" width="32" height="${2 * r}" rx="8" fill="#4A515C" stroke="#7E8791" stroke-width="4"/><rect x="-8" y="${-r + 12}" width="16" height="${2 * r - 24}" rx="5" fill="#262B32"/></g>`;
         return `<g id="o${o.i}" opacity="0">${(o.discos || [[3000, 90, 1], [3210, 80, 0], [3600, 104, 1], [3820, 92, 0], [3920, 70, 1]]).map(([x, r, t]) => pl(x, r, t)).join("")}</g>`;
       }
+      case "mancuernero": {
+        // estante de mancuernas de dos baldas (o.x = centro, el suelo en 1800). o.filas = [[kg de abajo…], [kg de arriba…]];
+        // null deja el hueco vacío. Mancuernas con la misma forma y escala (o.s) que «mancuernavivo», para que la que habla
+        // encaje en su hueco: hueco k de la balda b en (o.x + (k - 1) * o.paso, o.baldas[b]).
+        const s = o.s || 0.45, paso = o.paso || 340, baldas = o.baldas || [1680, 1500];
+        const filas = o.filas || [["10 KG", "12 KG", "14 KG"], ["16 KG", "18 KG", null]];
+        const hex = (cx, cy, k) => [[-115, -130], [115, -130], [150, -60], [150, 60], [115, 130], [-115, 130], [-150, 60], [-150, -60]].map(([a, b]) => `${f2(cx + a * k * 0.8)},${f2(cy + b * k)}`).join(" ");
+        const mancuerna = (x, y, kg) => `<g transform="translate(${x} ${y}) scale(${s}) translate(-160 -180)">
+          <polygon points="${hex(390, 50, 0.85)}" fill="#15181C" stroke="#2A2F37" stroke-width="8"/>
+          <rect x="60" y="22" width="300" height="56" rx="14" fill="#AEB6C0"/><rect x="60" y="22" width="300" height="14" rx="7" fill="#D5DBE2"/>
+          <polygon points="${hex(0, 50, 1)}" fill="#22262D" stroke="#3A414B" stroke-width="10"/>${txt(0, 62, kg, 64, "#F7C948", 900, "middle", "data-layout-ignore")}</g>`;
+        const x0 = o.x - paso - 170, x1 = o.x + paso + 200;
+        let r = `<rect x="${x0}" y="${baldas[1] - 140}" width="26" height="${1800 - baldas[1] + 140}" rx="8" fill="#4B535E"/><rect x="${x1 - 26}" y="${baldas[1] - 140}" width="26" height="${1800 - baldas[1] + 140}" rx="8" fill="#4B535E"/>`;
+        r += `<rect x="${x0 - 30}" y="1784" width="90" height="16" rx="6" fill="#363C45"/><rect x="${x1 - 60}" y="1784" width="90" height="16" rx="6" fill="#363C45"/>`;
+        baldas.forEach((by, b) => {
+          r += `<rect x="${x0}" y="${by}" width="${x1 - x0}" height="22" rx="6" fill="#5B636D"/><rect x="${x0}" y="${by}" width="${x1 - x0}" height="6" rx="3" fill="#7E8791"/>`;
+          (filas[b] || []).forEach((kg, k) => {
+            if (kg) r += mancuerna(o.x + (k - 1) * paso, by, kg);
+          });
+        });
+        return `<g id="o${o.i}" opacity="0">${r}</g>`;
+      }
       case "tripode": {
         // trípode con el móvil encima, mirando hacia o.mira (1 a la derecha, -1 a la izquierda)
         const x = o.x, d = o.mira || 1;

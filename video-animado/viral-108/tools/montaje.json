@@ -1,0 +1,53 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "POV: eres la mancuerna de veinte kilos del gym.",
+   "inicio": 0.12,
+   "fin": 2.77
+  },
+  {
+   "n": 2,
+   "texto": "Mi sitio es ese hueco del estante… pero llevo tres días en el suelo.",
+   "inicio": 3.01,
+   "fin": 6.83
+  },
+  {
+   "n": 3,
+   "texto": "Me usan, me sueltan… y se van.",
+   "inicio": 7.07,
+   "fin": 8.96
+  },
+  {
+   "n": 4,
+   "texto": "¿Alguien ha visto la de veinte?",
+   "inicio": 9.2,
+   "fin": 10.79
+  },
+  {
+   "n": 5,
+   "texto": "¡Aquí abajo! ¡En el suelo!",
+   "inicio": 11.03,
+   "fin": 12.5
+  },
+  {
+   "n": 6,
+   "texto": "Y por fin… me coge, y me devuelve a mi sitio. ¡En casa!",
+   "inicio": 12.74,
+   "fin": 15.76
+  },
+  {
+   "n": 7,
+   "texto": "Consejo: cuando termines, devuelve el material a su sitio.",
+   "inicio": 16.0,
+   "fin": 19.23
+  },
+  {
+   "n": 8,
+   "texto": "¿Tú lo devuelves siempre? Comenta.",
+   "inicio": 19.47,
+   "fin": 21.26
+  }
+ ],
+ "duracion": 21.81
+}

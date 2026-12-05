@@ -1,0 +1,410 @@
+[
+ {
+  "text": "POV:",
+  "start": 0.12,
+  "end": 0.484,
+  "frase": 1
+ },
+ {
+  "text": "eres",
+  "start": 0.494,
+  "end": 0.727,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 0.737,
+  "end": 0.839,
+  "frase": 1
+ },
+ {
+  "text": "mancuerna",
+  "start": 0.849,
+  "end": 1.357,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 1.367,
+  "end": 1.475,
+  "frase": 1
+ },
+ {
+  "text": "veinte",
+  "start": 1.485,
+  "end": 1.92,
+  "frase": 1
+ },
+ {
+  "text": "kilos",
+  "start": 1.93,
+  "end": 2.296,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 2.306,
+  "end": 2.487,
+  "frase": 1
+ },
+ {
+  "text": "gym.",
+  "start": 2.497,
+  "end": 2.77,
+  "frase": 1
+ },
+ {
+  "text": "Mi",
+  "start": 3.01,
+  "end": 3.07,
+  "frase": 2
+ },
+ {
+  "text": "sitio",
+  "start": 3.08,
+  "end": 3.499,
+  "frase": 2
+ },
+ {
+  "text": "es",
+  "start": 3.509,
+  "end": 3.626,
+  "frase": 2
+ },
+ {
+  "text": "ese",
+  "start": 3.636,
+  "end": 3.89,
+  "frase": 2
+ },
+ {
+  "text": "hueco",
+  "start": 3.9,
+  "end": 4.108,
+  "frase": 2
+ },
+ {
+  "text": "del",
+  "start": 4.118,
+  "end": 4.24,
+  "frase": 2
+ },
+ {
+  "text": "estante…",
+  "start": 4.25,
+  "end": 4.89,
+  "frase": 2
+ },
+ {
+  "text": "pero",
+  "start": 4.9,
+  "end": 5.116,
+  "frase": 2
+ },
+ {
+  "text": "llevo",
+  "start": 5.126,
+  "end": 5.48,
+  "frase": 2
+ },
+ {
+  "text": "tres",
+  "start": 5.49,
+  "end": 5.797,
+  "frase": 2
+ },
+ {
+  "text": "días",
+  "start": 5.807,
+  "end": 6.152,
+  "frase": 2
+ },
+ {
+  "text": "en",
+  "start": 6.162,
+  "end": 6.278,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 6.288,
+  "end": 6.38,
+  "frase": 2
+ },
+ {
+  "text": "suelo.",
+  "start": 6.39,
+  "end": 6.83,
+  "frase": 2
+ },
+ {
+  "text": "Me",
+  "start": 7.07,
+  "end": 7.256,
+  "frase": 3
+ },
+ {
+  "text": "usan,",
+  "start": 7.266,
+  "end": 7.665,
+  "frase": 3
+ },
+ {
+  "text": "me",
+  "start": 7.675,
+  "end": 7.735,
+  "frase": 3
+ },
+ {
+  "text": "sueltan…",
+  "start": 7.745,
+  "end": 8.334,
+  "frase": 3
+ },
+ {
+  "text": "y",
+  "start": 8.344,
+  "end": 8.43,
+  "frase": 3
+ },
+ {
+  "text": "se",
+  "start": 8.44,
+  "end": 8.638,
+  "frase": 3
+ },
+ {
+  "text": "van.",
+  "start": 8.648,
+  "end": 8.96,
+  "frase": 3
+ },
+ {
+  "text": "¿Alguien",
+  "start": 9.2,
+  "end": 9.616,
+  "frase": 4
+ },
+ {
+  "text": "ha",
+  "start": 9.626,
+  "end": 9.697,
+  "frase": 4
+ },
+ {
+  "text": "visto",
+  "start": 9.707,
+  "end": 10.044,
+  "frase": 4
+ },
+ {
+  "text": "la",
+  "start": 10.054,
+  "end": 10.163,
+  "frase": 4
+ },
+ {
+  "text": "de",
+  "start": 10.173,
+  "end": 10.274,
+  "frase": 4
+ },
+ {
+  "text": "veinte?",
+  "start": 10.284,
+  "end": 10.79,
+  "frase": 4
+ },
+ {
+  "text": "¡Aquí",
+  "start": 11.03,
+  "end": 11.329,
+  "frase": 5
+ },
+ {
+  "text": "abajo!",
+  "start": 11.339,
+  "end": 11.757,
+  "frase": 5
+ },
+ {
+  "text": "¡En",
+  "start": 11.767,
+  "end": 11.876,
+  "frase": 5
+ },
+ {
+  "text": "el",
+  "start": 11.886,
+  "end": 11.96,
+  "frase": 5
+ },
+ {
+  "text": "suelo!",
+  "start": 11.97,
+  "end": 12.5,
+  "frase": 5
+ },
+ {
+  "text": "Y",
+  "start": 12.74,
+  "end": 12.83,
+  "frase": 6
+ },
+ {
+  "text": "por",
+  "start": 12.84,
+  "end": 12.97,
+  "frase": 6
+ },
+ {
+  "text": "fin…",
+  "start": 12.98,
+  "end": 13.221,
+  "frase": 6
+ },
+ {
+  "text": "me",
+  "start": 13.231,
+  "end": 13.41,
+  "frase": 6
+ },
+ {
+  "text": "coge,",
+  "start": 13.42,
+  "end": 13.866,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 13.876,
+  "end": 13.943,
+  "frase": 6
+ },
+ {
+  "text": "me",
+  "start": 13.953,
+  "end": 14.081,
+  "frase": 6
+ },
+ {
+  "text": "devuelve",
+  "start": 14.091,
+  "end": 14.685,
+  "frase": 6
+ },
+ {
+  "text": "a",
+  "start": 14.695,
+  "end": 14.762,
+  "frase": 6
+ },
+ {
+  "text": "mi",
+  "start": 14.772,
+  "end": 14.9,
+  "frase": 6
+ },
+ {
+  "text": "sitio.",
+  "start": 14.91,
+  "end": 15.31,
+  "frase": 6
+ },
+ {
+  "text": "¡En",
+  "start": 15.32,
+  "end": 15.405,
+  "frase": 6
+ },
+ {
+  "text": "casa!",
+  "start": 15.415,
+  "end": 15.76,
+  "frase": 6
+ },
+ {
+  "text": "Consejo:",
+  "start": 16.0,
+  "end": 16.52,
+  "frase": 7
+ },
+ {
+  "text": "cuando",
+  "start": 16.53,
+  "end": 16.81,
+  "frase": 7
+ },
+ {
+  "text": "termines,",
+  "start": 16.82,
+  "end": 17.436,
+  "frase": 7
+ },
+ {
+  "text": "devuelve",
+  "start": 17.446,
+  "end": 17.952,
+  "frase": 7
+ },
+ {
+  "text": "el",
+  "start": 17.962,
+  "end": 18.07,
+  "frase": 7
+ },
+ {
+  "text": "material",
+  "start": 18.08,
+  "end": 18.546,
+  "frase": 7
+ },
+ {
+  "text": "a",
+  "start": 18.556,
+  "end": 18.616,
+  "frase": 7
+ },
+ {
+  "text": "su",
+  "start": 18.626,
+  "end": 18.76,
+  "frase": 7
+ },
+ {
+  "text": "sitio.",
+  "start": 18.77,
+  "end": 19.23,
+  "frase": 7
+ },
+ {
+  "text": "¿Tú",
+  "start": 19.47,
+  "end": 19.587,
+  "frase": 8
+ },
+ {
+  "text": "lo",
+  "start": 19.597,
+  "end": 19.708,
+  "frase": 8
+ },
+ {
+  "text": "devuelves",
+  "start": 19.718,
+  "end": 20.243,
+  "frase": 8
+ },
+ {
+  "text": "siempre?",
+  "start": 20.253,
+  "end": 20.68,
+  "frase": 8
+ },
+ {
+  "text": "Comenta.",
+  "start": 20.69,
+  "end": 21.26,
+  "frase": 8
+ }
+]
