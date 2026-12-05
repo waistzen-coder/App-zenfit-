@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Anteriormente, en El Armario: el whey aprendió a bailar… y ya no había quien lo parara.",
+   "inicio": 0.12,
+   "fin": 4.89
+  },
+  {
+   "n": 2,
+   "texto": "Hoy: ¡concurso de baile! Y la jueza… soy yo.",
+   "inicio": 5.13,
+   "fin": 7.58
+  },
+  {
+   "n": 3,
+   "texto": "¡Me toca! ¡Mirad qué giro!",
+   "inicio": 7.82,
+   "fin": 9.13
+  },
+  {
+   "n": 4,
+   "texto": "El pre-entreno da vueltas… y vueltas… ¡y se marea!",
+   "inicio": 9.37,
+   "fin": 12.12
+  },
+  {
+   "n": 5,
+   "texto": "Le toca al whey: un pasito a la izquierda, otro a la derecha… ¡y arriba los brazos!",
+   "inicio": 12.36,
+   "fin": 16.7
+  },
+  {
+   "n": 6,
+   "texto": "¿Y quién gana? ¡Empate! Aquí bailamos todos.",
+   "inicio": 16.94,
+   "fin": 19.34
+  },
+  {
+   "n": 7,
+   "texto": "¿Qué pasa en el capítulo veintitrés? Comenta.",
+   "inicio": 19.58,
+   "fin": 21.98
+  }
+ ],
+ "duracion": 22.53
+}

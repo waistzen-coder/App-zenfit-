@@ -54,6 +54,7 @@
       gira: resolver(a.gira), // el cuerpo entero gira sobre los pies (grados; plancha, tumbado…)
       habla: rangos(a.habla),
       oculto: rangos(a.oculto),
+      sinGafas: rangos(a.sinGafas), // se quita las gafas de sol (EP.ropa: { quien: { gafasSol: true } })
       sinPasos: rangos(a.sinPasos), // se desplaza sin mover las piernas al paso (saltos a la pata coja, deslizarse…)
       trota: rangos(a.trota),
       bici: a.bici ? { x: a.bici[0], y: a.bici[1], r: a.bici[2] } : null,
@@ -82,6 +83,7 @@
       habla: dentro(A.habla, t), mx: mi ? mi[1] : 0.6, my: mi ? mi[2] ?? 0 : 0,
       temblor: Kd(t, A.temblor, 0), ojos: Kd(t, A.ojos, 1), globo: Kd(t, A.globo, 0), lean: Kd(t, A.lean, 0), gira: Kd(t, A.gira, 0),
       oculto: dentro(A.oculto, t),
+      sinGafas: dentro(A.sinGafas, t),
       agacha: Kd(t, A.agacha, 0),
       piernas: A.patas.length ? K(t, A.patas) : undefined,
       pedal: A.bici && dentro(A.pedal, t) ? { ...A.bici, f: fasePedal(A, t) } : null,
@@ -416,7 +418,7 @@
         const d = ultimo(o.dias, t);
         const n = String(d ? d[1] : o.dia0 ?? 1);
         if (g.num.textContent !== n) g.num.textContent = n;
-        g.num.setAttribute("font-size", n.length > 2 ? 92 : 130);
+        g.num.setAttribute("font-size", n.length > 3 ? 66 : n.length > 2 ? 84 : 130);
         const u = d ? clamp((t - d[0]) / 0.24) : 1;
         // la hoja nueva cae desde arriba y el calendario se balancea en su clavo
         g.hoja.setAttribute("transform", `translate(0 -62) scale(1 ${f2(EZ.backS(u))}) translate(0 62)`);
@@ -472,7 +474,8 @@
         g.root.setAttribute("transform", `translate(${f2(x + Math.sin(t * 71) * tb * 7)} ${f2(y)}) scale(${o.s ?? 1})`);
         BOTES[o.i] = { x, y: y - hop * (o.alto ?? 110) * (o.s ?? 1), s: o.s ?? 1 };
         b.sombra.setAttribute("transform", `scale(${f2(1 - 0.35 * hop)} 1)`);
-        b.cuerpo.setAttribute("transform", `translate(0 ${f2(-hop * (o.alto ?? 110))}) rotate(${f2(rot)}) scale(${f2(sx)} ${f2(sy)})`);
+        // «centroGiro»: altura (en el dibujo del bote) alrededor de la que gira; sin él, gira desde la base
+        b.cuerpo.setAttribute("transform", `translate(0 ${f2(-hop * (o.alto ?? 110))}) rotate(${f2(rot)}${o.centroGiro ? ` 0 ${-o.centroGiro}` : ""}) scale(${f2(sx)} ${f2(sy)})`);
         const e = K(t, o.emoK);
         const fb = (t + o.i * 0.37) % 3.4;
         const parp = fb < 0.14 ? 1 - 0.92 * Math.sin((Math.PI * fb) / 0.14) : 1;

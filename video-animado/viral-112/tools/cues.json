@@ -1,0 +1,248 @@
+{
+  "duracion": 22.533333333333335,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27,
+    "curva": [
+      [
+        0,
+        -24
+      ],
+      [
+        6.45,
+        -24
+      ],
+      [
+        6.57,
+        -30
+      ],
+      [
+        7.8,
+        -30
+      ],
+      [
+        8.02,
+        -25
+      ],
+      [
+        16.92,
+        -25
+      ],
+      [
+        17.04,
+        -31
+      ],
+      [
+        17.63,
+        -31
+      ],
+      [
+        17.75,
+        -20
+      ],
+      [
+        19.72,
+        -20
+      ],
+      [
+        20.12,
+        -26
+      ]
+    ]
+  },
+  "efectos": [
+    {
+      "t": 0.12,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -14,
+      "que": "anteriormente",
+      "dur": null
+    },
+    {
+      "t": 6.47,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 7.82,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 12.36,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 16.94,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 2.554,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "el whey ya baila",
+      "dur": null
+    },
+    {
+      "t": 5.34,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -14,
+      "que": "concurso de baile",
+      "dur": null
+    },
+    {
+      "t": 6.702,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -12,
+      "que": "el mazo",
+      "dur": null
+    },
+    {
+      "t": 7.82,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "¡me toca!",
+      "dur": null
+    },
+    {
+      "t": 8.225,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "mirad qué giro",
+      "dur": null
+    },
+    {
+      "t": 10.085,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -15,
+      "que": "vueltas",
+      "dur": null
+    },
+    {
+      "t": 10.895,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -15,
+      "que": "y vueltas",
+      "dur": null
+    },
+    {
+      "t": 11.715,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -14,
+      "que": "se marea",
+      "dur": null
+    },
+    {
+      "t": 13.382,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "paso",
+      "dur": null
+    },
+    {
+      "t": 14.741,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "paso",
+      "dur": null
+    },
+    {
+      "t": 15.521,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "paso",
+      "dur": null
+    },
+    {
+      "t": 15.661,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "arriba los brazos",
+      "dur": null
+    },
+    {
+      "t": 17.03,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "¿quién gana?",
+      "dur": null
+    },
+    {
+      "t": 17.7,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -14,
+      "que": "¡empate!",
+      "dur": 1
+    },
+    {
+      "t": 18.204,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "bailamos todos",
+      "dur": null
+    },
+    {
+      "t": 19.42,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 21.45,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 21.6,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "anteriormente": 0.12,
+    "aprendio": 2.554,
+    "hoy": 5.13,
+    "concurso": 5.34,
+    "y2": 6.47,
+    "jueza": 6.652,
+    "yo": 7.324,
+    "me": 7.82,
+    "mirad": 8.225,
+    "el3": 9.37,
+    "da": 10.085,
+    "vueltas2": 10.895,
+    "y4": 11.45,
+    "marea": 11.715,
+    "le": 12.36,
+    "un": 13.382,
+    "izquierda": 14.2,
+    "otro": 14.741,
+    "derecha": 15.152,
+    "y5": 15.521,
+    "arriba": 15.661,
+    "y6": 16.94,
+    "quien": 17.03,
+    "empate": 17.65,
+    "aqui": 18.204,
+    "pasa": 19.72,
+    "comenta": 21.35,
+    "fin": 21.98
+  }
+}

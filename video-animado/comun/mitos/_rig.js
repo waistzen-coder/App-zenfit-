@@ -6,7 +6,7 @@
     "root", "cuerpo", "superior", "pelvis", "tronco", "detalle", "logo",
     "piernaL", "musloL", "espL", "tibiaL", "zapL", "piernaR", "musloR", "espR", "tibiaR", "zapR",
     "brazoL", "humL", "mangaL", "antL", "radL", "manoL", "brazoR", "humR", "mangaR", "antR", "radR", "manoR",
-    "cuello", "cabeza", "ojoL", "ojoR", "pupL", "pupR", "cejaL", "cejaR", "boca", "pelo",
+    "cuello", "cabeza", "ojoL", "ojoR", "pupL", "pupR", "cejaL", "cejaR", "boca", "pelo", "gsol",
   ];
   function capsula(L, w, b = 0) {
     const h = w / 2;
@@ -117,6 +117,7 @@
     const atras = ag * 64; // en la sentadilla la cadera va hacia atrás y los pies no se mueven
     tr(e.root, st.x, st.y, st.s, st.gira || 0, st.face * (st.sqx ?? 1));
     e.root.setAttribute("opacity", st.oculto ? 0 : 1);
+    if (e.gsol) e.gsol.setAttribute("opacity", st.sinGafas ? 0 : 1); // gafas de sol (EP.ropa … gafasSol), fuera en «sinGafas»
     e.cuerpo.setAttribute("transform", `translate(${f2(temblor - atras)} ${f2(bob + agache)})`);
     e.superior.setAttribute(
       "transform",

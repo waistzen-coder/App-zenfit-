@@ -286,6 +286,8 @@ export async function construir(RAIZ, EP) {
     }
     // cascos (EP.ropa: { quien: { cascos: "#color" } }): diadema y dos orejeras
     if (p.cascos) delante += `<path d="M-68 0 Q-74 -104 0 -106 Q74 -104 68 0" stroke="${p.cascos}" stroke-width="13" fill="none" stroke-linecap="round"/><rect x="-90" y="-26" width="34" height="60" rx="14" fill="#111317"/><rect x="56" y="-26" width="34" height="60" rx="14" fill="#111317"/><rect x="-84" y="-14" width="8" height="36" rx="4" fill="${p.cascos}"/><rect x="76" y="-14" width="8" height="36" rx="4" fill="${p.cascos}"/>`;
+    // gafas de sol (EP.ropa: { quien: { gafasSol: true } }); el actor se las quita en los tramos «sinGafas»
+    if (p.gafasSol) delante += `<g id="${id}-gsol"><path d="M-64 -14 L${fx - 50} -14 M${fx + 50} -14 L64 -14" stroke="#111317" stroke-width="5"/><rect x="${fx - 52}" y="-32" width="48" height="38" rx="13" fill="#111317"/><rect x="${fx + 4}" y="-32" width="48" height="38" rx="13" fill="#111317"/><path d="M${fx - 6} -20 h12" stroke="#111317" stroke-width="6"/><path d="M${fx - 42} -22 h16 M${fx + 14} -22 h16" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity="0.45"/></g>`;
     return { atras, delante };
   }
   function oscurece(hex, k) {
@@ -475,7 +477,7 @@ export async function construir(RAIZ, EP) {
         return `<g id="o${o.i}"><ellipse id="o${o.i}-sombra" cx="0" cy="4" rx="190" ry="22" fill="#000" opacity="0.35"/><g id="o${o.i}-cuerpo">
           ${brazo("L", -150)}${brazo("R", 150)}
           <rect x="-152" y="-348" width="304" height="348" rx="36" fill="${D.cuerpo}" stroke="${D.borde}" stroke-width="6"/>
-          <rect x="-164" y="-412" width="328" height="74" rx="20" fill="${D.tapa}"/><rect x="-164" y="-350" width="328" height="6" fill="${D.raya}"/>${txt(0, -362, D.marca, 34, "#fff", 900, "middle", 'letter-spacing="3" data-layout-ignore')}
+          ${o.spray ? `<g transform="scale(${o.spray === "izq" ? -1 : 1} 1)"><path d="M-152 -330 Q-150 -398 -64 -410 L64 -410 Q150 -398 152 -330 Z" fill="${D.cuerpo}" stroke="${D.borde}" stroke-width="6"/><rect x="-48" y="-456" width="96" height="50" rx="8" fill="${D.raya}"/><path d="M-74 -452 L-74 -520 Q-74 -548 -46 -548 L118 -548 L154 -522 L154 -494 L64 -494 L64 -452 Z" fill="${D.tapa}"/><rect x="152" y="-532" width="30" height="24" rx="5" fill="${D.raya}"/><path d="M36 -494 Q24 -446 66 -424 L82 -438 Q58 -454 62 -494 Z" fill="${D.tapa}"/><rect x="-56" y="-536" width="120" height="12" rx="6" fill="#fff" opacity="0.35"/></g>` : `<rect x="-164" y="-412" width="328" height="74" rx="20" fill="${D.tapa}"/><rect x="-164" y="-350" width="328" height="6" fill="${D.raya}"/>${txt(0, -362, D.marca, 34, "#fff", 900, "middle", 'letter-spacing="3" data-layout-ignore')}`}
           <rect x="-152" y="-170" width="304" height="124" fill="${D.banda}"/>${txt(0, -110, D.texto, f2(fsT), "#fff", 900, "middle", "data-layout-ignore")}${txt(0, -68, D.sub, f2(fsS), D.subColor, 900, "middle", 'letter-spacing="3" data-layout-ignore')}
           <ellipse cx="-104" cy="-208" rx="26" ry="15" fill="#FF8FA3" opacity="0.6"/><ellipse cx="104" cy="-208" rx="26" ry="15" fill="#FF8FA3" opacity="0.6"/>
           ${ojo("L", -62)}${ojo("R", 62)}${ceja("L", -62)}${ceja("R", 62)}
