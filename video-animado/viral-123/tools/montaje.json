@@ -1,0 +1,53 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "POV: eres el fitball del gym.",
+   "inicio": 0.12,
+   "fin": 1.795
+  },
+  {
+   "n": 2,
+   "texto": "Todos me miran… y nadie sabe para qué sirvo.",
+   "inicio": 2.035,
+   "fin": 4.501
+  },
+  {
+   "n": 3,
+   "texto": "Viene uno… me usa de silla… y se pone a charlar.",
+   "inicio": 4.741,
+   "fin": 7.291
+  },
+  {
+   "n": 4,
+   "texto": "Otra me usa de mesa para la bolsa.",
+   "inicio": 7.531,
+   "fin": 9.561
+  },
+  {
+   "n": 5,
+   "texto": "¡Que soy una pelota de entrenar!",
+   "inicio": 9.801,
+   "fin": 11.511
+  },
+  {
+   "n": 6,
+   "texto": "Y cuando por fin alguien hace un ejercicio… ¡me escapo rodando!",
+   "inicio": 11.751,
+   "fin": 15.131
+  },
+  {
+   "n": 7,
+   "texto": "Consejo: pide que te enseñen un par de ejercicios… y apoya bien los pies.",
+   "inicio": 15.371,
+   "fin": 19.18
+  },
+  {
+   "n": 8,
+   "texto": "¿Para qué lo usas tú? Comenta.",
+   "inicio": 19.42,
+   "fin": 20.979
+  }
+ ],
+ "duracion": 21.529
+}

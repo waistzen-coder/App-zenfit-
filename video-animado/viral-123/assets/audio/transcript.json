@@ -1,0 +1,428 @@
+[
+ {
+  "text": "POV:",
+  "start": 0.12,
+  "end": 0.475,
+  "frase": 1
+ },
+ {
+  "text": "eres",
+  "start": 0.485,
+  "end": 0.716,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 0.726,
+  "end": 0.83,
+  "frase": 1
+ },
+ {
+  "text": "fitball",
+  "start": 0.84,
+  "end": 1.32,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 1.33,
+  "end": 1.511,
+  "frase": 1
+ },
+ {
+  "text": "gym.",
+  "start": 1.521,
+  "end": 1.795,
+  "frase": 1
+ },
+ {
+  "text": "Todos",
+  "start": 2.035,
+  "end": 2.438,
+  "frase": 2
+ },
+ {
+  "text": "me",
+  "start": 2.448,
+  "end": 2.596,
+  "frase": 2
+ },
+ {
+  "text": "miran…",
+  "start": 2.606,
+  "end": 2.945,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 2.955,
+  "end": 3.032,
+  "frase": 2
+ },
+ {
+  "text": "nadie",
+  "start": 3.042,
+  "end": 3.41,
+  "frase": 2
+ },
+ {
+  "text": "sabe",
+  "start": 3.42,
+  "end": 3.76,
+  "frase": 2
+ },
+ {
+  "text": "para",
+  "start": 3.77,
+  "end": 3.93,
+  "frase": 2
+ },
+ {
+  "text": "qué",
+  "start": 3.94,
+  "end": 4.02,
+  "frase": 2
+ },
+ {
+  "text": "sirvo.",
+  "start": 4.03,
+  "end": 4.501,
+  "frase": 2
+ },
+ {
+  "text": "Viene",
+  "start": 4.741,
+  "end": 5.13,
+  "frase": 3
+ },
+ {
+  "text": "uno…",
+  "start": 5.14,
+  "end": 5.333,
+  "frase": 3
+ },
+ {
+  "text": "me",
+  "start": 5.343,
+  "end": 5.54,
+  "frase": 3
+ },
+ {
+  "text": "usa",
+  "start": 5.55,
+  "end": 5.75,
+  "frase": 3
+ },
+ {
+  "text": "de",
+  "start": 5.76,
+  "end": 5.82,
+  "frase": 3
+ },
+ {
+  "text": "silla…",
+  "start": 5.83,
+  "end": 6.3,
+  "frase": 3
+ },
+ {
+  "text": "y",
+  "start": 6.31,
+  "end": 6.37,
+  "frase": 3
+ },
+ {
+  "text": "se",
+  "start": 6.38,
+  "end": 6.59,
+  "frase": 3
+ },
+ {
+  "text": "pone",
+  "start": 6.6,
+  "end": 6.87,
+  "frase": 3
+ },
+ {
+  "text": "a",
+  "start": 6.88,
+  "end": 6.959,
+  "frase": 3
+ },
+ {
+  "text": "charlar.",
+  "start": 6.969,
+  "end": 7.291,
+  "frase": 3
+ },
+ {
+  "text": "Otra",
+  "start": 7.531,
+  "end": 7.767,
+  "frase": 4
+ },
+ {
+  "text": "me",
+  "start": 7.777,
+  "end": 8.0,
+  "frase": 4
+ },
+ {
+  "text": "usa",
+  "start": 8.01,
+  "end": 8.278,
+  "frase": 4
+ },
+ {
+  "text": "de",
+  "start": 8.288,
+  "end": 8.433,
+  "frase": 4
+ },
+ {
+  "text": "mesa",
+  "start": 8.443,
+  "end": 8.82,
+  "frase": 4
+ },
+ {
+  "text": "para",
+  "start": 8.83,
+  "end": 9.004,
+  "frase": 4
+ },
+ {
+  "text": "la",
+  "start": 9.014,
+  "end": 9.123,
+  "frase": 4
+ },
+ {
+  "text": "bolsa.",
+  "start": 9.133,
+  "end": 9.561,
+  "frase": 4
+ },
+ {
+  "text": "¡Que",
+  "start": 9.801,
+  "end": 9.89,
+  "frase": 5
+ },
+ {
+  "text": "soy",
+  "start": 9.9,
+  "end": 10.216,
+  "frase": 5
+ },
+ {
+  "text": "una",
+  "start": 10.226,
+  "end": 10.44,
+  "frase": 5
+ },
+ {
+  "text": "pelota",
+  "start": 10.45,
+  "end": 10.855,
+  "frase": 5
+ },
+ {
+  "text": "de",
+  "start": 10.865,
+  "end": 11.05,
+  "frase": 5
+ },
+ {
+  "text": "entrenar!",
+  "start": 11.06,
+  "end": 11.511,
+  "frase": 5
+ },
+ {
+  "text": "Y",
+  "start": 11.751,
+  "end": 11.82,
+  "frase": 6
+ },
+ {
+  "text": "cuando",
+  "start": 11.83,
+  "end": 12.09,
+  "frase": 6
+ },
+ {
+  "text": "por",
+  "start": 12.1,
+  "end": 12.23,
+  "frase": 6
+ },
+ {
+  "text": "fin",
+  "start": 12.24,
+  "end": 12.469,
+  "frase": 6
+ },
+ {
+  "text": "alguien",
+  "start": 12.479,
+  "end": 12.841,
+  "frase": 6
+ },
+ {
+  "text": "hace",
+  "start": 12.851,
+  "end": 13.142,
+  "frase": 6
+ },
+ {
+  "text": "un",
+  "start": 13.152,
+  "end": 13.269,
+  "frase": 6
+ },
+ {
+  "text": "ejercicio…",
+  "start": 13.279,
+  "end": 13.913,
+  "frase": 6
+ },
+ {
+  "text": "¡me",
+  "start": 13.923,
+  "end": 14.08,
+  "frase": 6
+ },
+ {
+  "text": "escapo",
+  "start": 14.09,
+  "end": 14.621,
+  "frase": 6
+ },
+ {
+  "text": "rodando!",
+  "start": 14.631,
+  "end": 15.131,
+  "frase": 6
+ },
+ {
+  "text": "Consejo:",
+  "start": 15.371,
+  "end": 15.98,
+  "frase": 7
+ },
+ {
+  "text": "pide",
+  "start": 15.99,
+  "end": 16.137,
+  "frase": 7
+ },
+ {
+  "text": "que",
+  "start": 16.147,
+  "end": 16.27,
+  "frase": 7
+ },
+ {
+  "text": "te",
+  "start": 16.28,
+  "end": 16.383,
+  "frase": 7
+ },
+ {
+  "text": "enseñen",
+  "start": 16.393,
+  "end": 16.749,
+  "frase": 7
+ },
+ {
+  "text": "un",
+  "start": 16.759,
+  "end": 16.89,
+  "frase": 7
+ },
+ {
+  "text": "par",
+  "start": 16.9,
+  "end": 16.998,
+  "frase": 7
+ },
+ {
+  "text": "de",
+  "start": 17.008,
+  "end": 17.157,
+  "frase": 7
+ },
+ {
+  "text": "ejercicios…",
+  "start": 17.167,
+  "end": 17.868,
+  "frase": 7
+ },
+ {
+  "text": "y",
+  "start": 17.878,
+  "end": 17.98,
+  "frase": 7
+ },
+ {
+  "text": "apoya",
+  "start": 17.99,
+  "end": 18.394,
+  "frase": 7
+ },
+ {
+  "text": "bien",
+  "start": 18.404,
+  "end": 18.607,
+  "frase": 7
+ },
+ {
+  "text": "los",
+  "start": 18.617,
+  "end": 18.804,
+  "frase": 7
+ },
+ {
+  "text": "pies.",
+  "start": 18.814,
+  "end": 19.18,
+  "frase": 7
+ },
+ {
+  "text": "¿Para",
+  "start": 19.42,
+  "end": 19.61,
+  "frase": 8
+ },
+ {
+  "text": "qué",
+  "start": 19.62,
+  "end": 19.699,
+  "frase": 8
+ },
+ {
+  "text": "lo",
+  "start": 19.709,
+  "end": 19.873,
+  "frase": 8
+ },
+ {
+  "text": "usas",
+  "start": 19.883,
+  "end": 20.174,
+  "frase": 8
+ },
+ {
+  "text": "tú?",
+  "start": 20.184,
+  "end": 20.38,
+  "frase": 8
+ },
+ {
+  "text": "Comenta.",
+  "start": 20.39,
+  "end": 20.979,
+  "frase": 8
+ }
+]
