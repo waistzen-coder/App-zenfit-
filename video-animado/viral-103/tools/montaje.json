@@ -1,0 +1,53 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "POV: eres la mancuerna de dos kilos del gym.",
+   "inicio": 0.12,
+   "fin": 2.61
+  },
+  {
+   "n": 2,
+   "texto": "Todos pasan de largo… y van a por las de veinte.",
+   "inicio": 2.85,
+   "fin": 5.61
+  },
+  {
+   "n": 3,
+   "texto": "¿Dos kilos? ¡Eso no pesa nada!",
+   "inicio": 5.85,
+   "fin": 7.64
+  },
+  {
+   "n": 4,
+   "texto": "Cinco minutos después… con las de veinte, no le sale el movimiento.",
+   "inicio": 7.88,
+   "fin": 11.36
+  },
+  {
+   "n": 5,
+   "texto": "Primero, aprende el movimiento con poco peso.",
+   "inicio": 11.6,
+   "fin": 14.11
+  },
+  {
+   "n": 6,
+   "texto": "Y entonces… me coge a mí.",
+   "inicio": 14.35,
+   "fin": 15.94
+  },
+  {
+   "n": 7,
+   "texto": "Consejo: primero la técnica, luego el peso.",
+   "inicio": 16.18,
+   "fin": 18.64
+  },
+  {
+   "n": 8,
+   "texto": "¿Tú también empezaste con poco? Comenta.",
+   "inicio": 18.88,
+   "fin": 21.185
+  }
+ ],
+ "duracion": 21.735
+}

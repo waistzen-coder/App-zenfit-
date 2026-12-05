@@ -1,0 +1,386 @@
+[
+ {
+  "text": "POV:",
+  "start": 0.12,
+  "end": 0.481,
+  "frase": 1
+ },
+ {
+  "text": "eres",
+  "start": 0.491,
+  "end": 0.72,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 0.73,
+  "end": 0.825,
+  "frase": 1
+ },
+ {
+  "text": "mancuerna",
+  "start": 0.835,
+  "end": 1.347,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 1.357,
+  "end": 1.471,
+  "frase": 1
+ },
+ {
+  "text": "dos",
+  "start": 1.481,
+  "end": 1.694,
+  "frase": 1
+ },
+ {
+  "text": "kilos",
+  "start": 1.704,
+  "end": 2.123,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 2.133,
+  "end": 2.319,
+  "frase": 1
+ },
+ {
+  "text": "gym.",
+  "start": 2.329,
+  "end": 2.61,
+  "frase": 1
+ },
+ {
+  "text": "Todos",
+  "start": 2.85,
+  "end": 3.139,
+  "frase": 2
+ },
+ {
+  "text": "pasan",
+  "start": 3.149,
+  "end": 3.558,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 3.568,
+  "end": 3.71,
+  "frase": 2
+ },
+ {
+  "text": "largo…",
+  "start": 3.72,
+  "end": 4.158,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 4.168,
+  "end": 4.249,
+  "frase": 2
+ },
+ {
+  "text": "van",
+  "start": 4.259,
+  "end": 4.473,
+  "frase": 2
+ },
+ {
+  "text": "a",
+  "start": 4.483,
+  "end": 4.62,
+  "frase": 2
+ },
+ {
+  "text": "por",
+  "start": 4.63,
+  "end": 4.799,
+  "frase": 2
+ },
+ {
+  "text": "las",
+  "start": 4.809,
+  "end": 5.095,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 5.105,
+  "end": 5.205,
+  "frase": 2
+ },
+ {
+  "text": "veinte.",
+  "start": 5.215,
+  "end": 5.61,
+  "frase": 2
+ },
+ {
+  "text": "¿Dos",
+  "start": 5.85,
+  "end": 6.051,
+  "frase": 3
+ },
+ {
+  "text": "kilos?",
+  "start": 6.061,
+  "end": 6.465,
+  "frase": 3
+ },
+ {
+  "text": "¡Eso",
+  "start": 6.475,
+  "end": 6.736,
+  "frase": 3
+ },
+ {
+  "text": "no",
+  "start": 6.746,
+  "end": 6.92,
+  "frase": 3
+ },
+ {
+  "text": "pesa",
+  "start": 6.93,
+  "end": 7.226,
+  "frase": 3
+ },
+ {
+  "text": "nada!",
+  "start": 7.236,
+  "end": 7.64,
+  "frase": 3
+ },
+ {
+  "text": "Cinco",
+  "start": 7.88,
+  "end": 8.177,
+  "frase": 4
+ },
+ {
+  "text": "minutos",
+  "start": 8.187,
+  "end": 8.718,
+  "frase": 4
+ },
+ {
+  "text": "después…",
+  "start": 8.728,
+  "end": 9.113,
+  "frase": 4
+ },
+ {
+  "text": "con",
+  "start": 9.123,
+  "end": 9.303,
+  "frase": 4
+ },
+ {
+  "text": "las",
+  "start": 9.313,
+  "end": 9.512,
+  "frase": 4
+ },
+ {
+  "text": "de",
+  "start": 9.522,
+  "end": 9.614,
+  "frase": 4
+ },
+ {
+  "text": "veinte,",
+  "start": 9.624,
+  "end": 10.129,
+  "frase": 4
+ },
+ {
+  "text": "no",
+  "start": 10.139,
+  "end": 10.243,
+  "frase": 4
+ },
+ {
+  "text": "le",
+  "start": 10.253,
+  "end": 10.33,
+  "frase": 4
+ },
+ {
+  "text": "sale",
+  "start": 10.34,
+  "end": 10.655,
+  "frase": 4
+ },
+ {
+  "text": "el",
+  "start": 10.665,
+  "end": 10.76,
+  "frase": 4
+ },
+ {
+  "text": "movimiento.",
+  "start": 10.77,
+  "end": 11.36,
+  "frase": 4
+ },
+ {
+  "text": "Primero,",
+  "start": 11.6,
+  "end": 12.16,
+  "frase": 5
+ },
+ {
+  "text": "aprende",
+  "start": 12.17,
+  "end": 12.485,
+  "frase": 5
+ },
+ {
+  "text": "el",
+  "start": 12.495,
+  "end": 12.604,
+  "frase": 5
+ },
+ {
+  "text": "movimiento",
+  "start": 12.614,
+  "end": 13.23,
+  "frase": 5
+ },
+ {
+  "text": "con",
+  "start": 13.24,
+  "end": 13.44,
+  "frase": 5
+ },
+ {
+  "text": "poco",
+  "start": 13.45,
+  "end": 13.71,
+  "frase": 5
+ },
+ {
+  "text": "peso.",
+  "start": 13.72,
+  "end": 14.11,
+  "frase": 5
+ },
+ {
+  "text": "Y",
+  "start": 14.35,
+  "end": 14.464,
+  "frase": 6
+ },
+ {
+  "text": "entonces…",
+  "start": 14.474,
+  "end": 15.08,
+  "frase": 6
+ },
+ {
+  "text": "me",
+  "start": 15.09,
+  "end": 15.28,
+  "frase": 6
+ },
+ {
+  "text": "coge",
+  "start": 15.29,
+  "end": 15.623,
+  "frase": 6
+ },
+ {
+  "text": "a",
+  "start": 15.633,
+  "end": 15.708,
+  "frase": 6
+ },
+ {
+  "text": "mí.",
+  "start": 15.718,
+  "end": 15.94,
+  "frase": 6
+ },
+ {
+  "text": "Consejo:",
+  "start": 16.18,
+  "end": 16.73,
+  "frase": 7
+ },
+ {
+  "text": "primero",
+  "start": 16.74,
+  "end": 17.071,
+  "frase": 7
+ },
+ {
+  "text": "la",
+  "start": 17.081,
+  "end": 17.24,
+  "frase": 7
+ },
+ {
+  "text": "técnica,",
+  "start": 17.25,
+  "end": 17.815,
+  "frase": 7
+ },
+ {
+  "text": "luego",
+  "start": 17.825,
+  "end": 18.123,
+  "frase": 7
+ },
+ {
+  "text": "el",
+  "start": 18.133,
+  "end": 18.26,
+  "frase": 7
+ },
+ {
+  "text": "peso.",
+  "start": 18.27,
+  "end": 18.64,
+  "frase": 7
+ },
+ {
+  "text": "¿Tú",
+  "start": 18.88,
+  "end": 18.983,
+  "frase": 8
+ },
+ {
+  "text": "también",
+  "start": 18.993,
+  "end": 19.356,
+  "frase": 8
+ },
+ {
+  "text": "empezaste",
+  "start": 19.366,
+  "end": 19.97,
+  "frase": 8
+ },
+ {
+  "text": "con",
+  "start": 19.98,
+  "end": 20.22,
+  "frase": 8
+ },
+ {
+  "text": "poco?",
+  "start": 20.23,
+  "end": 20.62,
+  "frase": 8
+ },
+ {
+  "text": "Comenta.",
+  "start": 20.63,
+  "end": 21.185,
+  "frase": 8
+ }
+]

@@ -629,18 +629,20 @@ export async function construir(RAIZ, EP) {
         // mancuerna hexagonal de 10 kg con cara en el disco de delante (o.y = suelo); misma cara y animación que el banco
         const hex = (cx, cy, k) => [[-115, -130], [115, -130], [150, -60], [150, 60], [115, 130], [-115, 130], [-150, 60], [-150, -60]].map(([a, b]) => `${f2(cx + a * k * 0.8)},${f2(cy + b * k)}`).join(" ");
         const kg = o.kg || "10 KG";
+        // colores opcionales (p. ej. la de 2 kg de neopreno): o.disco, o.discoBorde, o.discoAtras, o.discoAtrasBorde
+        const dc = o.disco || "#22262D", db = o.discoBorde || "#3A414B", dt = o.discoAtras || "#15181C", dtb = o.discoAtrasBorde || "#2A2F37";
         return `<g id="o${o.i}" opacity="0"><g id="o${o.i}-mov"><g transform="translate(${o.x} ${o.y}) scale(${o.s || 1}) translate(-160 -180)">
           <ellipse cx="160" cy="182" rx="330" ry="22" fill="#000" opacity="0.25"/>
-          <polygon points="${hex(390, 50, 0.85)}" fill="#15181C" stroke="#2A2F37" stroke-width="8"/>
+          <polygon points="${hex(390, 50, 0.85)}" fill="${dt}" stroke="${dtb}" stroke-width="8"/>
           <rect x="60" y="22" width="300" height="56" rx="14" fill="#AEB6C0"/><rect x="60" y="22" width="300" height="14" rx="7" fill="#D5DBE2"/>
           ${[110, 150, 190, 230, 270, 310].map((x) => `<rect x="${x}" y="34" width="6" height="40" fill="#8A929C"/>`).join("")}
-          <g id="o${o.i}-pad"><polygon points="${hex(0, 50, 1)}" fill="#22262D" stroke="#3A414B" stroke-width="10"/>
+          <g id="o${o.i}-pad"><polygon points="${hex(0, 50, 1)}" fill="${dc}" stroke="${db}" stroke-width="10"/>
             <circle cx="-70" cy="44" r="26" fill="#fff"/><circle cx="70" cy="44" r="26" fill="#fff"/>
             <circle id="o${o.i}-pL" cx="-70" cy="46" r="12" fill="#111317"/><circle id="o${o.i}-pR" cx="70" cy="46" r="12" fill="#111317"/>
-            <rect id="o${o.i}-pa" x="-100" y="16" width="200" height="0" fill="#22262D"/>
+            <rect id="o${o.i}-pa" x="-100" y="16" width="200" height="0" fill="${dc}"/>
             <rect id="o${o.i}-cejaL" x="-96" y="2" width="52" height="11" rx="5" fill="#C9CED6"/><rect id="o${o.i}-cejaR" x="44" y="2" width="52" height="11" rx="5" fill="#C9CED6"/>
             <ellipse id="o${o.i}-boca" cx="0" cy="94" rx="28" ry="4" fill="#E2554B"/>
-            ${txt(0, 152, kg, 40, "#F7C948", 900, "middle", "data-layout-ignore")}</g>
+            ${txt(0, 152, kg, 40, o.kgColor || "#F7C948", 900, "middle", "data-layout-ignore")}</g>
         </g></g></g>`;
       }
       case "comba":
