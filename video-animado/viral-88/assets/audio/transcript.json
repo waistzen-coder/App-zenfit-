@@ -1,0 +1,296 @@
+[
+ {
+  "text": "POV:",
+  "start": 0.12,
+  "end": 0.88,
+  "frase": 1
+ },
+ {
+  "text": "eres",
+  "start": 0.89,
+  "end": 1.178,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 1.188,
+  "end": 1.34,
+  "frase": 1
+ },
+ {
+  "text": "candado",
+  "start": 1.35,
+  "end": 1.758,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 1.768,
+  "end": 1.884,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 1.894,
+  "end": 2.05,
+  "frase": 1
+ },
+ {
+  "text": "taquilla.",
+  "start": 2.06,
+  "end": 2.63,
+  "frase": 1
+ },
+ {
+  "text": "El",
+  "start": 2.87,
+  "end": 2.95,
+  "frase": 2
+ },
+ {
+  "text": "flaco",
+  "start": 2.96,
+  "end": 3.41,
+  "frase": 2
+ },
+ {
+  "text": "termina",
+  "start": 3.42,
+  "end": 3.839,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 3.849,
+  "end": 4.056,
+  "frase": 2
+ },
+ {
+  "text": "entrenar…",
+  "start": 4.066,
+  "end": 4.553,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 4.563,
+  "end": 4.623,
+  "frase": 2
+ },
+ {
+  "text": "se",
+  "start": 4.633,
+  "end": 4.781,
+  "frase": 2
+ },
+ {
+  "text": "me",
+  "start": 4.791,
+  "end": 4.93,
+  "frase": 2
+ },
+ {
+  "text": "queda",
+  "start": 4.94,
+  "end": 5.178,
+  "frase": 2
+ },
+ {
+  "text": "mirando.",
+  "start": 5.188,
+  "end": 5.72,
+  "frase": 2
+ },
+ {
+  "text": "Prueba:",
+  "start": 5.96,
+  "end": 6.478,
+  "frase": 3
+ },
+ {
+  "text": "uno,",
+  "start": 6.488,
+  "end": 6.863,
+  "frase": 3
+ },
+ {
+  "text": "dos,",
+  "start": 6.873,
+  "end": 7.238,
+  "frase": 3
+ },
+ {
+  "text": "tres.",
+  "start": 7.248,
+  "end": 7.456,
+  "frase": 3
+ },
+ {
+  "text": "No.",
+  "start": 7.466,
+  "end": 7.63,
+  "frase": 3
+ },
+ {
+  "text": "Prueba",
+  "start": 7.87,
+  "end": 8.19,
+  "frase": 4
+ },
+ {
+  "text": "su",
+  "start": 8.2,
+  "end": 8.39,
+  "frase": 4
+ },
+ {
+  "text": "cumpleaños.",
+  "start": 8.4,
+  "end": 9.156,
+  "frase": 4
+ },
+ {
+  "text": "Tampoco.",
+  "start": 9.166,
+  "end": 9.86,
+  "frase": 4
+ },
+ {
+  "text": "Y",
+  "start": 10.1,
+  "end": 10.286,
+  "frase": 5
+ },
+ {
+  "text": "ahora",
+  "start": 10.296,
+  "end": 10.608,
+  "frase": 5
+ },
+ {
+  "text": "me",
+  "start": 10.618,
+  "end": 10.779,
+  "frase": 5
+ },
+ {
+  "text": "mira",
+  "start": 10.789,
+  "end": 11.14,
+  "frase": 5
+ },
+ {
+  "text": "como",
+  "start": 11.15,
+  "end": 11.33,
+  "frase": 5
+ },
+ {
+  "text": "si",
+  "start": 11.34,
+  "end": 11.49,
+  "frase": 5
+ },
+ {
+  "text": "fuera",
+  "start": 11.5,
+  "end": 11.82,
+  "frase": 5
+ },
+ {
+  "text": "culpa",
+  "start": 11.83,
+  "end": 12.186,
+  "frase": 5
+ },
+ {
+  "text": "mía.",
+  "start": 12.196,
+  "end": 12.53,
+  "frase": 5
+ },
+ {
+  "text": "Truco:",
+  "start": 12.77,
+  "end": 13.248,
+  "frase": 6
+ },
+ {
+  "text": "apunta",
+  "start": 13.258,
+  "end": 13.64,
+  "frase": 6
+ },
+ {
+  "text": "la",
+  "start": 13.65,
+  "end": 13.77,
+  "frase": 6
+ },
+ {
+  "text": "combinación",
+  "start": 13.78,
+  "end": 14.488,
+  "frase": 6
+ },
+ {
+  "text": "en",
+  "start": 14.498,
+  "end": 14.64,
+  "frase": 6
+ },
+ {
+  "text": "el",
+  "start": 14.65,
+  "end": 14.793,
+  "frase": 6
+ },
+ {
+  "text": "móvil",
+  "start": 14.803,
+  "end": 15.154,
+  "frase": 6
+ },
+ {
+  "text": "antes",
+  "start": 15.164,
+  "end": 15.513,
+  "frase": 6
+ },
+ {
+  "text": "de",
+  "start": 15.523,
+  "end": 15.583,
+  "frase": 6
+ },
+ {
+  "text": "cerrar.",
+  "start": 15.593,
+  "end": 15.99,
+  "frase": 6
+ },
+ {
+  "text": "¿Te",
+  "start": 16.23,
+  "end": 16.382,
+  "frase": 7
+ },
+ {
+  "text": "ha",
+  "start": 16.392,
+  "end": 16.46,
+  "frase": 7
+ },
+ {
+  "text": "pasado?",
+  "start": 16.47,
+  "end": 16.99,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 17.0,
+  "end": 17.619,
+  "frase": 7
+ }
+]

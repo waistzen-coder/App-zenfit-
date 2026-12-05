@@ -592,6 +592,40 @@ export async function construir(RAIZ, EP) {
             ${txt(0, 152, kg, 40, "#F7C948", 900, "middle", "data-layout-ignore")}</g>
         </g></g></g>`;
       }
+      case "comba":
+        // comba (cuerda de saltar) entre las dos manos de o.quien; se pinta dos veces: con fondo: true (lado «detras»,
+        // detrás del personaje) y sin él (delante). serie.js la gira con o.vueltas ([[momento, vueltas, "lin"], …])
+        return `<g id="o${o.i}" opacity="0"><path id="o${o.i}-cuerda" d="" fill="none" stroke="${o.color || "#E4572E"}" stroke-width="${o.grosor || 9}" stroke-linecap="round"/></g>`;
+      case "taquillas": {
+        // fila de taquillas de vestuario: o.x = borde izquierdo, o.n puertas de o.w de ancho, del suelo (1800) hasta o.alto
+        const n = o.n || 5, w = o.w || 200, alto = o.alto || 900, y0 = 1800 - alto;
+        let p = `<rect x="${o.x - 10}" y="${y0 - 14}" width="${n * w + 20}" height="${alto + 14}" rx="8" fill="#2A3340"/>`;
+        for (let k = 0; k < n; k++) {
+          const x = o.x + k * w, col = k % 2 ? "#3F6E9E" : "#4A7DB0";
+          p += `<rect x="${x + 6}" y="${y0}" width="${w - 12}" height="${alto - 20}" rx="10" fill="${col}" stroke="#2F5579" stroke-width="4"/>`;
+          for (let r = 0; r < 4; r++) p += `<rect x="${x + 50}" y="${y0 + 40 + r * 26}" width="${w - 100}" height="10" rx="5" fill="#2F5579"/>`;
+          p += `<rect x="${x + w / 2 - 34}" y="${y0 + 170}" width="68" height="40" rx="8" fill="#E9ECEF"/>${txt(x + w / 2, y0 + 202, String(k + 1), 30, "#2A3340", 900, "middle", "data-layout-ignore")}`;
+          p += `<rect x="${x + w - 44}" y="${y0 + alto / 2 - 40}" width="18" height="80" rx="9" fill="#C9CED6"/>`;
+          for (let r = 0; r < 4; r++) p += `<rect x="${x + 50}" y="${y0 + alto - 170 + r * 26}" width="${w - 100}" height="10" rx="5" fill="#2F5579"/>`;
+        }
+        return `<g id="o${o.i}">${p}</g>`;
+      }
+      case "candado": {
+        // candado de combinación con cara (o.x, o.y = arriba del cuerpo); misma cara y animación que el banco.
+        // El arco sube al abrirse (o.abre) y las tres ruedas enseñan la combinación (o.combos: [[momento, "123"], …]).
+        const rueda = (k) => `<rect x="${-78 + k * 56}" y="138" width="44" height="58" rx="8" fill="#F4F5F7" stroke="#8A929C" stroke-width="4"/><text id="o${o.i}-n${k}" x="${-56 + k * 56}" y="182" font-family="Inter" font-weight="900" font-size="40" fill="#1B1E24" text-anchor="middle" data-layout-ignore>0</text>`;
+        return `<g id="o${o.i}" opacity="0"><g id="o${o.i}-mov"><g transform="translate(${o.x} ${o.y}) scale(${o.s || 1})">
+          <g id="o${o.i}-arco"><path d="M-78 10 V-70 A78 78 0 0 1 78 -70 V10" fill="none" stroke="#AEB6C0" stroke-width="30" stroke-linecap="round"/><path d="M-78 10 V-70 A78 78 0 0 1 78 -70 V10" fill="none" stroke="#D5DBE2" stroke-width="10" stroke-linecap="round" transform="translate(-6 0)"/></g>
+          <g id="o${o.i}-pad"><rect x="-130" y="-20" width="260" height="236" rx="34" fill="#F2B33D" stroke="#C98A1A" stroke-width="8"/>
+            <rect x="-112" y="-6" width="224" height="16" rx="8" fill="#F7C948"/>
+            <circle cx="-70" cy="44" r="26" fill="#fff"/><circle cx="70" cy="44" r="26" fill="#fff"/>
+            <circle id="o${o.i}-pL" cx="-70" cy="46" r="12" fill="#111317"/><circle id="o${o.i}-pR" cx="70" cy="46" r="12" fill="#111317"/>
+            <rect id="o${o.i}-pa" x="-100" y="16" width="200" height="0" fill="#F2B33D"/>
+            <rect id="o${o.i}-cejaL" x="-96" y="2" width="52" height="11" rx="5" fill="#5B3A1A"/><rect id="o${o.i}-cejaR" x="44" y="2" width="52" height="11" rx="5" fill="#5B3A1A"/>
+            <ellipse id="o${o.i}-boca" cx="0" cy="100" rx="28" ry="4" fill="#B4322A"/>
+            <rect x="-90" y="130" width="180" height="74" rx="12" fill="#5B3A1A"/>${[0, 1, 2].map(rueda).join("")}</g>
+        </g></g></g>`;
+      }
       case "espejo": {
         // espejo de pared con cara (o.y = borde de abajo); misma cara y animación que el banco
         const x = o.x, y0 = o.y - 580, G = "#C9DDEB";
@@ -708,7 +742,7 @@ export async function construir(RAIZ, EP) {
   ${calle()}
   ${tienda()}
   ${gimnasio()}
-  ${E_.filter((o) => o.fondo || ["cinta", "noche", "cocina", "calendario", "confesionario", "ventana", "polea"].includes(o.tipo)).map(objetoSVG).join("")}
+  ${E_.filter((o) => o.fondo || ["cinta", "noche", "cocina", "calendario", "confesionario", "ventana", "polea", "taquillas"].includes(o.tipo)).map(objetoSVG).join("")}
   ${Object.keys(EP.actores).filter((id) => EP.actores[id].detras).map(personaje).join("")}
   ${mostrador()}
   ${productoSVG()}
@@ -717,7 +751,7 @@ export async function construir(RAIZ, EP) {
   <rect x="300" y="1760" width="4200" height="60" fill="url(#brillo-suelo)"/>
   ${E_.filter((o) => o.tipo === "estelas").map(objetoSVG).join("")}
   ${Object.keys(EP.actores).filter((id) => !EP.actores[id].detras).map(personaje).join("")}
-  ${E_.filter((o) => !o.fondo && !["cinta", "noche", "estelas", "cocina", "calendario", "confesionario", "ventana", "polea"].includes(o.tipo)).map(objetoSVG).join("")}
+  ${E_.filter((o) => !o.fondo && !["cinta", "noche", "estelas", "cocina", "calendario", "confesionario", "ventana", "polea", "taquillas"].includes(o.tipo)).map(objetoSVG).join("")}
   ${validarTarjetas(CARDS).map(tarjetaSVG).join("")}
   ${EP.veredicto ? veredictoSVG() : ""}
   ${ctaSVG()}

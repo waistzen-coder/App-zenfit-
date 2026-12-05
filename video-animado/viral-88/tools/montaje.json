@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "POV: eres el candado de la taquilla.",
+   "inicio": 0.12,
+   "fin": 2.63
+  },
+  {
+   "n": 2,
+   "texto": "El flaco termina de entrenar… y se me queda mirando.",
+   "inicio": 2.87,
+   "fin": 5.72
+  },
+  {
+   "n": 3,
+   "texto": "Prueba: uno, dos, tres. No.",
+   "inicio": 5.96,
+   "fin": 7.63
+  },
+  {
+   "n": 4,
+   "texto": "Prueba su cumpleaños. Tampoco.",
+   "inicio": 7.87,
+   "fin": 9.86
+  },
+  {
+   "n": 5,
+   "texto": "Y ahora me mira como si fuera culpa mía.",
+   "inicio": 10.1,
+   "fin": 12.53
+  },
+  {
+   "n": 6,
+   "texto": "Truco: apunta la combinación en el móvil antes de cerrar.",
+   "inicio": 12.77,
+   "fin": 15.99
+  },
+  {
+   "n": 7,
+   "texto": "¿Te ha pasado? Comenta.",
+   "inicio": 16.23,
+   "fin": 17.619
+  }
+ ],
+ "duracion": 18.169
+}

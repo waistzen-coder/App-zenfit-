@@ -95,8 +95,8 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 85 | viral-85 | La creatina responde: «¿Sabe a algo?» | responder comentarios | hecho |
 | 86 | viral-86 | El Armario · cap. 17: fiesta de bienvenida (sin castigo esta vez) | microdrama (lo pidió la llamada del cap. 16) | hecho |
 | 87 | viral-87 | Tipos de gente del gym · Nº 18: el que se pesa entre serie y serie | tipos de gente + documental | hecho |
-| 88 | viral-88 | POV: eres el candado de la taquilla (nadie se acuerda de la combinación) | objeto que habla | en curso |
-| 89 | viral-89 | Expectativa vs realidad: saltar a la comba | expectativa/realidad | pendiente |
+| 88 | viral-88 | POV: eres el candado de la taquilla (nadie se acuerda de la combinación) | objeto que habla | hecho |
+| 89 | viral-89 | Expectativa vs realidad: saltar a la comba | expectativa/realidad | en curso |
 | 90 | viral-90 | La creatina responde: «¿Es apta para veganos?» | responder comentarios (ejemplo del 85) | pendiente |
 
 ## Reglas que no cambian

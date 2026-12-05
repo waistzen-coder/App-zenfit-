@@ -143,8 +143,10 @@
       });
       if (r.saltos.some((v) => v == null || Number.isNaN(v))) throw new Error("bote: salto raro");
     }
-    if (["banco", "espejo", "mancuernavivo", "esterilla"].includes(o.tipo)) Object.assign(r, { hablaR: rangos(o.habla), cejasK: resolver(o.cejas), miraK: resolver(o.mira) });
-    if (o.tipo === "mancuernavivo" || o.tipo === "esterilla") Object.assign(r, { xk: resolver(o.xk), yk: resolver(o.yk), rotK: resolver(o.rot), temblorK: resolver(o.temblor) });
+    if (["banco", "espejo", "mancuernavivo", "esterilla", "candado"].includes(o.tipo)) Object.assign(r, { hablaR: rangos(o.habla), cejasK: resolver(o.cejas), miraK: resolver(o.mira) });
+    if (o.tipo === "comba") r.vueltasK = resolver(o.vueltas || [[0, 0]]);
+    if (o.tipo === "candado") Object.assign(r, { combos: resolver(o.combos || [[0, "000"]]), abre: o.abre == null ? 1e9 : tkx(o.abre) });
+    if (o.tipo === "mancuernavivo" || o.tipo === "esterilla" || o.tipo === "candado") Object.assign(r, { xk: resolver(o.xk), yk: resolver(o.yk), rotK: resolver(o.rot), temblorK: resolver(o.temblor) });
     if (o.tipo === "calendario") r.dias = resolver(o.dias);
     if (o.nivel) r.nivelK = resolver(o.nivel);
     if (o.alba) r.albaK = resolver(o.alba);
@@ -169,12 +171,12 @@
       o: OBJ.map((o) => {
         const g = { root: $(`o${o.i}`) };
         const sub = (n) => document.getElementById(`o${o.i}-${n}`);
-        for (const n of ["in", "sello", "tacha", "nube", "fx", "txt", "bar", "cinta", "luna", "hora", "num", "hoja", "mov", "biela", "rueda"]) if (sub(n)) g[n] = sub(n);
+        for (const n of ["in", "sello", "tacha", "nube", "fx", "txt", "bar", "cinta", "luna", "hora", "num", "hoja", "mov", "biela", "rueda", "arco", "n0", "n1", "n2", "cuerda"]) if (sub(n)) g[n] = sub(n);
         if (o.tipo === "botevivo") {
           g.b = {};
           for (const n of ["cuerpo", "sombra", "boca", "polvo", "telas", "ojoL", "ojoR", "pL", "pR", "cejaL", "cejaR", "brazoL", "brazoR"]) g.b[n] = $(`o${o.i}-${n}`);
         }
-        if (["banco", "espejo", "mancuernavivo", "esterilla"].includes(o.tipo)) g.b = { pad: sub("pad"), boca: sub("boca"), pL: sub("pL"), pR: sub("pR"), pa: sub("pa"), cejaL: sub("cejaL"), cejaR: sub("cejaR") };
+        if (["banco", "espejo", "mancuernavivo", "esterilla", "candado"].includes(o.tipo)) g.b = { pad: sub("pad"), boca: sub("boca"), pL: sub("pL"), pR: sub("pR"), pa: sub("pa"), cejaL: sub("cejaL"), cejaR: sub("cejaR") };
         g.discos = [0, 1, 2, 3, 4, 5].map((k) => sub("d" + k)).filter(Boolean);
         g.items = [0, 1, 2, 3, 4, 5].map((k) => sub("k" + k)).filter(Boolean);
         return g;
@@ -377,6 +379,24 @@
             g.root.setAttribute("transform", `translate(${f2(m.x)} ${f2(m.y)}) scale(${f2(h.st.s)})`);
           }
         }
+      } else if (o.tipo === "comba") {
+        // la cuerda gira hacia delante: arriba (0) → delante (¼) → en el suelo (½) → detrás (¾). Se ve la copia de
+        // delante o la de detrás según el lado; arriba y abajo se ven las dos (no pisan al personaje)
+        const h = H[o.quien];
+        const on = h && t >= o.t0 && t < o.t1 && !h.st.oculto;
+        if (!on) setOp(g.root, 0);
+        else {
+          const th = 2 * Math.PI * Kd(t, o.vueltasK, 0);
+          const z = Math.sin(th), c = Math.cos(th);
+          setOp(g.root, (o.lado === "detras" ? z < 0.03 : z > -0.03) ? 1 : 0);
+          const a = h.manoL, b = h.manoR, s = h.st.s || 1;
+          const hy = (a.y + b.y) / 2;
+          const my = hy - (c > 0 ? o.arriba ?? 440 : o.abajo ?? 330) * s * c;
+          const ky = (my - 0.25 * hy) / 0.75;
+          const w = (30 + 80 * Math.abs(c)) * s;
+          const [l, r] = a.x < b.x ? [a, b] : [b, a];
+          g.cuerda.setAttribute("d", `M${f2(l.x)} ${f2(l.y)} C${f2(l.x - w)} ${f2(ky)} ${f2(r.x + w)} ${f2(ky)} ${f2(r.x)} ${f2(r.y)}`);
+        }
       } else if (o.tipo === "bici") {
         // bici de spinning: las bielas giran con los pedales de quien la monta, el volante va más rápido
         setOp(g.root, t >= o.t0 && t < o.t1 ? 1 : 0);
@@ -396,13 +416,20 @@
         // la hoja nueva cae desde arriba y el calendario se balancea en su clavo
         g.hoja.setAttribute("transform", `translate(0 -62) scale(1 ${f2(EZ.backS(u))}) translate(0 62)`);
         g.root.setAttribute("transform", `rotate(${f2(Math.sin(u * Math.PI * 3) * (1 - u) * 6)} ${o.x} ${o.y - 140})`);
-      } else if (["banco", "espejo", "mancuernavivo", "esterilla"].includes(o.tipo)) {
+      } else if (["banco", "espejo", "mancuernavivo", "esterilla", "candado"].includes(o.tipo)) {
         // el banco que habla: boca con la voz, parpadeo, cejas (-1 triste … 1 enfadado) y mirada (-1 … 1)
         setOp(g.root, t >= o.t0 && t < o.t1 ? 1 : 0);
         if (g.mov) {
           // la mancuerna se puede mover (xk, yk: desplazamiento), girar (rot, grados) y temblar (temblor)
           const tb = Kd(t, o.temblorK, 0);
           g.mov.setAttribute("transform", `translate(${f2(Kd(t, o.xk, 0) + Math.sin(t * 71) * tb * 8)} ${f2(Kd(t, o.yk, 0))}) rotate(${f2(Kd(t, o.rotK, 0))} ${o.x} ${f2(o.y - 130 * (o.s || 1))})`);
+        }
+        if (o.tipo === "candado") {
+          // las tres ruedas enseñan la última combinación probada; el arco sube cuando se abre
+          const c = ultimo(o.combos, t);
+          const dig = String(c ? c[1] : "000");
+          ["n0", "n1", "n2"].forEach((n, k) => { if (g[n] && g[n].textContent !== dig[k]) g[n].textContent = dig[k] ?? "0"; });
+          if (g.arco) g.arco.setAttribute("transform", `translate(0 ${f2(-80 * pr(t, o.abre, 0.3, EZ.backS))})`);
         }
         const talk = !o.hablaR.length || dentro(o.hablaR, t) ? voz(t) : 0;
         g.b.boca.setAttribute("ry", f2(4 + 16 * talk));
