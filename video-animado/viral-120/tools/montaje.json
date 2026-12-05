@@ -1,0 +1,41 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Con agua o con leche? ¡Que empiece el combate!",
+   "inicio": 0.12,
+   "fin": 2.54
+  },
+  {
+   "n": 2,
+   "texto": "En esta esquina, el agua: ligera, rápida… y siempre a mano.",
+   "inicio": 2.78,
+   "fin": 6.03
+  },
+  {
+   "n": 3,
+   "texto": "Y en esta otra, la leche: más cremosa… y sabe a batido.",
+   "inicio": 6.27,
+   "fin": 9.439
+  },
+  {
+   "n": 4,
+   "texto": "¿Y quién gana? ¡Las dos! Conmigo, las dos valen.",
+   "inicio": 9.679,
+   "fin": 12.269
+  },
+  {
+   "n": 5,
+   "texto": "Lo que cuenta: tres gramos cada día… y tomarme al momento.",
+   "inicio": 12.509,
+   "fin": 15.769
+  },
+  {
+   "n": 6,
+   "texto": "¿Otra duda? Comenta.",
+   "inicio": 16.009,
+   "fin": 17.236
+  }
+ ],
+ "duracion": 17.786
+}

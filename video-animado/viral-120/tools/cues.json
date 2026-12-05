@@ -1,0 +1,182 @@
+{
+  "duracion": 17.8,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.088,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -15,
+      "que": "que empiece",
+      "dur": null
+    },
+    {
+      "t": 2.175,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -12,
+      "que": "la campana",
+      "dur": null
+    },
+    {
+      "t": 2.225,
+      "archivo": "assets/sfx/punch.mp3",
+      "db": -16,
+      "que": "guantes",
+      "dur": null
+    },
+    {
+      "t": 2.78,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 6.27,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 9.679,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 3.855,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "el agua",
+      "dur": null
+    },
+    {
+      "t": 4.295,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "ligera",
+      "dur": null
+    },
+    {
+      "t": 4.815,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -16,
+      "que": "rápida",
+      "dur": null
+    },
+    {
+      "t": 7.301,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "la leche",
+      "dur": null
+    },
+    {
+      "t": 8.021,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "cremosa",
+      "dur": null
+    },
+    {
+      "t": 8.644,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -15,
+      "que": "sabe a batido",
+      "dur": null
+    },
+    {
+      "t": 9.679,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "¿quién gana?",
+      "dur": null
+    },
+    {
+      "t": 10.3,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -14,
+      "que": "¡las dos!",
+      "dur": 1
+    },
+    {
+      "t": 10.672,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "las dos valen",
+      "dur": null
+    },
+    {
+      "t": 12.559,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -12,
+      "que": "tarjeta",
+      "dur": null
+    },
+    {
+      "t": 13.4,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 14.75,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 15.709,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 16.74,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 16.89,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "que1": 1.088,
+    "combate": 2.125,
+    "en1": 2.78,
+    "agua2": 3.855,
+    "ligera": 4.295,
+    "rapida": 4.815,
+    "y1": 5.239,
+    "y2": 6.27,
+    "leche2": 7.301,
+    "mas": 7.792,
+    "cremosa": 8.021,
+    "y3": 8.574,
+    "sabe": 8.644,
+    "y4": 9.679,
+    "las1": 10.25,
+    "conmigo": 10.672,
+    "lo": 12.509,
+    "tres": 13.4,
+    "tomarme": 14.75,
+    "otra2": 16.009,
+    "comenta": 16.64,
+    "fin": 17.236
+  }
+}

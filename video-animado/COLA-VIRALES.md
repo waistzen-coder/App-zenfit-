@@ -127,8 +127,8 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 117 | viral-117 | El Armario · cap. 23: ¡la revancha! (concurso de estatuas) | microdrama (lo pidió la llamada del cap. 22) | hecho |
 | 118 | viral-118 | POV: eres la toalla olvidada en el banco | objeto que habla | hecho |
 | 119 | viral-119 | Expectativa vs realidad: entrenar con un amigo | expectativa/realidad | hecho |
-| 120 | viral-120 | La creatina responde: «¿Con agua o con leche?» | responder comentarios (ejemplo del 115) | en curso |
-| 121 | viral-121 | Tipos de gente del gym · Nº 25: el que pasa más tiempo con el móvil que entrenando | tipos de gente + documental | pendiente |
+| 120 | viral-120 | La creatina responde: «¿Con agua o con leche?» | responder comentarios (ejemplo del 115) | hecho |
+| 121 | viral-121 | Tipos de gente del gym · Nº 25: el que pasa más tiempo con el móvil que entrenando | tipos de gente + documental | en curso |
 
 ## Reglas que no cambian
 
