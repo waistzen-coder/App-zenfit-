@@ -1,0 +1,262 @@
+{
+  "duracion": 23.1,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27,
+    "curva": [
+      [
+        0,
+        -26
+      ],
+      [
+        5.55,
+        -26
+      ],
+      [
+        5.87,
+        -20
+      ],
+      [
+        7.167,
+        -20
+      ],
+      [
+        7.387,
+        -27
+      ],
+      [
+        17.429,
+        -27
+      ],
+      [
+        17.829,
+        -26
+      ]
+    ]
+  },
+  "efectos": [
+    {
+      "t": 2.1,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "primera clase",
+      "dur": null
+    },
+    {
+      "t": 3.657,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 7.187,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 10.187,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 13.637,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 4.405,
+      "archivo": "assets/sfx/punch.mp3",
+      "db": -21,
+      "que": "golpe rápido",
+      "dur": null
+    },
+    {
+      "t": 4.805,
+      "archivo": "assets/sfx/punch.mp3",
+      "db": -21,
+      "que": "golpe rápido",
+      "dur": null
+    },
+    {
+      "t": 5.205,
+      "archivo": "assets/sfx/punch.mp3",
+      "db": -21,
+      "que": "golpe rápido",
+      "dur": null
+    },
+    {
+      "t": 5.605,
+      "archivo": "assets/sfx/punch.mp3",
+      "db": -21,
+      "que": "golpe rápido",
+      "dur": null
+    },
+    {
+      "t": 6.005,
+      "archivo": "assets/sfx/punch.mp3",
+      "db": -21,
+      "que": "golpe rápido",
+      "dur": null
+    },
+    {
+      "t": 6.405,
+      "archivo": "assets/sfx/punch.mp3",
+      "db": -21,
+      "que": "golpe rápido",
+      "dur": null
+    },
+    {
+      "t": 5.62,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -14,
+      "que": "como en las películas",
+      "dur": null
+    },
+    {
+      "t": 8.303,
+      "archivo": "assets/sfx/punch.mp3",
+      "db": -14,
+      "que": "el golpe",
+      "dur": null
+    },
+    {
+      "t": 9.379,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -13,
+      "que": "el saco se lo devuelve",
+      "dur": null
+    },
+    {
+      "t": 9.56,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "aturdida",
+      "dur": null
+    },
+    {
+      "t": 11.07,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -14,
+      "que": "el reloj",
+      "dur": null
+    },
+    {
+      "t": 12.956,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "la guardia",
+      "dur": null
+    },
+    {
+      "t": 14.542,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -14,
+      "que": "tres minutos",
+      "dur": null
+    },
+    {
+      "t": 15.484,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -18,
+      "que": "caen los brazos",
+      "dur": null
+    },
+    {
+      "t": 16.289,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -16,
+      "que": "lo intenta",
+      "dur": null
+    },
+    {
+      "t": 16.977,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -16,
+      "que": "y vuelven a caer",
+      "dur": null
+    },
+    {
+      "t": 17.429,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 18.064,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 19.2,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 20.538,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 22.07,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 22.22,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "primera": 2.1,
+    "e1": 3.657,
+    "golpeo": 4.405,
+    "rapido": 5.111,
+    "como": 5.57,
+    "peliculas": 6.281,
+    "r1": 7.187,
+    "le": 7.805,
+    "golpe": 8.283,
+    "y1": 8.633,
+    "me": 9.229,
+    "devuelve": 9.46,
+    "e2": 10.187,
+    "aguanto": 11.07,
+    "clase2": 11.61,
+    "sin": 12.32,
+    "guardia": 12.956,
+    "r2": 13.637,
+    "tres": 14.542,
+    "minutos": 14.811,
+    "ya": 15.384,
+    "levantar": 15.989,
+    "brazos": 16.677,
+    "consejo": 17.429,
+    "aprende": 18.064,
+    "con": 19.2,
+    "ritmo": 20.171,
+    "has": 20.838,
+    "comenta": 21.97,
+    "fin": 22.556
+  }
+}

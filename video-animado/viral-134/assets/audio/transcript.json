@@ -1,0 +1,386 @@
+[
+ {
+  "text": "Expectativa",
+  "start": 0.12,
+  "end": 0.995,
+  "frase": 1
+ },
+ {
+  "text": "vs",
+  "start": 1.005,
+  "end": 1.138,
+  "frase": 1
+ },
+ {
+  "text": "realidad:",
+  "start": 1.148,
+  "end": 1.95,
+  "frase": 1
+ },
+ {
+  "text": "tu",
+  "start": 1.96,
+  "end": 2.09,
+  "frase": 1
+ },
+ {
+  "text": "primera",
+  "start": 2.1,
+  "end": 2.48,
+  "frase": 1
+ },
+ {
+  "text": "clase",
+  "start": 2.49,
+  "end": 2.796,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 2.806,
+  "end": 2.885,
+  "frase": 1
+ },
+ {
+  "text": "boxeo.",
+  "start": 2.895,
+  "end": 3.417,
+  "frase": 1
+ },
+ {
+  "text": "Expectativa:",
+  "start": 3.657,
+  "end": 4.395,
+  "frase": 2
+ },
+ {
+  "text": "golpeo",
+  "start": 4.405,
+  "end": 4.73,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 4.74,
+  "end": 4.856,
+  "frase": 2
+ },
+ {
+  "text": "saco…",
+  "start": 4.866,
+  "end": 5.101,
+  "frase": 2
+ },
+ {
+  "text": "rápido,",
+  "start": 5.111,
+  "end": 5.56,
+  "frase": 2
+ },
+ {
+  "text": "como",
+  "start": 5.57,
+  "end": 5.85,
+  "frase": 2
+ },
+ {
+  "text": "en",
+  "start": 5.86,
+  "end": 6.032,
+  "frase": 2
+ },
+ {
+  "text": "las",
+  "start": 6.042,
+  "end": 6.271,
+  "frase": 2
+ },
+ {
+  "text": "películas.",
+  "start": 6.281,
+  "end": 6.947,
+  "frase": 2
+ },
+ {
+  "text": "Realidad:",
+  "start": 7.187,
+  "end": 7.795,
+  "frase": 3
+ },
+ {
+  "text": "le",
+  "start": 7.805,
+  "end": 7.912,
+  "frase": 3
+ },
+ {
+  "text": "doy",
+  "start": 7.922,
+  "end": 8.156,
+  "frase": 3
+ },
+ {
+  "text": "un",
+  "start": 8.166,
+  "end": 8.273,
+  "frase": 3
+ },
+ {
+  "text": "golpe…",
+  "start": 8.283,
+  "end": 8.623,
+  "frase": 3
+ },
+ {
+  "text": "y",
+  "start": 8.633,
+  "end": 8.756,
+  "frase": 3
+ },
+ {
+  "text": "el",
+  "start": 8.766,
+  "end": 8.83,
+  "frase": 3
+ },
+ {
+  "text": "saco",
+  "start": 8.84,
+  "end": 9.219,
+  "frase": 3
+ },
+ {
+  "text": "me",
+  "start": 9.229,
+  "end": 9.334,
+  "frase": 3
+ },
+ {
+  "text": "lo",
+  "start": 9.344,
+  "end": 9.45,
+  "frase": 3
+ },
+ {
+  "text": "devuelve.",
+  "start": 9.46,
+  "end": 9.947,
+  "frase": 3
+ },
+ {
+  "text": "Expectativa:",
+  "start": 10.187,
+  "end": 11.06,
+  "frase": 4
+ },
+ {
+  "text": "aguanto",
+  "start": 11.07,
+  "end": 11.444,
+  "frase": 4
+ },
+ {
+  "text": "la",
+  "start": 11.454,
+  "end": 11.6,
+  "frase": 4
+ },
+ {
+  "text": "clase",
+  "start": 11.61,
+  "end": 12.05,
+  "frase": 4
+ },
+ {
+  "text": "entera…",
+  "start": 12.06,
+  "end": 12.31,
+  "frase": 4
+ },
+ {
+  "text": "sin",
+  "start": 12.32,
+  "end": 12.537,
+  "frase": 4
+ },
+ {
+  "text": "bajar",
+  "start": 12.547,
+  "end": 12.825,
+  "frase": 4
+ },
+ {
+  "text": "la",
+  "start": 12.835,
+  "end": 12.946,
+  "frase": 4
+ },
+ {
+  "text": "guardia.",
+  "start": 12.956,
+  "end": 13.397,
+  "frase": 4
+ },
+ {
+  "text": "Realidad:",
+  "start": 13.637,
+  "end": 14.258,
+  "frase": 5
+ },
+ {
+  "text": "a",
+  "start": 14.268,
+  "end": 14.328,
+  "frase": 5
+ },
+ {
+  "text": "los",
+  "start": 14.338,
+  "end": 14.532,
+  "frase": 5
+ },
+ {
+  "text": "tres",
+  "start": 14.542,
+  "end": 14.801,
+  "frase": 5
+ },
+ {
+  "text": "minutos…",
+  "start": 14.811,
+  "end": 15.374,
+  "frase": 5
+ },
+ {
+  "text": "ya",
+  "start": 15.384,
+  "end": 15.515,
+  "frase": 5
+ },
+ {
+  "text": "no",
+  "start": 15.525,
+  "end": 15.647,
+  "frase": 5
+ },
+ {
+  "text": "puedo",
+  "start": 15.657,
+  "end": 15.979,
+  "frase": 5
+ },
+ {
+  "text": "levantar",
+  "start": 15.989,
+  "end": 16.449,
+  "frase": 5
+ },
+ {
+  "text": "los",
+  "start": 16.459,
+  "end": 16.667,
+  "frase": 5
+ },
+ {
+  "text": "brazos.",
+  "start": 16.677,
+  "end": 17.189,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 17.429,
+  "end": 18.054,
+  "frase": 6
+ },
+ {
+  "text": "aprende",
+  "start": 18.064,
+  "end": 18.422,
+  "frase": 6
+ },
+ {
+  "text": "la",
+  "start": 18.432,
+  "end": 18.57,
+  "frase": 6
+ },
+ {
+  "text": "técnica",
+  "start": 18.58,
+  "end": 19.19,
+  "frase": 6
+ },
+ {
+  "text": "con",
+  "start": 19.2,
+  "end": 19.341,
+  "frase": 6
+ },
+ {
+  "text": "calma…",
+  "start": 19.351,
+  "end": 19.72,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 19.73,
+  "end": 19.79,
+  "frase": 6
+ },
+ {
+  "text": "ve",
+  "start": 19.8,
+  "end": 19.95,
+  "frase": 6
+ },
+ {
+  "text": "a",
+  "start": 19.96,
+  "end": 20.04,
+  "frase": 6
+ },
+ {
+  "text": "tu",
+  "start": 20.05,
+  "end": 20.161,
+  "frase": 6
+ },
+ {
+  "text": "ritmo.",
+  "start": 20.171,
+  "end": 20.598,
+  "frase": 6
+ },
+ {
+  "text": "¿Has",
+  "start": 20.838,
+  "end": 20.989,
+  "frase": 7
+ },
+ {
+  "text": "probado",
+  "start": 20.999,
+  "end": 21.369,
+  "frase": 7
+ },
+ {
+  "text": "el",
+  "start": 21.379,
+  "end": 21.472,
+  "frase": 7
+ },
+ {
+  "text": "boxeo?",
+  "start": 21.482,
+  "end": 21.96,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 21.97,
+  "end": 22.556,
+  "frase": 7
+ }
+]
