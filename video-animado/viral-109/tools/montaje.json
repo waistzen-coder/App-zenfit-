@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Expectativa vs realidad: preparar la bolsa del gym.",
+   "inicio": 0.12,
+   "fin": 3.31
+  },
+  {
+   "n": 2,
+   "texto": "Expectativa: la preparo la noche antes… todo doblado y en orden.",
+   "inicio": 3.55,
+   "fin": 7.167
+  },
+  {
+   "n": 3,
+   "texto": "Realidad: la hago corriendo… cinco minutos antes de salir.",
+   "inicio": 7.407,
+   "fin": 10.587
+  },
+  {
+   "n": 4,
+   "texto": "Expectativa: llego al gym con todo.",
+   "inicio": 10.827,
+   "fin": 12.886
+  },
+  {
+   "n": 5,
+   "texto": "Realidad: sin toalla… y sin candado.",
+   "inicio": 13.126,
+   "fin": 15.206
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: ten una lista junto a la bolsa… y prepárala la noche antes.",
+   "inicio": 15.446,
+   "fin": 19.105
+  },
+  {
+   "n": 7,
+   "texto": "¿Qué se te olvida siempre? Comenta.",
+   "inicio": 19.345,
+   "fin": 21.205
+  }
+ ],
+ "duracion": 21.755
+}

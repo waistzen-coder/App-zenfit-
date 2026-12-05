@@ -1,0 +1,356 @@
+[
+ {
+  "text": "Expectativa",
+  "start": 0.12,
+  "end": 0.994,
+  "frase": 1
+ },
+ {
+  "text": "vs",
+  "start": 1.004,
+  "end": 1.137,
+  "frase": 1
+ },
+ {
+  "text": "realidad:",
+  "start": 1.147,
+  "end": 1.93,
+  "frase": 1
+ },
+ {
+  "text": "preparar",
+  "start": 1.94,
+  "end": 2.331,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 2.341,
+  "end": 2.469,
+  "frase": 1
+ },
+ {
+  "text": "bolsa",
+  "start": 2.479,
+  "end": 2.83,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 2.84,
+  "end": 3.023,
+  "frase": 1
+ },
+ {
+  "text": "gym.",
+  "start": 3.033,
+  "end": 3.31,
+  "frase": 1
+ },
+ {
+  "text": "Expectativa:",
+  "start": 3.55,
+  "end": 4.41,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 4.42,
+  "end": 4.56,
+  "frase": 2
+ },
+ {
+  "text": "preparo",
+  "start": 4.57,
+  "end": 4.911,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 4.921,
+  "end": 5.027,
+  "frase": 2
+ },
+ {
+  "text": "noche",
+  "start": 5.037,
+  "end": 5.376,
+  "frase": 2
+ },
+ {
+  "text": "antes…",
+  "start": 5.386,
+  "end": 5.779,
+  "frase": 2
+ },
+ {
+  "text": "todo",
+  "start": 5.789,
+  "end": 6.036,
+  "frase": 2
+ },
+ {
+  "text": "doblado",
+  "start": 6.046,
+  "end": 6.536,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 6.546,
+  "end": 6.686,
+  "frase": 2
+ },
+ {
+  "text": "en",
+  "start": 6.696,
+  "end": 6.817,
+  "frase": 2
+ },
+ {
+  "text": "orden.",
+  "start": 6.827,
+  "end": 7.167,
+  "frase": 2
+ },
+ {
+  "text": "Realidad:",
+  "start": 7.407,
+  "end": 8.01,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 8.02,
+  "end": 8.188,
+  "frase": 3
+ },
+ {
+  "text": "hago",
+  "start": 8.198,
+  "end": 8.39,
+  "frase": 3
+ },
+ {
+  "text": "corriendo…",
+  "start": 8.4,
+  "end": 8.83,
+  "frase": 3
+ },
+ {
+  "text": "cinco",
+  "start": 8.84,
+  "end": 9.243,
+  "frase": 3
+ },
+ {
+  "text": "minutos",
+  "start": 9.253,
+  "end": 9.775,
+  "frase": 3
+ },
+ {
+  "text": "antes",
+  "start": 9.785,
+  "end": 10.137,
+  "frase": 3
+ },
+ {
+  "text": "de",
+  "start": 10.147,
+  "end": 10.207,
+  "frase": 3
+ },
+ {
+  "text": "salir.",
+  "start": 10.217,
+  "end": 10.587,
+  "frase": 3
+ },
+ {
+  "text": "Expectativa:",
+  "start": 10.827,
+  "end": 11.661,
+  "frase": 4
+ },
+ {
+  "text": "llego",
+  "start": 11.671,
+  "end": 12.008,
+  "frase": 4
+ },
+ {
+  "text": "al",
+  "start": 12.018,
+  "end": 12.126,
+  "frase": 4
+ },
+ {
+  "text": "gym",
+  "start": 12.136,
+  "end": 12.32,
+  "frase": 4
+ },
+ {
+  "text": "con",
+  "start": 12.33,
+  "end": 12.53,
+  "frase": 4
+ },
+ {
+  "text": "todo.",
+  "start": 12.54,
+  "end": 12.886,
+  "frase": 4
+ },
+ {
+  "text": "Realidad:",
+  "start": 13.126,
+  "end": 13.65,
+  "frase": 5
+ },
+ {
+  "text": "sin",
+  "start": 13.66,
+  "end": 13.94,
+  "frase": 5
+ },
+ {
+  "text": "toalla…",
+  "start": 13.95,
+  "end": 14.392,
+  "frase": 5
+ },
+ {
+  "text": "y",
+  "start": 14.402,
+  "end": 14.462,
+  "frase": 5
+ },
+ {
+  "text": "sin",
+  "start": 14.472,
+  "end": 14.68,
+  "frase": 5
+ },
+ {
+  "text": "candado.",
+  "start": 14.69,
+  "end": 15.206,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 15.446,
+  "end": 16.11,
+  "frase": 6
+ },
+ {
+  "text": "ten",
+  "start": 16.12,
+  "end": 16.197,
+  "frase": 6
+ },
+ {
+  "text": "una",
+  "start": 16.207,
+  "end": 16.379,
+  "frase": 6
+ },
+ {
+  "text": "lista",
+  "start": 16.389,
+  "end": 16.709,
+  "frase": 6
+ },
+ {
+  "text": "junto",
+  "start": 16.719,
+  "end": 17.089,
+  "frase": 6
+ },
+ {
+  "text": "a",
+  "start": 17.099,
+  "end": 17.159,
+  "frase": 6
+ },
+ {
+  "text": "la",
+  "start": 17.169,
+  "end": 17.242,
+  "frase": 6
+ },
+ {
+  "text": "bolsa…",
+  "start": 17.252,
+  "end": 17.65,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 17.66,
+  "end": 17.77,
+  "frase": 6
+ },
+ {
+  "text": "prepárala",
+  "start": 17.78,
+  "end": 18.26,
+  "frase": 6
+ },
+ {
+  "text": "la",
+  "start": 18.27,
+  "end": 18.379,
+  "frase": 6
+ },
+ {
+  "text": "noche",
+  "start": 18.389,
+  "end": 18.696,
+  "frase": 6
+ },
+ {
+  "text": "antes.",
+  "start": 18.706,
+  "end": 19.105,
+  "frase": 6
+ },
+ {
+  "text": "¿Qué",
+  "start": 19.345,
+  "end": 19.44,
+  "frase": 7
+ },
+ {
+  "text": "se",
+  "start": 19.45,
+  "end": 19.65,
+  "frase": 7
+ },
+ {
+  "text": "te",
+  "start": 19.66,
+  "end": 19.817,
+  "frase": 7
+ },
+ {
+  "text": "olvida",
+  "start": 19.827,
+  "end": 20.14,
+  "frase": 7
+ },
+ {
+  "text": "siempre?",
+  "start": 20.15,
+  "end": 20.63,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 20.64,
+  "end": 21.205,
+  "frase": 7
+ }
+]

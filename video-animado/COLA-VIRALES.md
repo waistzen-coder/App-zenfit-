@@ -116,9 +116,14 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 106 | viral-106 | Tipos de gente del gym · Nº 22: el que viene solo a hacerse la foto | tipos de gente + documental | hecho |
 | 107 | viral-107 | El Armario · cap. 21: ¡que baile el whey! | microdrama (lo pidió la llamada del cap. 20) | hecho |
 | 108 | viral-108 | POV: eres la mancuerna de 20 kg (nadie te devuelve a tu sitio) | objeto que habla | hecho |
-| 109 | viral-109 | Expectativa vs realidad: preparar la bolsa del gym | expectativa/realidad | en curso |
+| 109 | viral-109 | Expectativa vs realidad: preparar la bolsa del gym | expectativa/realidad | hecho |
 | 110 | viral-110 | La creatina responde: «¿Qué es el monohidrato?» | responder comentarios (ejemplo del 105) | pendiente |
 | 111 | viral-111 | Tipos de gente del gym · Nº 23: el que entrena con gafas de sol | tipos de gente + documental | pendiente |
+| 112 | viral-112 | El Armario · cap. 22: ¡concurso de baile! | microdrama (lo pidió la llamada del cap. 21) | en curso |
+| 113 | viral-113 | POV: eres el spray de limpiar del gym (todos pasan de largo) | objeto que habla | pendiente |
+| 114 | viral-114 | Expectativa vs realidad: volver al gym después de las vacaciones | expectativa/realidad | pendiente |
+| 115 | viral-115 | La creatina responde: «¿En polvo o en cápsulas?» | responder comentarios (ejemplo del 110) | pendiente |
+| 116 | viral-116 | Tipos de gente del gym · Nº 24: el que hace las repeticiones a toda velocidad | tipos de gente + documental | pendiente |
 
 ## Reglas que no cambian
 
