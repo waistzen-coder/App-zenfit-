@@ -1,0 +1,422 @@
+[
+ {
+  "text": "Anteriormente,",
+  "start": 0.12,
+  "end": 1.114,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 1.124,
+  "end": 1.243,
+  "frase": 1
+ },
+ {
+  "text": "El",
+  "start": 1.253,
+  "end": 1.371,
+  "frase": 1
+ },
+ {
+  "text": "Armario:",
+  "start": 1.381,
+  "end": 2.06,
+  "frase": 1
+ },
+ {
+  "text": "llegó",
+  "start": 2.07,
+  "end": 2.285,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 2.295,
+  "end": 2.413,
+  "frase": 1
+ },
+ {
+  "text": "vecina",
+  "start": 2.423,
+  "end": 2.85,
+  "frase": 1
+ },
+ {
+  "text": "con",
+  "start": 2.86,
+  "end": 2.99,
+  "frase": 1
+ },
+ {
+  "text": "su",
+  "start": 3.0,
+  "end": 3.24,
+  "frase": 1
+ },
+ {
+  "text": "altavoz…",
+  "start": 3.25,
+  "end": 3.622,
+  "frase": 1
+ },
+ {
+  "text": "y",
+  "start": 3.632,
+  "end": 3.699,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 3.709,
+  "end": 3.83,
+  "frase": 1
+ },
+ {
+  "text": "fiesta",
+  "start": 3.84,
+  "end": 4.18,
+  "frase": 1
+ },
+ {
+  "text": "siguió,",
+  "start": 4.19,
+  "end": 4.615,
+  "frase": 1
+ },
+ {
+  "text": "bajito.",
+  "start": 4.625,
+  "end": 5.08,
+  "frase": 1
+ },
+ {
+  "text": "Hoy,",
+  "start": 5.32,
+  "end": 5.57,
+  "frase": 2
+ },
+ {
+  "text": "todos",
+  "start": 5.58,
+  "end": 5.89,
+  "frase": 2
+ },
+ {
+  "text": "bailan…",
+  "start": 5.9,
+  "end": 6.327,
+  "frase": 2
+ },
+ {
+  "text": "menos",
+  "start": 6.337,
+  "end": 6.724,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 6.734,
+  "end": 6.872,
+  "frase": 2
+ },
+ {
+  "text": "whey.",
+  "start": 6.882,
+  "end": 7.25,
+  "frase": 2
+ },
+ {
+  "text": "¡Que",
+  "start": 7.49,
+  "end": 7.614,
+  "frase": 3
+ },
+ {
+  "text": "baile",
+  "start": 7.624,
+  "end": 8.01,
+  "frase": 3
+ },
+ {
+  "text": "el",
+  "start": 8.02,
+  "end": 8.139,
+  "frase": 3
+ },
+ {
+  "text": "whey!",
+  "start": 8.149,
+  "end": 8.44,
+  "frase": 3
+ },
+ {
+  "text": "¡Que",
+  "start": 8.45,
+  "end": 8.532,
+  "frase": 3
+ },
+ {
+  "text": "baile",
+  "start": 8.542,
+  "end": 8.915,
+  "frase": 3
+ },
+ {
+  "text": "el",
+  "start": 8.925,
+  "end": 9.04,
+  "frase": 3
+ },
+ {
+  "text": "whey!",
+  "start": 9.05,
+  "end": 9.36,
+  "frase": 3
+ },
+ {
+  "text": "Pero",
+  "start": 9.6,
+  "end": 9.884,
+  "frase": 4
+ },
+ {
+  "text": "el",
+  "start": 9.894,
+  "end": 10.007,
+  "frase": 4
+ },
+ {
+  "text": "whey",
+  "start": 10.017,
+  "end": 10.256,
+  "frase": 4
+ },
+ {
+  "text": "dice",
+  "start": 10.266,
+  "end": 10.69,
+  "frase": 4
+ },
+ {
+  "text": "que",
+  "start": 10.7,
+  "end": 10.795,
+  "frase": 4
+ },
+ {
+  "text": "no",
+  "start": 10.805,
+  "end": 10.95,
+  "frase": 4
+ },
+ {
+  "text": "sabe",
+  "start": 10.96,
+  "end": 11.255,
+  "frase": 4
+ },
+ {
+  "text": "bailar.",
+  "start": 11.265,
+  "end": 11.68,
+  "frase": 4
+ },
+ {
+  "text": "Tranquilo:",
+  "start": 11.92,
+  "end": 12.58,
+  "frase": 5
+ },
+ {
+  "text": "un",
+  "start": 12.59,
+  "end": 12.73,
+  "frase": 5
+ },
+ {
+  "text": "pasito",
+  "start": 12.74,
+  "end": 13.195,
+  "frase": 5
+ },
+ {
+  "text": "a",
+  "start": 13.205,
+  "end": 13.265,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 13.275,
+  "end": 13.4,
+  "frase": 5
+ },
+ {
+  "text": "izquierda…",
+  "start": 13.41,
+  "end": 13.88,
+  "frase": 5
+ },
+ {
+  "text": "otro",
+  "start": 13.89,
+  "end": 14.217,
+  "frase": 5
+ },
+ {
+  "text": "a",
+  "start": 14.227,
+  "end": 14.289,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 14.299,
+  "end": 14.42,
+  "frase": 5
+ },
+ {
+  "text": "derecha…",
+  "start": 14.43,
+  "end": 14.86,
+  "frase": 5
+ },
+ {
+  "text": "¡y",
+  "start": 14.87,
+  "end": 14.992,
+  "frase": 5
+ },
+ {
+  "text": "arriba",
+  "start": 15.002,
+  "end": 15.295,
+  "frase": 5
+ },
+ {
+  "text": "los",
+  "start": 15.305,
+  "end": 15.499,
+  "frase": 5
+ },
+ {
+  "text": "brazos!",
+  "start": 15.509,
+  "end": 15.985,
+  "frase": 5
+ },
+ {
+  "text": "¡El",
+  "start": 16.225,
+  "end": 16.341,
+  "frase": 6
+ },
+ {
+  "text": "whey",
+  "start": 16.351,
+  "end": 16.58,
+  "frase": 6
+ },
+ {
+  "text": "se",
+  "start": 16.59,
+  "end": 16.76,
+  "frase": 6
+ },
+ {
+  "text": "viene",
+  "start": 16.77,
+  "end": 17.175,
+  "frase": 6
+ },
+ {
+  "text": "arriba!",
+  "start": 17.185,
+  "end": 17.62,
+  "frase": 6
+ },
+ {
+  "text": "Y",
+  "start": 17.63,
+  "end": 17.69,
+  "frase": 6
+ },
+ {
+  "text": "ya",
+  "start": 17.7,
+  "end": 17.818,
+  "frase": 6
+ },
+ {
+  "text": "no",
+  "start": 17.828,
+  "end": 18.04,
+  "frase": 6
+ },
+ {
+  "text": "hay",
+  "start": 18.05,
+  "end": 18.23,
+  "frase": 6
+ },
+ {
+  "text": "quien",
+  "start": 18.24,
+  "end": 18.413,
+  "frase": 6
+ },
+ {
+  "text": "lo",
+  "start": 18.423,
+  "end": 18.55,
+  "frase": 6
+ },
+ {
+  "text": "pare.",
+  "start": 18.56,
+  "end": 18.883,
+  "frase": 6
+ },
+ {
+  "text": "¿Qué",
+  "start": 19.123,
+  "end": 19.26,
+  "frase": 7
+ },
+ {
+  "text": "pasa",
+  "start": 19.27,
+  "end": 19.575,
+  "frase": 7
+ },
+ {
+  "text": "en",
+  "start": 19.585,
+  "end": 19.656,
+  "frase": 7
+ },
+ {
+  "text": "el",
+  "start": 19.666,
+  "end": 19.75,
+  "frase": 7
+ },
+ {
+  "text": "capítulo",
+  "start": 19.76,
+  "end": 20.28,
+  "frase": 7
+ },
+ {
+  "text": "veintidós?",
+  "start": 20.29,
+  "end": 20.864,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 20.874,
+  "end": 21.473,
+  "frase": 7
+ }
+]
