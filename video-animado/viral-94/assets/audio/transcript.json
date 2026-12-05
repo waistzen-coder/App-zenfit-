@@ -1,0 +1,350 @@
+[
+ {
+  "text": "Expectativa",
+  "start": 0.12,
+  "end": 1.032,
+  "frase": 1
+ },
+ {
+  "text": "vs",
+  "start": 1.042,
+  "end": 1.184,
+  "frase": 1
+ },
+ {
+  "text": "realidad:",
+  "start": 1.194,
+  "end": 2.0,
+  "frase": 1
+ },
+ {
+  "text": "tu",
+  "start": 2.01,
+  "end": 2.14,
+  "frase": 1
+ },
+ {
+  "text": "primera",
+  "start": 2.15,
+  "end": 2.61,
+  "frase": 1
+ },
+ {
+  "text": "clase",
+  "start": 2.62,
+  "end": 2.985,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 2.995,
+  "end": 3.116,
+  "frase": 1
+ },
+ {
+  "text": "yoga.",
+  "start": 3.126,
+  "end": 3.47,
+  "frase": 1
+ },
+ {
+  "text": "Expectativa:",
+  "start": 3.71,
+  "end": 4.604,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 4.614,
+  "end": 4.77,
+  "frase": 2
+ },
+ {
+  "text": "postura",
+  "start": 4.78,
+  "end": 5.233,
+  "frase": 2
+ },
+ {
+  "text": "del",
+  "start": 5.243,
+  "end": 5.429,
+  "frase": 2
+ },
+ {
+  "text": "árbol…",
+  "start": 5.439,
+  "end": 5.69,
+  "frase": 2
+ },
+ {
+  "text": "firme",
+  "start": 5.7,
+  "end": 6.105,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 6.115,
+  "end": 6.24,
+  "frase": 2
+ },
+ {
+  "text": "en",
+  "start": 6.25,
+  "end": 6.38,
+  "frase": 2
+ },
+ {
+  "text": "calma.",
+  "start": 6.39,
+  "end": 6.83,
+  "frase": 2
+ },
+ {
+  "text": "Realidad:",
+  "start": 7.07,
+  "end": 7.73,
+  "frase": 3
+ },
+ {
+  "text": "dos",
+  "start": 7.74,
+  "end": 7.937,
+  "frase": 3
+ },
+ {
+  "text": "segundos…",
+  "start": 7.947,
+  "end": 8.505,
+  "frase": 3
+ },
+ {
+  "text": "y",
+  "start": 8.515,
+  "end": 8.6,
+  "frase": 3
+ },
+ {
+  "text": "a",
+  "start": 8.61,
+  "end": 8.695,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 8.705,
+  "end": 8.87,
+  "frase": 3
+ },
+ {
+  "text": "pata",
+  "start": 8.88,
+  "end": 9.13,
+  "frase": 3
+ },
+ {
+  "text": "coja",
+  "start": 9.14,
+  "end": 9.46,
+  "frase": 3
+ },
+ {
+  "text": "por",
+  "start": 9.47,
+  "end": 9.66,
+  "frase": 3
+ },
+ {
+  "text": "toda",
+  "start": 9.67,
+  "end": 9.866,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 9.876,
+  "end": 9.97,
+  "frase": 3
+ },
+ {
+  "text": "sala.",
+  "start": 9.98,
+  "end": 10.4,
+  "frase": 3
+ },
+ {
+  "text": "Expectativa:",
+  "start": 10.64,
+  "end": 11.529,
+  "frase": 4
+ },
+ {
+  "text": "me",
+  "start": 11.539,
+  "end": 11.68,
+  "frase": 4
+ },
+ {
+  "text": "toco",
+  "start": 11.69,
+  "end": 11.9,
+  "frase": 4
+ },
+ {
+  "text": "los",
+  "start": 11.91,
+  "end": 12.074,
+  "frase": 4
+ },
+ {
+  "text": "pies",
+  "start": 12.084,
+  "end": 12.367,
+  "frase": 4
+ },
+ {
+  "text": "con",
+  "start": 12.377,
+  "end": 12.532,
+  "frase": 4
+ },
+ {
+  "text": "las",
+  "start": 12.542,
+  "end": 12.73,
+  "frase": 4
+ },
+ {
+  "text": "manos.",
+  "start": 12.74,
+  "end": 13.18,
+  "frase": 4
+ },
+ {
+  "text": "Realidad:",
+  "start": 13.42,
+  "end": 14.039,
+  "frase": 5
+ },
+ {
+  "text": "llego…",
+  "start": 14.049,
+  "end": 14.394,
+  "frase": 5
+ },
+ {
+  "text": "a",
+  "start": 14.404,
+  "end": 14.464,
+  "frase": 5
+ },
+ {
+  "text": "las",
+  "start": 14.474,
+  "end": 14.67,
+  "frase": 5
+ },
+ {
+  "text": "rodillas.",
+  "start": 14.68,
+  "end": 15.309,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 15.549,
+  "end": 16.129,
+  "frase": 6
+ },
+ {
+  "text": "no",
+  "start": 16.139,
+  "end": 16.25,
+  "frase": 6
+ },
+ {
+  "text": "te",
+  "start": 16.26,
+  "end": 16.37,
+  "frase": 6
+ },
+ {
+  "text": "compares,",
+  "start": 16.38,
+  "end": 17.28,
+  "frase": 6
+ },
+ {
+  "text": "respira…",
+  "start": 17.29,
+  "end": 17.62,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 17.63,
+  "end": 17.709,
+  "frase": 6
+ },
+ {
+  "text": "ve",
+  "start": 17.719,
+  "end": 17.885,
+  "frase": 6
+ },
+ {
+  "text": "a",
+  "start": 17.895,
+  "end": 17.98,
+  "frase": 6
+ },
+ {
+  "text": "tu",
+  "start": 17.99,
+  "end": 18.13,
+  "frase": 6
+ },
+ {
+  "text": "ritmo.",
+  "start": 18.14,
+  "end": 18.599,
+  "frase": 6
+ },
+ {
+  "text": "¿Qué",
+  "start": 18.839,
+  "end": 18.95,
+  "frase": 7
+ },
+ {
+  "text": "postura",
+  "start": 18.96,
+  "end": 19.41,
+  "frase": 7
+ },
+ {
+  "text": "se",
+  "start": 19.42,
+  "end": 19.574,
+  "frase": 7
+ },
+ {
+  "text": "te",
+  "start": 19.584,
+  "end": 19.712,
+  "frase": 7
+ },
+ {
+  "text": "resiste?",
+  "start": 19.722,
+  "end": 20.34,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 20.35,
+  "end": 20.949,
+  "frase": 7
+ }
+]

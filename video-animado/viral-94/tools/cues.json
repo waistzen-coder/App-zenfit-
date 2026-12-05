@@ -1,0 +1,217 @@
+{
+  "duracion": 21.5,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 2.01,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "título",
+      "dur": null
+    },
+    {
+      "t": 3.71,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 7.07,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 10.64,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 13.42,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 4.78,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -16,
+      "que": "el árbol",
+      "dur": null
+    },
+    {
+      "t": 5.7,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "firme y en calma",
+      "dur": null
+    },
+    {
+      "t": 7.74,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "2 segundos",
+      "dur": null
+    },
+    {
+      "t": 8.7,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -22,
+      "que": "salto",
+      "dur": null
+    },
+    {
+      "t": 8.94,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -22,
+      "que": "salto",
+      "dur": null
+    },
+    {
+      "t": 9.18,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -22,
+      "que": "salto",
+      "dur": null
+    },
+    {
+      "t": 9.42,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -22,
+      "que": "salto",
+      "dur": null
+    },
+    {
+      "t": 9.66,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -22,
+      "que": "salto",
+      "dur": null
+    },
+    {
+      "t": 9.9,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -22,
+      "que": "salto",
+      "dur": null
+    },
+    {
+      "t": 10.14,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -22,
+      "que": "salto",
+      "dur": null
+    },
+    {
+      "t": 10.38,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -22,
+      "que": "salto",
+      "dur": null
+    },
+    {
+      "t": 8.88,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -14,
+      "que": "a la pata coja",
+      "dur": null
+    },
+    {
+      "t": 11.69,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -16,
+      "que": "tocar los pies",
+      "dur": null
+    },
+    {
+      "t": 14.68,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "hasta las rodillas",
+      "dur": null
+    },
+    {
+      "t": 15.549,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 16.38,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 17.29,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 18.14,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 18.539,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 20.45,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 20.6,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "tu": 2.01,
+    "clase": 2.62,
+    "e1": 3.71,
+    "postura": 4.78,
+    "firme": 5.7,
+    "r1": 7.07,
+    "dos": 7.74,
+    "pata": 8.88,
+    "sala": 9.98,
+    "e2": 10.64,
+    "toco": 11.69,
+    "pies": 12.084,
+    "r2": 13.42,
+    "llego": 14.049,
+    "rodillas": 14.68,
+    "consejo": 15.549,
+    "compares": 16.38,
+    "respira": 17.29,
+    "ritmo": 18.14,
+    "que": 18.839,
+    "comenta": 20.35,
+    "fin": 20.949
+  }
+}

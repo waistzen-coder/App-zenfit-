@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Expectativa vs realidad: tu primera clase de yoga.",
+   "inicio": 0.12,
+   "fin": 3.47
+  },
+  {
+   "n": 2,
+   "texto": "Expectativa: la postura del árbol… firme y en calma.",
+   "inicio": 3.71,
+   "fin": 6.83
+  },
+  {
+   "n": 3,
+   "texto": "Realidad: dos segundos… y a la pata coja por toda la sala.",
+   "inicio": 7.07,
+   "fin": 10.4
+  },
+  {
+   "n": 4,
+   "texto": "Expectativa: me toco los pies con las manos.",
+   "inicio": 10.64,
+   "fin": 13.18
+  },
+  {
+   "n": 5,
+   "texto": "Realidad: llego… a las rodillas.",
+   "inicio": 13.42,
+   "fin": 15.309
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: no te compares, respira… y ve a tu ritmo.",
+   "inicio": 15.549,
+   "fin": 18.599
+  },
+  {
+   "n": 7,
+   "texto": "¿Qué postura se te resiste? Comenta.",
+   "inicio": 18.839,
+   "fin": 20.949
+  }
+ ],
+ "duracion": 21.499
+}
