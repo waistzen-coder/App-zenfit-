@@ -1,0 +1,41 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Que si soy apta para veganos? Buena pregunta.",
+   "inicio": 0.12,
+   "fin": 2.61
+  },
+  {
+   "n": 2,
+   "texto": "El monohidrato suele fabricarse sin nada de origen animal.",
+   "inicio": 2.85,
+   "fin": 6.07
+  },
+  {
+   "n": 3,
+   "texto": "Eso sí: ojo con las cápsulas… algunas llevan gelatina.",
+   "inicio": 6.31,
+   "fin": 9.372
+  },
+  {
+   "n": 4,
+   "texto": "Truco: mira la etiqueta y busca el sello vegano.",
+   "inicio": 9.612,
+   "fin": 12.262
+  },
+  {
+   "n": 5,
+   "texto": "Y recuerda: no sustituyo una dieta variada.",
+   "inicio": 12.502,
+   "fin": 14.932
+  },
+  {
+   "n": 6,
+   "texto": "¿Otra duda? Comenta.",
+   "inicio": 15.172,
+   "fin": 16.399
+  }
+ ],
+ "duracion": 16.949
+}

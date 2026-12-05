@@ -1,0 +1,145 @@
+{
+  "duracion": 16.933333333333334,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 2.96,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -17,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 4.59,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "sin origen animal",
+      "dur": null
+    },
+    {
+      "t": 6.31,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -17,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 6.821,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "ojo con las cápsulas",
+      "dur": null
+    },
+    {
+      "t": 8.767,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "gelatina",
+      "dur": null
+    },
+    {
+      "t": 9.712,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "tarjeta",
+      "dur": null
+    },
+    {
+      "t": 10.073,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila etiqueta",
+      "dur": null
+    },
+    {
+      "t": 11.46,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila sello",
+      "dur": null
+    },
+    {
+      "t": 11.828,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "sello vegano",
+      "dur": null
+    },
+    {
+      "t": 12.502,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 13.252,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "dieta variada",
+      "dur": null
+    },
+    {
+      "t": 14.149,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -16,
+      "que": "comida",
+      "dur": null
+    },
+    {
+      "t": 14.44,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -17,
+      "que": "comida",
+      "dur": null
+    },
+    {
+      "t": 14.872,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 15.9,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 16.05,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "buena": 1.625,
+    "monohidrato": 2.96,
+    "sin": 4.59,
+    "eso": 6.31,
+    "ojo": 6.821,
+    "capsulas": 7.335,
+    "gelatina": 8.767,
+    "truco": 9.612,
+    "mira": 10.073,
+    "etiqueta": 10.436,
+    "sello": 11.46,
+    "vegano": 11.828,
+    "y2": 12.502,
+    "recuerda": 12.583,
+    "no": 13.252,
+    "dieta": 14.149,
+    "variada": 14.44,
+    "otra": 15.172,
+    "comenta": 15.8,
+    "fin": 16.399
+  }
+}

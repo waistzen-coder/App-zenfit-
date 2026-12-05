@@ -1,0 +1,272 @@
+[
+ {
+  "text": "¿Que",
+  "start": 0.12,
+  "end": 0.18,
+  "frase": 1
+ },
+ {
+  "text": "si",
+  "start": 0.19,
+  "end": 0.32,
+  "frase": 1
+ },
+ {
+  "text": "soy",
+  "start": 0.33,
+  "end": 0.644,
+  "frase": 1
+ },
+ {
+  "text": "apta",
+  "start": 0.654,
+  "end": 0.89,
+  "frase": 1
+ },
+ {
+  "text": "para",
+  "start": 0.9,
+  "end": 1.118,
+  "frase": 1
+ },
+ {
+  "text": "veganos?",
+  "start": 1.128,
+  "end": 1.615,
+  "frase": 1
+ },
+ {
+  "text": "Buena",
+  "start": 1.625,
+  "end": 2.03,
+  "frase": 1
+ },
+ {
+  "text": "pregunta.",
+  "start": 2.04,
+  "end": 2.61,
+  "frase": 1
+ },
+ {
+  "text": "El",
+  "start": 2.85,
+  "end": 2.95,
+  "frase": 2
+ },
+ {
+  "text": "monohidrato",
+  "start": 2.96,
+  "end": 3.48,
+  "frase": 2
+ },
+ {
+  "text": "suele",
+  "start": 3.49,
+  "end": 3.79,
+  "frase": 2
+ },
+ {
+  "text": "fabricarse",
+  "start": 3.8,
+  "end": 4.58,
+  "frase": 2
+ },
+ {
+  "text": "sin",
+  "start": 4.59,
+  "end": 4.822,
+  "frase": 2
+ },
+ {
+  "text": "nada",
+  "start": 4.832,
+  "end": 5.071,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 5.081,
+  "end": 5.267,
+  "frase": 2
+ },
+ {
+  "text": "origen",
+  "start": 5.277,
+  "end": 5.615,
+  "frase": 2
+ },
+ {
+  "text": "animal.",
+  "start": 5.625,
+  "end": 6.07,
+  "frase": 2
+ },
+ {
+  "text": "Eso",
+  "start": 6.31,
+  "end": 6.47,
+  "frase": 3
+ },
+ {
+  "text": "sí:",
+  "start": 6.48,
+  "end": 6.811,
+  "frase": 3
+ },
+ {
+  "text": "ojo",
+  "start": 6.821,
+  "end": 7.03,
+  "frase": 3
+ },
+ {
+  "text": "con",
+  "start": 7.04,
+  "end": 7.154,
+  "frase": 3
+ },
+ {
+  "text": "las",
+  "start": 7.164,
+  "end": 7.325,
+  "frase": 3
+ },
+ {
+  "text": "cápsulas…",
+  "start": 7.335,
+  "end": 7.942,
+  "frase": 3
+ },
+ {
+  "text": "algunas",
+  "start": 7.952,
+  "end": 8.399,
+  "frase": 3
+ },
+ {
+  "text": "llevan",
+  "start": 8.409,
+  "end": 8.757,
+  "frase": 3
+ },
+ {
+  "text": "gelatina.",
+  "start": 8.767,
+  "end": 9.372,
+  "frase": 3
+ },
+ {
+  "text": "Truco:",
+  "start": 9.612,
+  "end": 10.063,
+  "frase": 4
+ },
+ {
+  "text": "mira",
+  "start": 10.073,
+  "end": 10.255,
+  "frase": 4
+ },
+ {
+  "text": "la",
+  "start": 10.265,
+  "end": 10.426,
+  "frase": 4
+ },
+ {
+  "text": "etiqueta",
+  "start": 10.436,
+  "end": 10.993,
+  "frase": 4
+ },
+ {
+  "text": "y",
+  "start": 11.003,
+  "end": 11.066,
+  "frase": 4
+ },
+ {
+  "text": "busca",
+  "start": 11.076,
+  "end": 11.29,
+  "frase": 4
+ },
+ {
+  "text": "el",
+  "start": 11.3,
+  "end": 11.45,
+  "frase": 4
+ },
+ {
+  "text": "sello",
+  "start": 11.46,
+  "end": 11.818,
+  "frase": 4
+ },
+ {
+  "text": "vegano.",
+  "start": 11.828,
+  "end": 12.262,
+  "frase": 4
+ },
+ {
+  "text": "Y",
+  "start": 12.502,
+  "end": 12.573,
+  "frase": 5
+ },
+ {
+  "text": "recuerda:",
+  "start": 12.583,
+  "end": 13.242,
+  "frase": 5
+ },
+ {
+  "text": "no",
+  "start": 13.252,
+  "end": 13.35,
+  "frase": 5
+ },
+ {
+  "text": "sustituyo",
+  "start": 13.36,
+  "end": 13.974,
+  "frase": 5
+ },
+ {
+  "text": "una",
+  "start": 13.984,
+  "end": 14.139,
+  "frase": 5
+ },
+ {
+  "text": "dieta",
+  "start": 14.149,
+  "end": 14.43,
+  "frase": 5
+ },
+ {
+  "text": "variada.",
+  "start": 14.44,
+  "end": 14.932,
+  "frase": 5
+ },
+ {
+  "text": "¿Otra",
+  "start": 15.172,
+  "end": 15.442,
+  "frase": 6
+ },
+ {
+  "text": "duda?",
+  "start": 15.452,
+  "end": 15.79,
+  "frase": 6
+ },
+ {
+  "text": "Comenta.",
+  "start": 15.8,
+  "end": 16.399,
+  "frase": 6
+ }
+]
