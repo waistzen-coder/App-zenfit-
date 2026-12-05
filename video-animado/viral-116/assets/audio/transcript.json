@@ -1,0 +1,374 @@
+[
+ {
+  "text": "Tipos",
+  "start": 0.12,
+  "end": 0.464,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.474,
+  "end": 0.588,
+  "frase": 1
+ },
+ {
+  "text": "gente",
+  "start": 0.598,
+  "end": 0.916,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 0.926,
+  "end": 1.112,
+  "frase": 1
+ },
+ {
+  "text": "gym,",
+  "start": 1.122,
+  "end": 1.562,
+  "frase": 1
+ },
+ {
+  "text": "número",
+  "start": 1.572,
+  "end": 1.958,
+  "frase": 1
+ },
+ {
+  "text": "veinticuatro:",
+  "start": 1.968,
+  "end": 3.18,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 3.19,
+  "end": 3.25,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 3.26,
+  "end": 3.34,
+  "frase": 1
+ },
+ {
+  "text": "hace",
+  "start": 3.35,
+  "end": 3.634,
+  "frase": 1
+ },
+ {
+  "text": "las",
+  "start": 3.644,
+  "end": 3.878,
+  "frase": 1
+ },
+ {
+  "text": "repeticiones",
+  "start": 3.888,
+  "end": 4.691,
+  "frase": 1
+ },
+ {
+  "text": "a",
+  "start": 4.701,
+  "end": 4.88,
+  "frase": 1
+ },
+ {
+  "text": "toda",
+  "start": 4.89,
+  "end": 5.078,
+  "frase": 1
+ },
+ {
+  "text": "velocidad.",
+  "start": 5.088,
+  "end": 5.79,
+  "frase": 1
+ },
+ {
+  "text": "Observen",
+  "start": 6.03,
+  "end": 6.533,
+  "frase": 2
+ },
+ {
+  "text": "al",
+  "start": 6.543,
+  "end": 6.661,
+  "frase": 2
+ },
+ {
+  "text": "ejemplar.",
+  "start": 6.671,
+  "end": 7.44,
+  "frase": 2
+ },
+ {
+  "text": "Coge",
+  "start": 7.45,
+  "end": 7.635,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 7.645,
+  "end": 7.781,
+  "frase": 2
+ },
+ {
+  "text": "mancuerna…",
+  "start": 7.791,
+  "end": 8.465,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 8.475,
+  "end": 8.541,
+  "frase": 2
+ },
+ {
+  "text": "despega.",
+  "start": 8.551,
+  "end": 9.13,
+  "frase": 2
+ },
+ {
+  "text": "¡Veinte",
+  "start": 9.37,
+  "end": 9.753,
+  "frase": 3
+ },
+ {
+  "text": "en",
+  "start": 9.763,
+  "end": 9.848,
+  "frase": 3
+ },
+ {
+  "text": "diez",
+  "start": 9.858,
+  "end": 10.064,
+  "frase": 3
+ },
+ {
+  "text": "segundos!",
+  "start": 10.074,
+  "end": 10.639,
+  "frase": 3
+ },
+ {
+  "text": "¡Récord!",
+  "start": 10.649,
+  "end": 11.11,
+  "frase": 3
+ },
+ {
+  "text": "Va",
+  "start": 11.35,
+  "end": 11.6,
+  "frase": 4
+ },
+ {
+  "text": "tan",
+  "start": 11.61,
+  "end": 11.844,
+  "frase": 4
+ },
+ {
+  "text": "rápido…",
+  "start": 11.854,
+  "end": 12.48,
+  "frase": 4
+ },
+ {
+  "text": "que",
+  "start": 12.49,
+  "end": 12.583,
+  "frase": 4
+ },
+ {
+  "text": "ni",
+  "start": 12.593,
+  "end": 12.75,
+  "frase": 4
+ },
+ {
+  "text": "se",
+  "start": 12.76,
+  "end": 12.912,
+  "frase": 4
+ },
+ {
+  "text": "le",
+  "start": 12.922,
+  "end": 13.026,
+  "frase": 4
+ },
+ {
+  "text": "ven",
+  "start": 13.036,
+  "end": 13.183,
+  "frase": 4
+ },
+ {
+  "text": "los",
+  "start": 13.193,
+  "end": 13.39,
+  "frase": 4
+ },
+ {
+  "text": "brazos.",
+  "start": 13.4,
+  "end": 13.94,
+  "frase": 4
+ },
+ {
+  "text": "A",
+  "start": 14.18,
+  "end": 14.24,
+  "frase": 5
+ },
+ {
+  "text": "su",
+  "start": 14.25,
+  "end": 14.418,
+  "frase": 5
+ },
+ {
+  "text": "lado,",
+  "start": 14.428,
+  "end": 14.868,
+  "frase": 5
+ },
+ {
+  "text": "Laura:",
+  "start": 14.878,
+  "end": 15.37,
+  "frase": 5
+ },
+ {
+  "text": "despacio…",
+  "start": 15.38,
+  "end": 16.12,
+  "frase": 5
+ },
+ {
+  "text": "y",
+  "start": 16.13,
+  "end": 16.3,
+  "frase": 5
+ },
+ {
+  "text": "con",
+  "start": 16.31,
+  "end": 16.53,
+  "frase": 5
+ },
+ {
+  "text": "control.",
+  "start": 16.54,
+  "end": 16.91,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 17.15,
+  "end": 17.954,
+  "frase": 6
+ },
+ {
+  "text": "no",
+  "start": 17.964,
+  "end": 18.17,
+  "frase": 6
+ },
+ {
+  "text": "es",
+  "start": 18.18,
+  "end": 18.375,
+  "frase": 6
+ },
+ {
+  "text": "una",
+  "start": 18.385,
+  "end": 18.595,
+  "frase": 6
+ },
+ {
+  "text": "carrera.",
+  "start": 18.605,
+  "end": 18.993,
+  "frase": 6
+ },
+ {
+  "text": "Baja",
+  "start": 19.003,
+  "end": 19.38,
+  "frase": 6
+ },
+ {
+  "text": "el",
+  "start": 19.39,
+  "end": 19.522,
+  "frase": 6
+ },
+ {
+  "text": "ritmo…",
+  "start": 19.532,
+  "end": 19.925,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 19.935,
+  "end": 20.03,
+  "frase": 6
+ },
+ {
+  "text": "controla",
+  "start": 20.04,
+  "end": 20.6,
+  "frase": 6
+ },
+ {
+  "text": "cada",
+  "start": 20.61,
+  "end": 20.855,
+  "frase": 6
+ },
+ {
+  "text": "repetición.",
+  "start": 20.865,
+  "end": 21.57,
+  "frase": 6
+ },
+ {
+  "text": "¿Conoces",
+  "start": 21.81,
+  "end": 22.305,
+  "frase": 7
+ },
+ {
+  "text": "a",
+  "start": 22.315,
+  "end": 22.477,
+  "frase": 7
+ },
+ {
+  "text": "alguno?",
+  "start": 22.487,
+  "end": 22.97,
+  "frase": 7
+ },
+ {
+  "text": "Etiquétalo.",
+  "start": 22.98,
+  "end": 23.74,
+  "frase": 7
+ }
+]

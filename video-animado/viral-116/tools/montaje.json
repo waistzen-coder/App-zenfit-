@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym, número veinticuatro: el que hace las repeticiones a toda velocidad.",
+   "inicio": 0.12,
+   "fin": 5.79
+  },
+  {
+   "n": 2,
+   "texto": "Observen al ejemplar. Coge la mancuerna… y despega.",
+   "inicio": 6.03,
+   "fin": 9.13
+  },
+  {
+   "n": 3,
+   "texto": "¡Veinte en diez segundos! ¡Récord!",
+   "inicio": 9.37,
+   "fin": 11.11
+  },
+  {
+   "n": 4,
+   "texto": "Va tan rápido… que ni se le ven los brazos.",
+   "inicio": 11.35,
+   "fin": 13.94
+  },
+  {
+   "n": 5,
+   "texto": "A su lado, Laura: despacio… y con control.",
+   "inicio": 14.18,
+   "fin": 16.91
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: no es una carrera. Baja el ritmo… y controla cada repetición.",
+   "inicio": 17.15,
+   "fin": 21.57
+  },
+  {
+   "n": 7,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 21.81,
+   "fin": 23.74
+  }
+ ],
+ "duracion": 24.29
+}
