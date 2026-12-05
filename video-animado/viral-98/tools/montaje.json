@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "POV: eres la barra de dominadas del gym.",
+   "inicio": 0.12,
+   "fin": 2.5
+  },
+  {
+   "n": 2,
+   "texto": "Me pusieron aquí para que la gente se colgara… de mí.",
+   "inicio": 2.74,
+   "fin": 5.67
+  },
+  {
+   "n": 3,
+   "texto": "Llega uno. ¡Allá vamos!… Y me cuelga la toalla.",
+   "inicio": 5.91,
+   "fin": 8.57
+  },
+  {
+   "n": 4,
+   "texto": "Luego, otra: la sudadera. Y otro… la mochila.",
+   "inicio": 8.81,
+   "fin": 11.49
+  },
+  {
+   "n": 5,
+   "texto": "Ya no soy una barra. Soy un perchero.",
+   "inicio": 11.73,
+   "fin": 13.87
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: tus cosas, a la taquilla… y la barra, para colgarte tú.",
+   "inicio": 14.11,
+   "fin": 17.9
+  },
+  {
+   "n": 7,
+   "texto": "¿Qué es lo más raro que has visto colgado? Comenta.",
+   "inicio": 18.14,
+   "fin": 20.94
+  }
+ ],
+ "duracion": 21.49
+}

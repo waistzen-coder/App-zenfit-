@@ -1,0 +1,155 @@
+{
+  "duracion": 21.5,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.12,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -14,
+      "que": "pov",
+      "dur": null
+    },
+    {
+      "t": 2.74,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "me pusieron aquí",
+      "dur": null
+    },
+    {
+      "t": 3.8,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "para colgarse",
+      "dur": null
+    },
+    {
+      "t": 5.91,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 11.73,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 14.79,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 6.649,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "¡allá vamos!",
+      "dur": null
+    },
+    {
+      "t": 8.08,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -16,
+      "que": "la toalla",
+      "dur": null
+    },
+    {
+      "t": 9.823,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -16,
+      "que": "la sudadera",
+      "dur": null
+    },
+    {
+      "t": 10.914,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -16,
+      "que": "la mochila contra la barra",
+      "dur": null
+    },
+    {
+      "t": 13.46,
+      "archivo": "assets/sfx/punch.mp3",
+      "db": -15,
+      "que": "perchero",
+      "dur": null
+    },
+    {
+      "t": 15.78,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -15,
+      "que": "se llevan sus cosas",
+      "dur": null
+    },
+    {
+      "t": 17.13,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -14,
+      "que": "se cuelga",
+      "dur": null
+    },
+    {
+      "t": 17.84,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 20.45,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 20.6,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "pov": 0.12,
+    "me": 2.74,
+    "pusieron": 2.871,
+    "para": 3.8,
+    "colgara": 4.81,
+    "llega": 5.91,
+    "uno": 6.338,
+    "alla": 6.649,
+    "y1": 7.323,
+    "me2": 7.421,
+    "cuelga": 7.66,
+    "toalla": 8.08,
+    "luego": 8.81,
+    "otra": 9.285,
+    "sudadera": 9.823,
+    "y2": 10.36,
+    "otro": 10.541,
+    "mochila": 10.914,
+    "ya": 11.73,
+    "soy2": 12.85,
+    "perchero": 13.46,
+    "consejo": 14.11,
+    "tus": 14.79,
+    "taquilla": 15.78,
+    "y3": 16.266,
+    "la7": 16.336,
+    "colgarte": 17.13,
+    "que": 18.14,
+    "comenta": 20.35,
+    "fin": 20.94
+  }
+}

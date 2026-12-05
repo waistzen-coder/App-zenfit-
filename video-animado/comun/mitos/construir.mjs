@@ -376,6 +376,24 @@ export async function construir(RAIZ, EP) {
         const poste = (px) => `<rect x="${px - 14}" y="${y - 34}" width="28" height="${1800 - y + 34}" rx="8" fill="#5B636D"/><rect x="${px - 44}" y="1780" width="88" height="20" rx="6" fill="#3A3F47"/>`;
         return `<g id="o${o.i}">${poste(x - w / 2)}${poste(x + w / 2)}<rect x="${x - w / 2 - 12}" y="${y - 10}" width="${w + 24}" height="20" rx="10" fill="#C4CBD2"/><rect x="${x - w / 2 - 12}" y="${y - 10}" width="${w + 24}" height="7" rx="3" fill="#E5E9EE"/></g>`;
       }
+      case "barravivo": {
+        // barra de dominadas que habla: dos postes, la viga de arriba con la cara (misma cara que el rodillo) y la barra
+        // de agarre debajo (o.y = altura de la barra de agarre, o.w = ancho entre postes)
+        const x = o.x, y = o.y, w = o.w || 560, c = o.color || "#6B7380", cs = "#1F2329";
+        const poste = (px) => `<rect x="${px - 16}" y="${y - 190}" width="32" height="${1800 - y + 190}" rx="8" fill="#5B636D"/><rect x="${px - 48}" y="1780" width="96" height="20" rx="6" fill="#3A3F47"/>`;
+        return `<g id="o${o.i}" opacity="0"><g id="o${o.i}-mov">${poste(x - w / 2)}${poste(x + w / 2)}
+          <rect x="${x - w / 2 - 40}" y="${y - 200}" width="${w + 80}" height="150" rx="22" fill="${c}"/><rect x="${x - w / 2 - 30}" y="${y - 192}" width="${w + 60}" height="14" rx="7" fill="#fff" opacity="0.18"/>
+          <rect x="${x - w / 2 - 14}" y="${y - 10}" width="${w + 28}" height="20" rx="10" fill="#C4CBD2"/><rect x="${x - w / 2 - 14}" y="${y - 10}" width="${w + 28}" height="7" rx="3" fill="#E5E9EE"/>
+          ${[-1, 1].map((k) => `<rect x="${x + k * (w / 2 - 60) - 40}" y="${y - 10}" width="80" height="20" rx="8" fill="#2A2E35"/>`).join("")}
+          <g transform="translate(${x} ${y - 186})"><g id="o${o.i}-pad">
+            <circle cx="-70" cy="44" r="26" fill="#fff"/><circle cx="70" cy="44" r="26" fill="#fff"/>
+            <circle id="o${o.i}-pL" cx="-70" cy="46" r="12" fill="#111317"/><circle id="o${o.i}-pR" cx="70" cy="46" r="12" fill="#111317"/>
+            <rect id="o${o.i}-pa" x="-100" y="16" width="200" height="0" fill="${c}"/>
+            <rect id="o${o.i}-cejaL" x="-96" y="2" width="52" height="11" rx="5" fill="${cs}"/><rect id="o${o.i}-cejaR" x="44" y="2" width="52" height="11" rx="5" fill="${cs}"/>
+            <ellipse id="o${o.i}-boca" cx="0" cy="94" rx="30" ry="4" fill="#0B1533"/>
+          </g></g>
+        </g></g>`;
+      }
       case "cinta": {
         const x = o.x;
         let rayas = "";
@@ -403,6 +421,10 @@ export async function construir(RAIZ, EP) {
           vasoArena: vasoSVG(true),
           // altavoz portátil con asa (se coge como la bolsa: el asa llega a y −40; el cuerpo, de 0 a 130)
           altavoz: `<path d="M-30 0 Q-30 -40 0 -40 Q30 -40 30 0" stroke="#1A1C20" stroke-width="8" fill="none"/><rect x="-60" y="0" width="120" height="130" rx="18" fill="#111317"/><circle cx="0" cy="46" r="30" fill="#2A2E35" stroke="#4B5563" stroke-width="5"/><circle cx="0" cy="46" r="11" fill="#6B7280"/><circle cx="0" cy="102" r="16" fill="#2A2E35" stroke="#4B5563" stroke-width="4"/><rect x="-46" y="8" width="22" height="6" rx="3" fill="#22D3EE"/>`,
+          // ropa colgada de una barra (origen = la barra, en el centro): toalla, sudadera y mochila
+          toallaColgada: `<rect x="-54" y="-6" width="112" height="150" rx="10" fill="#D5DAE0"/><rect x="-62" y="-4" width="124" height="196" rx="12" fill="#F4F6F8" stroke="#C9CED6" stroke-width="4"/><rect x="-62" y="150" width="124" height="16" fill="${o.color || "#1D6BFF"}"/><rect x="-66" y="-18" width="132" height="28" rx="14" fill="#E9ECEF" stroke="#C9CED6" stroke-width="4"/>`,
+          sudaderaColgada: `<rect x="-118" y="6" width="34" height="196" rx="14" fill="${o.colorOscuro || "#6D28D9"}"/><rect x="84" y="6" width="34" height="196" rx="14" fill="${o.colorOscuro || "#6D28D9"}"/><rect x="-96" y="0" width="192" height="220" rx="22" fill="${o.color || "#8B5CF6"}"/><rect x="-54" y="128" width="108" height="56" rx="18" fill="${o.colorOscuro || "#6D28D9"}"/><rect x="-24" y="14" width="6" height="60" rx="3" fill="#F4F6F8"/><rect x="18" y="14" width="6" height="60" rx="3" fill="#F4F6F8"/><rect x="-104" y="-18" width="208" height="30" rx="15" fill="${o.colorOscuro || "#6D28D9"}"/>`,
+          mochilaColgada: `<rect x="-46" y="-18" width="20" height="70" rx="10" fill="#111317"/><rect x="26" y="-18" width="20" height="70" rx="10" fill="#111317"/><rect x="-72" y="34" width="144" height="176" rx="44" fill="${o.color || "#F97316"}"/><rect x="-52" y="118" width="104" height="70" rx="20" fill="${o.colorOscuro || "#C2410C"}"/><path d="M-46 136 H46" stroke="#111317" stroke-width="5" stroke-linecap="round"/><rect x="-60" y="50" width="120" height="10" rx="5" fill="#fff" opacity="0.2"/>`,
           // esterilla de yoga extendida en el suelo (origen abajo en el centro), con el extremo un poco enrollado
           esterillaYoga: `<ellipse cx="0" cy="2" rx="236" ry="7" fill="#000" opacity="0.22"/><rect x="-230" y="-14" width="460" height="14" rx="7" fill="${o.color || "#8B5CF6"}"/><rect x="-224" y="-13" width="448" height="4" rx="2" fill="#fff" opacity="0.28"/><circle cx="222" cy="-17" r="17" fill="${o.color || "#8B5CF6"}"/><circle cx="222" cy="-17" r="8" fill="#000" opacity="0.18"/>`,
           // toalla doblada (origen abajo en el centro), para dejarla en una encimera o un banco

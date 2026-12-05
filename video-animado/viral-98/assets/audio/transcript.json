@@ -1,0 +1,398 @@
+[
+ {
+  "text": "POV:",
+  "start": 0.12,
+  "end": 0.53,
+  "frase": 1
+ },
+ {
+  "text": "eres",
+  "start": 0.54,
+  "end": 0.805,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 0.815,
+  "end": 0.938,
+  "frase": 1
+ },
+ {
+  "text": "barra",
+  "start": 0.948,
+  "end": 1.196,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 1.206,
+  "end": 1.32,
+  "frase": 1
+ },
+ {
+  "text": "dominadas",
+  "start": 1.33,
+  "end": 1.935,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 1.945,
+  "end": 2.163,
+  "frase": 1
+ },
+ {
+  "text": "gym.",
+  "start": 2.173,
+  "end": 2.5,
+  "frase": 1
+ },
+ {
+  "text": "Me",
+  "start": 2.74,
+  "end": 2.861,
+  "frase": 2
+ },
+ {
+  "text": "pusieron",
+  "start": 2.871,
+  "end": 3.388,
+  "frase": 2
+ },
+ {
+  "text": "aquí",
+  "start": 3.398,
+  "end": 3.79,
+  "frase": 2
+ },
+ {
+  "text": "para",
+  "start": 3.8,
+  "end": 4.0,
+  "frase": 2
+ },
+ {
+  "text": "que",
+  "start": 4.01,
+  "end": 4.122,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 4.132,
+  "end": 4.272,
+  "frase": 2
+ },
+ {
+  "text": "gente",
+  "start": 4.282,
+  "end": 4.6,
+  "frase": 2
+ },
+ {
+  "text": "se",
+  "start": 4.61,
+  "end": 4.8,
+  "frase": 2
+ },
+ {
+  "text": "colgara…",
+  "start": 4.81,
+  "end": 5.278,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 5.288,
+  "end": 5.427,
+  "frase": 2
+ },
+ {
+  "text": "mí.",
+  "start": 5.437,
+  "end": 5.67,
+  "frase": 2
+ },
+ {
+  "text": "Llega",
+  "start": 5.91,
+  "end": 6.328,
+  "frase": 3
+ },
+ {
+  "text": "uno.",
+  "start": 6.338,
+  "end": 6.639,
+  "frase": 3
+ },
+ {
+  "text": "¡Allá",
+  "start": 6.649,
+  "end": 6.928,
+  "frase": 3
+ },
+ {
+  "text": "vamos!…",
+  "start": 6.938,
+  "end": 7.313,
+  "frase": 3
+ },
+ {
+  "text": "Y",
+  "start": 7.323,
+  "end": 7.411,
+  "frase": 3
+ },
+ {
+  "text": "me",
+  "start": 7.421,
+  "end": 7.65,
+  "frase": 3
+ },
+ {
+  "text": "cuelga",
+  "start": 7.66,
+  "end": 7.926,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 7.936,
+  "end": 8.07,
+  "frase": 3
+ },
+ {
+  "text": "toalla.",
+  "start": 8.08,
+  "end": 8.57,
+  "frase": 3
+ },
+ {
+  "text": "Luego,",
+  "start": 8.81,
+  "end": 9.275,
+  "frase": 4
+ },
+ {
+  "text": "otra:",
+  "start": 9.285,
+  "end": 9.691,
+  "frase": 4
+ },
+ {
+  "text": "la",
+  "start": 9.701,
+  "end": 9.813,
+  "frase": 4
+ },
+ {
+  "text": "sudadera.",
+  "start": 9.823,
+  "end": 10.35,
+  "frase": 4
+ },
+ {
+  "text": "Y",
+  "start": 10.36,
+  "end": 10.531,
+  "frase": 4
+ },
+ {
+  "text": "otro…",
+  "start": 10.541,
+  "end": 10.777,
+  "frase": 4
+ },
+ {
+  "text": "la",
+  "start": 10.787,
+  "end": 10.904,
+  "frase": 4
+ },
+ {
+  "text": "mochila.",
+  "start": 10.914,
+  "end": 11.49,
+  "frase": 4
+ },
+ {
+  "text": "Ya",
+  "start": 11.73,
+  "end": 11.887,
+  "frase": 5
+ },
+ {
+  "text": "no",
+  "start": 11.897,
+  "end": 12.03,
+  "frase": 5
+ },
+ {
+  "text": "soy",
+  "start": 12.04,
+  "end": 12.386,
+  "frase": 5
+ },
+ {
+  "text": "una",
+  "start": 12.396,
+  "end": 12.608,
+  "frase": 5
+ },
+ {
+  "text": "barra.",
+  "start": 12.618,
+  "end": 12.84,
+  "frase": 5
+ },
+ {
+  "text": "Soy",
+  "start": 12.85,
+  "end": 13.27,
+  "frase": 5
+ },
+ {
+  "text": "un",
+  "start": 13.28,
+  "end": 13.45,
+  "frase": 5
+ },
+ {
+  "text": "perchero.",
+  "start": 13.46,
+  "end": 13.87,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 14.11,
+  "end": 14.78,
+  "frase": 6
+ },
+ {
+  "text": "tus",
+  "start": 14.79,
+  "end": 14.97,
+  "frase": 6
+ },
+ {
+  "text": "cosas,",
+  "start": 14.98,
+  "end": 15.518,
+  "frase": 6
+ },
+ {
+  "text": "a",
+  "start": 15.528,
+  "end": 15.595,
+  "frase": 6
+ },
+ {
+  "text": "la",
+  "start": 15.605,
+  "end": 15.77,
+  "frase": 6
+ },
+ {
+  "text": "taquilla…",
+  "start": 15.78,
+  "end": 16.256,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 16.266,
+  "end": 16.326,
+  "frase": 6
+ },
+ {
+  "text": "la",
+  "start": 16.336,
+  "end": 16.443,
+  "frase": 6
+ },
+ {
+  "text": "barra,",
+  "start": 16.453,
+  "end": 16.9,
+  "frase": 6
+ },
+ {
+  "text": "para",
+  "start": 16.91,
+  "end": 17.12,
+  "frase": 6
+ },
+ {
+  "text": "colgarte",
+  "start": 17.13,
+  "end": 17.69,
+  "frase": 6
+ },
+ {
+  "text": "tú.",
+  "start": 17.7,
+  "end": 17.9,
+  "frase": 6
+ },
+ {
+  "text": "¿Qué",
+  "start": 18.14,
+  "end": 18.259,
+  "frase": 7
+ },
+ {
+  "text": "es",
+  "start": 18.269,
+  "end": 18.378,
+  "frase": 7
+ },
+ {
+  "text": "lo",
+  "start": 18.388,
+  "end": 18.522,
+  "frase": 7
+ },
+ {
+  "text": "más",
+  "start": 18.532,
+  "end": 18.775,
+  "frase": 7
+ },
+ {
+  "text": "raro",
+  "start": 18.785,
+  "end": 19.09,
+  "frase": 7
+ },
+ {
+  "text": "que",
+  "start": 19.1,
+  "end": 19.233,
+  "frase": 7
+ },
+ {
+  "text": "has",
+  "start": 19.243,
+  "end": 19.364,
+  "frase": 7
+ },
+ {
+  "text": "visto",
+  "start": 19.374,
+  "end": 19.72,
+  "frase": 7
+ },
+ {
+  "text": "colgado?",
+  "start": 19.73,
+  "end": 20.34,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 20.35,
+  "end": 20.94,
+  "frase": 7
+ }
+]
