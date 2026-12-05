@@ -1,0 +1,35 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Que por qué me apelmazo? Por la humedad.",
+   "inicio": 0.12,
+   "fin": 2.05
+  },
+  {
+   "n": 2,
+   "texto": "Si me dejas abierta… o metes la cuchara mojada… me hago piedra.",
+   "inicio": 2.29,
+   "fin": 5.74
+  },
+  {
+   "n": 3,
+   "texto": "Truco: cierra bien la tapa, cuchara seca… y guárdame en un sitio fresco y seco.",
+   "inicio": 5.98,
+   "fin": 10.365
+  },
+  {
+   "n": 4,
+   "texto": "¿Ya tengo grumos? Deshazlos con la cuchara… y mira la fecha de la etiqueta.",
+   "inicio": 10.605,
+   "fin": 14.655
+  },
+  {
+   "n": 5,
+   "texto": "¿Otra duda? Comenta.",
+   "inicio": 14.895,
+   "fin": 16.122
+  }
+ ],
+ "duracion": 16.672
+}

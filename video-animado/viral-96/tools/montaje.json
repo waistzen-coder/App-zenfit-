@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym, número veinte: el que pone su música sin cascos.",
+   "inicio": 0.12,
+   "fin": 4.624
+  },
+  {
+   "n": 2,
+   "texto": "Observen al ejemplar. Saca el móvil… y le da al play.",
+   "inicio": 4.864,
+   "fin": 8.144
+  },
+  {
+   "n": 3,
+   "texto": "Todo el gimnasio escucha su lista.",
+   "inicio": 8.384,
+   "fin": 10.584
+  },
+  {
+   "n": 4,
+   "texto": "Si él entrena pierna… todos entrenan pierna.",
+   "inicio": 10.824,
+   "fin": 13.564
+  },
+  {
+   "n": 5,
+   "texto": "¡Esta canción es un temazo!",
+   "inicio": 13.804,
+   "fin": 15.586
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: trae tus cascos… y deja que cada uno elija su música.",
+   "inicio": 15.826,
+   "fin": 19.796
+  },
+  {
+   "n": 7,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 20.036,
+   "fin": 21.966
+  }
+ ],
+ "duracion": 22.516
+}

@@ -401,6 +401,8 @@ export async function construir(RAIZ, EP) {
           bascula: `<rect x="-100" y="-62" width="200" height="14" rx="7" fill="#C9CDD3"/><rect x="-92" y="-50" width="184" height="50" rx="12" fill="#F4F5F7" stroke="#C9CDD3" stroke-width="4"/><rect x="-42" y="-42" width="84" height="34" rx="6" fill="#1B2430"/><path d="M-14 -36 H6 V-25 H-8 M6 -25 V-14 H-14" stroke="#3CFF8F" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="-15" r="3" fill="#3CFF8F"/>`,
           vaso: vasoSVG(false),
           vasoArena: vasoSVG(true),
+          // altavoz portátil con asa (se coge como la bolsa: el asa llega a y −40; el cuerpo, de 0 a 130)
+          altavoz: `<path d="M-30 0 Q-30 -40 0 -40 Q30 -40 30 0" stroke="#1A1C20" stroke-width="8" fill="none"/><rect x="-60" y="0" width="120" height="130" rx="18" fill="#111317"/><circle cx="0" cy="46" r="30" fill="#2A2E35" stroke="#4B5563" stroke-width="5"/><circle cx="0" cy="46" r="11" fill="#6B7280"/><circle cx="0" cy="102" r="16" fill="#2A2E35" stroke="#4B5563" stroke-width="4"/><rect x="-46" y="8" width="22" height="6" rx="3" fill="#22D3EE"/>`,
           // esterilla de yoga extendida en el suelo (origen abajo en el centro), con el extremo un poco enrollado
           esterillaYoga: `<ellipse cx="0" cy="2" rx="236" ry="7" fill="#000" opacity="0.22"/><rect x="-230" y="-14" width="460" height="14" rx="7" fill="${o.color || "#8B5CF6"}"/><rect x="-224" y="-13" width="448" height="4" rx="2" fill="#fff" opacity="0.28"/><circle cx="222" cy="-17" r="17" fill="${o.color || "#8B5CF6"}"/><circle cx="222" cy="-17" r="8" fill="#000" opacity="0.18"/>`,
           // toalla doblada (origen abajo en el centro), para dejarla en una encimera o un banco

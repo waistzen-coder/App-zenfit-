@@ -1,0 +1,314 @@
+[
+ {
+  "text": "¿Que",
+  "start": 0.12,
+  "end": 0.25,
+  "frase": 1
+ },
+ {
+  "text": "por",
+  "start": 0.26,
+  "end": 0.43,
+  "frase": 1
+ },
+ {
+  "text": "qué",
+  "start": 0.44,
+  "end": 0.5,
+  "frase": 1
+ },
+ {
+  "text": "me",
+  "start": 0.51,
+  "end": 0.637,
+  "frase": 1
+ },
+ {
+  "text": "apelmazo?",
+  "start": 0.647,
+  "end": 1.35,
+  "frase": 1
+ },
+ {
+  "text": "Por",
+  "start": 1.36,
+  "end": 1.454,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 1.464,
+  "end": 1.645,
+  "frase": 1
+ },
+ {
+  "text": "humedad.",
+  "start": 1.655,
+  "end": 2.05,
+  "frase": 1
+ },
+ {
+  "text": "Si",
+  "start": 2.29,
+  "end": 2.449,
+  "frase": 2
+ },
+ {
+  "text": "me",
+  "start": 2.459,
+  "end": 2.6,
+  "frase": 2
+ },
+ {
+  "text": "dejas",
+  "start": 2.61,
+  "end": 3.042,
+  "frase": 2
+ },
+ {
+  "text": "abierta…",
+  "start": 3.052,
+  "end": 3.606,
+  "frase": 2
+ },
+ {
+  "text": "o",
+  "start": 3.616,
+  "end": 3.676,
+  "frase": 2
+ },
+ {
+  "text": "metes",
+  "start": 3.686,
+  "end": 4.032,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 4.042,
+  "end": 4.17,
+  "frase": 2
+ },
+ {
+  "text": "cuchara",
+  "start": 4.18,
+  "end": 4.486,
+  "frase": 2
+ },
+ {
+  "text": "mojada…",
+  "start": 4.496,
+  "end": 4.893,
+  "frase": 2
+ },
+ {
+  "text": "me",
+  "start": 4.903,
+  "end": 5.1,
+  "frase": 2
+ },
+ {
+  "text": "hago",
+  "start": 5.11,
+  "end": 5.33,
+  "frase": 2
+ },
+ {
+  "text": "piedra.",
+  "start": 5.34,
+  "end": 5.74,
+  "frase": 2
+ },
+ {
+  "text": "Truco:",
+  "start": 5.98,
+  "end": 6.37,
+  "frase": 3
+ },
+ {
+  "text": "cierra",
+  "start": 6.38,
+  "end": 6.691,
+  "frase": 3
+ },
+ {
+  "text": "bien",
+  "start": 6.701,
+  "end": 6.889,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 6.899,
+  "end": 7.03,
+  "frase": 3
+ },
+ {
+  "text": "tapa,",
+  "start": 7.04,
+  "end": 7.58,
+  "frase": 3
+ },
+ {
+  "text": "cuchara",
+  "start": 7.59,
+  "end": 7.96,
+  "frase": 3
+ },
+ {
+  "text": "seca…",
+  "start": 7.97,
+  "end": 8.47,
+  "frase": 3
+ },
+ {
+  "text": "y",
+  "start": 8.48,
+  "end": 8.55,
+  "frase": 3
+ },
+ {
+  "text": "guárdame",
+  "start": 8.56,
+  "end": 9.046,
+  "frase": 3
+ },
+ {
+  "text": "en",
+  "start": 9.056,
+  "end": 9.163,
+  "frase": 3
+ },
+ {
+  "text": "un",
+  "start": 9.173,
+  "end": 9.27,
+  "frase": 3
+ },
+ {
+  "text": "sitio",
+  "start": 9.28,
+  "end": 9.57,
+  "frase": 3
+ },
+ {
+  "text": "fresco",
+  "start": 9.58,
+  "end": 9.84,
+  "frase": 3
+ },
+ {
+  "text": "y",
+  "start": 9.85,
+  "end": 9.95,
+  "frase": 3
+ },
+ {
+  "text": "seco.",
+  "start": 9.96,
+  "end": 10.365,
+  "frase": 3
+ },
+ {
+  "text": "¿Ya",
+  "start": 10.605,
+  "end": 10.79,
+  "frase": 4
+ },
+ {
+  "text": "tengo",
+  "start": 10.8,
+  "end": 11.129,
+  "frase": 4
+ },
+ {
+  "text": "grumos?",
+  "start": 11.139,
+  "end": 11.57,
+  "frase": 4
+ },
+ {
+  "text": "Deshazlos",
+  "start": 11.58,
+  "end": 12.126,
+  "frase": 4
+ },
+ {
+  "text": "con",
+  "start": 12.136,
+  "end": 12.353,
+  "frase": 4
+ },
+ {
+  "text": "la",
+  "start": 12.363,
+  "end": 12.54,
+  "frase": 4
+ },
+ {
+  "text": "cuchara…",
+  "start": 12.55,
+  "end": 13.12,
+  "frase": 4
+ },
+ {
+  "text": "y",
+  "start": 13.13,
+  "end": 13.224,
+  "frase": 4
+ },
+ {
+  "text": "mira",
+  "start": 13.234,
+  "end": 13.462,
+  "frase": 4
+ },
+ {
+  "text": "la",
+  "start": 13.472,
+  "end": 13.59,
+  "frase": 4
+ },
+ {
+  "text": "fecha",
+  "start": 13.6,
+  "end": 13.898,
+  "frase": 4
+ },
+ {
+  "text": "de",
+  "start": 13.908,
+  "end": 14.016,
+  "frase": 4
+ },
+ {
+  "text": "la",
+  "start": 14.026,
+  "end": 14.19,
+  "frase": 4
+ },
+ {
+  "text": "etiqueta.",
+  "start": 14.2,
+  "end": 14.655,
+  "frase": 4
+ },
+ {
+  "text": "¿Otra",
+  "start": 14.895,
+  "end": 15.162,
+  "frase": 5
+ },
+ {
+  "text": "duda?",
+  "start": 15.172,
+  "end": 15.51,
+  "frase": 5
+ },
+ {
+  "text": "Comenta.",
+  "start": 15.52,
+  "end": 16.122,
+  "frase": 5
+ }
+]

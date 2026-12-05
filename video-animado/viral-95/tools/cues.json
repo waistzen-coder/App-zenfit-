@@ -1,0 +1,143 @@
+{
+  "duracion": 16.666666666666668,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.655,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -17,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 1.705,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "gotas",
+      "dur": null
+    },
+    {
+      "t": 3.052,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "tapa abierta",
+      "dur": null
+    },
+    {
+      "t": 4.18,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "cuchara mojada",
+      "dur": null
+    },
+    {
+      "t": 5.39,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -12,
+      "que": "piedra",
+      "dur": null
+    },
+    {
+      "t": 6.08,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "tarjeta",
+      "dur": null
+    },
+    {
+      "t": 6.38,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila tapa",
+      "dur": null
+    },
+    {
+      "t": 7.59,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila cuchara",
+      "dur": null
+    },
+    {
+      "t": 9.58,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "fila fresco y seco",
+      "dur": null
+    },
+    {
+      "t": 10.605,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 11.139,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "grumos",
+      "dur": null
+    },
+    {
+      "t": 11.58,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "deshazlos",
+      "dur": null
+    },
+    {
+      "t": 13.6,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fecha",
+      "dur": null
+    },
+    {
+      "t": 14.595,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 15.62,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 15.77,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "apelmazo": 0.647,
+    "humedad": 1.655,
+    "dejas": 2.61,
+    "abierta": 3.052,
+    "cuchara1": 4.18,
+    "mojada": 4.496,
+    "piedra": 5.34,
+    "truco": 5.98,
+    "cierra": 6.38,
+    "cuchara2": 7.59,
+    "fresco": 9.58,
+    "ya": 10.605,
+    "grumos": 11.139,
+    "deshazlos": 11.58,
+    "fecha": 13.6,
+    "otra": 14.895,
+    "comenta": 15.52,
+    "fin": 16.122
+  }
+}

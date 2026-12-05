@@ -102,8 +102,13 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 92 | viral-92 | Tipos de gente del gym · Nº 19: el que calienta tanto que no le da tiempo a entrenar | tipos de gente + documental | hecho |
 | 93 | viral-93 | POV: eres el rodillo de espuma (todos te miran, nadie te usa) | objeto que habla | hecho |
 | 94 | viral-94 | Expectativa vs realidad: tu primera clase de yoga | expectativa/realidad | hecho |
-| 95 | viral-95 | La creatina responde: «¿Por qué se me apelmaza?» | responder comentarios (ejemplo del 90) | en curso |
-| 96 | viral-96 | Tipos de gente del gym · Nº 20: el que pone su música sin cascos | tipos de gente + documental | en curso |
+| 95 | viral-95 | La creatina responde: «¿Por qué se me apelmaza?» | responder comentarios (ejemplo del 90) | hecho |
+| 96 | viral-96 | Tipos de gente del gym · Nº 20: el que pone su música sin cascos | tipos de gente + documental | hecho |
+| 97 | viral-97 | El Armario · cap. 19: el flaco se apunta a la fiesta | microdrama (lo pidió la llamada del cap. 18) | en curso |
+| 98 | viral-98 | POV: eres la barra de dominadas (solo te usan de percha) | objeto que habla | pendiente |
+| 99 | viral-99 | Expectativa vs realidad: aguantar un minuto de plancha | expectativa/realidad | pendiente |
+| 100 | viral-100 | La creatina responde: «¿Cuánto me dura un bote?» | responder comentarios (ejemplo del 95) | pendiente |
+| 101 | viral-101 | Tipos de gente del gym · Nº 21: el que cuenta las repeticiones en voz alta | tipos de gente + documental | pendiente |
 
 ## Reglas que no cambian
 
