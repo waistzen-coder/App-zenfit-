@@ -64,6 +64,8 @@
       agacha: resolver(a.agacha),
       barraFija: a.barraFija ?? null,
       colgado: rangos(a.colgado),
+      descalzoL: rangos(a.descalzoL), // sin la chancla de ese pie (con «chanclas» en la ropa)
+      descalzoR: rangos(a.descalzoR),
     };
     for (const [k, v] of Object.entries(ACT[id])) if (Array.isArray(v) && v.some((q) => q[0] == null || Number.isNaN(q[0]))) throw new Error(`actor ${id}: momento raro en ${k}`);
   }
@@ -157,6 +159,7 @@
     if (o.tipo === "comba") r.vueltasK = resolver(o.vueltas || [[0, 0]]);
     if (o.tipo === "candado") Object.assign(r, { combos: resolver(o.combos || [[0, "000"]]), abre: o.abre == null ? 1e9 : tkx(o.abre) });
     if (o.tipo === "mancuernavivo" || o.tipo === "esterilla" || o.tipo === "candado" || o.tipo === "rodillo" || o.tipo === "barravivo" || o.tipo === "toallaviva" || o.tipo === "fitball" || o.tipo === "combaviva") Object.assign(r, { xk: resolver(o.xk), yk: resolver(o.yk), rotK: resolver(o.rot), temblorK: resolver(o.temblor) });
+    if (o.tipo === "prop" && !o.quien) Object.assign(r, { xk: resolver(o.xk), yk: resolver(o.yk), rotK: Array.isArray(o.rot) ? resolver(o.rot) : [] });
     if (o.tipo === "calendario") r.dias = resolver(o.dias);
     if (o.nivel) r.nivelK = resolver(o.nivel);
     if (o.alba) r.albaK = resolver(o.alba);
@@ -225,6 +228,11 @@
         H[id] = dibujarPJ(id, st, t);
       }
       H[id].st = st;
+      for (const lado of ["L", "R"]) {
+        if (!ACT[id]["descalzo" + lado].length) continue;
+        const ch = document.getElementById(`${id}-chan${lado}`);
+        if (ch) ch.setAttribute("opacity", dentro(ACT[id]["descalzo" + lado], t) ? 0 : 1);
+      }
     }
     // la puerta se abre cuando alguien pasa por ella
     let abre = 0;
@@ -375,7 +383,7 @@
       } else if (o.tipo === "prop" && !o.quien) {
         // prop suelto en el mundo (x, y, s), p. ej. la maleta en el suelo
         setOp(g.root, t >= o.t0 && t < o.t1 ? 1 : 0);
-        g.root.setAttribute("transform", `translate(${o.x} ${o.y}) scale(${o.s ?? 1})`);
+        g.root.setAttribute("transform", `translate(${f2(o.x + Kd(t, o.xk, 0))} ${f2(o.y + Kd(t, o.yk, 0))}) rotate(${f2(Kd(t, o.rotK, 0))}) scale(${o.s ?? 1})`);
       } else if (o.tipo === "prop") {
         const h = H[o.quien];
         const on = t >= o.t0 && t < o.t1 && !h.st.oculto;

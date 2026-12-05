@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym, número veintisiete: el que entrena en chanclas.",
+   "inicio": 0.12,
+   "fin": 4.378
+  },
+  {
+   "n": 2,
+   "texto": "Observen al ejemplar. Entra en la sala… chap, chap, chap.",
+   "inicio": 4.618,
+   "fin": 7.968
+  },
+  {
+   "n": 3,
+   "texto": "Coge la comba, empieza a saltar… y la chancla sale volando.",
+   "inicio": 8.208,
+   "fin": 11.768
+  },
+  {
+   "n": 4,
+   "texto": "¿Esto es tuyo?",
+   "inicio": 12.008,
+   "fin": 12.938
+  },
+  {
+   "n": 5,
+   "texto": "¡Son mis chanclas de la suerte!",
+   "inicio": 13.178,
+   "fin": 14.875
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: entrena con zapatillas cerradas… y bien atadas.",
+   "inicio": 15.115,
+   "fin": 18.647
+  },
+  {
+   "n": 7,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 18.887,
+   "fin": 20.817
+  }
+ ],
+ "duracion": 21.367
+}
