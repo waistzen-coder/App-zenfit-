@@ -1,0 +1,53 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Y si se me olvida? ¡Tengo tres trucos!",
+   "inicio": 0.12,
+   "fin": 2.287
+  },
+  {
+   "n": 2,
+   "texto": "Uno: déjame a la vista… al lado de tu taza del desayuno.",
+   "inicio": 2.527,
+   "fin": 5.497
+  },
+  {
+   "n": 3,
+   "texto": "Dos: tómame siempre con la misma comida.",
+   "inicio": 5.737,
+   "fin": 7.883
+  },
+  {
+   "n": 4,
+   "texto": "Tres: ponte una alarma en el móvil.",
+   "inicio": 8.123,
+   "fin": 9.933
+  },
+  {
+   "n": 5,
+   "texto": "¿Y si aun así se me olvida?",
+   "inicio": 10.173,
+   "fin": 11.743
+  },
+  {
+   "n": 6,
+   "texto": "Al día siguiente, tus tres gramos… como siempre.",
+   "inicio": 11.983,
+   "fin": 14.597
+  },
+  {
+   "n": 7,
+   "texto": "Lo que cuenta: tres gramos cada día.",
+   "inicio": 14.837,
+   "fin": 17.027
+  },
+  {
+   "n": 8,
+   "texto": "¿Otra duda? Comenta.",
+   "inicio": 17.267,
+   "fin": 18.495
+  }
+ ],
+ "duracion": 19.045
+}

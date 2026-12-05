@@ -1,0 +1,356 @@
+[
+ {
+  "text": "¿Y",
+  "start": 0.12,
+  "end": 0.18,
+  "frase": 1
+ },
+ {
+  "text": "si",
+  "start": 0.19,
+  "end": 0.32,
+  "frase": 1
+ },
+ {
+  "text": "se",
+  "start": 0.33,
+  "end": 0.498,
+  "frase": 1
+ },
+ {
+  "text": "me",
+  "start": 0.508,
+  "end": 0.727,
+  "frase": 1
+ },
+ {
+  "text": "olvida?",
+  "start": 0.737,
+  "end": 1.21,
+  "frase": 1
+ },
+ {
+  "text": "¡Tengo",
+  "start": 1.22,
+  "end": 1.53,
+  "frase": 1
+ },
+ {
+  "text": "tres",
+  "start": 1.54,
+  "end": 1.79,
+  "frase": 1
+ },
+ {
+  "text": "trucos!",
+  "start": 1.8,
+  "end": 2.287,
+  "frase": 1
+ },
+ {
+  "text": "Uno:",
+  "start": 2.527,
+  "end": 2.878,
+  "frase": 2
+ },
+ {
+  "text": "déjame",
+  "start": 2.888,
+  "end": 3.302,
+  "frase": 2
+ },
+ {
+  "text": "a",
+  "start": 3.312,
+  "end": 3.372,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 3.382,
+  "end": 3.478,
+  "frase": 2
+ },
+ {
+  "text": "vista…",
+  "start": 3.488,
+  "end": 3.88,
+  "frase": 2
+ },
+ {
+  "text": "al",
+  "start": 3.89,
+  "end": 3.976,
+  "frase": 2
+ },
+ {
+  "text": "lado",
+  "start": 3.986,
+  "end": 4.223,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 4.233,
+  "end": 4.37,
+  "frase": 2
+ },
+ {
+  "text": "tu",
+  "start": 4.38,
+  "end": 4.52,
+  "frase": 2
+ },
+ {
+  "text": "taza",
+  "start": 4.53,
+  "end": 4.778,
+  "frase": 2
+ },
+ {
+  "text": "del",
+  "start": 4.788,
+  "end": 4.915,
+  "frase": 2
+ },
+ {
+  "text": "desayuno.",
+  "start": 4.925,
+  "end": 5.497,
+  "frase": 2
+ },
+ {
+  "text": "Dos:",
+  "start": 5.737,
+  "end": 6.03,
+  "frase": 3
+ },
+ {
+  "text": "tómame",
+  "start": 6.04,
+  "end": 6.34,
+  "frase": 3
+ },
+ {
+  "text": "siempre",
+  "start": 6.35,
+  "end": 6.8,
+  "frase": 3
+ },
+ {
+  "text": "con",
+  "start": 6.81,
+  "end": 6.935,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 6.945,
+  "end": 7.047,
+  "frase": 3
+ },
+ {
+  "text": "misma",
+  "start": 7.057,
+  "end": 7.39,
+  "frase": 3
+ },
+ {
+  "text": "comida.",
+  "start": 7.4,
+  "end": 7.883,
+  "frase": 3
+ },
+ {
+  "text": "Tres:",
+  "start": 8.123,
+  "end": 8.52,
+  "frase": 4
+ },
+ {
+  "text": "ponte",
+  "start": 8.53,
+  "end": 8.855,
+  "frase": 4
+ },
+ {
+  "text": "una",
+  "start": 8.865,
+  "end": 9.077,
+  "frase": 4
+ },
+ {
+  "text": "alarma",
+  "start": 9.087,
+  "end": 9.426,
+  "frase": 4
+ },
+ {
+  "text": "en",
+  "start": 9.436,
+  "end": 9.529,
+  "frase": 4
+ },
+ {
+  "text": "el",
+  "start": 9.539,
+  "end": 9.632,
+  "frase": 4
+ },
+ {
+  "text": "móvil.",
+  "start": 9.642,
+  "end": 9.933,
+  "frase": 4
+ },
+ {
+  "text": "¿Y",
+  "start": 10.173,
+  "end": 10.233,
+  "frase": 5
+ },
+ {
+  "text": "si",
+  "start": 10.243,
+  "end": 10.454,
+  "frase": 5
+ },
+ {
+  "text": "aun",
+  "start": 10.464,
+  "end": 10.652,
+  "frase": 5
+ },
+ {
+  "text": "así",
+  "start": 10.662,
+  "end": 10.91,
+  "frase": 5
+ },
+ {
+  "text": "se",
+  "start": 10.92,
+  "end": 11.079,
+  "frase": 5
+ },
+ {
+  "text": "me",
+  "start": 11.089,
+  "end": 11.292,
+  "frase": 5
+ },
+ {
+  "text": "olvida?",
+  "start": 11.302,
+  "end": 11.743,
+  "frase": 5
+ },
+ {
+  "text": "Al",
+  "start": 11.983,
+  "end": 12.098,
+  "frase": 6
+ },
+ {
+  "text": "día",
+  "start": 12.108,
+  "end": 12.27,
+  "frase": 6
+ },
+ {
+  "text": "siguiente,",
+  "start": 12.28,
+  "end": 12.99,
+  "frase": 6
+ },
+ {
+  "text": "tus",
+  "start": 13.0,
+  "end": 13.175,
+  "frase": 6
+ },
+ {
+  "text": "tres",
+  "start": 13.185,
+  "end": 13.463,
+  "frase": 6
+ },
+ {
+  "text": "gramos…",
+  "start": 13.473,
+  "end": 13.874,
+  "frase": 6
+ },
+ {
+  "text": "como",
+  "start": 13.884,
+  "end": 14.09,
+  "frase": 6
+ },
+ {
+  "text": "siempre.",
+  "start": 14.1,
+  "end": 14.597,
+  "frase": 6
+ },
+ {
+  "text": "Lo",
+  "start": 14.837,
+  "end": 14.95,
+  "frase": 7
+ },
+ {
+  "text": "que",
+  "start": 14.96,
+  "end": 15.11,
+  "frase": 7
+ },
+ {
+  "text": "cuenta:",
+  "start": 15.12,
+  "end": 15.68,
+  "frase": 7
+ },
+ {
+  "text": "tres",
+  "start": 15.69,
+  "end": 15.938,
+  "frase": 7
+ },
+ {
+  "text": "gramos",
+  "start": 15.948,
+  "end": 16.352,
+  "frase": 7
+ },
+ {
+  "text": "cada",
+  "start": 16.362,
+  "end": 16.688,
+  "frase": 7
+ },
+ {
+  "text": "día.",
+  "start": 16.698,
+  "end": 17.027,
+  "frase": 7
+ },
+ {
+  "text": "¿Otra",
+  "start": 17.267,
+  "end": 17.548,
+  "frase": 8
+ },
+ {
+  "text": "duda?",
+  "start": 17.558,
+  "end": 17.88,
+  "frase": 8
+ },
+ {
+  "text": "Comenta.",
+  "start": 17.89,
+  "end": 18.495,
+  "frase": 8
+ }
+]

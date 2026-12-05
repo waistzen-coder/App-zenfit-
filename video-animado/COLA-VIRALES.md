@@ -142,7 +142,7 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 132 | viral-132 | El Armario · cap. 26: ¡la mudanza! | microdrama (lo pidió la llamada del cap. 25) | hecho |
 | 133 | viral-133 | POV: eres el disco de 20 kg (nadie te devuelve a tu sitio) | objeto que habla | hecho |
 | 134 | viral-134 | Expectativa vs realidad: tu primera clase de boxeo | expectativa/realidad | hecho |
-| 135 | viral-135 | La creatina responde: «¿Y si se me olvida?» (tres trucos para no olvidarla) | responder comentarios (ejemplo del 130) | en curso |
+| 135 | viral-135 | La creatina responde: «¿Y si se me olvida?» (tres trucos para no olvidarla) | responder comentarios (ejemplo del 130) | hecho |
 | 136 | viral-136 | Tipos de gente del gym · Nº 28: el que cambia de rutina cada semana | tipos de gente + documental | en curso |
 | 137 | viral-137 | El Armario · cap. 27: ¡llega un vecino! | microdrama (lo pidió la llamada del cap. 26) | pendiente |
 
