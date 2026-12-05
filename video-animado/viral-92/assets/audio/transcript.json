@@ -1,0 +1,344 @@
+[
+ {
+  "text": "Tipos",
+  "start": 0.12,
+  "end": 0.459,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.469,
+  "end": 0.583,
+  "frase": 1
+ },
+ {
+  "text": "gente",
+  "start": 0.593,
+  "end": 0.903,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 0.913,
+  "end": 1.086,
+  "frase": 1
+ },
+ {
+  "text": "gym,",
+  "start": 1.096,
+  "end": 1.504,
+  "frase": 1
+ },
+ {
+  "text": "número",
+  "start": 1.514,
+  "end": 1.874,
+  "frase": 1
+ },
+ {
+  "text": "diecinueve:",
+  "start": 1.884,
+  "end": 2.89,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 2.9,
+  "end": 3.03,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 3.04,
+  "end": 3.18,
+  "frase": 1
+ },
+ {
+  "text": "calienta…",
+  "start": 3.19,
+  "end": 3.815,
+  "frase": 1
+ },
+ {
+  "text": "y",
+  "start": 3.825,
+  "end": 3.93,
+  "frase": 1
+ },
+ {
+  "text": "calienta…",
+  "start": 3.94,
+  "end": 4.5,
+  "frase": 1
+ },
+ {
+  "text": "y",
+  "start": 4.51,
+  "end": 4.58,
+  "frase": 1
+ },
+ {
+  "text": "calienta.",
+  "start": 4.59,
+  "end": 5.21,
+  "frase": 1
+ },
+ {
+  "text": "Observen",
+  "start": 5.45,
+  "end": 5.933,
+  "frase": 2
+ },
+ {
+  "text": "al",
+  "start": 5.943,
+  "end": 6.061,
+  "frase": 2
+ },
+ {
+  "text": "ejemplar.",
+  "start": 6.071,
+  "end": 6.566,
+  "frase": 2
+ },
+ {
+  "text": "Primero,",
+  "start": 6.576,
+  "end": 7.246,
+  "frase": 2
+ },
+ {
+  "text": "estiramientos.",
+  "start": 7.256,
+  "end": 8.17,
+  "frase": 2
+ },
+ {
+  "text": "Luego,",
+  "start": 8.41,
+  "end": 8.879,
+  "frase": 3
+ },
+ {
+  "text": "rotaciones",
+  "start": 8.889,
+  "end": 9.541,
+  "frase": 3
+ },
+ {
+  "text": "de",
+  "start": 9.551,
+  "end": 9.656,
+  "frase": 3
+ },
+ {
+  "text": "brazos.",
+  "start": 9.666,
+  "end": 10.161,
+  "frase": 3
+ },
+ {
+  "text": "Más",
+  "start": 10.171,
+  "end": 10.463,
+  "frase": 3
+ },
+ {
+  "text": "rotaciones.",
+  "start": 10.473,
+  "end": 11.3,
+  "frase": 3
+ },
+ {
+  "text": "Veinte",
+  "start": 11.54,
+  "end": 11.961,
+  "frase": 4
+ },
+ {
+  "text": "minutos",
+  "start": 11.971,
+  "end": 12.482,
+  "frase": 4
+ },
+ {
+  "text": "después…",
+  "start": 12.492,
+  "end": 13.12,
+  "frase": 4
+ },
+ {
+  "text": "sigue",
+  "start": 13.13,
+  "end": 13.48,
+  "frase": 4
+ },
+ {
+  "text": "calentando.",
+  "start": 13.49,
+  "end": 14.26,
+  "frase": 4
+ },
+ {
+  "text": "Cuarenta",
+  "start": 14.5,
+  "end": 14.984,
+  "frase": 5
+ },
+ {
+  "text": "minutos",
+  "start": 14.994,
+  "end": 15.471,
+  "frase": 5
+ },
+ {
+  "text": "después…",
+  "start": 15.481,
+  "end": 16.12,
+  "frase": 5
+ },
+ {
+  "text": "se",
+  "start": 16.13,
+  "end": 16.289,
+  "frase": 5
+ },
+ {
+  "text": "va",
+  "start": 16.299,
+  "end": 16.475,
+  "frase": 5
+ },
+ {
+  "text": "a",
+  "start": 16.485,
+  "end": 16.58,
+  "frase": 5
+ },
+ {
+  "text": "casa.",
+  "start": 16.59,
+  "end": 17.06,
+  "frase": 5
+ },
+ {
+  "text": "¡Uf,",
+  "start": 17.3,
+  "end": 17.58,
+  "frase": 6
+ },
+ {
+  "text": "qué",
+  "start": 17.59,
+  "end": 17.697,
+  "frase": 6
+ },
+ {
+  "text": "buen",
+  "start": 17.707,
+  "end": 17.962,
+  "frase": 6
+ },
+ {
+  "text": "entreno!",
+  "start": 17.972,
+  "end": 18.57,
+  "frase": 6
+ },
+ {
+  "text": "Consejo:",
+  "start": 18.81,
+  "end": 19.45,
+  "frase": 7
+ },
+ {
+  "text": "calienta",
+  "start": 19.46,
+  "end": 19.917,
+  "frase": 7
+ },
+ {
+  "text": "unos",
+  "start": 19.927,
+  "end": 20.148,
+  "frase": 7
+ },
+ {
+  "text": "minutos,",
+  "start": 20.158,
+  "end": 20.83,
+  "frase": 7
+ },
+ {
+  "text": "sube",
+  "start": 20.84,
+  "end": 21.15,
+  "frase": 7
+ },
+ {
+  "text": "poco",
+  "start": 21.16,
+  "end": 21.42,
+  "frase": 7
+ },
+ {
+  "text": "a",
+  "start": 21.43,
+  "end": 21.53,
+  "frase": 7
+ },
+ {
+  "text": "poco…",
+  "start": 21.54,
+  "end": 21.86,
+  "frase": 7
+ },
+ {
+  "text": "y",
+  "start": 21.87,
+  "end": 21.991,
+  "frase": 7
+ },
+ {
+  "text": "a",
+  "start": 22.001,
+  "end": 22.09,
+  "frase": 7
+ },
+ {
+  "text": "tu",
+  "start": 22.1,
+  "end": 22.219,
+  "frase": 7
+ },
+ {
+  "text": "rutina.",
+  "start": 22.229,
+  "end": 22.76,
+  "frase": 7
+ },
+ {
+  "text": "¿Conoces",
+  "start": 23.0,
+  "end": 23.495,
+  "frase": 8
+ },
+ {
+  "text": "a",
+  "start": 23.505,
+  "end": 23.667,
+  "frase": 8
+ },
+ {
+  "text": "alguno?",
+  "start": 23.677,
+  "end": 24.16,
+  "frase": 8
+ },
+ {
+  "text": "Etiquétalo.",
+  "start": 24.17,
+  "end": 24.93,
+  "frase": 8
+ }
+]
