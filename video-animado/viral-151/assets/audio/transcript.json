@@ -1,0 +1,422 @@
+[
+ {
+  "text": "Tipos",
+  "start": 0.12,
+  "end": 0.459,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.469,
+  "end": 0.581,
+  "frase": 1
+ },
+ {
+  "text": "gente",
+  "start": 0.591,
+  "end": 0.902,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 0.912,
+  "end": 1.09,
+  "frase": 1
+ },
+ {
+  "text": "gym,",
+  "start": 1.1,
+  "end": 1.498,
+  "frase": 1
+ },
+ {
+  "text": "número",
+  "start": 1.508,
+  "end": 1.92,
+  "frase": 1
+ },
+ {
+  "text": "treinta",
+  "start": 1.93,
+  "end": 2.466,
+  "frase": 1
+ },
+ {
+  "text": "y",
+  "start": 2.476,
+  "end": 2.631,
+  "frase": 1
+ },
+ {
+  "text": "uno:",
+  "start": 2.641,
+  "end": 3.21,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 3.22,
+  "end": 3.28,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 3.29,
+  "end": 3.378,
+  "frase": 1
+ },
+ {
+  "text": "va",
+  "start": 3.388,
+  "end": 3.595,
+  "frase": 1
+ },
+ {
+  "text": "a",
+  "start": 3.605,
+  "end": 3.674,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 3.684,
+  "end": 3.81,
+  "frase": 1
+ },
+ {
+  "text": "fuente",
+  "start": 3.82,
+  "end": 4.21,
+  "frase": 1
+ },
+ {
+  "text": "cada",
+  "start": 4.22,
+  "end": 4.461,
+  "frase": 1
+ },
+ {
+  "text": "dos",
+  "start": 4.471,
+  "end": 4.694,
+  "frase": 1
+ },
+ {
+  "text": "minutos.",
+  "start": 4.704,
+  "end": 5.295,
+  "frase": 1
+ },
+ {
+  "text": "Observen",
+  "start": 5.535,
+  "end": 6.035,
+  "frase": 2
+ },
+ {
+  "text": "al",
+  "start": 6.045,
+  "end": 6.162,
+  "frase": 2
+ },
+ {
+  "text": "ejemplar.",
+  "start": 6.172,
+  "end": 6.66,
+  "frase": 2
+ },
+ {
+  "text": "Hace",
+  "start": 6.67,
+  "end": 7.07,
+  "frase": 2
+ },
+ {
+  "text": "una",
+  "start": 7.08,
+  "end": 7.273,
+  "frase": 2
+ },
+ {
+  "text": "repetición…",
+  "start": 7.283,
+  "end": 8.206,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 8.216,
+  "end": 8.29,
+  "frase": 2
+ },
+ {
+  "text": "se",
+  "start": 8.3,
+  "end": 8.444,
+  "frase": 2
+ },
+ {
+  "text": "va",
+  "start": 8.454,
+  "end": 8.614,
+  "frase": 2
+ },
+ {
+  "text": "a",
+  "start": 8.624,
+  "end": 8.684,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 8.694,
+  "end": 8.77,
+  "frase": 2
+ },
+ {
+  "text": "fuente.",
+  "start": 8.78,
+  "end": 9.335,
+  "frase": 2
+ },
+ {
+  "text": "Vuelve,",
+  "start": 9.575,
+  "end": 10.08,
+  "frase": 3
+ },
+ {
+  "text": "coge",
+  "start": 10.09,
+  "end": 10.291,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 10.301,
+  "end": 10.418,
+  "frase": 3
+ },
+ {
+  "text": "mancuerna…",
+  "start": 10.428,
+  "end": 11.15,
+  "frase": 3
+ },
+ {
+  "text": "y",
+  "start": 11.16,
+  "end": 11.284,
+  "frase": 3
+ },
+ {
+  "text": "otra",
+  "start": 11.294,
+  "end": 11.547,
+  "frase": 3
+ },
+ {
+  "text": "vez",
+  "start": 11.557,
+  "end": 11.795,
+  "frase": 3
+ },
+ {
+  "text": "a",
+  "start": 11.805,
+  "end": 11.865,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 11.875,
+  "end": 11.96,
+  "frase": 3
+ },
+ {
+  "text": "fuente.",
+  "start": 11.97,
+  "end": 12.414,
+  "frase": 3
+ },
+ {
+  "text": "Lleva",
+  "start": 12.424,
+  "end": 12.703,
+  "frase": 3
+ },
+ {
+  "text": "más",
+  "start": 12.713,
+  "end": 12.915,
+  "frase": 3
+ },
+ {
+  "text": "kilómetros",
+  "start": 12.925,
+  "end": 13.879,
+  "frase": 3
+ },
+ {
+  "text": "que",
+  "start": 13.889,
+  "end": 14.048,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 14.058,
+  "end": 14.2,
+  "frase": 3
+ },
+ {
+  "text": "cinta.",
+  "start": 14.21,
+  "end": 14.695,
+  "frase": 3
+ },
+ {
+  "text": "¿Otra",
+  "start": 14.935,
+  "end": 15.214,
+  "frase": 4
+ },
+ {
+  "text": "vez",
+  "start": 15.224,
+  "end": 15.484,
+  "frase": 4
+ },
+ {
+  "text": "agua?",
+  "start": 15.494,
+  "end": 15.971,
+  "frase": 4
+ },
+ {
+  "text": "¡Es",
+  "start": 16.211,
+  "end": 16.348,
+  "frase": 5
+ },
+ {
+  "text": "que",
+  "start": 16.358,
+  "end": 16.498,
+  "frase": 5
+ },
+ {
+  "text": "me",
+  "start": 16.508,
+  "end": 16.727,
+  "frase": 5
+ },
+ {
+  "text": "hidrato",
+  "start": 16.737,
+  "end": 17.139,
+  "frase": 5
+ },
+ {
+  "text": "mucho!",
+  "start": 17.149,
+  "end": 17.651,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 17.891,
+  "end": 18.6,
+  "frase": 6
+ },
+ {
+  "text": "tráete",
+  "start": 18.61,
+  "end": 19.02,
+  "frase": 6
+ },
+ {
+  "text": "tu",
+  "start": 19.03,
+  "end": 19.137,
+  "frase": 6
+ },
+ {
+  "text": "botella…",
+  "start": 19.147,
+  "end": 19.76,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 19.77,
+  "end": 19.882,
+  "frase": 6
+ },
+ {
+  "text": "bebe",
+  "start": 19.892,
+  "end": 20.247,
+  "frase": 6
+ },
+ {
+  "text": "entre",
+  "start": 20.257,
+  "end": 20.55,
+  "frase": 6
+ },
+ {
+  "text": "series",
+  "start": 20.56,
+  "end": 20.91,
+  "frase": 6
+ },
+ {
+  "text": "sin",
+  "start": 20.92,
+  "end": 21.159,
+  "frase": 6
+ },
+ {
+  "text": "moverte",
+  "start": 21.169,
+  "end": 21.58,
+  "frase": 6
+ },
+ {
+  "text": "del",
+  "start": 21.59,
+  "end": 21.71,
+  "frase": 6
+ },
+ {
+  "text": "sitio.",
+  "start": 21.72,
+  "end": 22.221,
+  "frase": 6
+ },
+ {
+  "text": "¿Conoces",
+  "start": 22.461,
+  "end": 22.955,
+  "frase": 7
+ },
+ {
+  "text": "a",
+  "start": 22.965,
+  "end": 23.129,
+  "frase": 7
+ },
+ {
+  "text": "alguno?",
+  "start": 23.139,
+  "end": 23.63,
+  "frase": 7
+ },
+ {
+  "text": "Etiquétalo.",
+  "start": 23.64,
+  "end": 24.391,
+  "frase": 7
+ }
+]

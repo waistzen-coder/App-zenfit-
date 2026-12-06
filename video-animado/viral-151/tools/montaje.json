@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym, número treinta y uno: el que va a la fuente cada dos minutos.",
+   "inicio": 0.12,
+   "fin": 5.295
+  },
+  {
+   "n": 2,
+   "texto": "Observen al ejemplar. Hace una repetición… y se va a la fuente.",
+   "inicio": 5.535,
+   "fin": 9.335
+  },
+  {
+   "n": 3,
+   "texto": "Vuelve, coge la mancuerna… y otra vez a la fuente. Lleva más kilómetros que la cinta.",
+   "inicio": 9.575,
+   "fin": 14.695
+  },
+  {
+   "n": 4,
+   "texto": "¿Otra vez agua?",
+   "inicio": 14.935,
+   "fin": 15.971
+  },
+  {
+   "n": 5,
+   "texto": "¡Es que me hidrato mucho!",
+   "inicio": 16.211,
+   "fin": 17.651
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: tráete tu botella… y bebe entre series sin moverte del sitio.",
+   "inicio": 17.891,
+   "fin": 22.221
+  },
+  {
+   "n": 7,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 22.461,
+   "fin": 24.391
+  }
+ ],
+ "duracion": 24.941
+}
