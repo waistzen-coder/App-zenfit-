@@ -733,6 +733,31 @@ export async function construir(RAIZ, EP) {
           </g></g>
         </g></g></g>`;
       }
+      case "cajonvivo": {
+        // cajón de saltos de madera que habla (o.y = suelo; o.ancho × o.alto, por defecto 380 × 300): el contrachapado con sus
+        // cantos, las vetas, el asa y la cara (la del step) en el frente. Se agacha con o.agacha (1 = de pie, 0,65 = más
+        // bajito): el cuerpo se aplasta hacia el suelo y la cara baja con él. Se sube a él con y = o.y - alto × agacha × s.
+        // Se mueve con xk / yk / rot (pivote: la mitad de la altura)
+        const w = o.ancho || 380, h = o.alto || 300, c = o.color || "#C8955C", cs = o.colorOscuro || "#8A5B33", cl = o.colorClaro || "#E2B27A";
+        const veta = (y, a) => `<path d="M${-w / 2 + 24} ${y} Q${-w / 6} ${y - a} 0 ${y} Q${w / 6} ${y + a} ${w / 2 - 24} ${y}" stroke="${cs}" stroke-width="5" fill="none" opacity="0.3"/>`;
+        return `<g id="o${o.i}" opacity="0"><g id="o${o.i}-mov"><g transform="translate(${o.x} ${o.y}) scale(${o.s || 1})">
+          <ellipse cx="0" cy="0" rx="${w / 2 + 24}" ry="14" fill="#000" opacity="0.25"/>
+          <g id="o${o.i}-caja">
+            <rect x="${-w / 2}" y="${-h}" width="${w}" height="${h}" rx="14" fill="${c}"/>
+            ${veta(-h * 0.2, 10)}${veta(-h * 0.78, 8)}${veta(-h * 0.92, 6)}
+            <rect x="${-w / 2 + 6}" y="${-h + 6}" width="${w - 12}" height="16" rx="8" fill="${cl}"/>
+            <rect x="${-w / 2}" y="${-h}" width="${w}" height="${h}" rx="14" fill="none" stroke="${cs}" stroke-width="12"/>
+            <rect x="-72" y="${-h + 40}" width="144" height="34" rx="17" fill="#3B2412"/>
+          </g>
+          <g id="o${o.i}-caraC"><g transform="translate(0 ${-h * 0.56}) scale(0.95)"><g id="o${o.i}-pad">
+            <circle cx="-70" cy="44" r="26" fill="#fff"/><circle cx="70" cy="44" r="26" fill="#fff"/>
+            <circle id="o${o.i}-pL" cx="-70" cy="46" r="12" fill="#111317"/><circle id="o${o.i}-pR" cx="70" cy="46" r="12" fill="#111317"/>
+            <rect id="o${o.i}-pa" x="-100" y="16" width="200" height="0" fill="${c}"/>
+            <rect id="o${o.i}-cejaL" x="-96" y="2" width="52" height="11" rx="5" fill="${cs}"/><rect id="o${o.i}-cejaR" x="44" y="2" width="52" height="11" rx="5" fill="${cs}"/>
+            <ellipse id="o${o.i}-boca" cx="0" cy="96" rx="30" ry="4" fill="#0B0F14"/>
+          </g></g></g>
+        </g></g></g>`;
+      }
       case "combaviva": {
         // comba que habla, en dos formas: «colgada» (enrollada en su gancho de la pared; o.y = el gancho) o «lio» (enredada
         // en el suelo; o.y = suelo). Misma cara y animación que el rodillo. Se mueve con xk / yk / rot (pivote 120)

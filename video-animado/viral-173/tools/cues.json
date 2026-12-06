@@ -1,0 +1,225 @@
+{
+  "duracion": 22.066666666666666,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.12,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -14,
+      "que": "el cajón",
+      "dur": null
+    },
+    {
+      "t": 2.352,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -17,
+      "que": "nadie salta",
+      "dur": null
+    },
+    {
+      "t": 3.38,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 6.59,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 10.43,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 12.61,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 5.34,
+      "archivo": "assets/sfx/teclado-1.mp3",
+      "db": -18,
+      "que": "calcula",
+      "dur": null
+    },
+    {
+      "t": 5.927,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -20,
+      "que": "se va",
+      "dur": null
+    },
+    {
+      "t": 7.63,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -16,
+      "que": "la cuenta",
+      "dur": null
+    },
+    {
+      "t": 8.103,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -16,
+      "que": "la cuenta",
+      "dur": null
+    },
+    {
+      "t": 8.473,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -16,
+      "que": "la cuenta",
+      "dur": null
+    },
+    {
+      "t": 9.54,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -17,
+      "que": "se sube andando",
+      "dur": null
+    },
+    {
+      "t": 11.719,
+      "archivo": "assets/sfx/crujido.mp3",
+      "db": -16,
+      "que": "el cajón se agacha",
+      "dur": null
+    },
+    {
+      "t": 12.019,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -19,
+      "que": "más bajito",
+      "dur": null
+    },
+    {
+      "t": 12.059,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -15,
+      "que": "¡ya está!",
+      "dur": null
+    },
+    {
+      "t": 12.83,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -17,
+      "que": "salta",
+      "dur": null
+    },
+    {
+      "t": 13.26,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -15,
+      "que": "aterriza en el cajón",
+      "dur": null
+    },
+    {
+      "t": 13.35,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "¡eso es!",
+      "dur": null
+    },
+    {
+      "t": 14.225,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -20,
+      "que": "baja al suelo",
+      "dur": null
+    },
+    {
+      "t": 14.25,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 14.829,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 16.285,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 17.644,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 18.895,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 21.08,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 21.23,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "pov": 0.12,
+    "saltos": 1.21,
+    "y1": 2.274,
+    "nadie": 2.352,
+    "llega1": 3.38,
+    "se1": 3.98,
+    "me1": 4.883,
+    "calcula": 5.34,
+    "y2": 5.877,
+    "llega2": 6.59,
+    "tres": 7.63,
+    "dos": 8.103,
+    "uno2": 8.473,
+    "y3": 8.96,
+    "sube": 9.19,
+    "que": 10.43,
+    "pues": 11.22,
+    "agacho": 11.719,
+    "ya": 12.059,
+    "salta2": 12.61,
+    "eso": 13.35,
+    "es": 13.775,
+    "consejo": 14.25,
+    "empieza": 14.829,
+    "aterriza": 16.285,
+    "rodillas": 17.644,
+    "flexionadas": 18.07,
+    "tu": 19.195,
+    "comenta": 20.98,
+    "fin": 21.525
+  }
+}

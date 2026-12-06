@@ -1,0 +1,59 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "POV: eres el cajón de saltos del gym… y nadie salta.",
+   "inicio": 0.12,
+   "fin": 3.14
+  },
+  {
+   "n": 2,
+   "texto": "Llega uno: se pone delante… me mira… calcula… y se va.",
+   "inicio": 3.38,
+   "fin": 6.35
+  },
+  {
+   "n": 3,
+   "texto": "Llega otra.",
+   "inicio": 6.59,
+   "fin": 7.39
+  },
+  {
+   "n": 4,
+   "texto": "Tres, dos, uno…",
+   "inicio": 7.63,
+   "fin": 8.72
+  },
+  {
+   "n": 5,
+   "texto": "¡Y se sube andando!",
+   "inicio": 8.96,
+   "fin": 10.19
+  },
+  {
+   "n": 6,
+   "texto": "¿Que soy muy alto? Pues me agacho… ¡ya está! ¡Salta!",
+   "inicio": 10.43,
+   "fin": 13.11
+  },
+  {
+   "n": 7,
+   "texto": "¡Eso es!",
+   "inicio": 13.35,
+   "fin": 14.01
+  },
+  {
+   "n": 8,
+   "texto": "Consejo: empieza con poca altura… y aterriza suave, con las rodillas flexionadas.",
+   "inicio": 14.25,
+   "fin": 18.955
+  },
+  {
+   "n": 9,
+   "texto": "¿Tú saltas o te subes andando? Comenta.",
+   "inicio": 19.195,
+   "fin": 21.525
+  }
+ ],
+ "duracion": 22.075
+}
