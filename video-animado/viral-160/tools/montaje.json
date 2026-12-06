@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Y los días de descanso? ¡También!",
+   "inicio": 0.12,
+   "fin": 1.9
+  },
+  {
+   "n": 2,
+   "texto": "Hoy no entrenas… pero yo no descanso: tres gramos, como siempre.",
+   "inicio": 2.14,
+   "fin": 5.501
+  },
+  {
+   "n": 3,
+   "texto": "Con el desayuno o con la comida… cuando te venga bien.",
+   "inicio": 5.741,
+   "fin": 8.741
+  },
+  {
+   "n": 4,
+   "texto": "¿Ni el domingo?",
+   "inicio": 8.981,
+   "fin": 9.921
+  },
+  {
+   "n": 5,
+   "texto": "¡Ni el domingo! Tú descansas… yo no.",
+   "inicio": 10.161,
+   "fin": 12.121
+  },
+  {
+   "n": 6,
+   "texto": "Lo que cuenta: tres gramos al día… todos los días.",
+   "inicio": 12.361,
+   "fin": 15.251
+  },
+  {
+   "n": 7,
+   "texto": "¿Otra duda? Comenta.",
+   "inicio": 15.491,
+   "fin": 16.718
+  }
+ ],
+ "duracion": 17.268
+}

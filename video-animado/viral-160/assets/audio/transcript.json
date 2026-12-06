@@ -1,0 +1,308 @@
+[
+ {
+  "text": "¿Y",
+  "start": 0.12,
+  "end": 0.18,
+  "frase": 1
+ },
+ {
+  "text": "los",
+  "start": 0.19,
+  "end": 0.358,
+  "frase": 1
+ },
+ {
+  "text": "días",
+  "start": 0.368,
+  "end": 0.619,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.629,
+  "end": 0.7,
+  "frase": 1
+ },
+ {
+  "text": "descanso?",
+  "start": 0.71,
+  "end": 1.33,
+  "frase": 1
+ },
+ {
+  "text": "¡También!",
+  "start": 1.34,
+  "end": 1.9,
+  "frase": 1
+ },
+ {
+  "text": "Hoy",
+  "start": 2.14,
+  "end": 2.239,
+  "frase": 2
+ },
+ {
+  "text": "no",
+  "start": 2.249,
+  "end": 2.395,
+  "frase": 2
+ },
+ {
+  "text": "entrenas…",
+  "start": 2.405,
+  "end": 2.928,
+  "frase": 2
+ },
+ {
+  "text": "pero",
+  "start": 2.938,
+  "end": 3.133,
+  "frase": 2
+ },
+ {
+  "text": "yo",
+  "start": 3.143,
+  "end": 3.254,
+  "frase": 2
+ },
+ {
+  "text": "no",
+  "start": 3.264,
+  "end": 3.368,
+  "frase": 2
+ },
+ {
+  "text": "descanso:",
+  "start": 3.378,
+  "end": 4.15,
+  "frase": 2
+ },
+ {
+  "text": "tres",
+  "start": 4.16,
+  "end": 4.276,
+  "frase": 2
+ },
+ {
+  "text": "gramos,",
+  "start": 4.286,
+  "end": 4.8,
+  "frase": 2
+ },
+ {
+  "text": "como",
+  "start": 4.81,
+  "end": 5.0,
+  "frase": 2
+ },
+ {
+  "text": "siempre.",
+  "start": 5.01,
+  "end": 5.501,
+  "frase": 2
+ },
+ {
+  "text": "Con",
+  "start": 5.741,
+  "end": 5.96,
+  "frase": 3
+ },
+ {
+  "text": "el",
+  "start": 5.97,
+  "end": 6.115,
+  "frase": 3
+ },
+ {
+  "text": "desayuno",
+  "start": 6.125,
+  "end": 6.73,
+  "frase": 3
+ },
+ {
+  "text": "o",
+  "start": 6.74,
+  "end": 6.85,
+  "frase": 3
+ },
+ {
+  "text": "con",
+  "start": 6.86,
+  "end": 6.992,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 7.002,
+  "end": 7.15,
+  "frase": 3
+ },
+ {
+  "text": "comida…",
+  "start": 7.16,
+  "end": 7.68,
+  "frase": 3
+ },
+ {
+  "text": "cuando",
+  "start": 7.69,
+  "end": 7.96,
+  "frase": 3
+ },
+ {
+  "text": "te",
+  "start": 7.97,
+  "end": 8.075,
+  "frase": 3
+ },
+ {
+  "text": "venga",
+  "start": 8.085,
+  "end": 8.398,
+  "frase": 3
+ },
+ {
+  "text": "bien.",
+  "start": 8.408,
+  "end": 8.741,
+  "frase": 3
+ },
+ {
+  "text": "¿Ni",
+  "start": 8.981,
+  "end": 9.207,
+  "frase": 4
+ },
+ {
+  "text": "el",
+  "start": 9.217,
+  "end": 9.356,
+  "frase": 4
+ },
+ {
+  "text": "domingo?",
+  "start": 9.366,
+  "end": 9.921,
+  "frase": 4
+ },
+ {
+  "text": "¡Ni",
+  "start": 10.161,
+  "end": 10.353,
+  "frase": 5
+ },
+ {
+  "text": "el",
+  "start": 10.363,
+  "end": 10.479,
+  "frase": 5
+ },
+ {
+  "text": "domingo!",
+  "start": 10.489,
+  "end": 10.95,
+  "frase": 5
+ },
+ {
+  "text": "Tú",
+  "start": 10.96,
+  "end": 11.023,
+  "frase": 5
+ },
+ {
+  "text": "descansas…",
+  "start": 11.033,
+  "end": 11.686,
+  "frase": 5
+ },
+ {
+  "text": "yo",
+  "start": 11.696,
+  "end": 11.867,
+  "frase": 5
+ },
+ {
+  "text": "no.",
+  "start": 11.877,
+  "end": 12.121,
+  "frase": 5
+ },
+ {
+  "text": "Lo",
+  "start": 12.361,
+  "end": 12.46,
+  "frase": 6
+ },
+ {
+  "text": "que",
+  "start": 12.47,
+  "end": 12.63,
+  "frase": 6
+ },
+ {
+  "text": "cuenta:",
+  "start": 12.64,
+  "end": 13.19,
+  "frase": 6
+ },
+ {
+  "text": "tres",
+  "start": 13.2,
+  "end": 13.412,
+  "frase": 6
+ },
+ {
+  "text": "gramos",
+  "start": 13.422,
+  "end": 13.825,
+  "frase": 6
+ },
+ {
+  "text": "al",
+  "start": 13.835,
+  "end": 14.019,
+  "frase": 6
+ },
+ {
+  "text": "día…",
+  "start": 14.029,
+  "end": 14.38,
+  "frase": 6
+ },
+ {
+  "text": "todos",
+  "start": 14.39,
+  "end": 14.658,
+  "frase": 6
+ },
+ {
+  "text": "los",
+  "start": 14.668,
+  "end": 14.846,
+  "frase": 6
+ },
+ {
+  "text": "días.",
+  "start": 14.856,
+  "end": 15.251,
+  "frase": 6
+ },
+ {
+  "text": "¿Otra",
+  "start": 15.491,
+  "end": 15.762,
+  "frase": 7
+ },
+ {
+  "text": "duda?",
+  "start": 15.772,
+  "end": 16.11,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 16.12,
+  "end": 16.718,
+  "frase": 7
+ }
+]

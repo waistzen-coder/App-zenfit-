@@ -167,7 +167,7 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 157 | viral-157 | El Armario · cap. 31: ¡la mudanza! | microdrama (lo pidió la llamada del cap. 30) | hecho |
 | 158 | viral-158 | POV: eres el banco de abdominales (todos se tumban… y se quedan mirando el móvil) | objeto que habla | hecho |
 | 159 | viral-159 | Expectativa vs realidad: hacer zancadas (la comba ya salió en el 89) | expectativa/realidad | hecho |
-| 160 | viral-160 | La creatina responde: «¿Y los días de descanso?» (lo del olvido ya salió en el 135 y en «¿Y si me salto un día?») | responder comentarios | en curso |
+| 160 | viral-160 | La creatina responde: «¿Y los días de descanso?» (lo del olvido ya salió en el 135 y en «¿Y si me salto un día?») | responder comentarios | hecho |
 | 161 | viral-161 | Tipos de gente del gym · Nº 33: el que trae media casa en la mochila | tipos de gente + documental | pendiente |
 | 162 | viral-162 | El Armario · cap. 32: ¡las vacaciones! | microdrama (lo pidió la llamada del cap. 31) | pendiente |
 | 163 | viral-163 | POV: eres la crema de cacahuete del armario (todos te comen a cucharadas) | objeto que habla | pendiente |
