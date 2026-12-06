@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Y en la botella del gym? ¡Claro que sí!",
+   "inicio": 0.12,
+   "fin": 2.137
+  },
+  {
+   "n": 2,
+   "texto": "Echas tu medida… agua… cierras… ¡y a agitar!",
+   "inicio": 2.377,
+   "fin": 4.797
+  },
+  {
+   "n": 3,
+   "texto": "Eso sí: cierra bien el tapón… que la última vez acabé por toda tu mochila.",
+   "inicio": 5.037,
+   "fin": 8.867
+  },
+  {
+   "n": 4,
+   "texto": "¿Y si me la bebo entrenando?",
+   "inicio": 9.107,
+   "fin": 10.597
+  },
+  {
+   "n": 5,
+   "texto": "¡Perfecto! Entre serie y serie… trago a trago.",
+   "inicio": 10.837,
+   "fin": 13.301
+  },
+  {
+   "n": 6,
+   "texto": "Lo que cuenta: tres gramos al día… como más te guste.",
+   "inicio": 13.541,
+   "fin": 16.561
+  },
+  {
+   "n": 7,
+   "texto": "¿Otra duda? Comenta.",
+   "inicio": 16.801,
+   "fin": 18.028
+  }
+ ],
+ "duracion": 18.578
+}

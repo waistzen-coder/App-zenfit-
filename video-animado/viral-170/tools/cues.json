@@ -1,0 +1,167 @@
+{
+  "duracion": 18.566666666666666,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.37,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -15,
+      "que": "¡claro que sí!",
+      "dur": null
+    },
+    {
+      "t": 2.377,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 9.107,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 2.377,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "la medida",
+      "dur": null
+    },
+    {
+      "t": 3.38,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "agua",
+      "dur": null
+    },
+    {
+      "t": 3.64,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -12,
+      "que": "cierra",
+      "dur": null
+    },
+    {
+      "t": 4.55,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -18,
+      "que": "agita",
+      "dur": null
+    },
+    {
+      "t": 4.85,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -18,
+      "que": "agita",
+      "dur": null
+    },
+    {
+      "t": 5.037,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "eso sí",
+      "dur": null
+    },
+    {
+      "t": 6.731,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -17,
+      "que": "la mochila",
+      "dur": null
+    },
+    {
+      "t": 9.107,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "¿y entrenando?",
+      "dur": null
+    },
+    {
+      "t": 10.837,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -15,
+      "que": "¡perfecto!",
+      "dur": null
+    },
+    {
+      "t": 12.66,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -16,
+      "que": "trago",
+      "dur": null
+    },
+    {
+      "t": 13.591,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -12,
+      "que": "tarjeta",
+      "dur": null
+    },
+    {
+      "t": 14.38,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 15.56,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 16.501,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 17.53,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 17.68,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "claro": 1.37,
+    "echas": 2.377,
+    "agua": 3.38,
+    "cierras": 3.64,
+    "y2": 4.19,
+    "agitar": 4.5,
+    "eso": 5.037,
+    "tapon": 6.11,
+    "que2": 6.431,
+    "mochila": 8.342,
+    "y3": 9.107,
+    "entrenando": 9.887,
+    "perfecto": 10.837,
+    "entre": 11.38,
+    "trago": 12.51,
+    "lo": 13.541,
+    "tres": 14.38,
+    "como": 15.56,
+    "otra": 16.801,
+    "comenta": 17.43,
+    "fin": 18.028
+  }
+}
