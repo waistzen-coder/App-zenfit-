@@ -160,8 +160,8 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 150 | viral-150 | La creatina responde: «¿Y antes de entrenar?» | responder comentarios (ejemplo del 145) | hecho |
 | 151 | viral-151 | Tipos de gente del gym · Nº 31: el que va a la fuente cada dos minutos | tipos de gente + documental | hecho |
 | 152 | viral-152 | El Armario · cap. 30: ¡el cumpleaños! | microdrama (lo pidió la llamada del cap. 29) | hecho |
-| 153 | viral-153 | POV: eres la bici de spinning (todos te suben la resistencia… y la bajan al momento) | objeto que habla | en curso |
-| 154 | viral-154 | Expectativa vs realidad: hacer abdominales | expectativa/realidad | pendiente |
+| 153 | viral-153 | POV: eres la bici de spinning (todos te suben la resistencia… y la bajan al momento) | objeto que habla | hecho |
+| 154 | viral-154 | Expectativa vs realidad: hacer abdominales | expectativa/realidad | en curso |
 
 ## Reglas que no cambian
 

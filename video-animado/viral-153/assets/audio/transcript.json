@@ -1,0 +1,392 @@
+[
+ {
+  "text": "POV:",
+  "start": 0.12,
+  "end": 0.491,
+  "frase": 1
+ },
+ {
+  "text": "eres",
+  "start": 0.501,
+  "end": 0.742,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 0.752,
+  "end": 0.867,
+  "frase": 1
+ },
+ {
+  "text": "bici",
+  "start": 0.877,
+  "end": 1.131,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 1.141,
+  "end": 1.23,
+  "frase": 1
+ },
+ {
+  "text": "spinning.",
+  "start": 1.24,
+  "end": 1.85,
+  "frase": 1
+ },
+ {
+  "text": "Se",
+  "start": 2.09,
+  "end": 2.15,
+  "frase": 2
+ },
+ {
+  "text": "sube",
+  "start": 2.16,
+  "end": 2.528,
+  "frase": 2
+ },
+ {
+  "text": "uno,",
+  "start": 2.538,
+  "end": 2.941,
+  "frase": 2
+ },
+ {
+  "text": "me",
+  "start": 2.951,
+  "end": 3.11,
+  "frase": 2
+ },
+ {
+  "text": "pone",
+  "start": 3.12,
+  "end": 3.322,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 3.332,
+  "end": 3.444,
+  "frase": 2
+ },
+ {
+  "text": "resistencia",
+  "start": 3.454,
+  "end": 4.22,
+  "frase": 2
+ },
+ {
+  "text": "a",
+  "start": 4.23,
+  "end": 4.35,
+  "frase": 2
+ },
+ {
+  "text": "tope…",
+  "start": 4.36,
+  "end": 4.553,
+  "frase": 2
+ },
+ {
+  "text": "¡venga,",
+  "start": 4.563,
+  "end": 5.02,
+  "frase": 2
+ },
+ {
+  "text": "campeón!",
+  "start": 5.03,
+  "end": 5.43,
+  "frase": 2
+ },
+ {
+  "text": "Dos",
+  "start": 5.67,
+  "end": 5.832,
+  "frase": 3
+ },
+ {
+  "text": "pedaladas…",
+  "start": 5.842,
+  "end": 6.409,
+  "frase": 3
+ },
+ {
+  "text": "y",
+  "start": 6.419,
+  "end": 6.48,
+  "frase": 3
+ },
+ {
+  "text": "me",
+  "start": 6.49,
+  "end": 6.607,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 6.617,
+  "end": 6.733,
+  "frase": 3
+ },
+ {
+  "text": "baja",
+  "start": 6.743,
+  "end": 7.081,
+  "frase": 3
+ },
+ {
+  "text": "al",
+  "start": 7.091,
+  "end": 7.207,
+  "frase": 3
+ },
+ {
+  "text": "mínimo.",
+  "start": 7.217,
+  "end": 7.73,
+  "frase": 3
+ },
+ {
+  "text": "Y",
+  "start": 7.74,
+  "end": 7.829,
+  "frase": 3
+ },
+ {
+  "text": "así",
+  "start": 7.839,
+  "end": 8.14,
+  "frase": 3
+ },
+ {
+  "text": "toda",
+  "start": 8.15,
+  "end": 8.342,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 8.352,
+  "end": 8.51,
+  "frase": 3
+ },
+ {
+  "text": "clase.",
+  "start": 8.52,
+  "end": 8.988,
+  "frase": 3
+ },
+ {
+  "text": "Luego",
+  "start": 9.228,
+  "end": 9.526,
+  "frase": 4
+ },
+ {
+  "text": "viene",
+  "start": 9.536,
+  "end": 9.908,
+  "frase": 4
+ },
+ {
+  "text": "otra:",
+  "start": 9.918,
+  "end": 10.43,
+  "frase": 4
+ },
+ {
+  "text": "resistencia",
+  "start": 10.44,
+  "end": 11.161,
+  "frase": 4
+ },
+ {
+  "text": "en",
+  "start": 11.171,
+  "end": 11.265,
+  "frase": 4
+ },
+ {
+  "text": "medio…",
+  "start": 11.275,
+  "end": 11.584,
+  "frase": 4
+ },
+ {
+  "text": "y",
+  "start": 11.594,
+  "end": 11.67,
+  "frase": 4
+ },
+ {
+  "text": "pedalea",
+  "start": 11.68,
+  "end": 12.09,
+  "frase": 4
+ },
+ {
+  "text": "sin",
+  "start": 12.1,
+  "end": 12.34,
+  "frase": 4
+ },
+ {
+  "text": "parar.",
+  "start": 12.35,
+  "end": 12.678,
+  "frase": 4
+ },
+ {
+  "text": "¡Por",
+  "start": 12.918,
+  "end": 13.01,
+  "frase": 5
+ },
+ {
+  "text": "fin",
+  "start": 13.02,
+  "end": 13.269,
+  "frase": 5
+ },
+ {
+  "text": "alguien",
+  "start": 13.279,
+  "end": 13.662,
+  "frase": 5
+ },
+ {
+  "text": "que",
+  "start": 13.672,
+  "end": 13.802,
+  "frase": 5
+ },
+ {
+  "text": "me",
+  "start": 13.812,
+  "end": 14.016,
+  "frase": 5
+ },
+ {
+  "text": "entiende!",
+  "start": 14.026,
+  "end": 14.668,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 14.908,
+  "end": 15.55,
+  "frase": 6
+ },
+ {
+  "text": "elige",
+  "start": 15.56,
+  "end": 15.884,
+  "frase": 6
+ },
+ {
+  "text": "una",
+  "start": 15.894,
+  "end": 16.068,
+  "frase": 6
+ },
+ {
+  "text": "resistencia",
+  "start": 16.078,
+  "end": 16.83,
+  "frase": 6
+ },
+ {
+  "text": "que",
+  "start": 16.84,
+  "end": 16.99,
+  "frase": 6
+ },
+ {
+  "text": "puedas",
+  "start": 17.0,
+  "end": 17.284,
+  "frase": 6
+ },
+ {
+  "text": "mantener…",
+  "start": 17.294,
+  "end": 17.866,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 17.876,
+  "end": 17.97,
+  "frase": 6
+ },
+ {
+  "text": "súbela",
+  "start": 17.98,
+  "end": 18.43,
+  "frase": 6
+ },
+ {
+  "text": "poco",
+  "start": 18.44,
+  "end": 18.74,
+  "frase": 6
+ },
+ {
+  "text": "a",
+  "start": 18.75,
+  "end": 18.88,
+  "frase": 6
+ },
+ {
+  "text": "poco.",
+  "start": 18.89,
+  "end": 19.088,
+  "frase": 6
+ },
+ {
+  "text": "¿Tú",
+  "start": 19.328,
+  "end": 19.435,
+  "frase": 7
+ },
+ {
+  "text": "la",
+  "start": 19.445,
+  "end": 19.52,
+  "frase": 7
+ },
+ {
+  "text": "subes",
+  "start": 19.53,
+  "end": 19.956,
+  "frase": 7
+ },
+ {
+  "text": "o",
+  "start": 19.966,
+  "end": 20.033,
+  "frase": 7
+ },
+ {
+  "text": "la",
+  "start": 20.043,
+  "end": 20.171,
+  "frase": 7
+ },
+ {
+  "text": "bajas?",
+  "start": 20.181,
+  "end": 20.563,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 20.573,
+  "end": 21.158,
+  "frase": 7
+ }
+]

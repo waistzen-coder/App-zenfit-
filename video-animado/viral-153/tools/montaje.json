@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "POV: eres la bici de spinning.",
+   "inicio": 0.12,
+   "fin": 1.85
+  },
+  {
+   "n": 2,
+   "texto": "Se sube uno, me pone la resistencia a tope… ¡venga, campeón!",
+   "inicio": 2.09,
+   "fin": 5.43
+  },
+  {
+   "n": 3,
+   "texto": "Dos pedaladas… y me la baja al mínimo. Y así toda la clase.",
+   "inicio": 5.67,
+   "fin": 8.988
+  },
+  {
+   "n": 4,
+   "texto": "Luego viene otra: resistencia en medio… y pedalea sin parar.",
+   "inicio": 9.228,
+   "fin": 12.678
+  },
+  {
+   "n": 5,
+   "texto": "¡Por fin alguien que me entiende!",
+   "inicio": 12.918,
+   "fin": 14.668
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: elige una resistencia que puedas mantener… y súbela poco a poco.",
+   "inicio": 14.908,
+   "fin": 19.088
+  },
+  {
+   "n": 7,
+   "texto": "¿Tú la subes o la bajas? Comenta.",
+   "inicio": 19.328,
+   "fin": 21.158
+  }
+ ],
+ "duracion": 21.708
+}
