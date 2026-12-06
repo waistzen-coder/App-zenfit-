@@ -1,0 +1,302 @@
+[
+ {
+  "text": "Anteriormente,",
+  "start": 0.12,
+  "end": 1.116,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 1.126,
+  "end": 1.247,
+  "frase": 1
+ },
+ {
+  "text": "El",
+  "start": 1.257,
+  "end": 1.378,
+  "frase": 1
+ },
+ {
+  "text": "Armario:",
+  "start": 1.388,
+  "end": 2.02,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 2.03,
+  "end": 2.13,
+  "frase": 1
+ },
+ {
+  "text": "mudanza…",
+  "start": 2.14,
+  "end": 2.68,
+  "frase": 1
+ },
+ {
+  "text": "a",
+  "start": 2.69,
+  "end": 2.768,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 2.778,
+  "end": 2.877,
+  "frase": 1
+ },
+ {
+  "text": "balda",
+  "start": 2.887,
+  "end": 3.126,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 3.136,
+  "end": 3.292,
+  "frase": 1
+ },
+ {
+  "text": "arriba.",
+  "start": 3.302,
+  "end": 3.62,
+  "frase": 1
+ },
+ {
+  "text": "Hoy:",
+  "start": 3.86,
+  "end": 4.082,
+  "frase": 2
+ },
+ {
+  "text": "¡nos",
+  "start": 4.092,
+  "end": 4.234,
+  "frase": 2
+ },
+ {
+  "text": "vamos",
+  "start": 4.244,
+  "end": 4.53,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 4.54,
+  "end": 4.612,
+  "frase": 2
+ },
+ {
+  "text": "vacaciones!",
+  "start": 4.622,
+  "end": 5.322,
+  "frase": 2
+ },
+ {
+  "text": "Gafas",
+  "start": 5.332,
+  "end": 5.731,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 5.741,
+  "end": 5.9,
+  "frase": 2
+ },
+ {
+  "text": "sol…",
+  "start": 5.91,
+  "end": 6.25,
+  "frase": 2
+ },
+ {
+  "text": "toalla…",
+  "start": 6.26,
+  "end": 6.617,
+  "frase": 2
+ },
+ {
+  "text": "¡y",
+  "start": 6.627,
+  "end": 6.748,
+  "frase": 2
+ },
+ {
+  "text": "a",
+  "start": 6.758,
+  "end": 6.818,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 6.828,
+  "end": 6.96,
+  "frase": 2
+ },
+ {
+  "text": "playa!",
+  "start": 6.97,
+  "end": 7.38,
+  "frase": 2
+ },
+ {
+  "text": "¿Y",
+  "start": 7.62,
+  "end": 7.681,
+  "frase": 3
+ },
+ {
+  "text": "dónde",
+  "start": 7.691,
+  "end": 8.047,
+  "frase": 3
+ },
+ {
+  "text": "está",
+  "start": 8.057,
+  "end": 8.329,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 8.339,
+  "end": 8.49,
+  "frase": 3
+ },
+ {
+  "text": "playa?",
+  "start": 8.5,
+  "end": 8.93,
+  "frase": 3
+ },
+ {
+  "text": "¡Aquí",
+  "start": 9.17,
+  "end": 9.437,
+  "frase": 4
+ },
+ {
+  "text": "mismo!",
+  "start": 9.447,
+  "end": 10.056,
+  "frase": 4
+ },
+ {
+  "text": "Agua,",
+  "start": 10.296,
+  "end": 10.748,
+  "frase": 5
+ },
+ {
+  "text": "arena…",
+  "start": 10.758,
+  "end": 11.1,
+  "frase": 5
+ },
+ {
+  "text": "y",
+  "start": 11.11,
+  "end": 11.176,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 11.186,
+  "end": 11.288,
+  "frase": 5
+ },
+ {
+  "text": "lámpara",
+  "start": 11.298,
+  "end": 11.637,
+  "frase": 5
+ },
+ {
+  "text": "de",
+  "start": 11.647,
+  "end": 11.707,
+  "frase": 5
+ },
+ {
+  "text": "sol.",
+  "start": 11.717,
+  "end": 11.971,
+  "frase": 5
+ },
+ {
+  "text": "¡Las",
+  "start": 11.981,
+  "end": 12.229,
+  "frase": 5
+ },
+ {
+  "text": "mejores",
+  "start": 12.239,
+  "end": 12.909,
+  "frase": 5
+ },
+ {
+  "text": "vacaciones!",
+  "start": 12.919,
+  "end": 13.657,
+  "frase": 5
+ },
+ {
+  "text": "¿Qué",
+  "start": 13.897,
+  "end": 14.0,
+  "frase": 6
+ },
+ {
+  "text": "pasa",
+  "start": 14.01,
+  "end": 14.282,
+  "frase": 6
+ },
+ {
+  "text": "en",
+  "start": 14.292,
+  "end": 14.358,
+  "frase": 6
+ },
+ {
+  "text": "el",
+  "start": 14.368,
+  "end": 14.44,
+  "frase": 6
+ },
+ {
+  "text": "capítulo",
+  "start": 14.45,
+  "end": 14.96,
+  "frase": 6
+ },
+ {
+  "text": "treinta",
+  "start": 14.97,
+  "end": 15.446,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 15.456,
+  "end": 15.53,
+  "frase": 6
+ },
+ {
+  "text": "tres?",
+  "start": 15.54,
+  "end": 15.887,
+  "frase": 6
+ },
+ {
+  "text": "Comenta.",
+  "start": 15.897,
+  "end": 16.511,
+  "frase": 6
+ }
+]

@@ -1,0 +1,169 @@
+{
+  "duracion": 17.066666666666666,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.12,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -14,
+      "que": "anteriormente",
+      "dur": null
+    },
+    {
+      "t": 3.86,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 7.62,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 2.14,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -16,
+      "que": "la mudanza",
+      "dur": null
+    },
+    {
+      "t": 4.622,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "¡vacaciones!",
+      "dur": null
+    },
+    {
+      "t": 5.332,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -15,
+      "que": "las gafas",
+      "dur": null
+    },
+    {
+      "t": 5.692,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -17,
+      "que": "las gafas",
+      "dur": null
+    },
+    {
+      "t": 6.26,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "la toalla",
+      "dur": null
+    },
+    {
+      "t": 6.97,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -18,
+      "que": "saltan",
+      "dur": null
+    },
+    {
+      "t": 7.21,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -19,
+      "que": "saltan",
+      "dur": null
+    },
+    {
+      "t": 7.88,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -17,
+      "que": "aterrizan en la encimera",
+      "dur": null
+    },
+    {
+      "t": 9.17,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -15,
+      "que": "el vaso de arena",
+      "dur": null
+    },
+    {
+      "t": 10.296,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -16,
+      "que": "agua",
+      "dur": null
+    },
+    {
+      "t": 10.758,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -16,
+      "que": "arena",
+      "dur": null
+    },
+    {
+      "t": 11.298,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -16,
+      "que": "la lámpara de sol",
+      "dur": null
+    },
+    {
+      "t": 12.239,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "¡las mejores vacaciones!",
+      "dur": null
+    },
+    {
+      "t": 13.597,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 15.997,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 16.147,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "anteriormente": 0.12,
+    "mudanza": 2.14,
+    "a1": 2.69,
+    "hoy": 3.86,
+    "vamos": 4.244,
+    "vacaciones1": 4.622,
+    "gafas": 5.332,
+    "toalla": 6.26,
+    "y1": 6.627,
+    "playa1": 6.97,
+    "y2": 7.62,
+    "donde": 7.691,
+    "playa2": 8.5,
+    "aqui": 9.17,
+    "agua": 10.296,
+    "arena": 10.758,
+    "y3": 11.11,
+    "lampara": 11.298,
+    "las": 11.981,
+    "mejores": 12.239,
+    "que": 13.897,
+    "comenta": 15.897,
+    "fin": 16.511
+  }
+}

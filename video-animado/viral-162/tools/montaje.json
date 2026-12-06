@@ -1,0 +1,41 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Anteriormente, en El Armario: la mudanza… a la balda de arriba.",
+   "inicio": 0.12,
+   "fin": 3.62
+  },
+  {
+   "n": 2,
+   "texto": "Hoy: ¡nos vamos de vacaciones! Gafas de sol… toalla… ¡y a la playa!",
+   "inicio": 3.86,
+   "fin": 7.38
+  },
+  {
+   "n": 3,
+   "texto": "¿Y dónde está la playa?",
+   "inicio": 7.62,
+   "fin": 8.93
+  },
+  {
+   "n": 4,
+   "texto": "¡Aquí mismo!",
+   "inicio": 9.17,
+   "fin": 10.056
+  },
+  {
+   "n": 5,
+   "texto": "Agua, arena… y la lámpara de sol. ¡Las mejores vacaciones!",
+   "inicio": 10.296,
+   "fin": 13.657
+  },
+  {
+   "n": 6,
+   "texto": "¿Qué pasa en el capítulo treinta y tres? Comenta.",
+   "inicio": 13.897,
+   "fin": 16.511
+  }
+ ],
+ "duracion": 17.061
+}
