@@ -740,6 +740,27 @@ export async function construir(RAIZ, EP) {
             <ellipse id="o${o.i}-boca" cx="0" cy="96" rx="30" ry="4" fill="#3B2A05"/>
           </g></g></g></g></g></g>`;
       }
+      case "relojpared": {
+        // reloj de pared que habla (o.x, o.y = el centro; o.r = radio, 150 por defecto; o.marco = color del aro). Agujas en
+        // o{i}-agH, -agM y -agS (la roja de los segundos), que giran sobre el centro; la cara (ojos arriba, boca abajo) va
+        // encima de las agujas
+        const R = o.r || 150, c = o.color || "#FDFDFB", cs = o.colorOscuro || "#1F2937", k = R / 150, sc = 0.9 * k, fy = -0.37 * R - 46 * sc;
+        let marcas = "";
+        for (let h = 0; h < 12; h++) marcas += `<rect x="-5" y="${f2(-R * 0.9)}" width="10" height="${f2(h % 3 ? R * 0.08 : R * 0.15)}" rx="4" fill="${cs}" transform="rotate(${h * 30})"/>`;
+        return `<g id="o${o.i}" opacity="0"><g id="o${o.i}-mov"><g transform="translate(${o.x} ${o.y}) scale(${o.s || 1})">
+          <circle r="${R + 24}" fill="${o.marco || "#1D6BFF"}" filter="url(#sombra)"/><circle r="${R + 24}" fill="none" stroke="#000" stroke-width="6" opacity="0.15"/><circle r="${R}" fill="${c}"/>${marcas}
+          <g id="o${o.i}-agH"><rect x="-9" y="${f2(-R * 0.48)}" width="18" height="${f2(R * 0.56)}" rx="9" fill="${cs}"/></g>
+          <g id="o${o.i}-agM"><rect x="-6" y="${f2(-R * 0.76)}" width="12" height="${f2(R * 0.84)}" rx="6" fill="${cs}"/></g>
+          <g id="o${o.i}-agS"><rect x="-2.5" y="${f2(-R * 0.8)}" width="5" height="${f2(R * 0.96)}" rx="2.5" fill="#EF4444"/></g>
+          <circle r="${f2(11 * k)}" fill="#EF4444"/>
+          <g transform="translate(0 ${f2(fy)}) scale(${f2(sc)})"><g id="o${o.i}-pad">
+            <circle cx="-70" cy="46" r="26" fill="#fff" stroke="${cs}" stroke-width="3"/><circle cx="70" cy="46" r="26" fill="#fff" stroke="${cs}" stroke-width="3"/>
+            <circle id="o${o.i}-pL" cx="-70" cy="48" r="12" fill="#111317"/><circle id="o${o.i}-pR" cx="70" cy="48" r="12" fill="#111317"/>
+            <rect id="o${o.i}-pa" x="-100" y="18" width="200" height="0" fill="${c}"/>
+            <rect id="o${o.i}-cejaL" x="-96" y="4" width="52" height="11" rx="5" fill="${cs}"/><rect id="o${o.i}-cejaR" x="44" y="4" width="52" height="11" rx="5" fill="${cs}"/>
+            <ellipse id="o${o.i}-boca" cx="0" cy="${f2((0.4 * R - fy) / sc)}" rx="30" ry="4" fill="#7F1D1D"/>
+          </g></g></g></g></g>`;
+      }
       case "parque": {
         // un parque de noche, a la izquierda de la tienda (decorado: ponlo con fondo: true). o.x0 … o.x1 = de dónde a
         // dónde; o.arboles = [x, …]; o.banco = x del banco (null, sin banco). El suelo sigue siendo la acera (1800)

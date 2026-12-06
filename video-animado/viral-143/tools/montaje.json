@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "POV: eres el reloj de la pared del gym.",
+   "inicio": 0.12,
+   "fin": 2.42
+  },
+  {
+   "n": 2,
+   "texto": "Él se sube a la cinta… y me mira. Un minuto.",
+   "inicio": 2.66,
+   "fin": 5.3
+  },
+  {
+   "n": 3,
+   "texto": "Me vuelve a mirar… treinta segundos. Y otra vez… ¡diez segundos!",
+   "inicio": 5.54,
+   "fin": 9.25
+  },
+  {
+   "n": 4,
+   "texto": "¿Este reloj está roto?",
+   "inicio": 9.49,
+   "fin": 10.952
+  },
+  {
+   "n": 5,
+   "texto": "¡No estoy roto! Es que no paras de mirarme.",
+   "inicio": 11.192,
+   "fin": 13.562
+  },
+  {
+   "n": 6,
+   "texto": "Truco: pon tu música… y deja de mirarme.",
+   "inicio": 13.802,
+   "fin": 16.242
+  },
+  {
+   "n": 7,
+   "texto": "¿Te pasa también? Comenta.",
+   "inicio": 16.482,
+   "fin": 18.072
+  }
+ ],
+ "duracion": 18.622
+}
