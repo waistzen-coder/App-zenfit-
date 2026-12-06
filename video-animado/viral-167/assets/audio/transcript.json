@@ -1,0 +1,338 @@
+[
+ {
+  "text": "Anteriormente,",
+  "start": 0.12,
+  "end": 1.147,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 1.157,
+  "end": 1.28,
+  "frase": 1
+ },
+ {
+  "text": "El",
+  "start": 1.29,
+  "end": 1.414,
+  "frase": 1
+ },
+ {
+  "text": "Armario:",
+  "start": 1.424,
+  "end": 2.1,
+  "frase": 1
+ },
+ {
+  "text": "las",
+  "start": 2.11,
+  "end": 2.259,
+  "frase": 1
+ },
+ {
+  "text": "vacaciones…",
+  "start": 2.269,
+  "end": 2.957,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 2.967,
+  "end": 3.066,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 3.076,
+  "end": 3.22,
+  "frase": 1
+ },
+ {
+  "text": "playa",
+  "start": 3.23,
+  "end": 3.419,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 3.429,
+  "end": 3.506,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 3.516,
+  "end": 3.655,
+  "frase": 1
+ },
+ {
+  "text": "encimera.",
+  "start": 3.665,
+  "end": 4.2,
+  "frase": 1
+ },
+ {
+  "text": "Hoy:",
+  "start": 4.44,
+  "end": 4.823,
+  "frase": 2
+ },
+ {
+  "text": "¡vuelve",
+  "start": 4.833,
+  "end": 5.231,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 5.241,
+  "end": 5.374,
+  "frase": 2
+ },
+ {
+  "text": "rutina!",
+  "start": 5.384,
+  "end": 5.78,
+  "frase": 2
+ },
+ {
+  "text": "Fuera",
+  "start": 5.79,
+  "end": 6.08,
+  "frase": 2
+ },
+ {
+  "text": "gafas",
+  "start": 6.09,
+  "end": 6.397,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 6.407,
+  "end": 6.467,
+  "frase": 2
+ },
+ {
+  "text": "sol…",
+  "start": 6.477,
+  "end": 6.704,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 6.714,
+  "end": 6.781,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 6.791,
+  "end": 6.909,
+  "frase": 2
+ },
+ {
+  "text": "vuelta",
+  "start": 6.919,
+  "end": 7.367,
+  "frase": 2
+ },
+ {
+  "text": "a",
+  "start": 7.377,
+  "end": 7.437,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 7.447,
+  "end": 7.545,
+  "frase": 2
+ },
+ {
+  "text": "balda.",
+  "start": 7.555,
+  "end": 7.87,
+  "frase": 2
+ },
+ {
+  "text": "¿Y",
+  "start": 8.11,
+  "end": 8.257,
+  "frase": 3
+ },
+ {
+  "text": "ahora",
+  "start": 8.267,
+  "end": 8.54,
+  "frase": 3
+ },
+ {
+  "text": "qué",
+  "start": 8.55,
+  "end": 8.683,
+  "frase": 3
+ },
+ {
+  "text": "hacemos?",
+  "start": 8.693,
+  "end": 9.22,
+  "frase": 3
+ },
+ {
+  "text": "¡Lo",
+  "start": 9.46,
+  "end": 9.594,
+  "frase": 4
+ },
+ {
+  "text": "de",
+  "start": 9.604,
+  "end": 9.7,
+  "frase": 4
+ },
+ {
+  "text": "siempre!",
+  "start": 9.71,
+  "end": 10.4,
+  "frase": 4
+ },
+ {
+  "text": "Cada",
+  "start": 10.64,
+  "end": 10.869,
+  "frase": 5
+ },
+ {
+  "text": "día,",
+  "start": 10.879,
+  "end": 11.247,
+  "frase": 5
+ },
+ {
+  "text": "a",
+  "start": 11.257,
+  "end": 11.317,
+  "frase": 5
+ },
+ {
+  "text": "su",
+  "start": 11.327,
+  "end": 11.52,
+  "frase": 5
+ },
+ {
+  "text": "hora:",
+  "start": 11.53,
+  "end": 11.86,
+  "frase": 5
+ },
+ {
+  "text": "el",
+  "start": 11.87,
+  "end": 11.96,
+  "frase": 5
+ },
+ {
+  "text": "desayuno…",
+  "start": 11.97,
+  "end": 12.494,
+  "frase": 5
+ },
+ {
+  "text": "el",
+  "start": 12.504,
+  "end": 12.605,
+  "frase": 5
+ },
+ {
+  "text": "entreno…",
+  "start": 12.615,
+  "end": 13.076,
+  "frase": 5
+ },
+ {
+  "text": "y",
+  "start": 13.086,
+  "end": 13.18,
+  "frase": 5
+ },
+ {
+  "text": "tres",
+  "start": 13.19,
+  "end": 13.427,
+  "frase": 5
+ },
+ {
+  "text": "gramos.",
+  "start": 13.437,
+  "end": 13.895,
+  "frase": 5
+ },
+ {
+  "text": "¡Bienvenida,",
+  "start": 13.905,
+  "end": 14.751,
+  "frase": 5
+ },
+ {
+  "text": "rutina!",
+  "start": 14.761,
+  "end": 15.25,
+  "frase": 5
+ },
+ {
+  "text": "¿Qué",
+  "start": 15.49,
+  "end": 15.62,
+  "frase": 6
+ },
+ {
+  "text": "pasa",
+  "start": 15.63,
+  "end": 15.915,
+  "frase": 6
+ },
+ {
+  "text": "en",
+  "start": 15.925,
+  "end": 15.996,
+  "frase": 6
+ },
+ {
+  "text": "el",
+  "start": 16.006,
+  "end": 16.09,
+  "frase": 6
+ },
+ {
+  "text": "capítulo",
+  "start": 16.1,
+  "end": 16.63,
+  "frase": 6
+ },
+ {
+  "text": "treinta",
+  "start": 16.64,
+  "end": 17.103,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 17.113,
+  "end": 17.19,
+  "frase": 6
+ },
+ {
+  "text": "cuatro?",
+  "start": 17.2,
+  "end": 17.64,
+  "frase": 6
+ },
+ {
+  "text": "Comenta.",
+  "start": 17.65,
+  "end": 18.21,
+  "frase": 6
+ }
+]

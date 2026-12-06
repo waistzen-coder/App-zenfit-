@@ -1,0 +1,41 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Anteriormente, en El Armario: las vacaciones… en la playa de la encimera.",
+   "inicio": 0.12,
+   "fin": 4.2
+  },
+  {
+   "n": 2,
+   "texto": "Hoy: ¡vuelve la rutina! Fuera gafas de sol… y de vuelta a la balda.",
+   "inicio": 4.44,
+   "fin": 7.87
+  },
+  {
+   "n": 3,
+   "texto": "¿Y ahora qué hacemos?",
+   "inicio": 8.11,
+   "fin": 9.22
+  },
+  {
+   "n": 4,
+   "texto": "¡Lo de siempre!",
+   "inicio": 9.46,
+   "fin": 10.4
+  },
+  {
+   "n": 5,
+   "texto": "Cada día, a su hora: el desayuno… el entreno… y tres gramos. ¡Bienvenida, rutina!",
+   "inicio": 10.64,
+   "fin": 15.25
+  },
+  {
+   "n": 6,
+   "texto": "¿Qué pasa en el capítulo treinta y cuatro? Comenta.",
+   "inicio": 15.49,
+   "fin": 18.21
+  }
+ ],
+ "duracion": 18.76
+}

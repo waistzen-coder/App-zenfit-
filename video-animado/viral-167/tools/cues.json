@@ -1,0 +1,168 @@
+{
+  "duracion": 18.766666666666666,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.12,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -14,
+      "que": "anteriormente",
+      "dur": null
+    },
+    {
+      "t": 4.44,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 6.714,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 3.23,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -16,
+      "que": "la playa",
+      "dur": null
+    },
+    {
+      "t": 4.833,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "¡vuelve la rutina!",
+      "dur": null
+    },
+    {
+      "t": 5.79,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -15,
+      "que": "fuera gafas",
+      "dur": null
+    },
+    {
+      "t": 6.15,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -17,
+      "que": "fuera gafas",
+      "dur": null
+    },
+    {
+      "t": 6.919,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -18,
+      "que": "saltan",
+      "dur": null
+    },
+    {
+      "t": 7.159,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -19,
+      "que": "saltan",
+      "dur": null
+    },
+    {
+      "t": 7.829,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -17,
+      "que": "aterrizan en la balda",
+      "dur": null
+    },
+    {
+      "t": 8.267,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "¿y ahora?",
+      "dur": null
+    },
+    {
+      "t": 9.46,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -15,
+      "que": "¡lo de siempre!",
+      "dur": null
+    },
+    {
+      "t": 11.97,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "el desayuno",
+      "dur": null
+    },
+    {
+      "t": 12.615,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "el entreno",
+      "dur": null
+    },
+    {
+      "t": 13.19,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "el vaso",
+      "dur": null
+    },
+    {
+      "t": 13.905,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -16,
+      "que": "¡bienvenida, rutina!",
+      "dur": null
+    },
+    {
+      "t": 15.19,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 17.75,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 17.9,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "anteriormente": 0.12,
+    "vacaciones": 2.269,
+    "playa": 3.23,
+    "encimera": 3.665,
+    "hoy": 4.44,
+    "vuelve": 4.833,
+    "fuera": 5.79,
+    "y1": 6.714,
+    "vuelta": 6.919,
+    "y2": 8.11,
+    "ahora": 8.267,
+    "lo": 9.46,
+    "siempre": 9.71,
+    "cada": 10.64,
+    "desayuno": 11.97,
+    "entreno": 12.615,
+    "y3": 13.086,
+    "tres": 13.19,
+    "bienvenida": 13.905,
+    "que": 15.49,
+    "comenta": 17.65,
+    "fin": 18.21
+  }
+}
