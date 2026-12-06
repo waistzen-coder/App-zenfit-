@@ -740,6 +740,36 @@ export async function construir(RAIZ, EP) {
             <ellipse id="o${o.i}-boca" cx="0" cy="96" rx="30" ry="4" fill="#3B2A05"/>
           </g></g></g></g></g></g>`;
       }
+      case "poleaviva": {
+        // máquina de poleas que habla (o.x = centro de la pila de discos, el suelo en 1800, o.s = escala). La cara va en los
+        // cinco discos de arriba (o{i}-mov), los que suben cuando alguien tira: muévelos con yk (negativo = arriba). El cable
+        // baja de la polea de delante (o.lado: -1 a la izquierda, 1 a la derecha) hasta el agarre, que en los tramos o.tira
+        // va entre las manos de quien tira (o.tira: [desde, hasta, quién]; sin quién, o.quien) y, al soltarlo, sube hasta la polea
+        const s = o.s || 1, L = o.lado ?? -1, c = "#3A414B", cs = "#C4CBD2", sc = 0.9, fy = -426;
+        const T = (cont) => `<g transform="translate(${o.x} 1800) scale(${s})">${cont}</g>`;
+        const disco = (k, col) => `<rect x="-110" y="${-54 - 34 * k}" width="220" height="30" rx="6" fill="${col}"/><rect x="-100" y="${-49 - 34 * k}" width="200" height="5" rx="2" fill="#fff" opacity="0.12"/>`;
+        let abajo = "", arriba = "";
+        for (let k = 0; k < 7; k++) abajo += disco(k, "#1B1E24");
+        for (let k = 7; k < 12; k++) arriba += disco(k, c);
+        const px = L * 300;
+        return `<g id="o${o.i}" opacity="0"><defs><clipPath id="o${o.i}-clip"><rect x="${o.x - 250 * s}" y="${1800 - 765 * s}" width="${500 * s}" height="${765 * s}"/></clipPath></defs>
+          ${T(`<rect x="-235" y="-20" width="470" height="20" rx="6" fill="#5B636D"/><rect x="-215" y="-820" width="30" height="800" fill="#7E8791"/><rect x="185" y="-820" width="30" height="800" fill="#7E8791"/>
+            <rect x="-84" y="-765" width="8" height="745" fill="#C4CBD2"/><rect x="76" y="-765" width="8" height="745" fill="#C4CBD2"/>${abajo}`)}
+          <g clip-path="url(#o${o.i}-clip)"><g id="o${o.i}-mov">${T(`<rect x="-3" y="-860" width="6" height="440" fill="#CBD5E1"/>${arriba}
+            <rect x="110" y="${-54 - 34 * 7 + 11}" width="34" height="8" rx="4" fill="#9AA3AD"/><circle cx="146" cy="${-54 - 34 * 7 + 15}" r="11" fill="#EF4444"/>
+            <g transform="translate(0 ${fy}) scale(${sc})"><g id="o${o.i}-pad">
+              <circle cx="-70" cy="46" r="26" fill="#fff" stroke="#111317" stroke-width="3"/><circle cx="70" cy="46" r="26" fill="#fff" stroke="#111317" stroke-width="3"/>
+              <circle id="o${o.i}-pL" cx="-70" cy="48" r="12" fill="#111317"/><circle id="o${o.i}-pR" cx="70" cy="48" r="12" fill="#111317"/>
+              <rect id="o${o.i}-pa" x="-100" y="18" width="200" height="0" fill="${c}"/>
+              <rect id="o${o.i}-cejaL" x="-96" y="4" width="52" height="11" rx="5" fill="${cs}"/><rect id="o${o.i}-cejaR" x="44" y="4" width="52" height="11" rx="5" fill="${cs}"/>
+              <ellipse id="o${o.i}-boca" cx="0" cy="134" rx="30" ry="4" fill="#F87171"/>
+            </g></g>`)}</g></g>
+          ${T(`<rect x="${Math.min(-235, px - 30)}" y="-840" width="${Math.max(235, px + 30) - Math.min(-235, px - 30)}" height="34" rx="8" fill="#9AA3AD"/>
+            <path d="M0 -800 L${px} -800" stroke="#CBD5E1" stroke-width="6"/><circle cx="0" cy="-770" r="30" fill="#2A2E34" stroke="#9AA3AD" stroke-width="7"/>
+            <circle cx="${px}" cy="-770" r="24" fill="#2A2E34" stroke="#9AA3AD" stroke-width="6"/>`)}
+          <path id="o${o.i}-cable" d="M0 0" stroke="#CBD5E1" stroke-width="${f2(6 * s)}" fill="none"/>
+          <g id="o${o.i}-agarre"><rect x="${f2(-55 * s)}" y="${f2(-9 * s)}" width="${f2(110 * s)}" height="${f2(18 * s)}" rx="${f2(9 * s)}" fill="#CBD5E1"/><rect x="${f2(-55 * s)}" y="${f2(-11 * s)}" width="${f2(30 * s)}" height="${f2(22 * s)}" rx="${f2(8 * s)}" fill="#111317"/><rect x="${f2(25 * s)}" y="${f2(-11 * s)}" width="${f2(30 * s)}" height="${f2(22 * s)}" rx="${f2(8 * s)}" fill="#111317"/><circle r="${f2(10 * s)}" fill="#EF4444"/></g></g>`;
+      }
       case "relojpared": {
         // reloj de pared que habla (o.x, o.y = el centro; o.r = radio, 150 por defecto; o.marco = color del aro). Agujas en
         // o{i}-agH, -agM y -agS (la roja de los segundos), que giran sobre el centro; la cara (ojos arriba, boca abajo) va

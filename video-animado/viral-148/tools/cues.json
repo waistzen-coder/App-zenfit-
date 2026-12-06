@@ -1,0 +1,208 @@
+{
+  "duracion": 21.3,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 2.07,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 8.58,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 10.81,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 3.09,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -12,
+      "que": "el pasador",
+      "dur": null
+    },
+    {
+      "t": 4.19,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -20,
+      "que": "tira",
+      "dur": null
+    },
+    {
+      "t": 5.64,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -20,
+      "que": "tira",
+      "dur": null
+    },
+    {
+      "t": 6.606,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -20,
+      "que": "tira",
+      "dur": null
+    },
+    {
+      "t": 7.58,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -9,
+      "que": "¡clonc!",
+      "dur": null
+    },
+    {
+      "t": 7.58,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -15,
+      "que": "¡clonc!",
+      "dur": null
+    },
+    {
+      "t": 11.505,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -23,
+      "que": "repetición",
+      "dur": null
+    },
+    {
+      "t": 11.905,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -23,
+      "que": "repetición",
+      "dur": null
+    },
+    {
+      "t": 12.305,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -23,
+      "que": "repetición",
+      "dur": null
+    },
+    {
+      "t": 12.705,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -23,
+      "que": "repetición",
+      "dur": null
+    },
+    {
+      "t": 13.105,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -23,
+      "que": "repetición",
+      "dur": null
+    },
+    {
+      "t": 12.38,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -16,
+      "que": "perfectas",
+      "dur": null
+    },
+    {
+      "t": 14.57,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -9,
+      "que": "¡clonc!",
+      "dur": null
+    },
+    {
+      "t": 14.57,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -15,
+      "que": "¡clonc!",
+      "dur": null
+    },
+    {
+      "t": 15.2,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 15.829,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 17.69,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 18.98,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 20.228,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 20.378,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "del": 1.299,
+    "viene1": 2.07,
+    "pone": 2.89,
+    "peso1": 3.55,
+    "y1": 3.95,
+    "tira": 4.09,
+    "fuerzas": 5.03,
+    "una": 5.89,
+    "otra1": 6.806,
+    "y2": 7.25,
+    "suelta1": 7.43,
+    "golpe": 7.939,
+    "clonc": 8.58,
+    "que": 9.02,
+    "no": 10.033,
+    "goma": 10.274,
+    "viene2": 10.81,
+    "otra2": 11.161,
+    "diez": 11.405,
+    "perfectas": 12.38,
+    "y3": 13.081,
+    "final": 13.48,
+    "tambien1": 13.98,
+    "suelta2": 14.42,
+    "consejo": 15.2,
+    "acompana": 15.829,
+    "peso2": 16.54,
+    "abajo": 17.218,
+    "y4": 17.61,
+    "suelta3": 17.69,
+    "despacio": 18.066,
+    "tu": 18.88,
+    "comenta": 20.128,
+    "fin": 20.75
+  }
+}

@@ -155,11 +155,13 @@
       });
       if (r.saltos.some((v) => v == null || Number.isNaN(v))) throw new Error("bote: salto raro");
     }
-    if (["banco", "espejo", "mancuernavivo", "esterilla", "candado", "rodillo", "barravivo", "toallaviva", "fitball", "combaviva", "discovivo", "pesarusa", "relojpared"].includes(o.tipo)) Object.assign(r, { hablaR: rangos(o.habla), cejasK: resolver(o.cejas), miraK: resolver(o.mira) });
+    if (["banco", "espejo", "mancuernavivo", "esterilla", "candado", "rodillo", "barravivo", "toallaviva", "fitball", "combaviva", "discovivo", "pesarusa", "relojpared", "poleaviva"].includes(o.tipo)) Object.assign(r, { hablaR: rangos(o.habla), cejasK: resolver(o.cejas), miraK: resolver(o.mira) });
     if (o.tipo === "comba") r.vueltasK = resolver(o.vueltas || [[0, 0]]);
     if (o.tipo === "relojpared") Object.assign(r, { minutosK: resolver(o.minutos), segundosK: resolver(o.segundos) });
     if (o.tipo === "candado") Object.assign(r, { combos: resolver(o.combos || [[0, "000"]]), abre: o.abre == null ? 1e9 : tkx(o.abre) });
-    if (o.tipo === "mancuernavivo" || o.tipo === "esterilla" || o.tipo === "candado" || o.tipo === "rodillo" || o.tipo === "barravivo" || o.tipo === "toallaviva" || o.tipo === "fitball" || o.tipo === "combaviva" || o.tipo === "discovivo" || o.tipo === "pesarusa" || o.tipo === "relojpared") Object.assign(r, { xk: resolver(o.xk), yk: resolver(o.yk), rotK: resolver(o.rot), temblorK: resolver(o.temblor), agarraR: rangos(o.agarra) });
+    if (o.tipo === "mancuernavivo" || o.tipo === "esterilla" || o.tipo === "candado" || o.tipo === "rodillo" || o.tipo === "barravivo" || o.tipo === "toallaviva" || o.tipo === "fitball" || o.tipo === "combaviva" || o.tipo === "discovivo" || o.tipo === "pesarusa" || o.tipo === "relojpared" || o.tipo === "poleaviva") Object.assign(r, { xk: resolver(o.xk), yk: resolver(o.yk), rotK: resolver(o.rot), temblorK: resolver(o.temblor), agarraR: rangos(o.agarra) });
+    // la polea: tramos [desde, hasta, quién] en que alguien agarra el cable (sin quién, o.quien)
+    if (o.tipo === "poleaviva") r.tiraR = (o.tira || []).map(([d, h, q]) => [tkx(d), h == null ? 1e9 : tkx(h), q || o.quien]);
     if (o.tipo === "prop" && !o.quien) Object.assign(r, { xk: resolver(o.xk), yk: resolver(o.yk), rotK: Array.isArray(o.rot) ? resolver(o.rot) : [] });
     if (o.tipo === "calendario") r.dias = resolver(o.dias);
     if (o.nivel) r.nivelK = resolver(o.nivel);
@@ -185,13 +187,13 @@
       o: OBJ.map((o) => {
         const g = { root: $(`o${o.i}`) };
         const sub = (n) => document.getElementById(`o${o.i}-${n}`);
-        for (const n of ["in", "sello", "tacha", "nube", "fx", "txt", "bar", "cinta", "luna", "hora", "num", "hoja", "mov", "biela", "rueda", "arco", "n0", "n1", "n2", "cuerda", "cara", "agH", "agM", "agS"]) if (sub(n)) g[n] = sub(n);
+        for (const n of ["in", "sello", "tacha", "nube", "fx", "txt", "bar", "cinta", "luna", "hora", "num", "hoja", "mov", "biela", "rueda", "arco", "n0", "n1", "n2", "cuerda", "cara", "agH", "agM", "agS", "cable", "agarre"]) if (sub(n)) g[n] = sub(n);
         if (o.tipo === "botevivo") {
           g.b = {};
           for (const n of ["cuerpo", "sombra", "boca", "polvo", "telas", "ojoL", "ojoR", "pL", "pR", "cejaL", "cejaR", "brazoL", "brazoR"]) g.b[n] = $(`o${o.i}-${n}`);
           g.b.gafas = sub("gafas"); // «gafas»: true, o claves 0→1 para ponérselas (bajan desde arriba)
         }
-        if (["banco", "espejo", "mancuernavivo", "esterilla", "candado", "rodillo", "barravivo", "toallaviva", "fitball", "combaviva", "discovivo", "pesarusa", "relojpared"].includes(o.tipo)) g.b = { pad: sub("pad"), boca: sub("boca"), pL: sub("pL"), pR: sub("pR"), pa: sub("pa"), cejaL: sub("cejaL"), cejaR: sub("cejaR") };
+        if (["banco", "espejo", "mancuernavivo", "esterilla", "candado", "rodillo", "barravivo", "toallaviva", "fitball", "combaviva", "discovivo", "pesarusa", "relojpared", "poleaviva"].includes(o.tipo)) g.b = { pad: sub("pad"), boca: sub("boca"), pL: sub("pL"), pR: sub("pR"), pa: sub("pa"), cejaL: sub("cejaL"), cejaR: sub("cejaR") };
         g.discos = [0, 1, 2, 3, 4, 5].map((k) => sub("d" + k)).filter(Boolean);
         g.items = [0, 1, 2, 3, 4, 5].map((k) => sub("k" + k)).filter(Boolean);
         return g;
@@ -436,13 +438,13 @@
         // la hoja nueva cae desde arriba y el calendario se balancea en su clavo
         g.hoja.setAttribute("transform", `translate(0 -62) scale(1 ${f2(EZ.backS(u))}) translate(0 62)`);
         g.root.setAttribute("transform", `rotate(${f2(Math.sin(u * Math.PI * 3) * (1 - u) * 6)} ${o.x} ${o.y - 140})`);
-      } else if (["banco", "espejo", "mancuernavivo", "esterilla", "candado", "rodillo", "barravivo", "toallaviva", "fitball", "combaviva", "discovivo", "pesarusa", "relojpared"].includes(o.tipo)) {
+      } else if (["banco", "espejo", "mancuernavivo", "esterilla", "candado", "rodillo", "barravivo", "toallaviva", "fitball", "combaviva", "discovivo", "pesarusa", "relojpared", "poleaviva"].includes(o.tipo)) {
         // el banco que habla: boca con la voz, parpadeo, cejas (-1 triste … 1 enfadado) y mirada (-1 … 1)
         setOp(g.root, t >= o.t0 && t < o.t1 ? 1 : 0);
         if (g.mov) {
           // la mancuerna se puede mover (xk, yk: desplazamiento), girar (rot, grados) y temblar (temblor)
           const tb = Kd(t, o.temblorK, 0);
-          const piv = o.pivote ?? (o.tipo === "rodillo" ? 85 : o.tipo === "toallaviva" ? 75 : o.tipo === "combaviva" ? 120 : o.tipo === "discovivo" ? (o.r || 130) : o.tipo === "pesarusa" ? 330 : o.tipo === "relojpared" ? 0 : o.tipo === "fitball" ? (o.r || 100) : 130);
+          const piv = o.pivote ?? (o.tipo === "rodillo" ? 85 : o.tipo === "toallaviva" ? 75 : o.tipo === "combaviva" ? 120 : o.tipo === "discovivo" ? (o.r || 130) : o.tipo === "pesarusa" ? 330 : o.tipo === "relojpared" ? 0 : o.tipo === "poleaviva" ? 345 : o.tipo === "fitball" ? (o.r || 100) : 130);
           let ox = Kd(t, o.xk, 0), oy = Kd(t, o.yk, 0);
           // agarrado con las dos manos de o.quien (en los tramos o.agarra): el pivote va entre las manos
           if (o.quien && o.agarraR && o.agarraR.length && dentro(o.agarraR, t) && H[o.quien]) {
@@ -453,6 +455,19 @@
           g.mov.setAttribute("transform", `translate(${f2(ox + Math.sin(t * 71) * tb * 8)} ${f2(oy)}) rotate(${f2(Kd(t, o.rotK, 0))} ${o.x} ${f2(o.y - piv * (o.s || 1))})`);
           // el disco rueda, pero su cara se queda derecha
           if (g.cara) g.cara.setAttribute("transform", `rotate(${f2(-Kd(t, o.rotK, 0))} 0 ${-(o.r || 130)})`);
+        }
+        if (o.tipo === "poleaviva" && g.cable) {
+          // el cable baja de la polea de delante hasta el agarre: entre las manos de quien tira (o.tira); si no, sube hasta la polea
+          const ps = o.s || 1, px = o.x + (o.lado ?? -1) * 300 * ps, py = 1800 - 770 * ps;
+          let hx = px, hy = py + 90 * ps;
+          const tr = (o.tiraR || []).find(([d, h]) => t >= d && t < h);
+          if (tr && H[tr[2]]) {
+            const h = H[tr[2]];
+            hx = (h.manoL.x + h.manoR.x) / 2;
+            hy = (h.manoL.y + h.manoR.y) / 2;
+          }
+          g.cable.setAttribute("d", `M${f2(px)} ${f2(py)} L${f2(hx)} ${f2(hy)}`);
+          g.agarre.setAttribute("transform", `translate(${f2(hx)} ${f2(hy)})`);
         }
         if (o.tipo === "relojpared") {
           // las agujas: o.minutos (minutos desde o.hora en punto) y o.segundos (sin claves, avanza a saltitos con el vídeo)

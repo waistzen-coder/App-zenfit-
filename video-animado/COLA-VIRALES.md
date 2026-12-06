@@ -155,8 +155,8 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 145 | viral-145 | La creatina responde: «¿Y por la noche?» | responder comentarios (ejemplo del 140) | hecho |
 | 146 | viral-146 | Tipos de gente del gym · Nº 30: el que estira en medio del paso | tipos de gente + documental | hecho |
 | 147 | viral-147 | El Armario · cap. 29: ¡los celos! | microdrama (lo pidió la llamada del cap. 28) | hecho |
-| 148 | viral-148 | POV: eres la polea del gym (todos te sueltan de golpe) | objeto que habla | en curso |
-| 149 | viral-149 | Expectativa vs realidad: hacer sentadillas | expectativa/realidad | pendiente |
+| 148 | viral-148 | POV: eres la polea del gym (todos te sueltan de golpe) | objeto que habla | hecho |
+| 149 | viral-149 | Expectativa vs realidad: hacer sentadillas | expectativa/realidad | en curso |
 | 150 | viral-150 | La creatina responde: «¿Y antes de entrenar?» | responder comentarios (ejemplo del 145) | pendiente |
 | 151 | viral-151 | Tipos de gente del gym · Nº 31: el que va a la fuente cada dos minutos | tipos de gente + documental | pendiente |
 | 152 | viral-152 | El Armario · cap. 30: ¡el cumpleaños! | microdrama (lo pidió la llamada del cap. 29) | pendiente |

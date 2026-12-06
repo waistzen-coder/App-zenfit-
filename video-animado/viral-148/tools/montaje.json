@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "POV: eres la polea del gym.",
+   "inicio": 0.12,
+   "fin": 1.83
+  },
+  {
+   "n": 2,
+   "texto": "Viene uno, me pone todo el peso… y tira con todas sus fuerzas.",
+   "inicio": 2.07,
+   "fin": 5.65
+  },
+  {
+   "n": 3,
+   "texto": "Una repetición… otra… ¡y me suelta de golpe!",
+   "inicio": 5.89,
+   "fin": 8.34
+  },
+  {
+   "n": 4,
+   "texto": "¡Clonc! ¡Que soy de hierro, no de goma!",
+   "inicio": 8.58,
+   "fin": 10.57
+  },
+  {
+   "n": 5,
+   "texto": "Viene otra… diez repeticiones perfectas… y al final, ¡también me suelta!",
+   "inicio": 10.81,
+   "fin": 14.96
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: acompaña el peso hasta abajo… y suelta despacio.",
+   "inicio": 15.2,
+   "fin": 18.64
+  },
+  {
+   "n": 7,
+   "texto": "¿Tú también me sueltas? Comenta.",
+   "inicio": 18.88,
+   "fin": 20.75
+  }
+ ],
+ "duracion": 21.3
+}
