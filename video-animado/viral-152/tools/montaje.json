@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Anteriormente, en El Armario: los celos… y cena para tres.",
+   "inicio": 0.12,
+   "fin": 3.523
+  },
+  {
+   "n": 2,
+   "texto": "Hoy: ¡mi cumpleaños! Y nadie se acuerda… nadie.",
+   "inicio": 3.763,
+   "fin": 6.183
+  },
+  {
+   "n": 3,
+   "texto": "Se apaga la luz… ¿qué pasa?",
+   "inicio": 6.423,
+   "fin": 7.992
+  },
+  {
+   "n": 4,
+   "texto": "¡Sorpresa!",
+   "inicio": 8.232,
+   "fin": 8.932
+  },
+  {
+   "n": 5,
+   "texto": "¡Felicidades, creatina!",
+   "inicio": 9.172,
+   "fin": 10.642
+  },
+  {
+   "n": 6,
+   "texto": "Y una tarta de avena… con tres velas. ¡Os quiero, armario!",
+   "inicio": 10.882,
+   "fin": 13.932
+  },
+  {
+   "n": 7,
+   "texto": "¿Qué pasa en el capítulo treinta y uno? Comenta.",
+   "inicio": 14.172,
+   "fin": 16.742
+  }
+ ],
+ "duracion": 17.292
+}

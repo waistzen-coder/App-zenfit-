@@ -1,0 +1,171 @@
+{
+  "duracion": 17.3,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.12,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -14,
+      "que": "anteriormente",
+      "dur": null
+    },
+    {
+      "t": 3.763,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 4.78,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 9.172,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 10.882,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 2.161,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -16,
+      "que": "los celos",
+      "dur": null
+    },
+    {
+      "t": 2.61,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -16,
+      "que": "cena para tres",
+      "dur": null
+    },
+    {
+      "t": 4.24,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "¡mi cumpleaños!",
+      "dur": null
+    },
+    {
+      "t": 5.792,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "nadie",
+      "dur": null
+    },
+    {
+      "t": 6.68,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -12,
+      "que": "se apaga la luz",
+      "dur": null
+    },
+    {
+      "t": 7.148,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -19,
+      "que": "el pre-entreno salta en la oscuridad",
+      "dur": null
+    },
+    {
+      "t": 8.232,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -15,
+      "que": "¡sorpresa!",
+      "dur": null
+    },
+    {
+      "t": 8.282,
+      "archivo": "assets/sfx/choque-manos.mp3",
+      "db": -15,
+      "que": "confeti",
+      "dur": null
+    },
+    {
+      "t": 9.172,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "¡felicidades!",
+      "dur": null
+    },
+    {
+      "t": 12.09,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "las velas",
+      "dur": null
+    },
+    {
+      "t": 12.778,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -15,
+      "que": "¡os quiero!",
+      "dur": null
+    },
+    {
+      "t": 13.872,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 16.28,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 16.43,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "anteriormente": 0.12,
+    "celos": 2.161,
+    "y1": 2.53,
+    "cena": 2.61,
+    "hoy": 3.763,
+    "cumpleanos": 4.24,
+    "y2": 4.78,
+    "nadie1": 4.85,
+    "nadie2": 5.792,
+    "se": 6.423,
+    "apaga": 6.63,
+    "luz": 7.098,
+    "que1": 7.318,
+    "sorpresa": 8.232,
+    "felicidades": 9.172,
+    "y3": 10.882,
+    "tarta": 11.14,
+    "avena": 11.588,
+    "con": 11.92,
+    "tres2": 12.09,
+    "os": 12.778,
+    "quiero": 13.025,
+    "que2": 14.172,
+    "comenta": 16.18,
+    "fin": 16.742
+  }
+}
