@@ -1,0 +1,203 @@
+{
+  "duracion": 20.5,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.12,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -14,
+      "que": "el banco",
+      "dur": null
+    },
+    {
+      "t": 2.31,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 4.35,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 9.3,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 12.97,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 2.85,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -18,
+      "que": "se tumba",
+      "dur": null
+    },
+    {
+      "t": 3.004,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -16,
+      "que": "¡venga!",
+      "dur": null
+    },
+    {
+      "t": 4.35,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -16,
+      "que": "el móvil",
+      "dur": null
+    },
+    {
+      "t": 6.17,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -17,
+      "que": "un minuto",
+      "dur": null
+    },
+    {
+      "t": 6.73,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -16,
+      "que": "cinco",
+      "dur": null
+    },
+    {
+      "t": 7.143,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -14,
+      "que": "¡diez!",
+      "dur": null
+    },
+    {
+      "t": 8.67,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -14,
+      "que": "¡que no soy una cama!",
+      "dur": null
+    },
+    {
+      "t": 10.62,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -19,
+      "que": "abdominal",
+      "dur": null
+    },
+    {
+      "t": 11.02,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -19,
+      "que": "abdominal",
+      "dur": null
+    },
+    {
+      "t": 11.46,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -18,
+      "que": "se levanta",
+      "dur": null
+    },
+    {
+      "t": 12.387,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "libre",
+      "dur": null
+    },
+    {
+      "t": 13.436,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "¡así da gusto!",
+      "dur": null
+    },
+    {
+      "t": 14.24,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 14.797,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 16.311,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 17.41,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 19.45,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 19.6,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "pov": 0.12,
+    "de": 1.14,
+    "se1": 2.31,
+    "tumba": 2.45,
+    "venga": 3.004,
+    "saca": 4.35,
+    "movil1": 4.768,
+    "y1": 5.042,
+    "mirando": 5.57,
+    "un": 6.17,
+    "cinco": 6.73,
+    "diez": 7.143,
+    "que": 7.8,
+    "cama": 8.67,
+    "luego": 9.3,
+    "hace": 10.42,
+    "se3": 11.18,
+    "levanta": 11.36,
+    "y2": 11.896,
+    "me": 11.97,
+    "libre": 12.387,
+    "asi": 12.97,
+    "gusto": 13.436,
+    "consejo": 14.24,
+    "entre": 14.797,
+    "deja2": 16.311,
+    "tu": 17.71,
+    "comenta": 19.35,
+    "fin": 19.95
+  }
+}

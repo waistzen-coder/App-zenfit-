@@ -1,0 +1,53 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "POV: eres el banco de abdominales.",
+   "inicio": 0.12,
+   "fin": 2.07
+  },
+  {
+   "n": 2,
+   "texto": "Se tumba uno… ¡venga, a por ello!",
+   "inicio": 2.31,
+   "fin": 4.11
+  },
+  {
+   "n": 3,
+   "texto": "Saca el móvil… y se queda mirando. Un minuto… cinco… ¡diez!",
+   "inicio": 4.35,
+   "fin": 7.56
+  },
+  {
+   "n": 4,
+   "texto": "¡Que no soy una cama!",
+   "inicio": 7.8,
+   "fin": 9.06
+  },
+  {
+   "n": 5,
+   "texto": "Luego viene otra: hace su serie, se levanta… y me deja libre.",
+   "inicio": 9.3,
+   "fin": 12.73
+  },
+  {
+   "n": 6,
+   "texto": "¡Así da gusto!",
+   "inicio": 12.97,
+   "fin": 14.0
+  },
+  {
+   "n": 7,
+   "texto": "Consejo: entre series, levántate… y deja el banco a otro.",
+   "inicio": 14.24,
+   "fin": 17.47
+  },
+  {
+   "n": 8,
+   "texto": "¿Tú miras el móvil entre series? Comenta.",
+   "inicio": 17.71,
+   "fin": 19.95
+  }
+ ],
+ "duracion": 20.5
+}
