@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Y con el batido? ¡Claro que sí!",
+   "inicio": 0.12,
+   "fin": 1.817
+  },
+  {
+   "n": 2,
+   "texto": "En el batido, en un vaso de agua… o con leche. Como más te guste.",
+   "inicio": 2.057,
+   "fin": 5.627
+  },
+  {
+   "n": 3,
+   "texto": "Yo no cambio: tres gramos… y a remover bien.",
+   "inicio": 5.867,
+   "fin": 8.331
+  },
+  {
+   "n": 4,
+   "texto": "¿Y si se queda en el fondo?",
+   "inicio": 8.571,
+   "fin": 9.969
+  },
+  {
+   "n": 5,
+   "texto": "¡Pues remueve otra vez… y bébetelo todo!",
+   "inicio": 10.209,
+   "fin": 12.449
+  },
+  {
+   "n": 6,
+   "texto": "Lo que cuenta: tres gramos al día… todos los días.",
+   "inicio": 12.689,
+   "fin": 15.579
+  },
+  {
+   "n": 7,
+   "texto": "¿Otra duda? Comenta.",
+   "inicio": 15.819,
+   "fin": 17.047
+  }
+ ],
+ "duracion": 17.597
+}

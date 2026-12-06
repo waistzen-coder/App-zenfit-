@@ -1,0 +1,350 @@
+[
+ {
+  "text": "¿Y",
+  "start": 0.12,
+  "end": 0.22,
+  "frase": 1
+ },
+ {
+  "text": "con",
+  "start": 0.23,
+  "end": 0.371,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 0.381,
+  "end": 0.487,
+  "frase": 1
+ },
+ {
+  "text": "batido?",
+  "start": 0.497,
+  "end": 1.03,
+  "frase": 1
+ },
+ {
+  "text": "¡Claro",
+  "start": 1.04,
+  "end": 1.37,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 1.38,
+  "end": 1.47,
+  "frase": 1
+ },
+ {
+  "text": "sí!",
+  "start": 1.48,
+  "end": 1.817,
+  "frase": 1
+ },
+ {
+  "text": "En",
+  "start": 2.057,
+  "end": 2.145,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 2.155,
+  "end": 2.243,
+  "frase": 2
+ },
+ {
+  "text": "batido,",
+  "start": 2.253,
+  "end": 2.762,
+  "frase": 2
+ },
+ {
+  "text": "en",
+  "start": 2.772,
+  "end": 2.882,
+  "frase": 2
+ },
+ {
+  "text": "un",
+  "start": 2.892,
+  "end": 3.003,
+  "frase": 2
+ },
+ {
+  "text": "vaso",
+  "start": 3.013,
+  "end": 3.287,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 3.297,
+  "end": 3.513,
+  "frase": 2
+ },
+ {
+  "text": "agua…",
+  "start": 3.523,
+  "end": 3.87,
+  "frase": 2
+ },
+ {
+  "text": "o",
+  "start": 3.88,
+  "end": 3.988,
+  "frase": 2
+ },
+ {
+  "text": "con",
+  "start": 3.998,
+  "end": 4.211,
+  "frase": 2
+ },
+ {
+  "text": "leche.",
+  "start": 4.221,
+  "end": 4.62,
+  "frase": 2
+ },
+ {
+  "text": "Como",
+  "start": 4.63,
+  "end": 4.815,
+  "frase": 2
+ },
+ {
+  "text": "más",
+  "start": 4.825,
+  "end": 5.055,
+  "frase": 2
+ },
+ {
+  "text": "te",
+  "start": 5.065,
+  "end": 5.195,
+  "frase": 2
+ },
+ {
+  "text": "guste.",
+  "start": 5.205,
+  "end": 5.627,
+  "frase": 2
+ },
+ {
+  "text": "Yo",
+  "start": 5.867,
+  "end": 5.989,
+  "frase": 3
+ },
+ {
+  "text": "no",
+  "start": 5.999,
+  "end": 6.15,
+  "frase": 3
+ },
+ {
+  "text": "cambio:",
+  "start": 6.16,
+  "end": 6.67,
+  "frase": 3
+ },
+ {
+  "text": "tres",
+  "start": 6.68,
+  "end": 6.927,
+  "frase": 3
+ },
+ {
+  "text": "gramos…",
+  "start": 6.937,
+  "end": 7.321,
+  "frase": 3
+ },
+ {
+  "text": "y",
+  "start": 7.331,
+  "end": 7.44,
+  "frase": 3
+ },
+ {
+  "text": "a",
+  "start": 7.45,
+  "end": 7.562,
+  "frase": 3
+ },
+ {
+  "text": "remover",
+  "start": 7.572,
+  "end": 7.981,
+  "frase": 3
+ },
+ {
+  "text": "bien.",
+  "start": 7.991,
+  "end": 8.331,
+  "frase": 3
+ },
+ {
+  "text": "¿Y",
+  "start": 8.571,
+  "end": 8.631,
+  "frase": 4
+ },
+ {
+  "text": "si",
+  "start": 8.641,
+  "end": 8.76,
+  "frase": 4
+ },
+ {
+  "text": "se",
+  "start": 8.77,
+  "end": 8.96,
+  "frase": 4
+ },
+ {
+  "text": "queda",
+  "start": 8.97,
+  "end": 9.273,
+  "frase": 4
+ },
+ {
+  "text": "en",
+  "start": 9.283,
+  "end": 9.409,
+  "frase": 4
+ },
+ {
+  "text": "el",
+  "start": 9.419,
+  "end": 9.545,
+  "frase": 4
+ },
+ {
+  "text": "fondo?",
+  "start": 9.555,
+  "end": 9.969,
+  "frase": 4
+ },
+ {
+  "text": "¡Pues",
+  "start": 10.209,
+  "end": 10.402,
+  "frase": 5
+ },
+ {
+  "text": "remueve",
+  "start": 10.412,
+  "end": 10.9,
+  "frase": 5
+ },
+ {
+  "text": "otra",
+  "start": 10.91,
+  "end": 11.176,
+  "frase": 5
+ },
+ {
+  "text": "vez…",
+  "start": 11.186,
+  "end": 11.394,
+  "frase": 5
+ },
+ {
+  "text": "y",
+  "start": 11.404,
+  "end": 11.484,
+  "frase": 5
+ },
+ {
+  "text": "bébetelo",
+  "start": 11.494,
+  "end": 12.07,
+  "frase": 5
+ },
+ {
+  "text": "todo!",
+  "start": 12.08,
+  "end": 12.449,
+  "frase": 5
+ },
+ {
+  "text": "Lo",
+  "start": 12.689,
+  "end": 12.79,
+  "frase": 6
+ },
+ {
+  "text": "que",
+  "start": 12.8,
+  "end": 12.96,
+  "frase": 6
+ },
+ {
+  "text": "cuenta:",
+  "start": 12.97,
+  "end": 13.52,
+  "frase": 6
+ },
+ {
+  "text": "tres",
+  "start": 13.53,
+  "end": 13.741,
+  "frase": 6
+ },
+ {
+  "text": "gramos",
+  "start": 13.751,
+  "end": 14.15,
+  "frase": 6
+ },
+ {
+  "text": "al",
+  "start": 14.16,
+  "end": 14.346,
+  "frase": 6
+ },
+ {
+  "text": "día…",
+  "start": 14.356,
+  "end": 14.71,
+  "frase": 6
+ },
+ {
+  "text": "todos",
+  "start": 14.72,
+  "end": 14.988,
+  "frase": 6
+ },
+ {
+  "text": "los",
+  "start": 14.998,
+  "end": 15.176,
+  "frase": 6
+ },
+ {
+  "text": "días.",
+  "start": 15.186,
+  "end": 15.579,
+  "frase": 6
+ },
+ {
+  "text": "¿Otra",
+  "start": 15.819,
+  "end": 16.092,
+  "frase": 7
+ },
+ {
+  "text": "duda?",
+  "start": 16.102,
+  "end": 16.44,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 16.45,
+  "end": 17.047,
+  "frase": 7
+ }
+]
