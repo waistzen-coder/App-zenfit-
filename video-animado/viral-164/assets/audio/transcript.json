@@ -1,0 +1,284 @@
+[
+ {
+  "text": "Expectativa",
+  "start": 0.12,
+  "end": 0.995,
+  "frase": 1
+ },
+ {
+  "text": "vs",
+  "start": 1.005,
+  "end": 1.144,
+  "frase": 1
+ },
+ {
+  "text": "realidad:",
+  "start": 1.154,
+  "end": 1.923,
+  "frase": 1
+ },
+ {
+  "text": "hacer",
+  "start": 1.933,
+  "end": 2.21,
+  "frase": 1
+ },
+ {
+  "text": "saltos",
+  "start": 2.22,
+  "end": 2.651,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 2.661,
+  "end": 2.76,
+  "frase": 1
+ },
+ {
+  "text": "tijera.",
+  "start": 2.77,
+  "end": 3.203,
+  "frase": 1
+ },
+ {
+  "text": "Expectativa:",
+  "start": 3.443,
+  "end": 4.343,
+  "frase": 2
+ },
+ {
+  "text": "brazos",
+  "start": 4.353,
+  "end": 4.698,
+  "frase": 2
+ },
+ {
+  "text": "arriba,",
+  "start": 4.708,
+  "end": 5.35,
+  "frase": 2
+ },
+ {
+  "text": "piernas",
+  "start": 5.36,
+  "end": 5.728,
+  "frase": 2
+ },
+ {
+  "text": "abiertas…",
+  "start": 5.738,
+  "end": 6.269,
+  "frase": 2
+ },
+ {
+  "text": "ligera",
+  "start": 6.279,
+  "end": 6.7,
+  "frase": 2
+ },
+ {
+  "text": "como",
+  "start": 6.71,
+  "end": 6.91,
+  "frase": 2
+ },
+ {
+  "text": "una",
+  "start": 6.92,
+  "end": 7.07,
+  "frase": 2
+ },
+ {
+  "text": "pluma.",
+  "start": 7.08,
+  "end": 7.453,
+  "frase": 2
+ },
+ {
+  "text": "Realidad:",
+  "start": 7.693,
+  "end": 8.348,
+  "frase": 3
+ },
+ {
+  "text": "brazos",
+  "start": 8.358,
+  "end": 8.724,
+  "frase": 3
+ },
+ {
+  "text": "arriba…",
+  "start": 8.734,
+  "end": 9.25,
+  "frase": 3
+ },
+ {
+  "text": "piernas",
+  "start": 9.26,
+  "end": 9.627,
+  "frase": 3
+ },
+ {
+  "text": "cerradas…",
+  "start": 9.637,
+  "end": 10.114,
+  "frase": 3
+ },
+ {
+  "text": "¡no",
+  "start": 10.124,
+  "end": 10.28,
+  "frase": 3
+ },
+ {
+  "text": "coordino",
+  "start": 10.29,
+  "end": 10.74,
+  "frase": 3
+ },
+ {
+  "text": "nada!",
+  "start": 10.75,
+  "end": 11.063,
+  "frase": 3
+ },
+ {
+  "text": "Expectativa:",
+  "start": 11.303,
+  "end": 12.06,
+  "frase": 4
+ },
+ {
+  "text": "cincuenta",
+  "start": 12.07,
+  "end": 12.54,
+  "frase": 4
+ },
+ {
+  "text": "seguidos.",
+  "start": 12.55,
+  "end": 13.123,
+  "frase": 4
+ },
+ {
+  "text": "Realidad:",
+  "start": 13.363,
+  "end": 14.02,
+  "frase": 5
+ },
+ {
+  "text": "diez…",
+  "start": 14.03,
+  "end": 14.303,
+  "frase": 5
+ },
+ {
+  "text": "y",
+  "start": 14.313,
+  "end": 14.392,
+  "frase": 5
+ },
+ {
+  "text": "me",
+  "start": 14.402,
+  "end": 14.55,
+  "frase": 5
+ },
+ {
+  "text": "falta",
+  "start": 14.56,
+  "end": 14.977,
+  "frase": 5
+ },
+ {
+  "text": "el",
+  "start": 14.987,
+  "end": 15.089,
+  "frase": 5
+ },
+ {
+  "text": "aire.",
+  "start": 15.099,
+  "end": 15.359,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 15.599,
+  "end": 16.23,
+  "frase": 6
+ },
+ {
+  "text": "empieza",
+  "start": 16.24,
+  "end": 16.652,
+  "frase": 6
+ },
+ {
+  "text": "despacio…",
+  "start": 16.662,
+  "end": 17.35,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 17.36,
+  "end": 17.47,
+  "frase": 6
+ },
+ {
+  "text": "coordina",
+  "start": 17.48,
+  "end": 18.006,
+  "frase": 6
+ },
+ {
+  "text": "brazos",
+  "start": 18.016,
+  "end": 18.428,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 18.439,
+  "end": 18.54,
+  "frase": 6
+ },
+ {
+  "text": "piernas.",
+  "start": 18.55,
+  "end": 19.087,
+  "frase": 6
+ },
+ {
+  "text": "¿Tú",
+  "start": 19.327,
+  "end": 19.47,
+  "frase": 7
+ },
+ {
+  "text": "también",
+  "start": 19.48,
+  "end": 19.82,
+  "frase": 7
+ },
+ {
+  "text": "te",
+  "start": 19.83,
+  "end": 19.916,
+  "frase": 7
+ },
+ {
+  "text": "descoordinas?",
+  "start": 19.926,
+  "end": 20.725,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 20.735,
+  "end": 21.355,
+  "frase": 7
+ }
+]

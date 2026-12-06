@@ -1,0 +1,212 @@
+{
+  "duracion": 21.9,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.933,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "título",
+      "dur": null
+    },
+    {
+      "t": 3.443,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 7.693,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 11.303,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 13.363,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 4.523,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -21,
+      "que": "aterriza",
+      "dur": null
+    },
+    {
+      "t": 5.423,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -21,
+      "que": "aterriza",
+      "dur": null
+    },
+    {
+      "t": 6.323,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -21,
+      "que": "aterriza",
+      "dur": null
+    },
+    {
+      "t": 7.223,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -21,
+      "que": "aterriza",
+      "dur": null
+    },
+    {
+      "t": 7.08,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -16,
+      "que": "¡ligera!",
+      "dur": null
+    },
+    {
+      "t": 8.528,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -20,
+      "que": "aterriza de golpe",
+      "dur": null
+    },
+    {
+      "t": 9.43,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -20,
+      "que": "aterriza de golpe",
+      "dur": null
+    },
+    {
+      "t": 10.294,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -20,
+      "que": "aterriza de golpe",
+      "dur": null
+    },
+    {
+      "t": 10.614,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -20,
+      "que": "aterriza de golpe",
+      "dur": null
+    },
+    {
+      "t": 10.934,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -20,
+      "que": "aterriza de golpe",
+      "dur": null
+    },
+    {
+      "t": 11.254,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -20,
+      "que": "aterriza de golpe",
+      "dur": null
+    },
+    {
+      "t": 10.124,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -16,
+      "que": "¡no coordino nada!",
+      "dur": null
+    },
+    {
+      "t": 12.07,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -16,
+      "que": "50 seguidos",
+      "dur": null
+    },
+    {
+      "t": 14.76,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -19,
+      "que": "se dobla",
+      "dur": null
+    },
+    {
+      "t": 15.599,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 16.24,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 17.48,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 19.027,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 20.835,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 20.985,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "hacer": 1.933,
+    "e1": 3.443,
+    "brazos1": 4.353,
+    "piernas1": 5.36,
+    "ligera": 6.279,
+    "pluma": 7.08,
+    "r1": 7.693,
+    "brazos2": 8.358,
+    "piernas2": 9.26,
+    "no": 10.124,
+    "e2": 11.303,
+    "cincuenta": 12.07,
+    "r2": 13.363,
+    "diez": 14.03,
+    "y1": 14.313,
+    "falta": 14.56,
+    "aire": 15.099,
+    "consejo": 15.599,
+    "empieza": 16.24,
+    "coordina": 17.48,
+    "piernas3": 18.55,
+    "tu": 19.327,
+    "comenta": 20.735,
+    "fin": 21.355
+  }
+}

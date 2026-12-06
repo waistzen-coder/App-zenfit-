@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Expectativa vs realidad: hacer saltos de tijera.",
+   "inicio": 0.12,
+   "fin": 3.203
+  },
+  {
+   "n": 2,
+   "texto": "Expectativa: brazos arriba, piernas abiertas… ligera como una pluma.",
+   "inicio": 3.443,
+   "fin": 7.453
+  },
+  {
+   "n": 3,
+   "texto": "Realidad: brazos arriba… piernas cerradas… ¡no coordino nada!",
+   "inicio": 7.693,
+   "fin": 11.063
+  },
+  {
+   "n": 4,
+   "texto": "Expectativa: cincuenta seguidos.",
+   "inicio": 11.303,
+   "fin": 13.123
+  },
+  {
+   "n": 5,
+   "texto": "Realidad: diez… y me falta el aire.",
+   "inicio": 13.363,
+   "fin": 15.359
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: empieza despacio… y coordina brazos y piernas.",
+   "inicio": 15.599,
+   "fin": 19.087
+  },
+  {
+   "n": 7,
+   "texto": "¿Tú también te descoordinas? Comenta.",
+   "inicio": 19.327,
+   "fin": 21.355
+  }
+ ],
+ "duracion": 21.905
+}
