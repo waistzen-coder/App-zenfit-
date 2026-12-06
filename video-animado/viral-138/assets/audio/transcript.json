@@ -1,0 +1,380 @@
+[
+ {
+  "text": "POV:",
+  "start": 0.12,
+  "end": 0.497,
+  "frase": 1
+ },
+ {
+  "text": "eres",
+  "start": 0.507,
+  "end": 0.751,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 0.761,
+  "end": 0.92,
+  "frase": 1
+ },
+ {
+  "text": "pesa",
+  "start": 0.93,
+  "end": 1.226,
+  "frase": 1
+ },
+ {
+  "text": "rusa",
+  "start": 1.236,
+  "end": 1.574,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 1.584,
+  "end": 1.812,
+  "frase": 1
+ },
+ {
+  "text": "gym.",
+  "start": 1.822,
+  "end": 2.13,
+  "frase": 1
+ },
+ {
+  "text": "Viene",
+  "start": 2.37,
+  "end": 2.793,
+  "frase": 2
+ },
+ {
+  "text": "uno,",
+  "start": 2.803,
+  "end": 3.26,
+  "frase": 2
+ },
+ {
+  "text": "me",
+  "start": 3.27,
+  "end": 3.382,
+  "frase": 2
+ },
+ {
+  "text": "coge…",
+  "start": 3.392,
+  "end": 3.74,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 3.75,
+  "end": 3.81,
+  "frase": 2
+ },
+ {
+  "text": "me",
+  "start": 3.82,
+  "end": 3.913,
+  "frase": 2
+ },
+ {
+  "text": "balancea",
+  "start": 3.923,
+  "end": 4.42,
+  "frase": 2
+ },
+ {
+  "text": "solo",
+  "start": 4.43,
+  "end": 4.78,
+  "frase": 2
+ },
+ {
+  "text": "con",
+  "start": 4.79,
+  "end": 4.911,
+  "frase": 2
+ },
+ {
+  "text": "los",
+  "start": 4.921,
+  "end": 5.1,
+  "frase": 2
+ },
+ {
+  "text": "brazos.",
+  "start": 5.11,
+  "end": 5.65,
+  "frase": 2
+ },
+ {
+  "text": "¡Que",
+  "start": 5.89,
+  "end": 6.067,
+  "frase": 3
+ },
+ {
+  "text": "no!",
+  "start": 6.077,
+  "end": 6.32,
+  "frase": 3
+ },
+ {
+  "text": "¡El",
+  "start": 6.33,
+  "end": 6.47,
+  "frase": 3
+ },
+ {
+  "text": "impulso",
+  "start": 6.48,
+  "end": 6.98,
+  "frase": 3
+ },
+ {
+  "text": "sale",
+  "start": 6.99,
+  "end": 7.258,
+  "frase": 3
+ },
+ {
+  "text": "de",
+  "start": 7.268,
+  "end": 7.362,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 7.372,
+  "end": 7.5,
+  "frase": 3
+ },
+ {
+  "text": "cadera!",
+  "start": 7.51,
+  "end": 8.03,
+  "frase": 3
+ },
+ {
+  "text": "Viene",
+  "start": 8.27,
+  "end": 8.623,
+  "frase": 4
+ },
+ {
+  "text": "otra…",
+  "start": 8.633,
+  "end": 8.944,
+  "frase": 4
+ },
+ {
+  "text": "y",
+  "start": 8.954,
+  "end": 9.022,
+  "frase": 4
+ },
+ {
+  "text": "me",
+  "start": 9.032,
+  "end": 9.14,
+  "frase": 4
+ },
+ {
+  "text": "sube",
+  "start": 9.15,
+  "end": 9.51,
+  "frase": 4
+ },
+ {
+  "text": "por",
+  "start": 9.52,
+  "end": 9.632,
+  "frase": 4
+ },
+ {
+  "text": "encima",
+  "start": 9.642,
+  "end": 9.992,
+  "frase": 4
+ },
+ {
+  "text": "de",
+  "start": 10.002,
+  "end": 10.088,
+  "frase": 4
+ },
+ {
+  "text": "la",
+  "start": 10.098,
+  "end": 10.21,
+  "frase": 4
+ },
+ {
+  "text": "cabeza…",
+  "start": 10.22,
+  "end": 10.663,
+  "frase": 4
+ },
+ {
+  "text": "arqueando",
+  "start": 10.673,
+  "end": 11.14,
+  "frase": 4
+ },
+ {
+  "text": "la",
+  "start": 11.15,
+  "end": 11.362,
+  "frase": 4
+ },
+ {
+  "text": "espalda.",
+  "start": 11.372,
+  "end": 11.93,
+  "frase": 4
+ },
+ {
+  "text": "¡Ay,",
+  "start": 12.17,
+  "end": 12.53,
+  "frase": 5
+ },
+ {
+  "text": "ay,",
+  "start": 12.54,
+  "end": 12.9,
+  "frase": 5
+ },
+ {
+  "text": "ay!",
+  "start": 12.91,
+  "end": 13.12,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 13.36,
+  "end": 13.997,
+  "frase": 6
+ },
+ {
+  "text": "empieza",
+  "start": 14.007,
+  "end": 14.47,
+  "frase": 6
+ },
+ {
+  "text": "con",
+  "start": 14.48,
+  "end": 14.68,
+  "frase": 6
+ },
+ {
+  "text": "poco",
+  "start": 14.69,
+  "end": 15.01,
+  "frase": 6
+ },
+ {
+  "text": "peso…",
+  "start": 15.02,
+  "end": 15.411,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 15.421,
+  "end": 15.55,
+  "frase": 6
+ },
+ {
+  "text": "pide",
+  "start": 15.56,
+  "end": 15.73,
+  "frase": 6
+ },
+ {
+  "text": "a",
+  "start": 15.74,
+  "end": 15.905,
+  "frase": 6
+ },
+ {
+  "text": "un",
+  "start": 15.915,
+  "end": 16.043,
+  "frase": 6
+ },
+ {
+  "text": "monitor",
+  "start": 16.053,
+  "end": 16.467,
+  "frase": 6
+ },
+ {
+  "text": "que",
+  "start": 16.477,
+  "end": 16.62,
+  "frase": 6
+ },
+ {
+  "text": "te",
+  "start": 16.63,
+  "end": 16.78,
+  "frase": 6
+ },
+ {
+  "text": "enseñe",
+  "start": 16.79,
+  "end": 17.264,
+  "frase": 6
+ },
+ {
+  "text": "la",
+  "start": 17.274,
+  "end": 17.44,
+  "frase": 6
+ },
+ {
+  "text": "técnica.",
+  "start": 17.45,
+  "end": 17.96,
+  "frase": 6
+ },
+ {
+  "text": "¿Tú",
+  "start": 18.2,
+  "end": 18.33,
+  "frase": 7
+ },
+ {
+  "text": "ya",
+  "start": 18.34,
+  "end": 18.475,
+  "frase": 7
+ },
+ {
+  "text": "me",
+  "start": 18.485,
+  "end": 18.6,
+  "frase": 7
+ },
+ {
+  "text": "sabes",
+  "start": 18.61,
+  "end": 18.985,
+  "frase": 7
+ },
+ {
+  "text": "usar?",
+  "start": 18.995,
+  "end": 19.39,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 19.4,
+  "end": 19.98,
+  "frase": 7
+ }
+]

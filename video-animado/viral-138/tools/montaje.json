@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "POV: eres la pesa rusa del gym.",
+   "inicio": 0.12,
+   "fin": 2.13
+  },
+  {
+   "n": 2,
+   "texto": "Viene uno, me coge… y me balancea solo con los brazos.",
+   "inicio": 2.37,
+   "fin": 5.65
+  },
+  {
+   "n": 3,
+   "texto": "¡Que no! ¡El impulso sale de la cadera!",
+   "inicio": 5.89,
+   "fin": 8.03
+  },
+  {
+   "n": 4,
+   "texto": "Viene otra… y me sube por encima de la cabeza… arqueando la espalda.",
+   "inicio": 8.27,
+   "fin": 11.93
+  },
+  {
+   "n": 5,
+   "texto": "¡Ay, ay, ay!",
+   "inicio": 12.17,
+   "fin": 13.12
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: empieza con poco peso… y pide a un monitor que te enseñe la técnica.",
+   "inicio": 13.36,
+   "fin": 17.96
+  },
+  {
+   "n": 7,
+   "texto": "¿Tú ya me sabes usar? Comenta.",
+   "inicio": 18.2,
+   "fin": 19.98
+  }
+ ],
+ "duracion": 20.53
+}

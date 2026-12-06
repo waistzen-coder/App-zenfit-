@@ -718,6 +718,51 @@ export async function construir(RAIZ, EP) {
             <ellipse id="o${o.i}-boca" cx="0" cy="90" rx="26" ry="5" fill="#0B1533"/>
           </g></g></g></g></g></g>`;
       }
+      case "pesarusa": {
+        // pesa rusa (kettlebell) que habla (o.y = suelo; o.kg = la etiqueta). Bola de radio 130 y asa encima: el agarre
+        // queda 330 por encima del suelo (es el pivote al girar, y el punto que va a las manos con o.quien + o.agarra).
+        // La cara (o{i}-cara) gira al revés, sobre el centro de la bola, para quedarse derecha
+        const c = o.color || "#F2C230", cs = o.colorOscuro || "#8A6A0A", R = 130;
+        return `<g id="o${o.i}" opacity="0"><g id="o${o.i}-mov"><g transform="translate(${o.x} ${o.y}) scale(${o.s || 1})">
+          <ellipse cx="0" cy="0" rx="${R * 0.8}" ry="${R * 0.1}" fill="#000" opacity="0.25"/>
+          <path d="M-84 -226 C-96 -372 96 -372 84 -226" stroke="#4B535E" stroke-width="36" fill="none" stroke-linecap="round"/>
+          <path d="M-84 -226 C-96 -372 96 -372 84 -226" stroke="#8A939E" stroke-width="12" fill="none" stroke-linecap="round" transform="translate(-6 -6)"/>
+          <circle cx="0" cy="${-R}" r="${R}" fill="${c}"/>
+          <rect x="${-R * 0.72}" y="-16" width="${R * 1.44}" height="16" rx="6" fill="${cs}"/>
+          <ellipse cx="${-R * 0.45}" cy="${-R * 1.5}" rx="${R * 0.28}" ry="${R * 0.14}" fill="#fff" opacity="0.3" transform="rotate(-35 ${-R * 0.45} ${-R * 1.5})"/>
+          <path d="M${-R * 0.75} ${-R * 0.3} Q0 0 ${R * 0.75} ${-R * 0.3}" stroke="#000" stroke-width="10" fill="none" opacity="0.12"/>
+          ${txt(0, -34, o.kg || "16 KG", 34, cs, 900, "middle", "data-layout-ignore")}
+          <g id="o${o.i}-cara"><g transform="translate(0 -197) scale(0.7)"><g id="o${o.i}-pad">
+            <circle cx="-70" cy="46" r="26" fill="#fff" stroke="${cs}" stroke-width="3"/><circle cx="70" cy="46" r="26" fill="#fff" stroke="${cs}" stroke-width="3"/>
+            <circle id="o${o.i}-pL" cx="-70" cy="48" r="12" fill="#111317"/><circle id="o${o.i}-pR" cx="70" cy="48" r="12" fill="#111317"/>
+            <rect id="o${o.i}-pa" x="-100" y="18" width="200" height="0" fill="${c}"/>
+            <rect id="o${o.i}-cejaL" x="-96" y="4" width="52" height="11" rx="5" fill="${cs}"/><rect id="o${o.i}-cejaR" x="44" y="4" width="52" height="11" rx="5" fill="${cs}"/>
+            <ellipse id="o${o.i}-boca" cx="0" cy="96" rx="30" ry="4" fill="#3B2A05"/>
+          </g></g></g></g></g></g>`;
+      }
+      case "parque": {
+        // un parque de noche, a la izquierda de la tienda (decorado: ponlo con fondo: true). o.x0 … o.x1 = de dónde a
+        // dónde; o.arboles = [x, …]; o.banco = x del banco (null, sin banco). El suelo sigue siendo la acera (1800)
+        const x0 = o.x0 ?? -2400, x1 = o.x1 ?? 160;
+        let s = `<rect x="${x0}" y="1540" width="${x1 - x0}" height="252" fill="#1D4630"/><rect x="${x0}" y="1536" width="${x1 - x0}" height="10" rx="5" fill="#2C6444"/>`;
+        for (let x = x0 + 70, k = 0; x < x1 - 60; x += 140, k++) s += `<ellipse cx="${x}" cy="${1560 + (k % 2) * 10}" rx="96" ry="${54 + (k % 3) * 8}" fill="#183B28"/>`;
+        for (let x = x0 + 30, k = 0; x < x1 - 20; x += 46, k++) s += `<path d="M${x} 1792 l8 -${18 + (k % 3) * 6} l8 ${18 + (k % 3) * 6} Z" fill="#2C6444"/>`;
+        for (const ax of o.arboles || [x0 + 260, x0 + 1150, x1 - 380]) {
+          s += `<rect x="${ax - 24}" y="1120" width="48" height="460" rx="16" fill="#4A3426"/><rect x="${ax - 24}" y="1120" width="14" height="460" rx="7" fill="#5C4232"/>`;
+          s += `<path d="M${ax} 1300 L${ax + 90} 1200" stroke="#4A3426" stroke-width="18" stroke-linecap="round"/>`;
+          for (const [dx, dy, r, c] of [[-120, 1110, 140, "#1E5236"], [115, 1090, 150, "#1E5236"], [0, 980, 175, "#23603F"], [-60, 1180, 120, "#23603F"], [70, 1190, 115, "#1B4A31"]])
+            s += `<circle cx="${ax + dx}" cy="${dy}" r="${r}" fill="${c}"/>`;
+          s += `<circle cx="${ax - 50}" cy="930" r="70" fill="#2F7550" opacity="0.6"/>`;
+        }
+        if (o.banco != null) {
+          const b = o.banco;
+          s += `<rect x="${b - 150}" y="1700" width="16" height="100" fill="#2C3138"/><rect x="${b + 134}" y="1700" width="16" height="100" fill="#2C3138"/>`;
+          for (const y of [1606, 1638]) s += `<rect x="${b - 170}" y="${y}" width="340" height="22" rx="6" fill="#8A5A36"/>`;
+          s += `<rect x="${b - 150}" y="1600" width="12" height="104" fill="#2C3138"/><rect x="${b + 138}" y="1600" width="12" height="104" fill="#2C3138"/>`;
+          s += `<rect x="${b - 180}" y="1690" width="360" height="24" rx="6" fill="#9C6840"/><rect x="${b - 180}" y="1690" width="360" height="7" rx="3" fill="#B98055"/>`;
+        }
+        return `<g id="o${o.i}">${s}</g>`;
+      }
       case "arbolDiscos": {
         // árbol de discos de frente (o.x = el poste, suelo en 1800). o.pegs = [[dx, y, kg, radio, color, oscuro]]; con kg
         // null el gancho queda vacío, con su cartel (o.vacio, «20 KG» por defecto) encima

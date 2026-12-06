@@ -155,10 +155,10 @@
       });
       if (r.saltos.some((v) => v == null || Number.isNaN(v))) throw new Error("bote: salto raro");
     }
-    if (["banco", "espejo", "mancuernavivo", "esterilla", "candado", "rodillo", "barravivo", "toallaviva", "fitball", "combaviva", "discovivo"].includes(o.tipo)) Object.assign(r, { hablaR: rangos(o.habla), cejasK: resolver(o.cejas), miraK: resolver(o.mira) });
+    if (["banco", "espejo", "mancuernavivo", "esterilla", "candado", "rodillo", "barravivo", "toallaviva", "fitball", "combaviva", "discovivo", "pesarusa"].includes(o.tipo)) Object.assign(r, { hablaR: rangos(o.habla), cejasK: resolver(o.cejas), miraK: resolver(o.mira) });
     if (o.tipo === "comba") r.vueltasK = resolver(o.vueltas || [[0, 0]]);
     if (o.tipo === "candado") Object.assign(r, { combos: resolver(o.combos || [[0, "000"]]), abre: o.abre == null ? 1e9 : tkx(o.abre) });
-    if (o.tipo === "mancuernavivo" || o.tipo === "esterilla" || o.tipo === "candado" || o.tipo === "rodillo" || o.tipo === "barravivo" || o.tipo === "toallaviva" || o.tipo === "fitball" || o.tipo === "combaviva" || o.tipo === "discovivo") Object.assign(r, { xk: resolver(o.xk), yk: resolver(o.yk), rotK: resolver(o.rot), temblorK: resolver(o.temblor) });
+    if (o.tipo === "mancuernavivo" || o.tipo === "esterilla" || o.tipo === "candado" || o.tipo === "rodillo" || o.tipo === "barravivo" || o.tipo === "toallaviva" || o.tipo === "fitball" || o.tipo === "combaviva" || o.tipo === "discovivo" || o.tipo === "pesarusa") Object.assign(r, { xk: resolver(o.xk), yk: resolver(o.yk), rotK: resolver(o.rot), temblorK: resolver(o.temblor), agarraR: rangos(o.agarra) });
     if (o.tipo === "prop" && !o.quien) Object.assign(r, { xk: resolver(o.xk), yk: resolver(o.yk), rotK: Array.isArray(o.rot) ? resolver(o.rot) : [] });
     if (o.tipo === "calendario") r.dias = resolver(o.dias);
     if (o.nivel) r.nivelK = resolver(o.nivel);
@@ -189,7 +189,7 @@
           g.b = {};
           for (const n of ["cuerpo", "sombra", "boca", "polvo", "telas", "ojoL", "ojoR", "pL", "pR", "cejaL", "cejaR", "brazoL", "brazoR"]) g.b[n] = $(`o${o.i}-${n}`);
         }
-        if (["banco", "espejo", "mancuernavivo", "esterilla", "candado", "rodillo", "barravivo", "toallaviva", "fitball", "combaviva", "discovivo"].includes(o.tipo)) g.b = { pad: sub("pad"), boca: sub("boca"), pL: sub("pL"), pR: sub("pR"), pa: sub("pa"), cejaL: sub("cejaL"), cejaR: sub("cejaR") };
+        if (["banco", "espejo", "mancuernavivo", "esterilla", "candado", "rodillo", "barravivo", "toallaviva", "fitball", "combaviva", "discovivo", "pesarusa"].includes(o.tipo)) g.b = { pad: sub("pad"), boca: sub("boca"), pL: sub("pL"), pR: sub("pR"), pa: sub("pa"), cejaL: sub("cejaL"), cejaR: sub("cejaR") };
         g.discos = [0, 1, 2, 3, 4, 5].map((k) => sub("d" + k)).filter(Boolean);
         g.items = [0, 1, 2, 3, 4, 5].map((k) => sub("k" + k)).filter(Boolean);
         return g;
@@ -434,13 +434,21 @@
         // la hoja nueva cae desde arriba y el calendario se balancea en su clavo
         g.hoja.setAttribute("transform", `translate(0 -62) scale(1 ${f2(EZ.backS(u))}) translate(0 62)`);
         g.root.setAttribute("transform", `rotate(${f2(Math.sin(u * Math.PI * 3) * (1 - u) * 6)} ${o.x} ${o.y - 140})`);
-      } else if (["banco", "espejo", "mancuernavivo", "esterilla", "candado", "rodillo", "barravivo", "toallaviva", "fitball", "combaviva", "discovivo"].includes(o.tipo)) {
+      } else if (["banco", "espejo", "mancuernavivo", "esterilla", "candado", "rodillo", "barravivo", "toallaviva", "fitball", "combaviva", "discovivo", "pesarusa"].includes(o.tipo)) {
         // el banco que habla: boca con la voz, parpadeo, cejas (-1 triste … 1 enfadado) y mirada (-1 … 1)
         setOp(g.root, t >= o.t0 && t < o.t1 ? 1 : 0);
         if (g.mov) {
           // la mancuerna se puede mover (xk, yk: desplazamiento), girar (rot, grados) y temblar (temblor)
           const tb = Kd(t, o.temblorK, 0);
-          g.mov.setAttribute("transform", `translate(${f2(Kd(t, o.xk, 0) + Math.sin(t * 71) * tb * 8)} ${f2(Kd(t, o.yk, 0))}) rotate(${f2(Kd(t, o.rotK, 0))} ${o.x} ${f2(o.y - (o.pivote ?? (o.tipo === "rodillo" ? 85 : o.tipo === "toallaviva" ? 75 : o.tipo === "combaviva" ? 120 : o.tipo === "discovivo" ? (o.r || 130) : o.tipo === "fitball" ? (o.r || 100) : 130)) * (o.s || 1))})`);
+          const piv = o.pivote ?? (o.tipo === "rodillo" ? 85 : o.tipo === "toallaviva" ? 75 : o.tipo === "combaviva" ? 120 : o.tipo === "discovivo" ? (o.r || 130) : o.tipo === "pesarusa" ? 330 : o.tipo === "fitball" ? (o.r || 100) : 130);
+          let ox = Kd(t, o.xk, 0), oy = Kd(t, o.yk, 0);
+          // agarrado con las dos manos de o.quien (en los tramos o.agarra): el pivote va entre las manos
+          if (o.quien && o.agarraR && o.agarraR.length && dentro(o.agarraR, t) && H[o.quien]) {
+            const h = H[o.quien];
+            ox = (h.manoL.x + h.manoR.x) / 2 - o.x;
+            oy = (h.manoL.y + h.manoR.y) / 2 - (o.y - piv * (o.s || 1));
+          }
+          g.mov.setAttribute("transform", `translate(${f2(ox + Math.sin(t * 71) * tb * 8)} ${f2(oy)}) rotate(${f2(Kd(t, o.rotK, 0))} ${o.x} ${f2(o.y - piv * (o.s || 1))})`);
           // el disco rueda, pero su cara se queda derecha
           if (g.cara) g.cara.setAttribute("transform", `rotate(${f2(-Kd(t, o.rotK, 0))} 0 ${-(o.r || 130)})`);
         }
@@ -603,7 +611,7 @@
           el.setAttribute("transform", `translate(${f2([-90, -30, 30, 90][k] + 12 * Math.sin(t * 3 + k))} ${f2(-40 - 160 * u)})`);
           setOp(el, Math.sin(Math.PI * u));
         });
-      } else if (o.tipo === "discosSuelo" || o.tipo === "tripode" || o.tipo === "mochila" || o.tipo === "mancuernero" || o.tipo === "arbolDiscos") {
+      } else if (o.tipo === "discosSuelo" || o.tipo === "tripode" || o.tipo === "mochila" || o.tipo === "mancuernero" || o.tipo === "arbolDiscos" || o.tipo === "parque") {
         setOp(g.root, visible(o, t, 0.3, 0.2));
       } else if (o.tipo === "telarana") {
         setOp(g.root, visible(o, t, 0.8, 0.2));
