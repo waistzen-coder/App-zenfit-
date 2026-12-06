@@ -165,6 +165,8 @@
     if (o.tipo === "biciviva") r.resistK = resolver(o.resist || [[0, 0.2]]);
     if (o.tipo === "poleaviva") r.tiraR = (o.tira || []).map(([d, h, q]) => [tkx(d), h == null ? 1e9 : tkx(h), q || o.quien]);
     if (o.tipo === "prop" && !o.quien) Object.assign(r, { xk: resolver(o.xk), yk: resolver(o.yk), rotK: Array.isArray(o.rot) ? resolver(o.rot) : [] });
+    // en la mano también puede girar (rot, grados, sobre el puño): la cuchara se mete en el bote boca abajo
+    if (o.tipo === "prop" && o.quien) r.rotK = Array.isArray(o.rot) ? resolver(o.rot) : [];
     if (o.tipo === "calendario") r.dias = resolver(o.dias);
     if (o.nivel) r.nivelK = resolver(o.nivel);
     if (o.alba) r.albaK = resolver(o.alba);
@@ -400,7 +402,7 @@
             g.root.setAttribute("transform", `translate(${f2(cab.x)} ${f2(cab.y + 70 * h.st.s)}) scale(${f2(h.st.s * h.st.face)} ${f2(h.st.s)})`);
           } else {
             const m = o.mano === "L" ? h.manoL : h.manoR;
-            g.root.setAttribute("transform", `translate(${f2(m.x)} ${f2(m.y)}) scale(${f2(h.st.s * (o.s ?? 1))})`); // o.s: más grande (la mancuerna más pesada)
+            g.root.setAttribute("transform", `translate(${f2(m.x)} ${f2(m.y)}) rotate(${f2(Kd(t, o.rotK || [], 0))}) scale(${f2(h.st.s * (o.s ?? 1))})`); // o.s: más grande (la mancuerna más pesada)
           }
         }
       } else if (o.tipo === "comba") {

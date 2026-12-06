@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "POV: eres la crema de cacahuete del armario.",
+   "inicio": 0.12,
+   "fin": 2.62
+  },
+  {
+   "n": 2,
+   "texto": "Viene uno con una cuchara…",
+   "inicio": 2.86,
+   "fin": 4.55
+  },
+  {
+   "n": 3,
+   "texto": "¡Solo una cucharadita!",
+   "inicio": 4.79,
+   "fin": 6.07
+  },
+  {
+   "n": 4,
+   "texto": "Una… otra… ¡y otra! ¡Y ahora con la cuchara sopera!",
+   "inicio": 6.31,
+   "fin": 9.15
+  },
+  {
+   "n": 5,
+   "texto": "¡Que soy para el desayuno, no para comerme a cucharadas!",
+   "inicio": 9.39,
+   "fin": 12.53
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: pon tu ración en el plato… y guarda el bote.",
+   "inicio": 12.77,
+   "fin": 15.77
+  },
+  {
+   "n": 7,
+   "texto": "¿Tú también comes a cucharadas? Comenta.",
+   "inicio": 16.01,
+   "fin": 18.34
+  }
+ ],
+ "duracion": 18.89
+}

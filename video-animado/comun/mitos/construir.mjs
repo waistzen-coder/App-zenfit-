@@ -467,6 +467,10 @@ export async function construir(RAIZ, EP) {
           // el chorrito de la fuente (mismo origen que «fuente»): sale del grifo y cae hacia la derecha
           chorro: `<path d="M-2 -440 Q8 -506 40 -452" stroke="#7DD3FC" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M-2 -440 Q8 -500 36 -456" stroke="#E0F2FE" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="48" cy="-436" r="5" fill="#7DD3FC"/><circle cx="56" cy="-420" r="4" fill="#7DD3FC"/>`,
           toalla: `<path d="M-70 -30 Q0 30 70 -30 L82 40 Q70 70 56 40 L50 0 Q0 40 -50 0 L-56 40 Q-70 70 -82 40 Z" fill="#F4F6F8" stroke="#C9CED6" stroke-width="5"/><path d="M-62 30 h20 M42 30 h20" stroke="${C.azul}" stroke-width="8"/>`,
+          // cuchara en la mano (origen = el puño, el mango hacia arriba y el cazo arriba del todo); «cucharaLlena», con
+          // crema de cacahuete en el cazo
+          cuchara: `<rect x="-5" y="-62" width="10" height="74" rx="5" fill="#C9CDD3" stroke="#8E97A1" stroke-width="3"/><ellipse cx="0" cy="-78" rx="16" ry="21" fill="#D5DAE0" stroke="#8E97A1" stroke-width="4"/>`,
+          cucharaLlena: `<rect x="-5" y="-62" width="10" height="74" rx="5" fill="#C9CDD3" stroke="#8E97A1" stroke-width="3"/><ellipse cx="0" cy="-78" rx="16" ry="21" fill="#D5DAE0" stroke="#8E97A1" stroke-width="4"/><path d="M-17 -80 Q-18 -104 0 -106 Q20 -104 17 -80 Q0 -72 -17 -80 Z" fill="#C68B4E" stroke="#8A5B2E" stroke-width="3"/><ellipse cx="-5" cy="-96" rx="5" ry="3" fill="#E8B57E"/>`,
         }[o.que];
         return `<g id="o${o.i}" opacity="0">${que}</g>`;
       }

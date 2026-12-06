@@ -1,0 +1,320 @@
+[
+ {
+  "text": "POV:",
+  "start": 0.12,
+  "end": 0.501,
+  "frase": 1
+ },
+ {
+  "text": "eres",
+  "start": 0.511,
+  "end": 0.757,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 0.767,
+  "end": 0.92,
+  "frase": 1
+ },
+ {
+  "text": "crema",
+  "start": 0.93,
+  "end": 1.198,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 1.208,
+  "end": 1.36,
+  "frase": 1
+ },
+ {
+  "text": "cacahuete",
+  "start": 1.37,
+  "end": 1.919,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 1.929,
+  "end": 2.111,
+  "frase": 1
+ },
+ {
+  "text": "armario.",
+  "start": 2.121,
+  "end": 2.62,
+  "frase": 1
+ },
+ {
+  "text": "Viene",
+  "start": 2.86,
+  "end": 3.249,
+  "frase": 2
+ },
+ {
+  "text": "uno",
+  "start": 3.259,
+  "end": 3.48,
+  "frase": 2
+ },
+ {
+  "text": "con",
+  "start": 3.49,
+  "end": 3.698,
+  "frase": 2
+ },
+ {
+  "text": "una",
+  "start": 3.708,
+  "end": 4.0,
+  "frase": 2
+ },
+ {
+  "text": "cuchara…",
+  "start": 4.01,
+  "end": 4.55,
+  "frase": 2
+ },
+ {
+  "text": "¡Solo",
+  "start": 4.79,
+  "end": 5.133,
+  "frase": 3
+ },
+ {
+  "text": "una",
+  "start": 5.143,
+  "end": 5.33,
+  "frase": 3
+ },
+ {
+  "text": "cucharadita!",
+  "start": 5.34,
+  "end": 6.07,
+  "frase": 3
+ },
+ {
+  "text": "Una…",
+  "start": 6.31,
+  "end": 6.6,
+  "frase": 4
+ },
+ {
+  "text": "otra…",
+  "start": 6.61,
+  "end": 6.959,
+  "frase": 4
+ },
+ {
+  "text": "¡y",
+  "start": 6.969,
+  "end": 7.103,
+  "frase": 4
+ },
+ {
+  "text": "otra!",
+  "start": 7.113,
+  "end": 7.56,
+  "frase": 4
+ },
+ {
+  "text": "¡Y",
+  "start": 7.57,
+  "end": 7.693,
+  "frase": 4
+ },
+ {
+  "text": "ahora",
+  "start": 7.703,
+  "end": 7.97,
+  "frase": 4
+ },
+ {
+  "text": "con",
+  "start": 7.98,
+  "end": 8.099,
+  "frase": 4
+ },
+ {
+  "text": "la",
+  "start": 8.109,
+  "end": 8.23,
+  "frase": 4
+ },
+ {
+  "text": "cuchara",
+  "start": 8.24,
+  "end": 8.61,
+  "frase": 4
+ },
+ {
+  "text": "sopera!",
+  "start": 8.62,
+  "end": 9.15,
+  "frase": 4
+ },
+ {
+  "text": "¡Que",
+  "start": 9.39,
+  "end": 9.48,
+  "frase": 5
+ },
+ {
+  "text": "soy",
+  "start": 9.49,
+  "end": 9.8,
+  "frase": 5
+ },
+ {
+  "text": "para",
+  "start": 9.81,
+  "end": 10.066,
+  "frase": 5
+ },
+ {
+  "text": "el",
+  "start": 10.076,
+  "end": 10.188,
+  "frase": 5
+ },
+ {
+  "text": "desayuno,",
+  "start": 10.198,
+  "end": 10.901,
+  "frase": 5
+ },
+ {
+  "text": "no",
+  "start": 10.911,
+  "end": 11.06,
+  "frase": 5
+ },
+ {
+  "text": "para",
+  "start": 11.07,
+  "end": 11.27,
+  "frase": 5
+ },
+ {
+  "text": "comerme",
+  "start": 11.28,
+  "end": 11.79,
+  "frase": 5
+ },
+ {
+  "text": "a",
+  "start": 11.8,
+  "end": 11.91,
+  "frase": 5
+ },
+ {
+  "text": "cucharadas!",
+  "start": 11.92,
+  "end": 12.53,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 12.77,
+  "end": 13.38,
+  "frase": 6
+ },
+ {
+  "text": "pon",
+  "start": 13.39,
+  "end": 13.58,
+  "frase": 6
+ },
+ {
+  "text": "tu",
+  "start": 13.59,
+  "end": 13.714,
+  "frase": 6
+ },
+ {
+  "text": "ración",
+  "start": 13.724,
+  "end": 14.104,
+  "frase": 6
+ },
+ {
+  "text": "en",
+  "start": 14.114,
+  "end": 14.217,
+  "frase": 6
+ },
+ {
+  "text": "el",
+  "start": 14.227,
+  "end": 14.37,
+  "frase": 6
+ },
+ {
+  "text": "plato…",
+  "start": 14.38,
+  "end": 14.82,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 14.83,
+  "end": 14.912,
+  "frase": 6
+ },
+ {
+  "text": "guarda",
+  "start": 14.922,
+  "end": 15.319,
+  "frase": 6
+ },
+ {
+  "text": "el",
+  "start": 15.329,
+  "end": 15.445,
+  "frase": 6
+ },
+ {
+  "text": "bote.",
+  "start": 15.455,
+  "end": 15.77,
+  "frase": 6
+ },
+ {
+  "text": "¿Tú",
+  "start": 16.01,
+  "end": 16.16,
+  "frase": 7
+ },
+ {
+  "text": "también",
+  "start": 16.17,
+  "end": 16.57,
+  "frase": 7
+ },
+ {
+  "text": "comes",
+  "start": 16.58,
+  "end": 16.887,
+  "frase": 7
+ },
+ {
+  "text": "a",
+  "start": 16.897,
+  "end": 16.99,
+  "frase": 7
+ },
+ {
+  "text": "cucharadas?",
+  "start": 17.0,
+  "end": 17.71,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 17.72,
+  "end": 18.34,
+  "frase": 7
+ }
+]

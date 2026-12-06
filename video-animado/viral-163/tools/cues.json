@@ -1,0 +1,145 @@
+{
+  "duracion": 18.9,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.37,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -15,
+      "que": "¡de cacahuete!",
+      "dur": null
+    },
+    {
+      "t": 2.86,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 6.31,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 4.01,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "la cuchara",
+      "dur": null
+    },
+    {
+      "t": 4.79,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "¡solo una!",
+      "dur": null
+    },
+    {
+      "t": 6.36,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -15,
+      "que": "cucharada",
+      "dur": null
+    },
+    {
+      "t": 6.66,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -15,
+      "que": "cucharada",
+      "dur": null
+    },
+    {
+      "t": 7.163,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -14,
+      "que": "cucharada",
+      "dur": null
+    },
+    {
+      "t": 8.62,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "¡la sopera!",
+      "dur": null
+    },
+    {
+      "t": 9.39,
+      "archivo": "assets/sfx/punch.mp3",
+      "db": -15,
+      "que": "¡que soy para el desayuno!",
+      "dur": null
+    },
+    {
+      "t": 12.77,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 13.39,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 14.922,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 15.71,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 17.82,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 17.97,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "cacahuete": 1.37,
+    "armario": 2.121,
+    "viene": 2.86,
+    "cuchara1": 4.01,
+    "solo": 4.79,
+    "cucharadita": 5.34,
+    "una3": 6.31,
+    "otra1": 6.61,
+    "otra2": 7.113,
+    "ahora": 7.703,
+    "sopera": 8.62,
+    "que": 9.39,
+    "desayuno": 10.198,
+    "no": 10.911,
+    "consejo": 12.77,
+    "pon": 13.39,
+    "guarda": 14.922,
+    "tu": 16.01,
+    "comenta": 17.72,
+    "fin": 18.34
+  }
+}

@@ -170,8 +170,8 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 160 | viral-160 | La creatina responde: «¿Y los días de descanso?» (lo del olvido ya salió en el 135 y en «¿Y si me salto un día?») | responder comentarios | hecho |
 | 161 | viral-161 | Tipos de gente del gym · Nº 33: el que trae media casa en la mochila | tipos de gente + documental | hecho |
 | 162 | viral-162 | El Armario · cap. 32: ¡las vacaciones! | microdrama (lo pidió la llamada del cap. 31) | hecho |
-| 163 | viral-163 | POV: eres la crema de cacahuete del armario (todos te comen a cucharadas) | objeto que habla | en curso |
-| 164 | viral-164 | Expectativa vs realidad: hacer saltos de tijera | expectativa/realidad | pendiente |
+| 163 | viral-163 | POV: eres la crema de cacahuete del armario (todos te comen a cucharadas) | objeto que habla | hecho |
+| 164 | viral-164 | Expectativa vs realidad: hacer saltos de tijera | expectativa/realidad | en curso |
 | 165 | viral-165 | La creatina responde: «¿Y con hielo?» | responder comentarios (ejemplo del 160) | pendiente |
 
 ## Reglas que no cambian
