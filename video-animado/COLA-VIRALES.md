@@ -179,8 +179,8 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 169 | viral-169 | Expectativa vs realidad: hacer burpees | expectativa/realidad | hecho |
 | 170 | viral-170 | La creatina responde: «¿Y en la botella del gym?» | responder comentarios (ejemplo del 165) | hecho |
 | 171 | viral-171 | Tipos de gente del gym · Nº 35: el que anda en la cinta agarrado a las barras | tipos de gente + documental | hecho |
-| 172 | viral-172 | El Armario · cap. 34: ¡llega un bote nuevo! | microdrama (lo pidió la llamada del cap. 33) | en curso |
-| 173 | viral-173 | POV: eres el cajón de saltos (todos te miran… y nadie salta) | objeto que habla | pendiente |
+| 172 | viral-172 | El Armario · cap. 34: ¡llega un bote nuevo! | microdrama (lo pidió la llamada del cap. 33) | hecho |
+| 173 | viral-173 | POV: eres el cajón de saltos (todos te miran… y nadie salta) | objeto que habla | en curso |
 | 174 | viral-174 | Expectativa vs realidad: hacer mountain climbers | expectativa/realidad | pendiente |
 | 175 | viral-175 | La creatina responde: «¿Y con agua con gas?» | responder comentarios (ejemplo del 170) | pendiente |
 

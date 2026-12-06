@@ -1,0 +1,169 @@
+{
+  "duracion": 20.966666666666665,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.12,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -14,
+      "que": "anteriormente",
+      "dur": null
+    },
+    {
+      "t": 1.89,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -17,
+      "que": "¡volvió la rutina!",
+      "dur": null
+    },
+    {
+      "t": 2.99,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 5.11,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 16.254,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 3.448,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -17,
+      "que": "cae el bote nuevo",
+      "dur": null
+    },
+    {
+      "t": 3.922,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -14,
+      "que": "aterriza en la encimera",
+      "dur": null
+    },
+    {
+      "t": 4.24,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "¿quién será?",
+      "dur": null
+    },
+    {
+      "t": 5.16,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -16,
+      "que": "¡hola!",
+      "dur": null
+    },
+    {
+      "t": 7.685,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -17,
+      "que": "¿me vienen a sustituir?",
+      "dur": null
+    },
+    {
+      "t": 9.521,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -16,
+      "que": "espero mi turno",
+      "dur": null
+    },
+    {
+      "t": 12.602,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -16,
+      "que": "ponte cómoda",
+      "dur": null
+    },
+    {
+      "t": 13.9,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "3 gramos",
+      "dur": null
+    },
+    {
+      "t": 16.354,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -18,
+      "que": "salta a la balda",
+      "dur": null
+    },
+    {
+      "t": 16.904,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -17,
+      "que": "aterriza en la balda",
+      "dur": null
+    },
+    {
+      "t": 16.454,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -16,
+      "que": "¡bienvenida!",
+      "dur": null
+    },
+    {
+      "t": 17.463,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 19.95,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 20.1,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "anteriormente": 0.12,
+    "volvio": 1.89,
+    "hoy": 2.99,
+    "llega": 3.248,
+    "bote": 3.622,
+    "quien": 4.24,
+    "hola": 5.11,
+    "soy": 5.37,
+    "otra": 6.9,
+    "me1": 7.685,
+    "que1": 9.28,
+    "yo": 9.521,
+    "empiezo": 10.679,
+    "cuando": 11.15,
+    "pues": 12.433,
+    "ponte": 12.602,
+    "con": 13.66,
+    "tres": 13.9,
+    "aun": 15.032,
+    "bienvenida": 16.254,
+    "que2": 17.763,
+    "comenta": 19.85,
+    "fin": 20.413
+  }
+}

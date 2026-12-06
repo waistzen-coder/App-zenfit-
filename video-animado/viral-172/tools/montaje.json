@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Anteriormente, en El Armario: ¡volvió la rutina!",
+   "inicio": 0.12,
+   "fin": 2.75
+  },
+  {
+   "n": 2,
+   "texto": "Hoy: ¡llega un bote nuevo! ¿Quién será?",
+   "inicio": 2.99,
+   "fin": 4.87
+  },
+  {
+   "n": 3,
+   "texto": "¡Hola! Soy la creatina nueva.",
+   "inicio": 5.11,
+   "fin": 6.66
+  },
+  {
+   "n": 4,
+   "texto": "¿Otra creatina? ¿Me vienen a sustituir?",
+   "inicio": 6.9,
+   "fin": 9.04
+  },
+  {
+   "n": 5,
+   "texto": "¡Qué va! Yo espero mi turno: empiezo cuando tú te acabes.",
+   "inicio": 9.28,
+   "fin": 12.193
+  },
+  {
+   "n": 6,
+   "texto": "Pues ponte cómoda: con tres gramos al día, aún me queda para rato. ¡Bienvenida al armario!",
+   "inicio": 12.433,
+   "fin": 17.523
+  },
+  {
+   "n": 7,
+   "texto": "¿Qué pasa en el capítulo treinta y cinco? Comenta.",
+   "inicio": 17.763,
+   "fin": 20.413
+  }
+ ],
+ "duracion": 20.963
+}

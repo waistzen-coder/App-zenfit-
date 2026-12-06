@@ -1,0 +1,368 @@
+[
+ {
+  "text": "Anteriormente,",
+  "start": 0.12,
+  "end": 1.044,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 1.054,
+  "end": 1.16,
+  "frase": 1
+ },
+ {
+  "text": "El",
+  "start": 1.17,
+  "end": 1.276,
+  "frase": 1
+ },
+ {
+  "text": "Armario:",
+  "start": 1.286,
+  "end": 1.88,
+  "frase": 1
+ },
+ {
+  "text": "¡volvió",
+  "start": 1.89,
+  "end": 2.158,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 2.168,
+  "end": 2.274,
+  "frase": 1
+ },
+ {
+  "text": "rutina!",
+  "start": 2.284,
+  "end": 2.75,
+  "frase": 1
+ },
+ {
+  "text": "Hoy:",
+  "start": 2.99,
+  "end": 3.238,
+  "frase": 2
+ },
+ {
+  "text": "¡llega",
+  "start": 3.248,
+  "end": 3.518,
+  "frase": 2
+ },
+ {
+  "text": "un",
+  "start": 3.528,
+  "end": 3.612,
+  "frase": 2
+ },
+ {
+  "text": "bote",
+  "start": 3.622,
+  "end": 3.835,
+  "frase": 2
+ },
+ {
+  "text": "nuevo!",
+  "start": 3.845,
+  "end": 4.23,
+  "frase": 2
+ },
+ {
+  "text": "¿Quién",
+  "start": 4.24,
+  "end": 4.43,
+  "frase": 2
+ },
+ {
+  "text": "será?",
+  "start": 4.44,
+  "end": 4.87,
+  "frase": 2
+ },
+ {
+  "text": "¡Hola!",
+  "start": 5.11,
+  "end": 5.36,
+  "frase": 3
+ },
+ {
+  "text": "Soy",
+  "start": 5.37,
+  "end": 5.611,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 5.621,
+  "end": 5.75,
+  "frase": 3
+ },
+ {
+  "text": "creatina",
+  "start": 5.76,
+  "end": 6.24,
+  "frase": 3
+ },
+ {
+  "text": "nueva.",
+  "start": 6.25,
+  "end": 6.66,
+  "frase": 3
+ },
+ {
+  "text": "¿Otra",
+  "start": 6.9,
+  "end": 7.15,
+  "frase": 4
+ },
+ {
+  "text": "creatina?",
+  "start": 7.16,
+  "end": 7.675,
+  "frase": 4
+ },
+ {
+  "text": "¿Me",
+  "start": 7.685,
+  "end": 7.827,
+  "frase": 4
+ },
+ {
+  "text": "vienen",
+  "start": 7.837,
+  "end": 8.27,
+  "frase": 4
+ },
+ {
+  "text": "a",
+  "start": 8.28,
+  "end": 8.35,
+  "frase": 4
+ },
+ {
+  "text": "sustituir?",
+  "start": 8.36,
+  "end": 9.04,
+  "frase": 4
+ },
+ {
+  "text": "¡Qué",
+  "start": 9.28,
+  "end": 9.397,
+  "frase": 5
+ },
+ {
+  "text": "va!",
+  "start": 9.407,
+  "end": 9.511,
+  "frase": 5
+ },
+ {
+  "text": "Yo",
+  "start": 9.521,
+  "end": 9.716,
+  "frase": 5
+ },
+ {
+  "text": "espero",
+  "start": 9.726,
+  "end": 10.054,
+  "frase": 5
+ },
+ {
+  "text": "mi",
+  "start": 10.064,
+  "end": 10.19,
+  "frase": 5
+ },
+ {
+  "text": "turno:",
+  "start": 10.2,
+  "end": 10.669,
+  "frase": 5
+ },
+ {
+  "text": "empiezo",
+  "start": 10.679,
+  "end": 11.14,
+  "frase": 5
+ },
+ {
+  "text": "cuando",
+  "start": 11.15,
+  "end": 11.44,
+  "frase": 5
+ },
+ {
+  "text": "tú",
+  "start": 11.45,
+  "end": 11.61,
+  "frase": 5
+ },
+ {
+  "text": "te",
+  "start": 11.62,
+  "end": 11.723,
+  "frase": 5
+ },
+ {
+  "text": "acabes.",
+  "start": 11.733,
+  "end": 12.193,
+  "frase": 5
+ },
+ {
+  "text": "Pues",
+  "start": 12.433,
+  "end": 12.592,
+  "frase": 6
+ },
+ {
+  "text": "ponte",
+  "start": 12.602,
+  "end": 12.96,
+  "frase": 6
+ },
+ {
+  "text": "cómoda:",
+  "start": 12.97,
+  "end": 13.65,
+  "frase": 6
+ },
+ {
+  "text": "con",
+  "start": 13.66,
+  "end": 13.89,
+  "frase": 6
+ },
+ {
+  "text": "tres",
+  "start": 13.9,
+  "end": 14.118,
+  "frase": 6
+ },
+ {
+  "text": "gramos",
+  "start": 14.128,
+  "end": 14.485,
+  "frase": 6
+ },
+ {
+  "text": "al",
+  "start": 14.495,
+  "end": 14.616,
+  "frase": 6
+ },
+ {
+  "text": "día,",
+  "start": 14.626,
+  "end": 15.022,
+  "frase": 6
+ },
+ {
+  "text": "aún",
+  "start": 15.032,
+  "end": 15.225,
+  "frase": 6
+ },
+ {
+  "text": "me",
+  "start": 15.235,
+  "end": 15.39,
+  "frase": 6
+ },
+ {
+  "text": "queda",
+  "start": 15.4,
+  "end": 15.78,
+  "frase": 6
+ },
+ {
+  "text": "para",
+  "start": 15.79,
+  "end": 15.995,
+  "frase": 6
+ },
+ {
+  "text": "rato.",
+  "start": 16.005,
+  "end": 16.244,
+  "frase": 6
+ },
+ {
+  "text": "¡Bienvenida",
+  "start": 16.254,
+  "end": 16.931,
+  "frase": 6
+ },
+ {
+  "text": "al",
+  "start": 16.941,
+  "end": 17.058,
+  "frase": 6
+ },
+ {
+  "text": "armario!",
+  "start": 17.068,
+  "end": 17.523,
+  "frase": 6
+ },
+ {
+  "text": "¿Qué",
+  "start": 17.763,
+  "end": 17.89,
+  "frase": 7
+ },
+ {
+  "text": "pasa",
+  "start": 17.9,
+  "end": 18.174,
+  "frase": 7
+ },
+ {
+  "text": "en",
+  "start": 18.184,
+  "end": 18.251,
+  "frase": 7
+ },
+ {
+  "text": "el",
+  "start": 18.261,
+  "end": 18.34,
+  "frase": 7
+ },
+ {
+  "text": "capítulo",
+  "start": 18.35,
+  "end": 18.87,
+  "frase": 7
+ },
+ {
+  "text": "treinta",
+  "start": 18.88,
+  "end": 19.272,
+  "frase": 7
+ },
+ {
+  "text": "y",
+  "start": 19.282,
+  "end": 19.342,
+  "frase": 7
+ },
+ {
+  "text": "cinco?",
+  "start": 19.352,
+  "end": 19.84,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 19.85,
+  "end": 20.413,
+  "frase": 7
+ }
+]
