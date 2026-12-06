@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Expectativa vs realidad: hacer burpees.",
+   "inicio": 0.12,
+   "fin": 2.81
+  },
+  {
+   "n": 2,
+   "texto": "Expectativa: abajo, plancha, arriba y salto… como un resorte.",
+   "inicio": 3.05,
+   "fin": 6.6
+  },
+  {
+   "n": 3,
+   "texto": "Realidad: abajo… plancha… y ahí me quedo.",
+   "inicio": 6.84,
+   "fin": 9.17
+  },
+  {
+   "n": 4,
+   "texto": "Expectativa: veinte seguidos, sin parar.",
+   "inicio": 9.41,
+   "fin": 11.8
+  },
+  {
+   "n": 5,
+   "texto": "Realidad: al tercero… ¿esto cuenta como salto?",
+   "inicio": 12.04,
+   "fin": 14.69
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: hazlos a tu ritmo… y si cuesta, sin salto.",
+   "inicio": 14.93,
+   "fin": 18.07
+  },
+  {
+   "n": 7,
+   "texto": "¿Cuántos aguantas tú? Comenta.",
+   "inicio": 18.31,
+   "fin": 20.06
+  }
+ ],
+ "duracion": 20.61
+}

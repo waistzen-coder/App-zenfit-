@@ -176,8 +176,8 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 166 | viral-166 | Tipos de gente del gym · Nº 34: el que descansa diez minutos entre serie y serie | tipos de gente + documental | hecho |
 | 167 | viral-167 | El Armario · cap. 33: ¡vuelve la rutina! | microdrama (lo pidió la llamada del cap. 32) | hecho |
 | 168 | viral-168 | POV: eres el step del gym (todos se tropiezan contigo) | objeto que habla | hecho |
-| 169 | viral-169 | Expectativa vs realidad: hacer burpees | expectativa/realidad | en curso |
-| 170 | viral-170 | La creatina responde: «¿Y en la botella del gym?» | responder comentarios (ejemplo del 165) | pendiente |
+| 169 | viral-169 | Expectativa vs realidad: hacer burpees | expectativa/realidad | hecho |
+| 170 | viral-170 | La creatina responde: «¿Y en la botella del gym?» | responder comentarios (ejemplo del 165) | en curso |
 
 ## Reglas que no cambian
 

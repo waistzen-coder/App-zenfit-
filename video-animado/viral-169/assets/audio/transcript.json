@@ -1,0 +1,284 @@
+[
+ {
+  "text": "Expectativa",
+  "start": 0.12,
+  "end": 1.006,
+  "frase": 1
+ },
+ {
+  "text": "vs",
+  "start": 1.016,
+  "end": 1.169,
+  "frase": 1
+ },
+ {
+  "text": "realidad:",
+  "start": 1.179,
+  "end": 1.935,
+  "frase": 1
+ },
+ {
+  "text": "hacer",
+  "start": 1.945,
+  "end": 2.273,
+  "frase": 1
+ },
+ {
+  "text": "burpees.",
+  "start": 2.283,
+  "end": 2.81,
+  "frase": 1
+ },
+ {
+  "text": "Expectativa:",
+  "start": 3.05,
+  "end": 3.843,
+  "frase": 2
+ },
+ {
+  "text": "abajo,",
+  "start": 3.853,
+  "end": 4.37,
+  "frase": 2
+ },
+ {
+  "text": "plancha,",
+  "start": 4.38,
+  "end": 4.872,
+  "frase": 2
+ },
+ {
+  "text": "arriba",
+  "start": 4.882,
+  "end": 5.235,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 5.245,
+  "end": 5.305,
+  "frase": 2
+ },
+ {
+  "text": "salto…",
+  "start": 5.315,
+  "end": 5.6,
+  "frase": 2
+ },
+ {
+  "text": "como",
+  "start": 5.61,
+  "end": 5.896,
+  "frase": 2
+ },
+ {
+  "text": "un",
+  "start": 5.906,
+  "end": 6.021,
+  "frase": 2
+ },
+ {
+  "text": "resorte.",
+  "start": 6.031,
+  "end": 6.6,
+  "frase": 2
+ },
+ {
+  "text": "Realidad:",
+  "start": 6.84,
+  "end": 7.451,
+  "frase": 3
+ },
+ {
+  "text": "abajo…",
+  "start": 7.461,
+  "end": 7.84,
+  "frase": 3
+ },
+ {
+  "text": "plancha…",
+  "start": 7.85,
+  "end": 8.3,
+  "frase": 3
+ },
+ {
+  "text": "y",
+  "start": 8.31,
+  "end": 8.461,
+  "frase": 3
+ },
+ {
+  "text": "ahí",
+  "start": 8.471,
+  "end": 8.618,
+  "frase": 3
+ },
+ {
+  "text": "me",
+  "start": 8.628,
+  "end": 8.8,
+  "frase": 3
+ },
+ {
+  "text": "quedo.",
+  "start": 8.81,
+  "end": 9.17,
+  "frase": 3
+ },
+ {
+  "text": "Expectativa:",
+  "start": 9.41,
+  "end": 10.291,
+  "frase": 4
+ },
+ {
+  "text": "veinte",
+  "start": 10.301,
+  "end": 10.65,
+  "frase": 4
+ },
+ {
+  "text": "seguidos,",
+  "start": 10.66,
+  "end": 11.12,
+  "frase": 4
+ },
+ {
+  "text": "sin",
+  "start": 11.13,
+  "end": 11.43,
+  "frase": 4
+ },
+ {
+  "text": "parar.",
+  "start": 11.44,
+  "end": 11.8,
+  "frase": 4
+ },
+ {
+  "text": "Realidad:",
+  "start": 12.04,
+  "end": 12.691,
+  "frase": 5
+ },
+ {
+  "text": "al",
+  "start": 12.701,
+  "end": 12.85,
+  "frase": 5
+ },
+ {
+  "text": "tercero…",
+  "start": 12.86,
+  "end": 13.356,
+  "frase": 5
+ },
+ {
+  "text": "¿esto",
+  "start": 13.366,
+  "end": 13.66,
+  "frase": 5
+ },
+ {
+  "text": "cuenta",
+  "start": 13.67,
+  "end": 13.98,
+  "frase": 5
+ },
+ {
+  "text": "como",
+  "start": 13.99,
+  "end": 14.18,
+  "frase": 5
+ },
+ {
+  "text": "salto?",
+  "start": 14.19,
+  "end": 14.69,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 14.93,
+  "end": 15.663,
+  "frase": 6
+ },
+ {
+  "text": "hazlos",
+  "start": 15.673,
+  "end": 16.02,
+  "frase": 6
+ },
+ {
+  "text": "a",
+  "start": 16.03,
+  "end": 16.14,
+  "frase": 6
+ },
+ {
+  "text": "tu",
+  "start": 16.15,
+  "end": 16.249,
+  "frase": 6
+ },
+ {
+  "text": "ritmo…",
+  "start": 16.259,
+  "end": 16.646,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 16.656,
+  "end": 16.72,
+  "frase": 6
+ },
+ {
+  "text": "si",
+  "start": 16.73,
+  "end": 16.94,
+  "frase": 6
+ },
+ {
+  "text": "cuesta,",
+  "start": 16.95,
+  "end": 17.32,
+  "frase": 6
+ },
+ {
+  "text": "sin",
+  "start": 17.33,
+  "end": 17.56,
+  "frase": 6
+ },
+ {
+  "text": "salto.",
+  "start": 17.57,
+  "end": 18.07,
+  "frase": 6
+ },
+ {
+  "text": "¿Cuántos",
+  "start": 18.31,
+  "end": 18.667,
+  "frase": 7
+ },
+ {
+  "text": "aguantas",
+  "start": 18.677,
+  "end": 19.23,
+  "frase": 7
+ },
+ {
+  "text": "tú?",
+  "start": 19.24,
+  "end": 19.45,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 19.46,
+  "end": 20.06,
+  "frase": 7
+ }
+]
