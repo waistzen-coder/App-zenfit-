@@ -146,8 +146,8 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 136 | viral-136 | Tipos de gente del gym · Nº 28: el que cambia de rutina cada semana | tipos de gente + documental | hecho |
 | 137 | viral-137 | El Armario · cap. 27: ¡llega un vecino! | microdrama (lo pidió la llamada del cap. 26) | hecho |
 | 138 | viral-138 | POV: eres la pesa rusa (todos te balancean con los brazos) | objeto que habla | hecho |
-| 139 | viral-139 | Expectativa vs realidad: entrenar en el parque | expectativa/realidad | en curso |
-| 140 | viral-140 | La creatina responde: «¿Y en dos tomas?» | responder comentarios (ejemplo del 135) | pendiente |
+| 139 | viral-139 | Expectativa vs realidad: entrenar en el parque | expectativa/realidad | hecho |
+| 140 | viral-140 | La creatina responde: «¿Y en dos tomas?» | responder comentarios (ejemplo del 135) | en curso |
 | 141 | viral-141 | Tipos de gente del gym · Nº 29: el que descansa diez minutos entre serie y serie | tipos de gente + documental | pendiente |
 | 142 | viral-142 | El Armario · cap. 28: ¡una cita! | microdrama (lo pidió la llamada del cap. 27) | pendiente |
 

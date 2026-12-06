@@ -1,0 +1,374 @@
+[
+ {
+  "text": "Expectativa",
+  "start": 0.12,
+  "end": 1.08,
+  "frase": 1
+ },
+ {
+  "text": "vs",
+  "start": 1.09,
+  "end": 1.236,
+  "frase": 1
+ },
+ {
+  "text": "realidad:",
+  "start": 1.246,
+  "end": 2.02,
+  "frase": 1
+ },
+ {
+  "text": "entrenar",
+  "start": 2.03,
+  "end": 2.447,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 2.457,
+  "end": 2.586,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 2.596,
+  "end": 2.77,
+  "frase": 1
+ },
+ {
+  "text": "parque.",
+  "start": 2.78,
+  "end": 3.22,
+  "frase": 1
+ },
+ {
+  "text": "Expectativa:",
+  "start": 3.46,
+  "end": 4.32,
+  "frase": 2
+ },
+ {
+  "text": "sale",
+  "start": 4.33,
+  "end": 4.655,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 4.665,
+  "end": 4.73,
+  "frase": 2
+ },
+ {
+  "text": "sol…",
+  "start": 4.74,
+  "end": 4.964,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 4.974,
+  "end": 5.106,
+  "frase": 2
+ },
+ {
+  "text": "entreno",
+  "start": 5.116,
+  "end": 5.581,
+  "frase": 2
+ },
+ {
+  "text": "al",
+  "start": 5.591,
+  "end": 5.704,
+  "frase": 2
+ },
+ {
+  "text": "aire",
+  "start": 5.714,
+  "end": 5.937,
+  "frase": 2
+ },
+ {
+  "text": "libre,",
+  "start": 5.947,
+  "end": 6.44,
+  "frase": 2
+ },
+ {
+  "text": "tan",
+  "start": 6.45,
+  "end": 6.598,
+  "frase": 2
+ },
+ {
+  "text": "a",
+  "start": 6.608,
+  "end": 6.672,
+  "frase": 2
+ },
+ {
+  "text": "gusto.",
+  "start": 6.682,
+  "end": 7.08,
+  "frase": 2
+ },
+ {
+  "text": "Realidad:",
+  "start": 7.32,
+  "end": 7.994,
+  "frase": 3
+ },
+ {
+  "text": "hace",
+  "start": 8.004,
+  "end": 8.236,
+  "frase": 3
+ },
+ {
+  "text": "un",
+  "start": 8.246,
+  "end": 8.306,
+  "frase": 3
+ },
+ {
+  "text": "frío",
+  "start": 8.316,
+  "end": 8.65,
+  "frase": 3
+ },
+ {
+  "text": "que",
+  "start": 8.66,
+  "end": 8.85,
+  "frase": 3
+ },
+ {
+  "text": "pela…",
+  "start": 8.86,
+  "end": 9.148,
+  "frase": 3
+ },
+ {
+  "text": "y",
+  "start": 9.158,
+  "end": 9.223,
+  "frase": 3
+ },
+ {
+  "text": "las",
+  "start": 9.233,
+  "end": 9.453,
+  "frase": 3
+ },
+ {
+  "text": "barras",
+  "start": 9.463,
+  "end": 9.824,
+  "frase": 3
+ },
+ {
+  "text": "están",
+  "start": 9.834,
+  "end": 10.205,
+  "frase": 3
+ },
+ {
+  "text": "mojadas.",
+  "start": 10.215,
+  "end": 10.787,
+  "frase": 3
+ },
+ {
+  "text": "Expectativa:",
+  "start": 11.027,
+  "end": 11.94,
+  "frase": 4
+ },
+ {
+  "text": "hago",
+  "start": 11.95,
+  "end": 12.146,
+  "frase": 4
+ },
+ {
+  "text": "dominadas…",
+  "start": 12.156,
+  "end": 12.783,
+  "frase": 4
+ },
+ {
+  "text": "y",
+  "start": 12.793,
+  "end": 12.91,
+  "frase": 4
+ },
+ {
+  "text": "todo",
+  "start": 12.92,
+  "end": 13.27,
+  "frase": 4
+ },
+ {
+  "text": "el",
+  "start": 13.28,
+  "end": 13.46,
+  "frase": 4
+ },
+ {
+  "text": "parque",
+  "start": 13.47,
+  "end": 13.706,
+  "frase": 4
+ },
+ {
+  "text": "me",
+  "start": 13.716,
+  "end": 13.824,
+  "frase": 4
+ },
+ {
+  "text": "mira.",
+  "start": 13.834,
+  "end": 14.097,
+  "frase": 4
+ },
+ {
+  "text": "Realidad:",
+  "start": 14.337,
+  "end": 14.993,
+  "frase": 5
+ },
+ {
+  "text": "el",
+  "start": 15.003,
+  "end": 15.12,
+  "frase": 5
+ },
+ {
+  "text": "único",
+  "start": 15.13,
+  "end": 15.49,
+  "frase": 5
+ },
+ {
+  "text": "que",
+  "start": 15.5,
+  "end": 15.621,
+  "frase": 5
+ },
+ {
+  "text": "me",
+  "start": 15.631,
+  "end": 15.775,
+  "frase": 5
+ },
+ {
+  "text": "mira…",
+  "start": 15.785,
+  "end": 16.11,
+  "frase": 5
+ },
+ {
+  "text": "es",
+  "start": 16.12,
+  "end": 16.26,
+  "frase": 5
+ },
+ {
+  "text": "una",
+  "start": 16.27,
+  "end": 16.45,
+  "frase": 5
+ },
+ {
+  "text": "paloma.",
+  "start": 16.46,
+  "end": 16.917,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 17.157,
+  "end": 17.8,
+  "frase": 6
+ },
+ {
+  "text": "abrígate",
+  "start": 17.81,
+  "end": 18.251,
+  "frase": 6
+ },
+ {
+  "text": "bien…",
+  "start": 18.261,
+  "end": 18.514,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 18.524,
+  "end": 18.62,
+  "frase": 6
+ },
+ {
+  "text": "calienta",
+  "start": 18.63,
+  "end": 19.17,
+  "frase": 6
+ },
+ {
+  "text": "antes",
+  "start": 19.18,
+  "end": 19.515,
+  "frase": 6
+ },
+ {
+  "text": "de",
+  "start": 19.525,
+  "end": 19.714,
+  "frase": 6
+ },
+ {
+  "text": "empezar.",
+  "start": 19.724,
+  "end": 20.287,
+  "frase": 6
+ },
+ {
+  "text": "¿Tú",
+  "start": 20.527,
+  "end": 20.693,
+  "frase": 7
+ },
+ {
+  "text": "entrenas",
+  "start": 20.703,
+  "end": 21.221,
+  "frase": 7
+ },
+ {
+  "text": "en",
+  "start": 21.231,
+  "end": 21.344,
+  "frase": 7
+ },
+ {
+  "text": "el",
+  "start": 21.354,
+  "end": 21.51,
+  "frase": 7
+ },
+ {
+  "text": "parque?",
+  "start": 21.52,
+  "end": 21.95,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 21.96,
+  "end": 22.547,
+  "frase": 7
+ }
+]

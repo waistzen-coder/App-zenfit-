@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Expectativa vs realidad: entrenar en el parque.",
+   "inicio": 0.12,
+   "fin": 3.22
+  },
+  {
+   "n": 2,
+   "texto": "Expectativa: sale el sol… y entreno al aire libre, tan a gusto.",
+   "inicio": 3.46,
+   "fin": 7.08
+  },
+  {
+   "n": 3,
+   "texto": "Realidad: hace un frío que pela… y las barras están mojadas.",
+   "inicio": 7.32,
+   "fin": 10.787
+  },
+  {
+   "n": 4,
+   "texto": "Expectativa: hago dominadas… y todo el parque me mira.",
+   "inicio": 11.027,
+   "fin": 14.097
+  },
+  {
+   "n": 5,
+   "texto": "Realidad: el único que me mira… es una paloma.",
+   "inicio": 14.337,
+   "fin": 16.917
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: abrígate bien… y calienta antes de empezar.",
+   "inicio": 17.157,
+   "fin": 20.287
+  },
+  {
+   "n": 7,
+   "texto": "¿Tú entrenas en el parque? Comenta.",
+   "inicio": 20.527,
+   "fin": 22.547
+  }
+ ],
+ "duracion": 23.097
+}

@@ -1,0 +1,222 @@
+{
+  "duracion": 23.1,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 2.03,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "el parque",
+      "dur": null
+    },
+    {
+      "t": 3.46,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 7.32,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 9.158,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 11.027,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 14.337,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 4.74,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "sale el sol",
+      "dur": null
+    },
+    {
+      "t": 5.436,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -21,
+      "que": "salto",
+      "dur": null
+    },
+    {
+      "t": 5.936,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -21,
+      "que": "salto",
+      "dur": null
+    },
+    {
+      "t": 6.436,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -21,
+      "que": "salto",
+      "dur": null
+    },
+    {
+      "t": 6.936,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -21,
+      "que": "salto",
+      "dur": null
+    },
+    {
+      "t": 6.45,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "a gusto",
+      "dur": null
+    },
+    {
+      "t": 8.316,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -16,
+      "que": "viento frío",
+      "dur": null
+    },
+    {
+      "t": 9.613,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -17,
+      "que": "se agarra",
+      "dur": null
+    },
+    {
+      "t": 10.415,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "resbala",
+      "dur": null
+    },
+    {
+      "t": 10.535,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -15,
+      "que": "aterriza",
+      "dur": null
+    },
+    {
+      "t": 12.92,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "le miran",
+      "dur": null
+    },
+    {
+      "t": 13.834,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -16,
+      "que": "corazones",
+      "dur": null
+    },
+    {
+      "t": 15.53,
+      "archivo": "assets/sfx/crujido.mp3",
+      "db": -22,
+      "que": "lo intenta",
+      "dur": null
+    },
+    {
+      "t": 16.46,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -13,
+      "que": "la paloma",
+      "dur": null
+    },
+    {
+      "t": 17.157,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 17.81,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 18.63,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 20.227,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 22.06,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 22.21,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "entrenar": 2.03,
+    "e1": 3.46,
+    "sale": 4.33,
+    "sol": 4.74,
+    "entreno": 5.116,
+    "tan": 6.45,
+    "r1": 7.32,
+    "hace": 8.004,
+    "frio": 8.316,
+    "y2": 9.158,
+    "barras": 9.463,
+    "mojadas": 10.215,
+    "e2": 11.027,
+    "hago": 11.95,
+    "y3": 12.793,
+    "todo": 12.92,
+    "mira1": 13.834,
+    "r2": 14.337,
+    "unico": 15.13,
+    "es": 16.12,
+    "paloma": 16.46,
+    "consejo": 17.157,
+    "abrigate": 17.81,
+    "calienta": 18.63,
+    "tu": 20.527,
+    "comenta": 21.96,
+    "fin": 22.547
+  }
+}
