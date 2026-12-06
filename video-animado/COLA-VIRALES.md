@@ -166,8 +166,13 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 156 | viral-156 | Tipos de gente del gym · Nº 32: el que pierde la cuenta de las series | tipos de gente + documental (la foto ya salió en el 106) | hecho |
 | 157 | viral-157 | El Armario · cap. 31: ¡la mudanza! | microdrama (lo pidió la llamada del cap. 30) | hecho |
 | 158 | viral-158 | POV: eres el banco de abdominales (todos se tumban… y se quedan mirando el móvil) | objeto que habla | hecho |
-| 159 | viral-159 | Expectativa vs realidad: hacer zancadas (la comba ya salió en el 89) | expectativa/realidad | en curso |
-| 160 | viral-160 | La creatina responde: «¿Y si se me olvida un día?» | responder comentarios (ejemplo del 155) | pendiente |
+| 159 | viral-159 | Expectativa vs realidad: hacer zancadas (la comba ya salió en el 89) | expectativa/realidad | hecho |
+| 160 | viral-160 | La creatina responde: «¿Y los días de descanso?» (lo del olvido ya salió en el 135 y en «¿Y si me salto un día?») | responder comentarios | en curso |
+| 161 | viral-161 | Tipos de gente del gym · Nº 33: el que trae media casa en la mochila | tipos de gente + documental | pendiente |
+| 162 | viral-162 | El Armario · cap. 32: ¡las vacaciones! | microdrama (lo pidió la llamada del cap. 31) | pendiente |
+| 163 | viral-163 | POV: eres la crema de cacahuete del armario (todos te comen a cucharadas) | objeto que habla | pendiente |
+| 164 | viral-164 | Expectativa vs realidad: hacer saltos de tijera | expectativa/realidad | pendiente |
+| 165 | viral-165 | La creatina responde: «¿Y con hielo?» | responder comentarios (ejemplo del 160) | pendiente |
 
 ## Reglas que no cambian
 

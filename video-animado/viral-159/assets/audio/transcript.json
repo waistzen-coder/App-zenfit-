@@ -1,0 +1,290 @@
+[
+ {
+  "text": "Expectativa",
+  "start": 0.12,
+  "end": 0.995,
+  "frase": 1
+ },
+ {
+  "text": "vs",
+  "start": 1.005,
+  "end": 1.138,
+  "frase": 1
+ },
+ {
+  "text": "realidad:",
+  "start": 1.148,
+  "end": 1.824,
+  "frase": 1
+ },
+ {
+  "text": "hacer",
+  "start": 1.834,
+  "end": 2.09,
+  "frase": 1
+ },
+ {
+  "text": "zancadas.",
+  "start": 2.1,
+  "end": 2.777,
+  "frase": 1
+ },
+ {
+  "text": "Expectativa:",
+  "start": 3.017,
+  "end": 3.87,
+  "frase": 2
+ },
+ {
+  "text": "paso",
+  "start": 3.88,
+  "end": 4.11,
+  "frase": 2
+ },
+ {
+  "text": "largo,",
+  "start": 4.12,
+  "end": 4.491,
+  "frase": 2
+ },
+ {
+  "text": "bajo",
+  "start": 4.501,
+  "end": 4.708,
+  "frase": 2
+ },
+ {
+  "text": "despacio…",
+  "start": 4.718,
+  "end": 5.21,
+  "frase": 2
+ },
+ {
+  "text": "perfecto.",
+  "start": 5.22,
+  "end": 5.817,
+  "frase": 2
+ },
+ {
+  "text": "Realidad:",
+  "start": 6.057,
+  "end": 6.65,
+  "frase": 3
+ },
+ {
+  "text": "paso",
+  "start": 6.66,
+  "end": 6.899,
+  "frase": 3
+ },
+ {
+  "text": "largo…",
+  "start": 6.909,
+  "end": 7.206,
+  "frase": 3
+ },
+ {
+  "text": "y",
+  "start": 7.216,
+  "end": 7.276,
+  "frase": 3
+ },
+ {
+  "text": "me",
+  "start": 7.286,
+  "end": 7.4,
+  "frase": 3
+ },
+ {
+  "text": "tambaleo",
+  "start": 7.41,
+  "end": 7.87,
+  "frase": 3
+ },
+ {
+  "text": "como",
+  "start": 7.88,
+  "end": 8.17,
+  "frase": 3
+ },
+ {
+  "text": "en",
+  "start": 8.18,
+  "end": 8.365,
+  "frase": 3
+ },
+ {
+  "text": "un",
+  "start": 8.375,
+  "end": 8.523,
+  "frase": 3
+ },
+ {
+  "text": "barco.",
+  "start": 8.533,
+  "end": 8.947,
+  "frase": 3
+ },
+ {
+  "text": "Expectativa:",
+  "start": 9.187,
+  "end": 10.031,
+  "frase": 4
+ },
+ {
+  "text": "diez",
+  "start": 10.041,
+  "end": 10.293,
+  "frase": 4
+ },
+ {
+  "text": "con",
+  "start": 10.303,
+  "end": 10.51,
+  "frase": 4
+ },
+ {
+  "text": "cada",
+  "start": 10.52,
+  "end": 10.82,
+  "frase": 4
+ },
+ {
+  "text": "pierna.",
+  "start": 10.83,
+  "end": 11.307,
+  "frase": 4
+ },
+ {
+  "text": "Realidad:",
+  "start": 11.547,
+  "end": 12.151,
+  "frase": 5
+ },
+ {
+  "text": "¿esta",
+  "start": 12.161,
+  "end": 12.505,
+  "frase": 5
+ },
+ {
+  "text": "era",
+  "start": 12.515,
+  "end": 12.675,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 12.685,
+  "end": 12.803,
+  "frase": 5
+ },
+ {
+  "text": "derecha…",
+  "start": 12.813,
+  "end": 13.21,
+  "frase": 5
+ },
+ {
+  "text": "o",
+  "start": 13.22,
+  "end": 13.317,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 13.327,
+  "end": 13.52,
+  "frase": 5
+ },
+ {
+  "text": "izquierda?",
+  "start": 13.53,
+  "end": 13.969,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 14.209,
+  "end": 14.79,
+  "frase": 6
+ },
+ {
+  "text": "mira",
+  "start": 14.8,
+  "end": 15.052,
+  "frase": 6
+ },
+ {
+  "text": "al",
+  "start": 15.062,
+  "end": 15.15,
+  "frase": 6
+ },
+ {
+  "text": "frente…",
+  "start": 15.16,
+  "end": 15.5,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 15.51,
+  "end": 15.58,
+  "frase": 6
+ },
+ {
+  "text": "baja",
+  "start": 15.59,
+  "end": 15.807,
+  "frase": 6
+ },
+ {
+  "text": "despacio,",
+  "start": 15.817,
+  "end": 16.51,
+  "frase": 6
+ },
+ {
+  "text": "sin",
+  "start": 16.52,
+  "end": 16.78,
+  "frase": 6
+ },
+ {
+  "text": "prisa.",
+  "start": 16.79,
+  "end": 17.209,
+  "frase": 6
+ },
+ {
+  "text": "¿Tú",
+  "start": 17.449,
+  "end": 17.59,
+  "frase": 7
+ },
+ {
+  "text": "también",
+  "start": 17.6,
+  "end": 17.95,
+  "frase": 7
+ },
+ {
+  "text": "te",
+  "start": 17.96,
+  "end": 18.09,
+  "frase": 7
+ },
+ {
+  "text": "tambaleas?",
+  "start": 18.1,
+  "end": 18.712,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 18.722,
+  "end": 19.327,
+  "frase": 7
+ }
+]

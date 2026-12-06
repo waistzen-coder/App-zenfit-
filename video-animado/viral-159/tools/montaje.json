@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Expectativa vs realidad: hacer zancadas.",
+   "inicio": 0.12,
+   "fin": 2.777
+  },
+  {
+   "n": 2,
+   "texto": "Expectativa: paso largo, bajo despacio… perfecto.",
+   "inicio": 3.017,
+   "fin": 5.817
+  },
+  {
+   "n": 3,
+   "texto": "Realidad: paso largo… y me tambaleo como en un barco.",
+   "inicio": 6.057,
+   "fin": 8.947
+  },
+  {
+   "n": 4,
+   "texto": "Expectativa: diez con cada pierna.",
+   "inicio": 9.187,
+   "fin": 11.307
+  },
+  {
+   "n": 5,
+   "texto": "Realidad: ¿esta era la derecha… o la izquierda?",
+   "inicio": 11.547,
+   "fin": 13.969
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: mira al frente… y baja despacio, sin prisa.",
+   "inicio": 14.209,
+   "fin": 17.209
+  },
+  {
+   "n": 7,
+   "texto": "¿Tú también te tambaleas? Comenta.",
+   "inicio": 17.449,
+   "fin": 19.327
+  }
+ ],
+ "duracion": 19.877
+}
