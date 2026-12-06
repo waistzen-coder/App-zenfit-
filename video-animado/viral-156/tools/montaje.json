@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym, número treinta y dos: el que pierde la cuenta de las series.",
+   "inicio": 0.12,
+   "fin": 5.039
+  },
+  {
+   "n": 2,
+   "texto": "Observen al ejemplar. Termina una serie… descansa… y se queda pensando.",
+   "inicio": 5.279,
+   "fin": 9.709
+  },
+  {
+   "n": 3,
+   "texto": "¿Era la tercera? ¿La cuarta? Por si acaso… empieza otra vez desde la primera.",
+   "inicio": 9.949,
+   "fin": 14.549
+  },
+  {
+   "n": 4,
+   "texto": "¿Cuántas llevas ya?",
+   "inicio": 14.789,
+   "fin": 16.018
+  },
+  {
+   "n": 5,
+   "texto": "¡Ni idea, pero voy por la primera!",
+   "inicio": 16.258,
+   "fin": 18.108
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: apunta cada serie en el móvil… o en una libreta.",
+   "inicio": 18.348,
+   "fin": 21.828
+  },
+  {
+   "n": 7,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 22.068,
+   "fin": 23.998
+  }
+ ],
+ "duracion": 24.548
+}

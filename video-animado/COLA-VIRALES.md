@@ -163,8 +163,8 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 153 | viral-153 | POV: eres la bici de spinning (todos te suben la resistencia… y la bajan al momento) | objeto que habla | hecho |
 | 154 | viral-154 | Expectativa vs realidad: hacer abdominales | expectativa/realidad | hecho |
 | 155 | viral-155 | La creatina responde: «¿Y con el batido?» | responder comentarios (ejemplo del 150) | hecho |
-| 156 | viral-156 | Tipos de gente del gym · Nº 32: el que pierde la cuenta de las series | tipos de gente + documental (la foto ya salió en el 106) | en curso |
-| 157 | viral-157 | El Armario · cap. 31: ¡la mudanza! | microdrama (lo pidió la llamada del cap. 30) | pendiente |
+| 156 | viral-156 | Tipos de gente del gym · Nº 32: el que pierde la cuenta de las series | tipos de gente + documental (la foto ya salió en el 106) | hecho |
+| 157 | viral-157 | El Armario · cap. 31: ¡la mudanza! | microdrama (lo pidió la llamada del cap. 30) | en curso |
 | 158 | viral-158 | POV: eres el banco de abdominales (todos se tumban… y se quedan mirando el móvil) | objeto que habla | pendiente |
 | 159 | viral-159 | Expectativa vs realidad: saltar a la comba | expectativa/realidad | pendiente |
 | 160 | viral-160 | La creatina responde: «¿Y si se me olvida un día?» | responder comentarios (ejemplo del 155) | pendiente |
