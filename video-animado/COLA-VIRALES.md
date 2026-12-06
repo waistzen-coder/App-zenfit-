@@ -148,8 +148,8 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 138 | viral-138 | POV: eres la pesa rusa (todos te balancean con los brazos) | objeto que habla | hecho |
 | 139 | viral-139 | Expectativa vs realidad: entrenar en el parque | expectativa/realidad | hecho |
 | 140 | viral-140 | La creatina responde: «¿Y en dos tomas?» | responder comentarios (ejemplo del 135) | hecho |
-| 141 | viral-141 | Tipos de gente del gym · Nº 29: el que hace curl con todo el cuerpo | tipos de gente + documental (el de descansar sin fin ya salió en el 9) | en curso |
-| 142 | viral-142 | El Armario · cap. 28: ¡una cita! | microdrama (lo pidió la llamada del cap. 27) | pendiente |
+| 141 | viral-141 | Tipos de gente del gym · Nº 29: el que hace curl con todo el cuerpo | tipos de gente + documental (el de descansar sin fin ya salió en el 9) | hecho |
+| 142 | viral-142 | El Armario · cap. 28: ¡una cita! | microdrama (lo pidió la llamada del cap. 27) | en curso |
 
 ## Reglas que no cambian
 

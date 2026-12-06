@@ -1,0 +1,195 @@
+{
+  "duracion": 23.6,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.925,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "Nº 29",
+      "dur": null
+    },
+    {
+      "t": 5.2,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 8.54,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 12.909,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 6.95,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -16,
+      "que": "coge la mancuerna",
+      "dur": null
+    },
+    {
+      "t": 7.765,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "la más pesada",
+      "dur": null
+    },
+    {
+      "t": 8.74,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -20,
+      "que": "balanceo",
+      "dur": null
+    },
+    {
+      "t": 9.46,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -20,
+      "que": "balanceo",
+      "dur": null
+    },
+    {
+      "t": 10.18,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -20,
+      "que": "balanceo",
+      "dur": null
+    },
+    {
+      "t": 10.9,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -20,
+      "que": "balanceo",
+      "dur": null
+    },
+    {
+      "t": 11.62,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -20,
+      "que": "balanceo",
+      "dur": null
+    },
+    {
+      "t": 12.34,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -20,
+      "que": "balanceo",
+      "dur": null
+    },
+    {
+      "t": 10.694,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -16,
+      "que": "brazos",
+      "dur": null
+    },
+    {
+      "t": 11.62,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -16,
+      "que": "espalda",
+      "dur": null
+    },
+    {
+      "t": 12.103,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -16,
+      "que": "rodillas",
+      "dur": null
+    },
+    {
+      "t": 14.489,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -16,
+      "que": "¿bailando?",
+      "dur": null
+    },
+    {
+      "t": 15.329,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "¡es que pesa!",
+      "dur": null
+    },
+    {
+      "t": 16.775,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 17.549,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 18.5,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 21.205,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 22.38,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 22.53,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "veintinueve": 1.925,
+    "todo": 4.12,
+    "observen": 5.2,
+    "coge": 6.65,
+    "mas": 7.538,
+    "pesada": 7.765,
+    "y1": 8.54,
+    "balancea": 9.506,
+    "brazos": 10.694,
+    "espalda": 11.62,
+    "rodillas": 12.103,
+    "estas": 12.909,
+    "bailando": 14.489,
+    "es": 15.329,
+    "mucho": 16.038,
+    "consejo": 16.775,
+    "baja": 17.549,
+    "sube": 18.5,
+    "conoces": 21.105,
+    "etiquetalo": 22.28,
+    "fin": 23.035
+  }
+}

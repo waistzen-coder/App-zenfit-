@@ -1,0 +1,344 @@
+[
+ {
+  "text": "Tipos",
+  "start": 0.12,
+  "end": 0.463,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.473,
+  "end": 0.583,
+  "frase": 1
+ },
+ {
+  "text": "gente",
+  "start": 0.593,
+  "end": 0.906,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 0.916,
+  "end": 1.1,
+  "frase": 1
+ },
+ {
+  "text": "gym,",
+  "start": 1.11,
+  "end": 1.521,
+  "frase": 1
+ },
+ {
+  "text": "número",
+  "start": 1.531,
+  "end": 1.915,
+  "frase": 1
+ },
+ {
+  "text": "veintinueve:",
+  "start": 1.925,
+  "end": 3.06,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 3.07,
+  "end": 3.13,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 3.14,
+  "end": 3.22,
+  "frase": 1
+ },
+ {
+  "text": "hace",
+  "start": 3.23,
+  "end": 3.59,
+  "frase": 1
+ },
+ {
+  "text": "curl",
+  "start": 3.6,
+  "end": 3.9,
+  "frase": 1
+ },
+ {
+  "text": "con",
+  "start": 3.91,
+  "end": 4.11,
+  "frase": 1
+ },
+ {
+  "text": "todo",
+  "start": 4.12,
+  "end": 4.379,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 4.389,
+  "end": 4.51,
+  "frase": 1
+ },
+ {
+  "text": "cuerpo.",
+  "start": 4.52,
+  "end": 4.96,
+  "frase": 1
+ },
+ {
+  "text": "Observen",
+  "start": 5.2,
+  "end": 5.717,
+  "frase": 2
+ },
+ {
+  "text": "al",
+  "start": 5.727,
+  "end": 5.851,
+  "frase": 2
+ },
+ {
+  "text": "ejemplar.",
+  "start": 5.861,
+  "end": 6.64,
+  "frase": 2
+ },
+ {
+  "text": "Coge",
+  "start": 6.65,
+  "end": 6.809,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 6.819,
+  "end": 6.946,
+  "frase": 2
+ },
+ {
+  "text": "mancuerna",
+  "start": 6.956,
+  "end": 7.528,
+  "frase": 2
+ },
+ {
+  "text": "más",
+  "start": 7.538,
+  "end": 7.755,
+  "frase": 2
+ },
+ {
+  "text": "pesada…",
+  "start": 7.765,
+  "end": 8.3,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 8.54,
+  "end": 8.65,
+  "frase": 3
+ },
+ {
+  "text": "para",
+  "start": 8.66,
+  "end": 8.83,
+  "frase": 3
+ },
+ {
+  "text": "subirla…",
+  "start": 8.84,
+  "end": 9.322,
+  "frase": 3
+ },
+ {
+  "text": "se",
+  "start": 9.332,
+  "end": 9.496,
+  "frase": 3
+ },
+ {
+  "text": "balancea",
+  "start": 9.506,
+  "end": 10.23,
+  "frase": 3
+ },
+ {
+  "text": "entero.",
+  "start": 10.24,
+  "end": 10.684,
+  "frase": 3
+ },
+ {
+  "text": "Brazos,",
+  "start": 10.694,
+  "end": 11.61,
+  "frase": 3
+ },
+ {
+  "text": "espalda,",
+  "start": 11.62,
+  "end": 12.093,
+  "frase": 3
+ },
+ {
+  "text": "rodillas…",
+  "start": 12.103,
+  "end": 12.669,
+  "frase": 3
+ },
+ {
+  "text": "¿Estás",
+  "start": 12.909,
+  "end": 13.249,
+  "frase": 4
+ },
+ {
+  "text": "entrenando",
+  "start": 13.259,
+  "end": 13.868,
+  "frase": 4
+ },
+ {
+  "text": "el",
+  "start": 13.878,
+  "end": 13.986,
+  "frase": 4
+ },
+ {
+  "text": "bíceps",
+  "start": 13.996,
+  "end": 14.402,
+  "frase": 4
+ },
+ {
+  "text": "o",
+  "start": 14.412,
+  "end": 14.479,
+  "frase": 4
+ },
+ {
+  "text": "bailando?",
+  "start": 14.489,
+  "end": 15.089,
+  "frase": 4
+ },
+ {
+  "text": "¡Es",
+  "start": 15.329,
+  "end": 15.476,
+  "frase": 5
+ },
+ {
+  "text": "que",
+  "start": 15.486,
+  "end": 15.68,
+  "frase": 5
+ },
+ {
+  "text": "pesa",
+  "start": 15.69,
+  "end": 16.028,
+  "frase": 5
+ },
+ {
+  "text": "mucho!",
+  "start": 16.038,
+  "end": 16.535,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 16.775,
+  "end": 17.539,
+  "frase": 6
+ },
+ {
+  "text": "baja",
+  "start": 17.549,
+  "end": 17.92,
+  "frase": 6
+ },
+ {
+  "text": "el",
+  "start": 17.93,
+  "end": 18.055,
+  "frase": 6
+ },
+ {
+  "text": "peso…",
+  "start": 18.065,
+  "end": 18.42,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 18.43,
+  "end": 18.49,
+  "frase": 6
+ },
+ {
+  "text": "sube",
+  "start": 18.5,
+  "end": 18.77,
+  "frase": 6
+ },
+ {
+  "text": "la",
+  "start": 18.78,
+  "end": 18.888,
+  "frase": 6
+ },
+ {
+  "text": "mancuerna",
+  "start": 18.898,
+  "end": 19.364,
+  "frase": 6
+ },
+ {
+  "text": "despacio,",
+  "start": 19.374,
+  "end": 19.98,
+  "frase": 6
+ },
+ {
+  "text": "sin",
+  "start": 19.99,
+  "end": 20.212,
+  "frase": 6
+ },
+ {
+  "text": "balanceo.",
+  "start": 20.222,
+  "end": 20.865,
+  "frase": 6
+ },
+ {
+  "text": "¿Conoces",
+  "start": 21.105,
+  "end": 21.6,
+  "frase": 7
+ },
+ {
+  "text": "a",
+  "start": 21.61,
+  "end": 21.772,
+  "frase": 7
+ },
+ {
+  "text": "alguno?",
+  "start": 21.782,
+  "end": 22.27,
+  "frase": 7
+ },
+ {
+  "text": "Etiquétalo.",
+  "start": 22.28,
+  "end": 23.035,
+  "frase": 7
+ }
+]

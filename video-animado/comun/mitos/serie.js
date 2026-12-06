@@ -149,7 +149,7 @@
     if (o.tipo === "botevivo") {
       Object.assign(r, {
         xk: resolver(o.xk), yk: resolver(o.yk), polvoK: resolver(o.polvo), temblorK: resolver(o.temblor), rotK: resolver(o.rot),
-        miraK: resolver(o.mira), telasK: resolver(o.telas), grosorK: resolver(o.grosor), saltos: (o.saltos || []).map(tkx),
+        miraK: resolver(o.mira), telasK: resolver(o.telas), gafasK: Array.isArray(o.gafas) ? resolver(o.gafas) : null, grosorK: resolver(o.grosor), saltos: (o.saltos || []).map(tkx),
         hablaR: o.lineas ? o.lineas.map((n) => IF.F[n - 1]) : rangos(o.habla), saludaR: rangos(o.saluda),
         emoK: escalones(resolver(o.emo || [[0, "alegre"]]), EMO, 0.16, "o"), brazosK: escalones(resolver(o.brazos || [[0, "abajo"]]), BRAZOS, 0.24, "backS"),
       });
@@ -188,6 +188,7 @@
         if (o.tipo === "botevivo") {
           g.b = {};
           for (const n of ["cuerpo", "sombra", "boca", "polvo", "telas", "ojoL", "ojoR", "pL", "pR", "cejaL", "cejaR", "brazoL", "brazoR"]) g.b[n] = $(`o${o.i}-${n}`);
+          g.b.gafas = sub("gafas"); // «gafas»: true, o claves 0→1 para ponérselas (bajan desde arriba)
         }
         if (["banco", "espejo", "mancuernavivo", "esterilla", "candado", "rodillo", "barravivo", "toallaviva", "fitball", "combaviva", "discovivo", "pesarusa"].includes(o.tipo)) g.b = { pad: sub("pad"), boca: sub("boca"), pL: sub("pL"), pR: sub("pR"), pa: sub("pa"), cejaL: sub("cejaL"), cejaR: sub("cejaR") };
         g.discos = [0, 1, 2, 3, 4, 5].map((k) => sub("d" + k)).filter(Boolean);
@@ -394,7 +395,7 @@
             g.root.setAttribute("transform", `translate(${f2(cab.x)} ${f2(cab.y + 70 * h.st.s)}) scale(${f2(h.st.s * h.st.face)} ${f2(h.st.s)})`);
           } else {
             const m = o.mano === "L" ? h.manoL : h.manoR;
-            g.root.setAttribute("transform", `translate(${f2(m.x)} ${f2(m.y)}) scale(${f2(h.st.s)})`);
+            g.root.setAttribute("transform", `translate(${f2(m.x)} ${f2(m.y)}) scale(${f2(h.st.s * (o.s ?? 1))})`); // o.s: más grande (la mancuerna más pesada)
           }
         }
       } else if (o.tipo === "comba") {
@@ -497,6 +498,11 @@
         b.sombra.setAttribute("transform", `scale(${f2(1 - 0.35 * hop)} 1)`);
         // «centroGiro»: altura (en el dibujo del bote) alrededor de la que gira; sin él, gira desde la base
         b.cuerpo.setAttribute("transform", `translate(0 ${f2(-hop * (o.alto ?? 110))}) rotate(${f2(rot)}${o.centroGiro ? ` 0 ${-o.centroGiro}` : ""}) scale(${f2(sx)} ${f2(sy)})`);
+        if (o.gafasK && b.gafas) {
+          const v = Kd(t, o.gafasK, 1);
+          b.gafas.setAttribute("opacity", f2(Math.min(1, v * 1.6)));
+          b.gafas.setAttribute("transform", `translate(0 ${f2(-(1 - v) * 170)})`);
+        }
         const e = K(t, o.emoK);
         const fb = (t + o.i * 0.37) % 3.4;
         const parp = fb < 0.14 ? 1 - 0.92 * Math.sin((Math.PI * fb) / 0.14) : 1;

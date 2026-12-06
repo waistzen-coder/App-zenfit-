@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym, número veintinueve: el que hace curl con todo el cuerpo.",
+   "inicio": 0.12,
+   "fin": 4.96
+  },
+  {
+   "n": 2,
+   "texto": "Observen al ejemplar. Coge la mancuerna más pesada…",
+   "inicio": 5.2,
+   "fin": 8.3
+  },
+  {
+   "n": 3,
+   "texto": "y para subirla… se balancea entero. Brazos, espalda, rodillas…",
+   "inicio": 8.54,
+   "fin": 12.669
+  },
+  {
+   "n": 4,
+   "texto": "¿Estás entrenando el bíceps o bailando?",
+   "inicio": 12.909,
+   "fin": 15.089
+  },
+  {
+   "n": 5,
+   "texto": "¡Es que pesa mucho!",
+   "inicio": 15.329,
+   "fin": 16.535
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: baja el peso… y sube la mancuerna despacio, sin balanceo.",
+   "inicio": 16.775,
+   "fin": 20.865
+  },
+  {
+   "n": 7,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 21.105,
+   "fin": 23.035
+  }
+ ],
+ "duracion": 23.585
+}
