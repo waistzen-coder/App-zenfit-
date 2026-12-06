@@ -1,0 +1,392 @@
+[
+ {
+  "text": "Tipos",
+  "start": 0.12,
+  "end": 0.464,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.474,
+  "end": 0.586,
+  "frase": 1
+ },
+ {
+  "text": "gente",
+  "start": 0.596,
+  "end": 0.914,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 0.924,
+  "end": 1.114,
+  "frase": 1
+ },
+ {
+  "text": "gym,",
+  "start": 1.124,
+  "end": 1.573,
+  "frase": 1
+ },
+ {
+  "text": "número",
+  "start": 1.583,
+  "end": 2.02,
+  "frase": 1
+ },
+ {
+  "text": "treinta",
+  "start": 2.03,
+  "end": 2.486,
+  "frase": 1
+ },
+ {
+  "text": "y",
+  "start": 2.496,
+  "end": 2.556,
+  "frase": 1
+ },
+ {
+  "text": "cinco:",
+  "start": 2.566,
+  "end": 3.38,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 3.39,
+  "end": 3.45,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 3.46,
+  "end": 3.54,
+  "frase": 1
+ },
+ {
+  "text": "anda",
+  "start": 3.55,
+  "end": 3.88,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 3.89,
+  "end": 4.004,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 4.014,
+  "end": 4.1,
+  "frase": 1
+ },
+ {
+  "text": "cinta",
+  "start": 4.11,
+  "end": 4.44,
+  "frase": 1
+ },
+ {
+  "text": "agarrado",
+  "start": 4.45,
+  "end": 4.993,
+  "frase": 1
+ },
+ {
+  "text": "a",
+  "start": 5.003,
+  "end": 5.067,
+  "frase": 1
+ },
+ {
+  "text": "las",
+  "start": 5.077,
+  "end": 5.302,
+  "frase": 1
+ },
+ {
+  "text": "barras.",
+  "start": 5.312,
+  "end": 5.786,
+  "frase": 1
+ },
+ {
+  "text": "Observen",
+  "start": 6.026,
+  "end": 6.487,
+  "frase": 2
+ },
+ {
+  "text": "al",
+  "start": 6.497,
+  "end": 6.608,
+  "frase": 2
+ },
+ {
+  "text": "ejemplar.",
+  "start": 6.618,
+  "end": 7.101,
+  "frase": 2
+ },
+ {
+  "text": "Sube",
+  "start": 7.111,
+  "end": 7.386,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 7.396,
+  "end": 7.518,
+  "frase": 2
+ },
+ {
+  "text": "velocidad…",
+  "start": 7.528,
+  "end": 8.107,
+  "frase": 2
+ },
+ {
+  "text": "se",
+  "start": 8.117,
+  "end": 8.347,
+  "frase": 2
+ },
+ {
+  "text": "agarra",
+  "start": 8.357,
+  "end": 8.67,
+  "frase": 2
+ },
+ {
+  "text": "fuerte…",
+  "start": 8.68,
+  "end": 9.102,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 9.112,
+  "end": 9.172,
+  "frase": 2
+ },
+ {
+  "text": "se",
+  "start": 9.182,
+  "end": 9.405,
+  "frase": 2
+ },
+ {
+  "text": "echa",
+  "start": 9.415,
+  "end": 9.78,
+  "frase": 2
+ },
+ {
+  "text": "hacia",
+  "start": 9.79,
+  "end": 10.15,
+  "frase": 2
+ },
+ {
+  "text": "atrás,",
+  "start": 10.16,
+  "end": 10.61,
+  "frase": 2
+ },
+ {
+  "text": "como",
+  "start": 10.62,
+  "end": 10.84,
+  "frase": 2
+ },
+ {
+  "text": "si",
+  "start": 10.85,
+  "end": 11.02,
+  "frase": 2
+ },
+ {
+  "text": "hiciera",
+  "start": 11.03,
+  "end": 11.699,
+  "frase": 2
+ },
+ {
+  "text": "esquí",
+  "start": 11.709,
+  "end": 12.05,
+  "frase": 2
+ },
+ {
+  "text": "acuático.",
+  "start": 12.06,
+  "end": 12.646,
+  "frase": 2
+ },
+ {
+  "text": "¿Por",
+  "start": 12.886,
+  "end": 13.06,
+  "frase": 3
+ },
+ {
+  "text": "qué",
+  "start": 13.07,
+  "end": 13.207,
+  "frase": 3
+ },
+ {
+  "text": "no",
+  "start": 13.217,
+  "end": 13.43,
+  "frase": 3
+ },
+ {
+  "text": "te",
+  "start": 13.44,
+  "end": 13.53,
+  "frase": 3
+ },
+ {
+  "text": "sueltas?",
+  "start": 13.54,
+  "end": 14.206,
+  "frase": 3
+ },
+ {
+  "text": "¡Porque",
+  "start": 14.446,
+  "end": 14.7,
+  "frase": 4
+ },
+ {
+  "text": "salgo",
+  "start": 14.71,
+  "end": 15.141,
+  "frase": 4
+ },
+ {
+  "text": "volando!",
+  "start": 15.151,
+  "end": 15.749,
+  "frase": 4
+ },
+ {
+  "text": "Consejo:",
+  "start": 15.989,
+  "end": 16.62,
+  "frase": 5
+ },
+ {
+  "text": "pon",
+  "start": 16.63,
+  "end": 16.748,
+  "frase": 5
+ },
+ {
+  "text": "una",
+  "start": 16.758,
+  "end": 16.924,
+  "frase": 5
+ },
+ {
+  "text": "velocidad",
+  "start": 16.934,
+  "end": 17.58,
+  "frase": 5
+ },
+ {
+  "text": "cómoda…",
+  "start": 17.59,
+  "end": 18.069,
+  "frase": 5
+ },
+ {
+  "text": "y",
+  "start": 18.079,
+  "end": 18.15,
+  "frase": 5
+ },
+ {
+  "text": "suelta",
+  "start": 18.16,
+  "end": 18.543,
+  "frase": 5
+ },
+ {
+  "text": "las",
+  "start": 18.553,
+  "end": 18.744,
+  "frase": 5
+ },
+ {
+  "text": "barras:",
+  "start": 18.754,
+  "end": 19.53,
+  "frase": 5
+ },
+ {
+  "text": "deja",
+  "start": 19.54,
+  "end": 19.92,
+  "frase": 5
+ },
+ {
+  "text": "que",
+  "start": 19.93,
+  "end": 20.021,
+  "frase": 5
+ },
+ {
+  "text": "los",
+  "start": 20.031,
+  "end": 20.227,
+  "frase": 5
+ },
+ {
+  "text": "brazos",
+  "start": 20.237,
+  "end": 20.615,
+  "frase": 5
+ },
+ {
+  "text": "se",
+  "start": 20.625,
+  "end": 20.759,
+  "frase": 5
+ },
+ {
+  "text": "muevan.",
+  "start": 20.769,
+  "end": 21.169,
+  "frase": 5
+ },
+ {
+  "text": "¿Conoces",
+  "start": 21.409,
+  "end": 21.905,
+  "frase": 6
+ },
+ {
+  "text": "a",
+  "start": 21.915,
+  "end": 22.075,
+  "frase": 6
+ },
+ {
+  "text": "alguno?",
+  "start": 22.085,
+  "end": 22.57,
+  "frase": 6
+ },
+ {
+  "text": "Etiquétalo.",
+  "start": 22.58,
+  "end": 23.339,
+  "frase": 6
+ }
+]

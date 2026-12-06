@@ -1,0 +1,41 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym, número treinta y cinco: el que anda en la cinta agarrado a las barras.",
+   "inicio": 0.12,
+   "fin": 5.786
+  },
+  {
+   "n": 2,
+   "texto": "Observen al ejemplar. Sube la velocidad… se agarra fuerte… y se echa hacia atrás, como si hiciera esquí acuático.",
+   "inicio": 6.026,
+   "fin": 12.646
+  },
+  {
+   "n": 3,
+   "texto": "¿Por qué no te sueltas?",
+   "inicio": 12.886,
+   "fin": 14.206
+  },
+  {
+   "n": 4,
+   "texto": "¡Porque salgo volando!",
+   "inicio": 14.446,
+   "fin": 15.749
+  },
+  {
+   "n": 5,
+   "texto": "Consejo: pon una velocidad cómoda… y suelta las barras: deja que los brazos se muevan.",
+   "inicio": 15.989,
+   "fin": 21.169
+  },
+  {
+   "n": 6,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 21.409,
+   "fin": 23.339
+  }
+ ],
+ "duracion": 23.889
+}
