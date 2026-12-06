@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym, número treinta: el que estira en medio del paso.",
+   "inicio": 0.12,
+   "fin": 4.43
+  },
+  {
+   "n": 2,
+   "texto": "Observen al ejemplar. Busca el sitio perfecto… justo entre dos máquinas.",
+   "inicio": 4.67,
+   "fin": 9.183
+  },
+  {
+   "n": 3,
+   "texto": "Extiende la esterilla… y se tumba a estirar. Por aquí ya no pasa nadie.",
+   "inicio": 9.423,
+   "fin": 13.603
+  },
+  {
+   "n": 4,
+   "texto": "¿Me dejas pasar, por favor?",
+   "inicio": 13.843,
+   "fin": 15.539
+  },
+  {
+   "n": 5,
+   "texto": "¡Es que aquí hay buena luz!",
+   "inicio": 15.779,
+   "fin": 17.259
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: estira en la zona de estiramientos… y deja libre el paso.",
+   "inicio": 17.499,
+   "fin": 21.309
+  },
+  {
+   "n": 7,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 21.549,
+   "fin": 23.479
+  }
+ ],
+ "duracion": 24.029
+}

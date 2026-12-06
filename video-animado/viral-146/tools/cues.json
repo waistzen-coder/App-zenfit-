@@ -1,0 +1,150 @@
+{
+  "duracion": 24.033333333333335,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.95,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "Nº 30",
+      "dur": null
+    },
+    {
+      "t": 4.67,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 8.01,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 9.423,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 13.843,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 7.12,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -16,
+      "que": "el sitio perfecto",
+      "dur": null
+    },
+    {
+      "t": 10.1,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -16,
+      "que": "la esterilla",
+      "dur": null
+    },
+    {
+      "t": 11.2,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -14,
+      "que": "se tumba",
+      "dur": null
+    },
+    {
+      "t": 13.156,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "nadie pasa",
+      "dur": null
+    },
+    {
+      "t": 16.975,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "la luz",
+      "dur": null
+    },
+    {
+      "t": 17.499,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 18.156,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 20.197,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 21.649,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 22.82,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 22.97,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "treinta": 1.95,
+    "estira1": 2.92,
+    "medio": 3.567,
+    "paso1": 4.049,
+    "observen": 4.67,
+    "busca": 6.033,
+    "perfecto": 7.12,
+    "entre": 8.01,
+    "extiende": 9.423,
+    "esterilla": 10.1,
+    "tumba": 10.95,
+    "estirar": 11.592,
+    "por1": 12.09,
+    "nadie": 13.156,
+    "me": 13.843,
+    "favor": 15.02,
+    "es": 15.779,
+    "luz": 16.975,
+    "consejo": 17.499,
+    "estira2": 18.156,
+    "y2": 20.127,
+    "deja": 20.197,
+    "conoces": 21.549,
+    "etiquetalo": 22.72,
+    "fin": 23.479
+  }
+}

@@ -1,0 +1,398 @@
+[
+ {
+  "text": "Tipos",
+  "start": 0.12,
+  "end": 0.464,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.474,
+  "end": 0.586,
+  "frase": 1
+ },
+ {
+  "text": "gente",
+  "start": 0.596,
+  "end": 0.909,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 0.919,
+  "end": 1.101,
+  "frase": 1
+ },
+ {
+  "text": "gym,",
+  "start": 1.111,
+  "end": 1.515,
+  "frase": 1
+ },
+ {
+  "text": "número",
+  "start": 1.525,
+  "end": 1.94,
+  "frase": 1
+ },
+ {
+  "text": "treinta:",
+  "start": 1.95,
+  "end": 2.76,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 2.77,
+  "end": 2.83,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 2.84,
+  "end": 2.91,
+  "frase": 1
+ },
+ {
+  "text": "estira",
+  "start": 2.92,
+  "end": 3.432,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 3.442,
+  "end": 3.557,
+  "frase": 1
+ },
+ {
+  "text": "medio",
+  "start": 3.567,
+  "end": 3.868,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 3.878,
+  "end": 4.039,
+  "frase": 1
+ },
+ {
+  "text": "paso.",
+  "start": 4.049,
+  "end": 4.43,
+  "frase": 1
+ },
+ {
+  "text": "Observen",
+  "start": 4.67,
+  "end": 5.246,
+  "frase": 2
+ },
+ {
+  "text": "al",
+  "start": 5.256,
+  "end": 5.404,
+  "frase": 2
+ },
+ {
+  "text": "ejemplar.",
+  "start": 5.414,
+  "end": 6.023,
+  "frase": 2
+ },
+ {
+  "text": "Busca",
+  "start": 6.033,
+  "end": 6.49,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 6.5,
+  "end": 6.68,
+  "frase": 2
+ },
+ {
+  "text": "sitio",
+  "start": 6.69,
+  "end": 7.11,
+  "frase": 2
+ },
+ {
+  "text": "perfecto…",
+  "start": 7.12,
+  "end": 7.591,
+  "frase": 2
+ },
+ {
+  "text": "justo",
+  "start": 7.601,
+  "end": 8.0,
+  "frase": 2
+ },
+ {
+  "text": "entre",
+  "start": 8.01,
+  "end": 8.342,
+  "frase": 2
+ },
+ {
+  "text": "dos",
+  "start": 8.352,
+  "end": 8.568,
+  "frase": 2
+ },
+ {
+  "text": "máquinas.",
+  "start": 8.578,
+  "end": 9.183,
+  "frase": 2
+ },
+ {
+  "text": "Extiende",
+  "start": 9.423,
+  "end": 9.939,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 9.949,
+  "end": 10.09,
+  "frase": 3
+ },
+ {
+  "text": "esterilla…",
+  "start": 10.1,
+  "end": 10.663,
+  "frase": 3
+ },
+ {
+  "text": "y",
+  "start": 10.673,
+  "end": 10.733,
+  "frase": 3
+ },
+ {
+  "text": "se",
+  "start": 10.743,
+  "end": 10.94,
+  "frase": 3
+ },
+ {
+  "text": "tumba",
+  "start": 10.95,
+  "end": 11.39,
+  "frase": 3
+ },
+ {
+  "text": "a",
+  "start": 11.4,
+  "end": 11.582,
+  "frase": 3
+ },
+ {
+  "text": "estirar.",
+  "start": 11.592,
+  "end": 12.08,
+  "frase": 3
+ },
+ {
+  "text": "Por",
+  "start": 12.09,
+  "end": 12.19,
+  "frase": 3
+ },
+ {
+  "text": "aquí",
+  "start": 12.2,
+  "end": 12.425,
+  "frase": 3
+ },
+ {
+  "text": "ya",
+  "start": 12.435,
+  "end": 12.617,
+  "frase": 3
+ },
+ {
+  "text": "no",
+  "start": 12.627,
+  "end": 12.85,
+  "frase": 3
+ },
+ {
+  "text": "pasa",
+  "start": 12.86,
+  "end": 13.146,
+  "frase": 3
+ },
+ {
+  "text": "nadie.",
+  "start": 13.156,
+  "end": 13.603,
+  "frase": 3
+ },
+ {
+  "text": "¿Me",
+  "start": 13.843,
+  "end": 13.976,
+  "frase": 4
+ },
+ {
+  "text": "dejas",
+  "start": 13.986,
+  "end": 14.378,
+  "frase": 4
+ },
+ {
+  "text": "pasar,",
+  "start": 14.388,
+  "end": 14.87,
+  "frase": 4
+ },
+ {
+  "text": "por",
+  "start": 14.88,
+  "end": 15.01,
+  "frase": 4
+ },
+ {
+  "text": "favor?",
+  "start": 15.02,
+  "end": 15.539,
+  "frase": 4
+ },
+ {
+  "text": "¡Es",
+  "start": 15.779,
+  "end": 15.925,
+  "frase": 5
+ },
+ {
+  "text": "que",
+  "start": 15.935,
+  "end": 16.16,
+  "frase": 5
+ },
+ {
+  "text": "aquí",
+  "start": 16.17,
+  "end": 16.48,
+  "frase": 5
+ },
+ {
+  "text": "hay",
+  "start": 16.49,
+  "end": 16.63,
+  "frase": 5
+ },
+ {
+  "text": "buena",
+  "start": 16.64,
+  "end": 16.965,
+  "frase": 5
+ },
+ {
+  "text": "luz!",
+  "start": 16.975,
+  "end": 17.259,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 17.499,
+  "end": 18.146,
+  "frase": 6
+ },
+ {
+  "text": "estira",
+  "start": 18.156,
+  "end": 18.529,
+  "frase": 6
+ },
+ {
+  "text": "en",
+  "start": 18.539,
+  "end": 18.632,
+  "frase": 6
+ },
+ {
+  "text": "la",
+  "start": 18.642,
+  "end": 18.71,
+  "frase": 6
+ },
+ {
+  "text": "zona",
+  "start": 18.72,
+  "end": 19.028,
+  "frase": 6
+ },
+ {
+  "text": "de",
+  "start": 19.038,
+  "end": 19.21,
+  "frase": 6
+ },
+ {
+  "text": "estiramientos…",
+  "start": 19.22,
+  "end": 20.117,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 20.127,
+  "end": 20.187,
+  "frase": 6
+ },
+ {
+  "text": "deja",
+  "start": 20.197,
+  "end": 20.43,
+  "frase": 6
+ },
+ {
+  "text": "libre",
+  "start": 20.44,
+  "end": 20.748,
+  "frase": 6
+ },
+ {
+  "text": "el",
+  "start": 20.758,
+  "end": 20.91,
+  "frase": 6
+ },
+ {
+  "text": "paso.",
+  "start": 20.92,
+  "end": 21.309,
+  "frase": 6
+ },
+ {
+  "text": "¿Conoces",
+  "start": 21.549,
+  "end": 22.045,
+  "frase": 7
+ },
+ {
+  "text": "a",
+  "start": 22.055,
+  "end": 22.215,
+  "frase": 7
+ },
+ {
+  "text": "alguno?",
+  "start": 22.225,
+  "end": 22.71,
+  "frase": 7
+ },
+ {
+  "text": "Etiquétalo.",
+  "start": 22.72,
+  "end": 23.479,
+  "frase": 7
+ }
+]

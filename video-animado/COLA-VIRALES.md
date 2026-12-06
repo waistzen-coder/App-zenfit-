@@ -153,8 +153,15 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 143 | viral-143 | POV: eres el reloj de la pared del gym (en la cinta, cada minuto dura una hora) | objeto que habla | hecho |
 | 144 | viral-144 | Expectativa vs realidad: hacer flexiones | expectativa/realidad | hecho |
 | 145 | viral-145 | La creatina responde: «¿Y por la noche?» | responder comentarios (ejemplo del 140) | hecho |
-| 146 | viral-146 | Tipos de gente del gym · Nº 30: el que estira en medio del paso | tipos de gente + documental | en curso |
-| 147 | viral-147 | El Armario · cap. 29: ¡los celos! | microdrama (lo pidió la llamada del cap. 28) | pendiente |
+| 146 | viral-146 | Tipos de gente del gym · Nº 30: el que estira en medio del paso | tipos de gente + documental | hecho |
+| 147 | viral-147 | El Armario · cap. 29: ¡los celos! | microdrama (lo pidió la llamada del cap. 28) | en curso |
+| 148 | viral-148 | POV: eres la polea del gym (todos te sueltan de golpe) | objeto que habla | pendiente |
+| 149 | viral-149 | Expectativa vs realidad: hacer sentadillas | expectativa/realidad | pendiente |
+| 150 | viral-150 | La creatina responde: «¿Y antes de entrenar?» | responder comentarios (ejemplo del 145) | pendiente |
+| 151 | viral-151 | Tipos de gente del gym · Nº 31: el que va a la fuente cada dos minutos | tipos de gente + documental | pendiente |
+| 152 | viral-152 | El Armario · cap. 30: ¡el cumpleaños! | microdrama (lo pidió la llamada del cap. 29) | pendiente |
+| 153 | viral-153 | POV: eres la bici de spinning (todos te suben la resistencia… y la bajan al momento) | objeto que habla | pendiente |
+| 154 | viral-154 | Expectativa vs realidad: hacer abdominales | expectativa/realidad | pendiente |
 
 ## Reglas que no cambian
 
