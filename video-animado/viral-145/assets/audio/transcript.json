@@ -1,0 +1,410 @@
+[
+ {
+  "text": "¿Y",
+  "start": 0.12,
+  "end": 0.23,
+  "frase": 1
+ },
+ {
+  "text": "por",
+  "start": 0.24,
+  "end": 0.362,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 0.372,
+  "end": 0.489,
+  "frase": 1
+ },
+ {
+  "text": "noche?",
+  "start": 0.499,
+  "end": 0.95,
+  "frase": 1
+ },
+ {
+  "text": "¡Claro",
+  "start": 0.96,
+  "end": 1.23,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 1.24,
+  "end": 1.39,
+  "frase": 1
+ },
+ {
+  "text": "puedes!",
+  "start": 1.4,
+  "end": 1.88,
+  "frase": 1
+ },
+ {
+  "text": "Por",
+  "start": 2.12,
+  "end": 2.253,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 2.263,
+  "end": 2.366,
+  "frase": 2
+ },
+ {
+  "text": "mañana,",
+  "start": 2.376,
+  "end": 2.98,
+  "frase": 2
+ },
+ {
+  "text": "por",
+  "start": 2.99,
+  "end": 3.071,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 3.081,
+  "end": 3.27,
+  "frase": 2
+ },
+ {
+  "text": "tarde",
+  "start": 3.28,
+  "end": 3.615,
+  "frase": 2
+ },
+ {
+  "text": "o",
+  "start": 3.625,
+  "end": 3.73,
+  "frase": 2
+ },
+ {
+  "text": "por",
+  "start": 3.74,
+  "end": 3.854,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 3.864,
+  "end": 3.978,
+  "frase": 2
+ },
+ {
+  "text": "noche…",
+  "start": 3.988,
+  "end": 4.48,
+  "frase": 2
+ },
+ {
+  "text": "elige",
+  "start": 4.49,
+  "end": 4.825,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 4.835,
+  "end": 5.04,
+  "frase": 2
+ },
+ {
+  "text": "hora",
+  "start": 5.05,
+  "end": 5.25,
+  "frase": 2
+ },
+ {
+  "text": "que",
+  "start": 5.26,
+  "end": 5.36,
+  "frase": 2
+ },
+ {
+  "text": "mejor",
+  "start": 5.37,
+  "end": 5.73,
+  "frase": 2
+ },
+ {
+  "text": "te",
+  "start": 5.74,
+  "end": 5.825,
+  "frase": 2
+ },
+ {
+  "text": "venga.",
+  "start": 5.835,
+  "end": 6.19,
+  "frase": 2
+ },
+ {
+  "text": "Lo",
+  "start": 6.43,
+  "end": 6.61,
+  "frase": 3
+ },
+ {
+  "text": "importante",
+  "start": 6.62,
+  "end": 7.21,
+  "frase": 3
+ },
+ {
+  "text": "es",
+  "start": 7.22,
+  "end": 7.397,
+  "frase": 3
+ },
+ {
+  "text": "tomarla",
+  "start": 7.407,
+  "end": 7.9,
+  "frase": 3
+ },
+ {
+  "text": "todos",
+  "start": 7.91,
+  "end": 8.19,
+  "frase": 3
+ },
+ {
+  "text": "los",
+  "start": 8.2,
+  "end": 8.387,
+  "frase": 3
+ },
+ {
+  "text": "días.",
+  "start": 8.397,
+  "end": 8.8,
+  "frase": 3
+ },
+ {
+  "text": "¿Y",
+  "start": 9.04,
+  "end": 9.102,
+  "frase": 4
+ },
+ {
+  "text": "me",
+  "start": 9.112,
+  "end": 9.232,
+  "frase": 4
+ },
+ {
+  "text": "la",
+  "start": 9.242,
+  "end": 9.41,
+  "frase": 4
+ },
+ {
+  "text": "puedo",
+  "start": 9.42,
+  "end": 9.75,
+  "frase": 4
+ },
+ {
+  "text": "tomar",
+  "start": 9.76,
+  "end": 10.12,
+  "frase": 4
+ },
+ {
+  "text": "con",
+  "start": 10.13,
+  "end": 10.263,
+  "frase": 4
+ },
+ {
+  "text": "la",
+  "start": 10.273,
+  "end": 10.36,
+  "frase": 4
+ },
+ {
+  "text": "cena?",
+  "start": 10.37,
+  "end": 10.78,
+  "frase": 4
+ },
+ {
+  "text": "¡Claro!",
+  "start": 11.02,
+  "end": 11.46,
+  "frase": 5
+ },
+ {
+  "text": "Con",
+  "start": 11.47,
+  "end": 11.595,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 11.605,
+  "end": 11.69,
+  "frase": 5
+ },
+ {
+  "text": "cena,",
+  "start": 11.7,
+  "end": 12.24,
+  "frase": 5
+ },
+ {
+  "text": "con",
+  "start": 12.25,
+  "end": 12.347,
+  "frase": 5
+ },
+ {
+  "text": "un",
+  "start": 12.357,
+  "end": 12.483,
+  "frase": 5
+ },
+ {
+  "text": "yogur",
+  "start": 12.493,
+  "end": 12.787,
+  "frase": 5
+ },
+ {
+  "text": "o",
+  "start": 12.797,
+  "end": 12.862,
+  "frase": 5
+ },
+ {
+  "text": "con",
+  "start": 12.872,
+  "end": 13.065,
+  "frase": 5
+ },
+ {
+  "text": "un",
+  "start": 13.075,
+  "end": 13.201,
+  "frase": 5
+ },
+ {
+  "text": "vaso",
+  "start": 13.211,
+  "end": 13.494,
+  "frase": 5
+ },
+ {
+  "text": "de",
+  "start": 13.504,
+  "end": 13.701,
+  "frase": 5
+ },
+ {
+  "text": "agua.",
+  "start": 13.711,
+  "end": 14.05,
+  "frase": 5
+ },
+ {
+  "text": "Lo",
+  "start": 14.29,
+  "end": 14.39,
+  "frase": 6
+ },
+ {
+  "text": "que",
+  "start": 14.4,
+  "end": 14.56,
+  "frase": 6
+ },
+ {
+  "text": "cuenta:",
+  "start": 14.57,
+  "end": 15.17,
+  "frase": 6
+ },
+ {
+  "text": "tres",
+  "start": 15.18,
+  "end": 15.381,
+  "frase": 6
+ },
+ {
+  "text": "gramos",
+  "start": 15.391,
+  "end": 15.728,
+  "frase": 6
+ },
+ {
+  "text": "cada",
+  "start": 15.738,
+  "end": 15.979,
+  "frase": 6
+ },
+ {
+  "text": "día…",
+  "start": 15.989,
+  "end": 16.244,
+  "frase": 6
+ },
+ {
+  "text": "a",
+  "start": 16.254,
+  "end": 16.315,
+  "frase": 6
+ },
+ {
+  "text": "la",
+  "start": 16.325,
+  "end": 16.518,
+  "frase": 6
+ },
+ {
+  "text": "hora",
+  "start": 16.528,
+  "end": 16.689,
+  "frase": 6
+ },
+ {
+  "text": "que",
+  "start": 16.699,
+  "end": 16.85,
+  "frase": 6
+ },
+ {
+  "text": "tú",
+  "start": 16.86,
+  "end": 17.0,
+  "frase": 6
+ },
+ {
+  "text": "elijas.",
+  "start": 17.01,
+  "end": 17.629,
+  "frase": 6
+ },
+ {
+  "text": "¿Otra",
+  "start": 17.869,
+  "end": 18.142,
+  "frase": 7
+ },
+ {
+  "text": "duda?",
+  "start": 18.152,
+  "end": 18.49,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 18.5,
+  "end": 19.097,
+  "frase": 7
+ }
+]

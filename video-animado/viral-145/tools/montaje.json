@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Y por la noche? ¡Claro que puedes!",
+   "inicio": 0.12,
+   "fin": 1.88
+  },
+  {
+   "n": 2,
+   "texto": "Por la mañana, por la tarde o por la noche… elige la hora que mejor te venga.",
+   "inicio": 2.12,
+   "fin": 6.19
+  },
+  {
+   "n": 3,
+   "texto": "Lo importante es tomarla todos los días.",
+   "inicio": 6.43,
+   "fin": 8.8
+  },
+  {
+   "n": 4,
+   "texto": "¿Y me la puedo tomar con la cena?",
+   "inicio": 9.04,
+   "fin": 10.78
+  },
+  {
+   "n": 5,
+   "texto": "¡Claro! Con la cena, con un yogur o con un vaso de agua.",
+   "inicio": 11.02,
+   "fin": 14.05
+  },
+  {
+   "n": 6,
+   "texto": "Lo que cuenta: tres gramos cada día… a la hora que tú elijas.",
+   "inicio": 14.29,
+   "fin": 17.629
+  },
+  {
+   "n": 7,
+   "texto": "¿Otra duda? Comenta.",
+   "inicio": 17.869,
+   "fin": 19.097
+  }
+ ],
+ "duracion": 19.647
+}

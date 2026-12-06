@@ -1,0 +1,161 @@
+{
+  "duracion": 19.633333333333333,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.96,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -15,
+      "que": "¡claro!",
+      "dur": null
+    },
+    {
+      "t": 2.12,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 9.04,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 2.376,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "la mañana",
+      "dur": null
+    },
+    {
+      "t": 3.28,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "la tarde",
+      "dur": null
+    },
+    {
+      "t": 3.988,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "la noche",
+      "dur": null
+    },
+    {
+      "t": 4.49,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -16,
+      "que": "elige",
+      "dur": null
+    },
+    {
+      "t": 7.91,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "todos los días",
+      "dur": null
+    },
+    {
+      "t": 11.02,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -15,
+      "que": "¡claro!",
+      "dur": null
+    },
+    {
+      "t": 11.7,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "la cena",
+      "dur": null
+    },
+    {
+      "t": 12.493,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "el yogur",
+      "dur": null
+    },
+    {
+      "t": 13.211,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "el vaso",
+      "dur": null
+    },
+    {
+      "t": 14.34,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -12,
+      "que": "tarjeta",
+      "dur": null
+    },
+    {
+      "t": 15.18,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 16.254,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 17.569,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 18.6,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 18.75,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "claro1": 0.96,
+    "por2": 2.12,
+    "manana": 2.376,
+    "por3": 2.99,
+    "tarde": 3.28,
+    "por4": 3.74,
+    "noche2": 3.988,
+    "elige": 4.49,
+    "lo1": 6.43,
+    "todos": 7.91,
+    "y2": 9.04,
+    "cena1": 10.37,
+    "claro2": 11.02,
+    "cena2": 11.7,
+    "yogur": 12.493,
+    "vaso": 13.211,
+    "lo2": 14.29,
+    "tres": 15.18,
+    "a": 16.254,
+    "otra": 17.869,
+    "comenta": 18.5,
+    "fin": 19.097
+  }
+}

@@ -152,8 +152,8 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 142 | viral-142 | El Armario · cap. 28: ¡una cita! | microdrama (lo pidió la llamada del cap. 27) | hecho |
 | 143 | viral-143 | POV: eres el reloj de la pared del gym (en la cinta, cada minuto dura una hora) | objeto que habla | hecho |
 | 144 | viral-144 | Expectativa vs realidad: hacer flexiones | expectativa/realidad | hecho |
-| 145 | viral-145 | La creatina responde: «¿Y por la noche?» | responder comentarios (ejemplo del 140) | en curso |
-| 146 | viral-146 | Tipos de gente del gym · Nº 30: el que estira en medio del paso | tipos de gente + documental | pendiente |
+| 145 | viral-145 | La creatina responde: «¿Y por la noche?» | responder comentarios (ejemplo del 140) | hecho |
+| 146 | viral-146 | Tipos de gente del gym · Nº 30: el que estira en medio del paso | tipos de gente + documental | en curso |
 | 147 | viral-147 | El Armario · cap. 29: ¡los celos! | microdrama (lo pidió la llamada del cap. 28) | pendiente |
 
 ## Reglas que no cambian
