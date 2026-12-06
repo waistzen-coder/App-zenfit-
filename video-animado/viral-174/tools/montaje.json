@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Expectativa vs realidad: hacer mountain climbers.",
+   "inicio": 0.12,
+   "fin": 3.481
+  },
+  {
+   "n": 2,
+   "texto": "Expectativa: plancha perfecta… y rodillas al pecho: rápido, rápido, rápido.",
+   "inicio": 3.721,
+   "fin": 8.391
+  },
+  {
+   "n": 3,
+   "texto": "Realidad: la cadera por las nubes… y los pies, arrastrando.",
+   "inicio": 8.631,
+   "fin": 11.911
+  },
+  {
+   "n": 4,
+   "texto": "Expectativa: un minuto entero.",
+   "inicio": 12.151,
+   "fin": 14.071
+  },
+  {
+   "n": 5,
+   "texto": "Realidad: a los diez segundos… ¿ya ha pasado el minuto?",
+   "inicio": 14.311,
+   "fin": 17.321
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: espalda recta… y empieza despacio, sin prisa.",
+   "inicio": 17.561,
+   "fin": 20.811
+  },
+  {
+   "n": 7,
+   "texto": "¿Cuánto aguantas tú? Comenta.",
+   "inicio": 21.051,
+   "fin": 22.801
+  }
+ ],
+ "duracion": 23.351
+}

@@ -1,0 +1,177 @@
+{
+  "duracion": 23.366666666666667,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.991,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "título",
+      "dur": null
+    },
+    {
+      "t": 3.721,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 8.631,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 12.151,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 14.311,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 4.67,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -18,
+      "que": "plancha",
+      "dur": null
+    },
+    {
+      "t": 6.948,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -19,
+      "que": "¡rápido!",
+      "dur": null
+    },
+    {
+      "t": 7.498,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -19,
+      "que": "¡rápido!",
+      "dur": null
+    },
+    {
+      "t": 7.988,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -19,
+      "que": "¡rápido!",
+      "dur": null
+    },
+    {
+      "t": 9.74,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -18,
+      "que": "la cadera por las nubes",
+      "dur": null
+    },
+    {
+      "t": 10.947,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -21,
+      "que": "arrastrando",
+      "dur": null
+    },
+    {
+      "t": 13.052,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -16,
+      "que": "¡un minuto!",
+      "dur": null
+    },
+    {
+      "t": 16.281,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -14,
+      "que": "se desploma",
+      "dur": null
+    },
+    {
+      "t": 17.561,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 18.138,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 19.168,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 20.751,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 21.601,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -18,
+      "que": "se tumba",
+      "dur": null
+    },
+    {
+      "t": 22.27,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 22.42,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "hacer": 1.991,
+    "e2": 3.721,
+    "plancha": 4.52,
+    "y1": 5.429,
+    "rodillas": 5.501,
+    "rapido1": 6.948,
+    "r2": 8.631,
+    "la": 9.247,
+    "cadera": 9.39,
+    "nubes": 10.15,
+    "y2": 10.562,
+    "pies": 10.847,
+    "e3": 12.151,
+    "un": 13.052,
+    "r3": 14.311,
+    "a": 14.906,
+    "ya": 15.981,
+    "consejo": 17.561,
+    "espalda": 18.138,
+    "empieza": 19.168,
+    "despacio": 19.587,
+    "cuanto": 21.051,
+    "comenta": 22.17,
+    "fin": 22.801
+  }
+}

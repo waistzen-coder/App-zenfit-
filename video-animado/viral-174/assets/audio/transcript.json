@@ -1,0 +1,314 @@
+[
+ {
+  "text": "Expectativa",
+  "start": 0.12,
+  "end": 1.031,
+  "frase": 1
+ },
+ {
+  "text": "vs",
+  "start": 1.041,
+  "end": 1.19,
+  "frase": 1
+ },
+ {
+  "text": "realidad:",
+  "start": 1.2,
+  "end": 1.981,
+  "frase": 1
+ },
+ {
+  "text": "hacer",
+  "start": 1.991,
+  "end": 2.292,
+  "frase": 1
+ },
+ {
+  "text": "mountain",
+  "start": 2.302,
+  "end": 2.87,
+  "frase": 1
+ },
+ {
+  "text": "climbers.",
+  "start": 2.88,
+  "end": 3.481,
+  "frase": 1
+ },
+ {
+  "text": "Expectativa:",
+  "start": 3.721,
+  "end": 4.51,
+  "frase": 2
+ },
+ {
+  "text": "plancha",
+  "start": 4.52,
+  "end": 4.87,
+  "frase": 2
+ },
+ {
+  "text": "perfecta…",
+  "start": 4.88,
+  "end": 5.419,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 5.429,
+  "end": 5.491,
+  "frase": 2
+ },
+ {
+  "text": "rodillas",
+  "start": 5.501,
+  "end": 6.03,
+  "frase": 2
+ },
+ {
+  "text": "al",
+  "start": 6.04,
+  "end": 6.34,
+  "frase": 2
+ },
+ {
+  "text": "pecho:",
+  "start": 6.35,
+  "end": 6.938,
+  "frase": 2
+ },
+ {
+  "text": "rápido,",
+  "start": 6.948,
+  "end": 7.494,
+  "frase": 2
+ },
+ {
+  "text": "rápido,",
+  "start": 7.504,
+  "end": 7.982,
+  "frase": 2
+ },
+ {
+  "text": "rápido.",
+  "start": 7.992,
+  "end": 8.391,
+  "frase": 2
+ },
+ {
+  "text": "Realidad:",
+  "start": 8.631,
+  "end": 9.237,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 9.247,
+  "end": 9.38,
+  "frase": 3
+ },
+ {
+  "text": "cadera",
+  "start": 9.39,
+  "end": 9.8,
+  "frase": 3
+ },
+ {
+  "text": "por",
+  "start": 9.81,
+  "end": 9.922,
+  "frase": 3
+ },
+ {
+  "text": "las",
+  "start": 9.932,
+  "end": 10.14,
+  "frase": 3
+ },
+ {
+  "text": "nubes…",
+  "start": 10.15,
+  "end": 10.552,
+  "frase": 3
+ },
+ {
+  "text": "y",
+  "start": 10.562,
+  "end": 10.622,
+  "frase": 3
+ },
+ {
+  "text": "los",
+  "start": 10.632,
+  "end": 10.837,
+  "frase": 3
+ },
+ {
+  "text": "pies,",
+  "start": 10.847,
+  "end": 11.265,
+  "frase": 3
+ },
+ {
+  "text": "arrastrando.",
+  "start": 11.275,
+  "end": 11.911,
+  "frase": 3
+ },
+ {
+  "text": "Expectativa:",
+  "start": 12.151,
+  "end": 13.042,
+  "frase": 4
+ },
+ {
+  "text": "un",
+  "start": 13.052,
+  "end": 13.169,
+  "frase": 4
+ },
+ {
+  "text": "minuto",
+  "start": 13.179,
+  "end": 13.7,
+  "frase": 4
+ },
+ {
+  "text": "entero.",
+  "start": 13.71,
+  "end": 14.071,
+  "frase": 4
+ },
+ {
+  "text": "Realidad:",
+  "start": 14.311,
+  "end": 14.896,
+  "frase": 5
+ },
+ {
+  "text": "a",
+  "start": 14.906,
+  "end": 14.966,
+  "frase": 5
+ },
+ {
+  "text": "los",
+  "start": 14.976,
+  "end": 15.151,
+  "frase": 5
+ },
+ {
+  "text": "diez",
+  "start": 15.161,
+  "end": 15.418,
+  "frase": 5
+ },
+ {
+  "text": "segundos…",
+  "start": 15.428,
+  "end": 15.971,
+  "frase": 5
+ },
+ {
+  "text": "¿ya",
+  "start": 15.981,
+  "end": 16.226,
+  "frase": 5
+ },
+ {
+  "text": "ha",
+  "start": 16.236,
+  "end": 16.35,
+  "frase": 5
+ },
+ {
+  "text": "pasado",
+  "start": 16.36,
+  "end": 16.772,
+  "frase": 5
+ },
+ {
+  "text": "el",
+  "start": 16.782,
+  "end": 16.883,
+  "frase": 5
+ },
+ {
+  "text": "minuto?",
+  "start": 16.893,
+  "end": 17.321,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 17.561,
+  "end": 18.128,
+  "frase": 6
+ },
+ {
+  "text": "espalda",
+  "start": 18.138,
+  "end": 18.614,
+  "frase": 6
+ },
+ {
+  "text": "recta…",
+  "start": 18.624,
+  "end": 19.011,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 19.021,
+  "end": 19.158,
+  "frase": 6
+ },
+ {
+  "text": "empieza",
+  "start": 19.168,
+  "end": 19.577,
+  "frase": 6
+ },
+ {
+  "text": "despacio,",
+  "start": 19.587,
+  "end": 20.11,
+  "frase": 6
+ },
+ {
+  "text": "sin",
+  "start": 20.12,
+  "end": 20.4,
+  "frase": 6
+ },
+ {
+  "text": "prisa.",
+  "start": 20.41,
+  "end": 20.811,
+  "frase": 6
+ },
+ {
+  "text": "¿Cuánto",
+  "start": 21.051,
+  "end": 21.446,
+  "frase": 7
+ },
+ {
+  "text": "aguantas",
+  "start": 21.456,
+  "end": 21.959,
+  "frase": 7
+ },
+ {
+  "text": "tú?",
+  "start": 21.969,
+  "end": 22.16,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 22.17,
+  "end": 22.801,
+  "frase": 7
+ }
+]
