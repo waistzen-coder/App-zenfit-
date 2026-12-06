@@ -710,6 +710,27 @@ export async function construir(RAIZ, EP) {
           </g></g>
         </g></g></g>`;
       }
+      case "stepvivo": {
+        // step de aeróbic que habla (o.y = suelo; 580 de largo y 170 de alto): la plataforma con su goma por encima y dos
+        // patas en los extremos; la cara (la del rodillo) en el frente de la plataforma. Se sube a él con y = o.y - 170.
+        // Se mueve con xk / yk / rot (pivote 70)
+        const c = o.color || "#374151", cs = o.colorOscuro || "#1F2937", g = o.goma || "#14B8A6";
+        return `<g id="o${o.i}" opacity="0"><g id="o${o.i}-mov"><g transform="translate(${o.x} ${o.y}) scale(${o.s || 1})">
+          <ellipse cx="0" cy="0" rx="300" ry="14" fill="#000" opacity="0.25"/>
+          <rect x="-280" y="-66" width="100" height="66" rx="12" fill="${cs}"/><rect x="180" y="-66" width="100" height="66" rx="12" fill="${cs}"/>
+          <rect x="-290" y="-160" width="580" height="104" rx="26" fill="${c}"/>
+          <rect x="-296" y="-172" width="592" height="26" rx="13" fill="${g}"/>
+          ${[-230, -160, -90, -20, 50, 120, 190].map((x) => `<rect x="${x}" y="-168" width="36" height="8" rx="4" fill="#000" opacity="0.18"/>`).join("")}
+          <rect x="-276" y="-140" width="552" height="10" rx="5" fill="#fff" opacity="0.08"/>
+          <g transform="translate(0 -150) scale(0.8)"><g id="o${o.i}-pad">
+            <circle cx="-70" cy="44" r="26" fill="#fff"/><circle cx="70" cy="44" r="26" fill="#fff"/>
+            <circle id="o${o.i}-pL" cx="-70" cy="46" r="12" fill="#111317"/><circle id="o${o.i}-pR" cx="70" cy="46" r="12" fill="#111317"/>
+            <rect id="o${o.i}-pa" x="-100" y="16" width="200" height="0" fill="${c}"/>
+            <rect id="o${o.i}-cejaL" x="-96" y="2" width="52" height="11" rx="5" fill="${cs}"/><rect id="o${o.i}-cejaR" x="44" y="2" width="52" height="11" rx="5" fill="${cs}"/>
+            <ellipse id="o${o.i}-boca" cx="0" cy="96" rx="30" ry="4" fill="#0B0F14"/>
+          </g></g>
+        </g></g></g>`;
+      }
       case "combaviva": {
         // comba que habla, en dos formas: «colgada» (enrollada en su gancho de la pared; o.y = el gancho) o «lio» (enredada
         // en el suelo; o.y = suelo). Misma cara y animación que el rodillo. Se mueve con xk / yk / rot (pivote 120)

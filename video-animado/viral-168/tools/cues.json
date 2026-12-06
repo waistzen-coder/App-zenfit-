@@ -1,0 +1,211 @@
+{
+  "duracion": 22.3,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.12,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -14,
+      "que": "el step",
+      "dur": null
+    },
+    {
+      "t": 3.82,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 9.27,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 11.49,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 2.446,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "en medio del pasillo",
+      "dur": null
+    },
+    {
+      "t": 5.378,
+      "archivo": "assets/sfx/punch.mp3",
+      "db": -14,
+      "que": "¡pum!",
+      "dur": null
+    },
+    {
+      "t": 6.278,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -18,
+      "que": "pisa el step",
+      "dur": null
+    },
+    {
+      "t": 8.14,
+      "archivo": "assets/sfx/punch.mp3",
+      "db": -14,
+      "que": "¡pum!",
+      "dur": null
+    },
+    {
+      "t": 9.04,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -18,
+      "que": "pisa el step",
+      "dur": null
+    },
+    {
+      "t": 9.27,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -15,
+      "que": "¡que no soy un obstáculo!",
+      "dur": null
+    },
+    {
+      "t": 12.961,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -20,
+      "que": "paso",
+      "dur": null
+    },
+    {
+      "t": 13.26,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -20,
+      "que": "paso",
+      "dur": null
+    },
+    {
+      "t": 13.549,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -20,
+      "que": "paso",
+      "dur": null
+    },
+    {
+      "t": 13.825,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -20,
+      "que": "paso",
+      "dur": null
+    },
+    {
+      "t": 14.18,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -20,
+      "que": "paso",
+      "dur": null
+    },
+    {
+      "t": 14.53,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -20,
+      "que": "paso",
+      "dur": null
+    },
+    {
+      "t": 14.88,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -20,
+      "que": "paso",
+      "dur": null
+    },
+    {
+      "t": 15.23,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -20,
+      "que": "paso",
+      "dur": null
+    },
+    {
+      "t": 13.93,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "¡por fin!",
+      "dur": null
+    },
+    {
+      "t": 15.38,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 16.707,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 17.657,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 18.958,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 21.27,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 21.42,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "pov": 0.12,
+    "y1": 1.497,
+    "en": 2.446,
+    "pasa1": 3.82,
+    "pum1": 5.328,
+    "tropieza": 5.59,
+    "pasa2": 6.86,
+    "pum2": 8.09,
+    "otra1": 8.346,
+    "que": 9.27,
+    "soy2": 10.52,
+    "luego": 11.49,
+    "sube1": 12.711,
+    "baja1": 13.01,
+    "sube2": 13.299,
+    "baja2": 13.575,
+    "por": 13.93,
+    "consejo": 15.38,
+    "recoge": 16.707,
+    "mira": 17.657,
+    "tu": 19.258,
+    "comenta": 21.17,
+    "fin": 21.745
+  }
+}

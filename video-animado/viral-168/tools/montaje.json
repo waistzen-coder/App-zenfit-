@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "POV: eres el step del gym… y te han dejado en medio del pasillo.",
+   "inicio": 0.12,
+   "fin": 3.58
+  },
+  {
+   "n": 2,
+   "texto": "Pasa uno mirando el móvil… ¡pum! Tropieza conmigo.",
+   "inicio": 3.82,
+   "fin": 6.62
+  },
+  {
+   "n": 3,
+   "texto": "Pasa otro con prisa… ¡pum! Otra vez.",
+   "inicio": 6.86,
+   "fin": 9.03
+  },
+  {
+   "n": 4,
+   "texto": "¡Que no soy un obstáculo, soy un step!",
+   "inicio": 9.27,
+   "fin": 11.25
+  },
+  {
+   "n": 5,
+   "texto": "Luego llega otra: sube… baja… sube… baja. ¡Por fin alguien me usa!",
+   "inicio": 11.49,
+   "fin": 15.14
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: al terminar, recoge el step… y mira por dónde pisas.",
+   "inicio": 15.38,
+   "fin": 19.018
+  },
+  {
+   "n": 7,
+   "texto": "¿Tú también te has tropezado con uno? Comenta.",
+   "inicio": 19.258,
+   "fin": 21.745
+  }
+ ],
+ "duracion": 22.295
+}

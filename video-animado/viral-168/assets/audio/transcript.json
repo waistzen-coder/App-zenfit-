@@ -1,0 +1,410 @@
+[
+ {
+  "text": "POV:",
+  "start": 0.12,
+  "end": 0.42,
+  "frase": 1
+ },
+ {
+  "text": "eres",
+  "start": 0.43,
+  "end": 0.626,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 0.636,
+  "end": 0.72,
+  "frase": 1
+ },
+ {
+  "text": "step",
+  "start": 0.73,
+  "end": 1.024,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 1.034,
+  "end": 1.259,
+  "frase": 1
+ },
+ {
+  "text": "gym…",
+  "start": 1.269,
+  "end": 1.487,
+  "frase": 1
+ },
+ {
+  "text": "y",
+  "start": 1.497,
+  "end": 1.69,
+  "frase": 1
+ },
+ {
+  "text": "te",
+  "start": 1.7,
+  "end": 1.84,
+  "frase": 1
+ },
+ {
+  "text": "han",
+  "start": 1.85,
+  "end": 1.988,
+  "frase": 1
+ },
+ {
+  "text": "dejado",
+  "start": 1.998,
+  "end": 2.436,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 2.446,
+  "end": 2.558,
+  "frase": 1
+ },
+ {
+  "text": "medio",
+  "start": 2.568,
+  "end": 2.861,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 2.871,
+  "end": 3.06,
+  "frase": 1
+ },
+ {
+  "text": "pasillo.",
+  "start": 3.07,
+  "end": 3.58,
+  "frase": 1
+ },
+ {
+  "text": "Pasa",
+  "start": 3.82,
+  "end": 4.137,
+  "frase": 2
+ },
+ {
+  "text": "uno",
+  "start": 4.147,
+  "end": 4.349,
+  "frase": 2
+ },
+ {
+  "text": "mirando",
+  "start": 4.359,
+  "end": 4.859,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 4.869,
+  "end": 4.995,
+  "frase": 2
+ },
+ {
+  "text": "móvil…",
+  "start": 5.005,
+  "end": 5.318,
+  "frase": 2
+ },
+ {
+  "text": "¡pum!",
+  "start": 5.328,
+  "end": 5.58,
+  "frase": 2
+ },
+ {
+  "text": "Tropieza",
+  "start": 5.59,
+  "end": 6.1,
+  "frase": 2
+ },
+ {
+  "text": "conmigo.",
+  "start": 6.11,
+  "end": 6.62,
+  "frase": 2
+ },
+ {
+  "text": "Pasa",
+  "start": 6.86,
+  "end": 7.157,
+  "frase": 3
+ },
+ {
+  "text": "otro",
+  "start": 7.167,
+  "end": 7.39,
+  "frase": 3
+ },
+ {
+  "text": "con",
+  "start": 7.4,
+  "end": 7.61,
+  "frase": 3
+ },
+ {
+  "text": "prisa…",
+  "start": 7.62,
+  "end": 8.08,
+  "frase": 3
+ },
+ {
+  "text": "¡pum!",
+  "start": 8.09,
+  "end": 8.336,
+  "frase": 3
+ },
+ {
+  "text": "Otra",
+  "start": 8.346,
+  "end": 8.691,
+  "frase": 3
+ },
+ {
+  "text": "vez.",
+  "start": 8.701,
+  "end": 9.03,
+  "frase": 3
+ },
+ {
+  "text": "¡Que",
+  "start": 9.27,
+  "end": 9.404,
+  "frase": 4
+ },
+ {
+  "text": "no",
+  "start": 9.414,
+  "end": 9.54,
+  "frase": 4
+ },
+ {
+  "text": "soy",
+  "start": 9.55,
+  "end": 9.777,
+  "frase": 4
+ },
+ {
+  "text": "un",
+  "start": 9.787,
+  "end": 9.869,
+  "frase": 4
+ },
+ {
+  "text": "obstáculo,",
+  "start": 9.879,
+  "end": 10.51,
+  "frase": 4
+ },
+ {
+  "text": "soy",
+  "start": 10.52,
+  "end": 10.73,
+  "frase": 4
+ },
+ {
+  "text": "un",
+  "start": 10.74,
+  "end": 10.8,
+  "frase": 4
+ },
+ {
+  "text": "step!",
+  "start": 10.81,
+  "end": 11.25,
+  "frase": 4
+ },
+ {
+  "text": "Luego",
+  "start": 11.49,
+  "end": 11.817,
+  "frase": 5
+ },
+ {
+  "text": "llega",
+  "start": 11.827,
+  "end": 12.19,
+  "frase": 5
+ },
+ {
+  "text": "otra:",
+  "start": 12.2,
+  "end": 12.701,
+  "frase": 5
+ },
+ {
+  "text": "sube…",
+  "start": 12.711,
+  "end": 13.0,
+  "frase": 5
+ },
+ {
+  "text": "baja…",
+  "start": 13.01,
+  "end": 13.289,
+  "frase": 5
+ },
+ {
+  "text": "sube…",
+  "start": 13.299,
+  "end": 13.565,
+  "frase": 5
+ },
+ {
+  "text": "baja.",
+  "start": 13.575,
+  "end": 13.92,
+  "frase": 5
+ },
+ {
+  "text": "¡Por",
+  "start": 13.93,
+  "end": 14.05,
+  "frase": 5
+ },
+ {
+  "text": "fin",
+  "start": 14.06,
+  "end": 14.268,
+  "frase": 5
+ },
+ {
+  "text": "alguien",
+  "start": 14.278,
+  "end": 14.637,
+  "frase": 5
+ },
+ {
+  "text": "me",
+  "start": 14.647,
+  "end": 14.838,
+  "frase": 5
+ },
+ {
+  "text": "usa!",
+  "start": 14.848,
+  "end": 15.14,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 15.38,
+  "end": 15.941,
+  "frase": 6
+ },
+ {
+  "text": "al",
+  "start": 15.951,
+  "end": 16.07,
+  "frase": 6
+ },
+ {
+  "text": "terminar,",
+  "start": 16.08,
+  "end": 16.697,
+  "frase": 6
+ },
+ {
+  "text": "recoge",
+  "start": 16.707,
+  "end": 17.08,
+  "frase": 6
+ },
+ {
+  "text": "el",
+  "start": 17.09,
+  "end": 17.16,
+  "frase": 6
+ },
+ {
+  "text": "step…",
+  "start": 17.17,
+  "end": 17.537,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 17.547,
+  "end": 17.647,
+  "frase": 6
+ },
+ {
+  "text": "mira",
+  "start": 17.657,
+  "end": 18.05,
+  "frase": 6
+ },
+ {
+  "text": "por",
+  "start": 18.06,
+  "end": 18.191,
+  "frase": 6
+ },
+ {
+  "text": "dónde",
+  "start": 18.201,
+  "end": 18.56,
+  "frase": 6
+ },
+ {
+  "text": "pisas.",
+  "start": 18.57,
+  "end": 19.018,
+  "frase": 6
+ },
+ {
+  "text": "¿Tú",
+  "start": 19.258,
+  "end": 19.39,
+  "frase": 7
+ },
+ {
+  "text": "también",
+  "start": 19.4,
+  "end": 19.79,
+  "frase": 7
+ },
+ {
+  "text": "te",
+  "start": 19.8,
+  "end": 19.951,
+  "frase": 7
+ },
+ {
+  "text": "has",
+  "start": 19.961,
+  "end": 20.08,
+  "frase": 7
+ },
+ {
+  "text": "tropezado",
+  "start": 20.09,
+  "end": 20.61,
+  "frase": 7
+ },
+ {
+  "text": "con",
+  "start": 20.62,
+  "end": 20.833,
+  "frase": 7
+ },
+ {
+  "text": "uno?",
+  "start": 20.843,
+  "end": 21.16,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 21.17,
+  "end": 21.745,
+  "frase": 7
+ }
+]
