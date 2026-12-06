@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Expectativa vs realidad: hacer abdominales.",
+   "inicio": 0.12,
+   "fin": 3.01
+  },
+  {
+   "n": 2,
+   "texto": "Expectativa: subo y bajo sin parar… cincuenta seguidas.",
+   "inicio": 3.25,
+   "fin": 6.494
+  },
+  {
+   "n": 3,
+   "texto": "Realidad: subo… a la mitad… y vuelvo a caer.",
+   "inicio": 6.734,
+   "fin": 9.264
+  },
+  {
+   "n": 4,
+   "texto": "Expectativa: en silencio, como un profesional.",
+   "inicio": 9.504,
+   "fin": 12.154
+  },
+  {
+   "n": 5,
+   "texto": "Realidad: resoplo… como una tetera.",
+   "inicio": 12.394,
+   "fin": 14.484
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: no tires del cuello… y sube despacio.",
+   "inicio": 14.724,
+   "fin": 17.424
+  },
+  {
+   "n": 7,
+   "texto": "¿Resoplas o en silencio? Comenta.",
+   "inicio": 17.664,
+   "fin": 19.754
+  }
+ ],
+ "duracion": 20.304
+}

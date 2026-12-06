@@ -1,0 +1,233 @@
+{
+  "duracion": 20.3,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.949,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "título",
+      "dur": null
+    },
+    {
+      "t": 3.25,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 6.734,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 9.504,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 12.394,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 4.29,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -19,
+      "que": "repetición",
+      "dur": null
+    },
+    {
+      "t": 4.72,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -19,
+      "que": "repetición",
+      "dur": null
+    },
+    {
+      "t": 5.15,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -19,
+      "que": "repetición",
+      "dur": null
+    },
+    {
+      "t": 5.58,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -19,
+      "que": "repetición",
+      "dur": null
+    },
+    {
+      "t": 6.01,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -19,
+      "que": "repetición",
+      "dur": null
+    },
+    {
+      "t": 6.44,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -19,
+      "que": "repetición",
+      "dur": null
+    },
+    {
+      "t": 5.36,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -16,
+      "que": "¡cincuenta!",
+      "dur": null
+    },
+    {
+      "t": 7.24,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -19,
+      "que": "sube",
+      "dur": null
+    },
+    {
+      "t": 7.834,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "se atasca",
+      "dur": null
+    },
+    {
+      "t": 8.95,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -13,
+      "que": "se cae",
+      "dur": null
+    },
+    {
+      "t": 9.05,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -18,
+      "que": "estrellitas",
+      "dur": null
+    },
+    {
+      "t": 10.828,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -21,
+      "que": "abdominal lento",
+      "dur": null
+    },
+    {
+      "t": 11.728,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -21,
+      "que": "abdominal lento",
+      "dur": null
+    },
+    {
+      "t": 11.487,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "profesional",
+      "dur": null
+    },
+    {
+      "t": 13.039,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -15,
+      "que": "resoplido",
+      "dur": null
+    },
+    {
+      "t": 13.539,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -17,
+      "que": "resoplido",
+      "dur": null
+    },
+    {
+      "t": 14.11,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -16,
+      "que": "vapor",
+      "dur": null
+    },
+    {
+      "t": 14.724,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 15.392,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 16.529,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 17.364,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 19.28,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 19.43,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "hacer": 1.949,
+    "e1": 3.25,
+    "subo1": 4.09,
+    "cincuenta": 5.36,
+    "r1": 6.734,
+    "subo2": 7.24,
+    "a1": 7.648,
+    "mitad": 7.834,
+    "y2": 8.163,
+    "caer": 8.9,
+    "e2": 9.504,
+    "en1": 10.378,
+    "como1": 11.15,
+    "profesional": 11.487,
+    "r2": 12.394,
+    "resoplo": 13.039,
+    "como2": 13.59,
+    "tetera": 14.11,
+    "consejo": 14.724,
+    "no": 15.392,
+    "sube": 16.529,
+    "resoplas": 17.664,
+    "comenta": 19.18,
+    "fin": 19.754
+  }
+}

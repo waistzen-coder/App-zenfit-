@@ -1,0 +1,278 @@
+[
+ {
+  "text": "Expectativa",
+  "start": 0.12,
+  "end": 1.01,
+  "frase": 1
+ },
+ {
+  "text": "vs",
+  "start": 1.02,
+  "end": 1.164,
+  "frase": 1
+ },
+ {
+  "text": "realidad:",
+  "start": 1.174,
+  "end": 1.939,
+  "frase": 1
+ },
+ {
+  "text": "hacer",
+  "start": 1.949,
+  "end": 2.217,
+  "frase": 1
+ },
+ {
+  "text": "abdominales.",
+  "start": 2.227,
+  "end": 3.01,
+  "frase": 1
+ },
+ {
+  "text": "Expectativa:",
+  "start": 3.25,
+  "end": 4.08,
+  "frase": 2
+ },
+ {
+  "text": "subo",
+  "start": 4.09,
+  "end": 4.431,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 4.441,
+  "end": 4.501,
+  "frase": 2
+ },
+ {
+  "text": "bajo",
+  "start": 4.511,
+  "end": 4.73,
+  "frase": 2
+ },
+ {
+  "text": "sin",
+  "start": 4.74,
+  "end": 5.0,
+  "frase": 2
+ },
+ {
+  "text": "parar…",
+  "start": 5.01,
+  "end": 5.35,
+  "frase": 2
+ },
+ {
+  "text": "cincuenta",
+  "start": 5.36,
+  "end": 5.88,
+  "frase": 2
+ },
+ {
+  "text": "seguidas.",
+  "start": 5.89,
+  "end": 6.494,
+  "frase": 2
+ },
+ {
+  "text": "Realidad:",
+  "start": 6.734,
+  "end": 7.23,
+  "frase": 3
+ },
+ {
+  "text": "subo…",
+  "start": 7.24,
+  "end": 7.638,
+  "frase": 3
+ },
+ {
+  "text": "a",
+  "start": 7.648,
+  "end": 7.708,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 7.718,
+  "end": 7.824,
+  "frase": 3
+ },
+ {
+  "text": "mitad…",
+  "start": 7.834,
+  "end": 8.153,
+  "frase": 3
+ },
+ {
+  "text": "y",
+  "start": 8.163,
+  "end": 8.239,
+  "frase": 3
+ },
+ {
+  "text": "vuelvo",
+  "start": 8.249,
+  "end": 8.77,
+  "frase": 3
+ },
+ {
+  "text": "a",
+  "start": 8.78,
+  "end": 8.89,
+  "frase": 3
+ },
+ {
+  "text": "caer.",
+  "start": 8.9,
+  "end": 9.264,
+  "frase": 3
+ },
+ {
+  "text": "Expectativa:",
+  "start": 9.504,
+  "end": 10.368,
+  "frase": 4
+ },
+ {
+  "text": "en",
+  "start": 10.378,
+  "end": 10.47,
+  "frase": 4
+ },
+ {
+  "text": "silencio,",
+  "start": 10.48,
+  "end": 11.14,
+  "frase": 4
+ },
+ {
+  "text": "como",
+  "start": 11.15,
+  "end": 11.378,
+  "frase": 4
+ },
+ {
+  "text": "un",
+  "start": 11.388,
+  "end": 11.477,
+  "frase": 4
+ },
+ {
+  "text": "profesional.",
+  "start": 11.487,
+  "end": 12.154,
+  "frase": 4
+ },
+ {
+  "text": "Realidad:",
+  "start": 12.394,
+  "end": 13.029,
+  "frase": 5
+ },
+ {
+  "text": "resoplo…",
+  "start": 13.039,
+  "end": 13.58,
+  "frase": 5
+ },
+ {
+  "text": "como",
+  "start": 13.59,
+  "end": 13.878,
+  "frase": 5
+ },
+ {
+  "text": "una",
+  "start": 13.888,
+  "end": 14.1,
+  "frase": 5
+ },
+ {
+  "text": "tetera.",
+  "start": 14.11,
+  "end": 14.484,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 14.724,
+  "end": 15.382,
+  "frase": 6
+ },
+ {
+  "text": "no",
+  "start": 15.392,
+  "end": 15.54,
+  "frase": 6
+ },
+ {
+  "text": "tires",
+  "start": 15.55,
+  "end": 15.797,
+  "frase": 6
+ },
+ {
+  "text": "del",
+  "start": 15.807,
+  "end": 15.99,
+  "frase": 6
+ },
+ {
+  "text": "cuello…",
+  "start": 16.0,
+  "end": 16.449,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 16.459,
+  "end": 16.519,
+  "frase": 6
+ },
+ {
+  "text": "sube",
+  "start": 16.529,
+  "end": 16.771,
+  "frase": 6
+ },
+ {
+  "text": "despacio.",
+  "start": 16.781,
+  "end": 17.424,
+  "frase": 6
+ },
+ {
+  "text": "¿Resoplas",
+  "start": 17.664,
+  "end": 18.271,
+  "frase": 7
+ },
+ {
+  "text": "o",
+  "start": 18.281,
+  "end": 18.393,
+  "frase": 7
+ },
+ {
+  "text": "en",
+  "start": 18.403,
+  "end": 18.48,
+  "frase": 7
+ },
+ {
+  "text": "silencio?",
+  "start": 18.49,
+  "end": 19.17,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 19.18,
+  "end": 19.754,
+  "frase": 7
+ }
+]
