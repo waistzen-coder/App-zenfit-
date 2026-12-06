@@ -1,0 +1,160 @@
+{
+  "duracion": 18.633333333333333,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.997,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -15,
+      "que": "¡claro!",
+      "dur": null
+    },
+    {
+      "t": 2.206,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 7.754,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 2.206,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "medio cacito",
+      "dur": null
+    },
+    {
+      "t": 3.27,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "la taza",
+      "dur": null
+    },
+    {
+      "t": 4.201,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "otro medio",
+      "dur": null
+    },
+    {
+      "t": 4.84,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "el batido",
+      "dur": null
+    },
+    {
+      "t": 6.855,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "tres gramos",
+      "dur": null
+    },
+    {
+      "t": 8.33,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "¿seis?",
+      "dur": null
+    },
+    {
+      "t": 9.834,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "¡eh, eh!",
+      "dur": null
+    },
+    {
+      "t": 10.19,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "tres al día",
+      "dur": null
+    },
+    {
+      "t": 12.789,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "el médico",
+      "dur": null
+    },
+    {
+      "t": 13.534,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -12,
+      "que": "tarjeta",
+      "dur": null
+    },
+    {
+      "t": 14.32,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 15.433,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 16.55,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 17.58,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 17.73,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "claro": 0.997,
+    "medio1": 2.206,
+    "manana": 3.27,
+    "yotro": 3.84,
+    "medio2": 4.201,
+    "tarde": 4.84,
+    "pero": 5.476,
+    "tres1": 6.855,
+    "ysi": 7.754,
+    "seis": 8.33,
+    "acaso": 9.076,
+    "eh1": 9.834,
+    "tres2": 10.19,
+    "ydudas": 11.014,
+    "medico": 12.789,
+    "lo": 13.484,
+    "tres3": 14.32,
+    "en2": 15.433,
+    "otra": 16.85,
+    "comenta": 17.48,
+    "fin": 18.077
+  }
+}

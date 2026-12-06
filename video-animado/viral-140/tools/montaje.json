@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Y en dos tomas? ¡Claro que puedes!",
+   "inicio": 0.12,
+   "fin": 1.966
+  },
+  {
+   "n": 2,
+   "texto": "Medio cacito por la mañana… y otro medio por la tarde.",
+   "inicio": 2.206,
+   "fin": 5.236
+  },
+  {
+   "n": 3,
+   "texto": "Pero ojo: entre los dos… tres gramos.",
+   "inicio": 5.476,
+   "fin": 7.514
+  },
+  {
+   "n": 4,
+   "texto": "¿Y si me tomo seis, por si acaso?",
+   "inicio": 7.754,
+   "fin": 9.594
+  },
+  {
+   "n": 5,
+   "texto": "¡Eh, eh! Tres gramos al día… y si tienes dudas, pregunta a tu médico.",
+   "inicio": 9.834,
+   "fin": 13.244
+  },
+  {
+   "n": 6,
+   "texto": "Lo que cuenta: tres gramos cada día… en una toma o en dos.",
+   "inicio": 13.484,
+   "fin": 16.61
+  },
+  {
+   "n": 7,
+   "texto": "¿Otra duda? Comenta.",
+   "inicio": 16.85,
+   "fin": 18.077
+  }
+ ],
+ "duracion": 18.627
+}
