@@ -1,0 +1,160 @@
+{
+  "duracion": 17.333333333333332,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.12,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -14,
+      "que": "anteriormente",
+      "dur": null
+    },
+    {
+      "t": 4.53,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 10.653,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 2.19,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -16,
+      "que": "el cumpleaños",
+      "dur": null
+    },
+    {
+      "t": 3.65,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -16,
+      "que": "las velas",
+      "dur": null
+    },
+    {
+      "t": 5.03,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "¡nos mudamos!",
+      "dur": null
+    },
+    {
+      "t": 5.448,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -15,
+      "que": "las maletas",
+      "dur": null
+    },
+    {
+      "t": 6.622,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -18,
+      "que": "en marcha",
+      "dur": null
+    },
+    {
+      "t": 7.29,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "¿adónde?",
+      "dur": null
+    },
+    {
+      "t": 8.54,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -17,
+      "que": "¡lejos!",
+      "dur": null
+    },
+    {
+      "t": 10.1,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -18,
+      "que": "saltan",
+      "dur": null
+    },
+    {
+      "t": 10.34,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -19,
+      "que": "saltan",
+      "dur": null
+    },
+    {
+      "t": 11.01,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -17,
+      "que": "aterrizan en la balda",
+      "dur": null
+    },
+    {
+      "t": 12.619,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "un metro",
+      "dur": null
+    },
+    {
+      "t": 12.976,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "¡menuda mudanza!",
+      "dur": null
+    },
+    {
+      "t": 13.89,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 16.258,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 16.408,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "anteriormente": 0.12,
+    "cumpleanos": 2.19,
+    "y1": 2.818,
+    "con": 3.5,
+    "tres": 3.65,
+    "hoy": 4.53,
+    "mudamos": 5.03,
+    "maletas": 5.448,
+    "y2": 6.387,
+    "marcha": 6.622,
+    "y3": 7.29,
+    "lejos1": 8.54,
+    "saltamos": 10.1,
+    "y4": 10.653,
+    "a1": 11.309,
+    "un": 12.52,
+    "metro": 12.619,
+    "menuda": 12.976,
+    "que": 14.19,
+    "comenta": 16.158,
+    "fin": 16.783
+  }
+}

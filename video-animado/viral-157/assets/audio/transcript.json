@@ -1,0 +1,284 @@
+[
+ {
+  "text": "Anteriormente,",
+  "start": 0.12,
+  "end": 1.12,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 1.13,
+  "end": 1.253,
+  "frase": 1
+ },
+ {
+  "text": "El",
+  "start": 1.263,
+  "end": 1.386,
+  "frase": 1
+ },
+ {
+  "text": "Armario:",
+  "start": 1.396,
+  "end": 2.04,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 2.05,
+  "end": 2.18,
+  "frase": 1
+ },
+ {
+  "text": "cumpleaños…",
+  "start": 2.19,
+  "end": 2.808,
+  "frase": 1
+ },
+ {
+  "text": "y",
+  "start": 2.818,
+  "end": 2.954,
+  "frase": 1
+ },
+ {
+  "text": "una",
+  "start": 2.964,
+  "end": 3.19,
+  "frase": 1
+ },
+ {
+  "text": "tarta",
+  "start": 3.2,
+  "end": 3.49,
+  "frase": 1
+ },
+ {
+  "text": "con",
+  "start": 3.5,
+  "end": 3.64,
+  "frase": 1
+ },
+ {
+  "text": "tres",
+  "start": 3.65,
+  "end": 3.871,
+  "frase": 1
+ },
+ {
+  "text": "velas.",
+  "start": 3.881,
+  "end": 4.29,
+  "frase": 1
+ },
+ {
+  "text": "Hoy:",
+  "start": 4.53,
+  "end": 4.831,
+  "frase": 2
+ },
+ {
+  "text": "¡nos",
+  "start": 4.841,
+  "end": 5.02,
+  "frase": 2
+ },
+ {
+  "text": "mudamos!",
+  "start": 5.03,
+  "end": 5.438,
+  "frase": 2
+ },
+ {
+  "text": "Maletas",
+  "start": 5.448,
+  "end": 5.958,
+  "frase": 2
+ },
+ {
+  "text": "hechas…",
+  "start": 5.968,
+  "end": 6.377,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 6.387,
+  "end": 6.502,
+  "frase": 2
+ },
+ {
+  "text": "en",
+  "start": 6.512,
+  "end": 6.612,
+  "frase": 2
+ },
+ {
+  "text": "marcha.",
+  "start": 6.622,
+  "end": 7.05,
+  "frase": 2
+ },
+ {
+  "text": "¿Y",
+  "start": 7.29,
+  "end": 7.444,
+  "frase": 3
+ },
+ {
+  "text": "adónde",
+  "start": 7.454,
+  "end": 7.852,
+  "frase": 3
+ },
+ {
+  "text": "vamos?",
+  "start": 7.862,
+  "end": 8.3,
+  "frase": 3
+ },
+ {
+  "text": "¡Lejos,",
+  "start": 8.54,
+  "end": 9.231,
+  "frase": 4
+ },
+ {
+  "text": "muy",
+  "start": 9.241,
+  "end": 9.425,
+  "frase": 4
+ },
+ {
+  "text": "lejos!",
+  "start": 9.435,
+  "end": 9.86,
+  "frase": 4
+ },
+ {
+  "text": "Saltamos…",
+  "start": 10.1,
+  "end": 10.643,
+  "frase": 5
+ },
+ {
+  "text": "y",
+  "start": 10.653,
+  "end": 10.723,
+  "frase": 5
+ },
+ {
+  "text": "llegamos…",
+  "start": 10.733,
+  "end": 11.299,
+  "frase": 5
+ },
+ {
+  "text": "a",
+  "start": 11.309,
+  "end": 11.373,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 11.383,
+  "end": 11.507,
+  "frase": 5
+ },
+ {
+  "text": "balda",
+  "start": 11.517,
+  "end": 11.813,
+  "frase": 5
+ },
+ {
+  "text": "de",
+  "start": 11.823,
+  "end": 12.015,
+  "frase": 5
+ },
+ {
+  "text": "arriba.",
+  "start": 12.025,
+  "end": 12.51,
+  "frase": 5
+ },
+ {
+  "text": "Un",
+  "start": 12.52,
+  "end": 12.609,
+  "frase": 5
+ },
+ {
+  "text": "metro.",
+  "start": 12.619,
+  "end": 12.966,
+  "frase": 5
+ },
+ {
+  "text": "¡Menuda",
+  "start": 12.976,
+  "end": 13.379,
+  "frase": 5
+ },
+ {
+  "text": "mudanza!",
+  "start": 13.389,
+  "end": 13.95,
+  "frase": 5
+ },
+ {
+  "text": "¿Qué",
+  "start": 14.19,
+  "end": 14.29,
+  "frase": 6
+ },
+ {
+  "text": "pasa",
+  "start": 14.3,
+  "end": 14.574,
+  "frase": 6
+ },
+ {
+  "text": "en",
+  "start": 14.584,
+  "end": 14.651,
+  "frase": 6
+ },
+ {
+  "text": "el",
+  "start": 14.661,
+  "end": 14.74,
+  "frase": 6
+ },
+ {
+  "text": "capítulo",
+  "start": 14.75,
+  "end": 15.26,
+  "frase": 6
+ },
+ {
+  "text": "treinta",
+  "start": 15.27,
+  "end": 15.811,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 15.821,
+  "end": 15.898,
+  "frase": 6
+ },
+ {
+  "text": "dos?",
+  "start": 15.908,
+  "end": 16.148,
+  "frase": 6
+ },
+ {
+  "text": "Comenta.",
+  "start": 16.158,
+  "end": 16.783,
+  "frase": 6
+ }
+]

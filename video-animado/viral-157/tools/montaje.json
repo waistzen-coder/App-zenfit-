@@ -1,0 +1,41 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Anteriormente, en El Armario: el cumpleaños… y una tarta con tres velas.",
+   "inicio": 0.12,
+   "fin": 4.29
+  },
+  {
+   "n": 2,
+   "texto": "Hoy: ¡nos mudamos! Maletas hechas… y en marcha.",
+   "inicio": 4.53,
+   "fin": 7.05
+  },
+  {
+   "n": 3,
+   "texto": "¿Y adónde vamos?",
+   "inicio": 7.29,
+   "fin": 8.3
+  },
+  {
+   "n": 4,
+   "texto": "¡Lejos, muy lejos!",
+   "inicio": 8.54,
+   "fin": 9.86
+  },
+  {
+   "n": 5,
+   "texto": "Saltamos… y llegamos… a la balda de arriba. Un metro. ¡Menuda mudanza!",
+   "inicio": 10.1,
+   "fin": 13.95
+  },
+  {
+   "n": 6,
+   "texto": "¿Qué pasa en el capítulo treinta y dos? Comenta.",
+   "inicio": 14.19,
+   "fin": 16.783
+  }
+ ],
+ "duracion": 17.333
+}
