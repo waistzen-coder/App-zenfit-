@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Y antes de entrenar? ¡Pues claro!",
+   "inicio": 0.12,
+   "fin": 1.838
+  },
+  {
+   "n": 2,
+   "texto": "Antes, después… o mientras te atas las zapatillas. Como prefieras.",
+   "inicio": 2.078,
+   "fin": 5.631
+  },
+  {
+   "n": 3,
+   "texto": "Lo importante es no saltarte ningún día.",
+   "inicio": 5.871,
+   "fin": 8.25
+  },
+  {
+   "n": 4,
+   "texto": "¿Y los días que no entreno?",
+   "inicio": 8.49,
+   "fin": 9.92
+  },
+  {
+   "n": 5,
+   "texto": "¡También! Con el desayuno, con la comida… cuando mejor te acuerdes.",
+   "inicio": 10.16,
+   "fin": 13.73
+  },
+  {
+   "n": 6,
+   "texto": "Lo que cuenta: tres gramos al día… entrenes o no.",
+   "inicio": 13.97,
+   "fin": 16.75
+  },
+  {
+   "n": 7,
+   "texto": "¿Otra duda? Comenta.",
+   "inicio": 16.99,
+   "fin": 18.217
+  }
+ ],
+ "duracion": 18.767
+}

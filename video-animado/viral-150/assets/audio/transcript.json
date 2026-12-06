@@ -1,0 +1,320 @@
+[
+ {
+  "text": "¿Y",
+  "start": 0.12,
+  "end": 0.255,
+  "frase": 1
+ },
+ {
+  "text": "antes",
+  "start": 0.265,
+  "end": 0.582,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.592,
+  "end": 0.752,
+  "frase": 1
+ },
+ {
+  "text": "entrenar?",
+  "start": 0.762,
+  "end": 1.19,
+  "frase": 1
+ },
+ {
+  "text": "¡Pues",
+  "start": 1.2,
+  "end": 1.389,
+  "frase": 1
+ },
+ {
+  "text": "claro!",
+  "start": 1.399,
+  "end": 1.838,
+  "frase": 1
+ },
+ {
+  "text": "Antes,",
+  "start": 2.078,
+  "end": 2.566,
+  "frase": 2
+ },
+ {
+  "text": "después…",
+  "start": 2.576,
+  "end": 2.981,
+  "frase": 2
+ },
+ {
+  "text": "o",
+  "start": 2.991,
+  "end": 3.051,
+  "frase": 2
+ },
+ {
+  "text": "mientras",
+  "start": 3.061,
+  "end": 3.52,
+  "frase": 2
+ },
+ {
+  "text": "te",
+  "start": 3.53,
+  "end": 3.669,
+  "frase": 2
+ },
+ {
+  "text": "atas",
+  "start": 3.679,
+  "end": 3.885,
+  "frase": 2
+ },
+ {
+  "text": "las",
+  "start": 3.895,
+  "end": 4.038,
+  "frase": 2
+ },
+ {
+  "text": "zapatillas.",
+  "start": 4.048,
+  "end": 4.691,
+  "frase": 2
+ },
+ {
+  "text": "Como",
+  "start": 4.701,
+  "end": 5.0,
+  "frase": 2
+ },
+ {
+  "text": "prefieras.",
+  "start": 5.01,
+  "end": 5.631,
+  "frase": 2
+ },
+ {
+  "text": "Lo",
+  "start": 5.871,
+  "end": 6.02,
+  "frase": 3
+ },
+ {
+  "text": "importante",
+  "start": 6.03,
+  "end": 6.711,
+  "frase": 3
+ },
+ {
+  "text": "es",
+  "start": 6.721,
+  "end": 6.826,
+  "frase": 3
+ },
+ {
+  "text": "no",
+  "start": 6.836,
+  "end": 6.97,
+  "frase": 3
+ },
+ {
+  "text": "saltarte",
+  "start": 6.98,
+  "end": 7.54,
+  "frase": 3
+ },
+ {
+  "text": "ningún",
+  "start": 7.55,
+  "end": 7.956,
+  "frase": 3
+ },
+ {
+  "text": "día.",
+  "start": 7.966,
+  "end": 8.25,
+  "frase": 3
+ },
+ {
+  "text": "¿Y",
+  "start": 8.49,
+  "end": 8.55,
+  "frase": 4
+ },
+ {
+  "text": "los",
+  "start": 8.56,
+  "end": 8.749,
+  "frase": 4
+ },
+ {
+  "text": "días",
+  "start": 8.759,
+  "end": 9.082,
+  "frase": 4
+ },
+ {
+  "text": "que",
+  "start": 9.092,
+  "end": 9.199,
+  "frase": 4
+ },
+ {
+  "text": "no",
+  "start": 9.209,
+  "end": 9.378,
+  "frase": 4
+ },
+ {
+  "text": "entreno?",
+  "start": 9.388,
+  "end": 9.92,
+  "frase": 4
+ },
+ {
+  "text": "¡También!",
+  "start": 10.16,
+  "end": 10.72,
+  "frase": 5
+ },
+ {
+  "text": "Con",
+  "start": 10.73,
+  "end": 10.835,
+  "frase": 5
+ },
+ {
+  "text": "el",
+  "start": 10.845,
+  "end": 10.95,
+  "frase": 5
+ },
+ {
+  "text": "desayuno,",
+  "start": 10.96,
+  "end": 11.76,
+  "frase": 5
+ },
+ {
+  "text": "con",
+  "start": 11.77,
+  "end": 11.865,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 11.875,
+  "end": 12.04,
+  "frase": 5
+ },
+ {
+  "text": "comida…",
+  "start": 12.05,
+  "end": 12.48,
+  "frase": 5
+ },
+ {
+  "text": "cuando",
+  "start": 12.49,
+  "end": 12.774,
+  "frase": 5
+ },
+ {
+  "text": "mejor",
+  "start": 12.784,
+  "end": 13.07,
+  "frase": 5
+ },
+ {
+  "text": "te",
+  "start": 13.08,
+  "end": 13.23,
+  "frase": 5
+ },
+ {
+  "text": "acuerdes.",
+  "start": 13.24,
+  "end": 13.73,
+  "frase": 5
+ },
+ {
+  "text": "Lo",
+  "start": 13.97,
+  "end": 14.05,
+  "frase": 6
+ },
+ {
+  "text": "que",
+  "start": 14.06,
+  "end": 14.22,
+  "frase": 6
+ },
+ {
+  "text": "cuenta:",
+  "start": 14.23,
+  "end": 14.77,
+  "frase": 6
+ },
+ {
+  "text": "tres",
+  "start": 14.78,
+  "end": 15.001,
+  "frase": 6
+ },
+ {
+  "text": "gramos",
+  "start": 15.011,
+  "end": 15.395,
+  "frase": 6
+ },
+ {
+  "text": "al",
+  "start": 15.405,
+  "end": 15.547,
+  "frase": 6
+ },
+ {
+  "text": "día…",
+  "start": 15.557,
+  "end": 15.86,
+  "frase": 6
+ },
+ {
+  "text": "entrenes",
+  "start": 15.87,
+  "end": 16.423,
+  "frase": 6
+ },
+ {
+  "text": "o",
+  "start": 16.433,
+  "end": 16.511,
+  "frase": 6
+ },
+ {
+  "text": "no.",
+  "start": 16.521,
+  "end": 16.75,
+  "frase": 6
+ },
+ {
+  "text": "¿Otra",
+  "start": 16.99,
+  "end": 17.262,
+  "frase": 7
+ },
+ {
+  "text": "duda?",
+  "start": 17.272,
+  "end": 17.61,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 17.62,
+  "end": 18.217,
+  "frase": 7
+ }
+]
