@@ -1,0 +1,182 @@
+{
+  "duracion": 20.433333333333334,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.12,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -14,
+      "que": "anteriormente",
+      "dur": null
+    },
+    {
+      "t": 2.07,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 2.916,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 8.277,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 10.576,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 14.676,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 2.53,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -16,
+      "que": "la cita",
+      "dur": null
+    },
+    {
+      "t": 3.849,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "lo vio todo",
+      "dur": null
+    },
+    {
+      "t": 5.164,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "¡los celos!",
+      "dur": null
+    },
+    {
+      "t": 6.664,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -17,
+      "que": "rojo",
+      "dur": null
+    },
+    {
+      "t": 7.67,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -16,
+      "que": "más rojo",
+      "dur": null
+    },
+    {
+      "t": 8.377,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -17,
+      "que": "salta",
+      "dur": null
+    },
+    {
+      "t": 8.977,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -14,
+      "que": "cae en la encimera",
+      "dur": null
+    },
+    {
+      "t": 9.659,
+      "archivo": "assets/sfx/punch.mp3",
+      "db": -16,
+      "que": "se mete en medio",
+      "dur": null
+    },
+    {
+      "t": 12.616,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "¡ven a cenar!",
+      "dur": null
+    },
+    {
+      "t": 15.96,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "corazones",
+      "dur": null
+    },
+    {
+      "t": 16.478,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "el bol",
+      "dur": null
+    },
+    {
+      "t": 17.273,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 19.41,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 19.56,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "anteriormente": 0.12,
+    "la1": 2.07,
+    "cita": 2.53,
+    "y1": 2.916,
+    "vio": 3.849,
+    "hoy": 4.617,
+    "celos": 5.164,
+    "el3": 5.523,
+    "rojo1": 6.664,
+    "todavia": 7.04,
+    "rojo2": 7.67,
+    "salta": 8.277,
+    "y2": 9.42,
+    "mete": 9.659,
+    "medio": 10.047,
+    "el4": 10.576,
+    "whey": 10.686,
+    "balda": 11.986,
+    "pues": 12.616,
+    "cenar": 13.19,
+    "nosotros": 13.735,
+    "y3": 14.676,
+    "final": 14.978,
+    "cena": 15.31,
+    "tres": 15.96,
+    "bol": 16.478,
+    "que": 17.573,
+    "comenta": 19.31,
+    "fin": 19.868
+  }
+}

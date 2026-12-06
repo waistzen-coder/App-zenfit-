@@ -1,0 +1,386 @@
+[
+ {
+  "text": "Anteriormente,",
+  "start": 0.12,
+  "end": 1.125,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 1.135,
+  "end": 1.262,
+  "frase": 1
+ },
+ {
+  "text": "El",
+  "start": 1.272,
+  "end": 1.399,
+  "frase": 1
+ },
+ {
+  "text": "Armario:",
+  "start": 1.409,
+  "end": 2.06,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 2.07,
+  "end": 2.22,
+  "frase": 1
+ },
+ {
+  "text": "primera",
+  "start": 2.23,
+  "end": 2.52,
+  "frase": 1
+ },
+ {
+  "text": "cita…",
+  "start": 2.53,
+  "end": 2.906,
+  "frase": 1
+ },
+ {
+  "text": "y",
+  "start": 2.916,
+  "end": 3.0,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 3.01,
+  "end": 3.22,
+  "frase": 1
+ },
+ {
+  "text": "pre-entreno",
+  "start": 3.23,
+  "end": 3.721,
+  "frase": 1
+ },
+ {
+  "text": "lo",
+  "start": 3.731,
+  "end": 3.839,
+  "frase": 1
+ },
+ {
+  "text": "vio",
+  "start": 3.849,
+  "end": 4.05,
+  "frase": 1
+ },
+ {
+  "text": "todo.",
+  "start": 4.06,
+  "end": 4.377,
+  "frase": 1
+ },
+ {
+  "text": "Hoy:",
+  "start": 4.617,
+  "end": 4.947,
+  "frase": 2
+ },
+ {
+  "text": "¡los",
+  "start": 4.957,
+  "end": 5.154,
+  "frase": 2
+ },
+ {
+  "text": "celos!",
+  "start": 5.164,
+  "end": 5.513,
+  "frase": 2
+ },
+ {
+  "text": "El",
+  "start": 5.523,
+  "end": 5.67,
+  "frase": 2
+ },
+ {
+  "text": "pre-entreno",
+  "start": 5.68,
+  "end": 6.15,
+  "frase": 2
+ },
+ {
+  "text": "se",
+  "start": 6.16,
+  "end": 6.37,
+  "frase": 2
+ },
+ {
+  "text": "pone",
+  "start": 6.38,
+  "end": 6.654,
+  "frase": 2
+ },
+ {
+  "text": "rojo…",
+  "start": 6.664,
+  "end": 7.03,
+  "frase": 2
+ },
+ {
+  "text": "todavía",
+  "start": 7.04,
+  "end": 7.437,
+  "frase": 2
+ },
+ {
+  "text": "más",
+  "start": 7.447,
+  "end": 7.66,
+  "frase": 2
+ },
+ {
+  "text": "rojo.",
+  "start": 7.67,
+  "end": 8.037,
+  "frase": 2
+ },
+ {
+  "text": "Salta",
+  "start": 8.277,
+  "end": 8.67,
+  "frase": 3
+ },
+ {
+  "text": "a",
+  "start": 8.68,
+  "end": 8.74,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 8.75,
+  "end": 8.907,
+  "frase": 3
+ },
+ {
+  "text": "encimera…",
+  "start": 8.917,
+  "end": 9.41,
+  "frase": 3
+ },
+ {
+  "text": "y",
+  "start": 9.42,
+  "end": 9.48,
+  "frase": 3
+ },
+ {
+  "text": "se",
+  "start": 9.49,
+  "end": 9.649,
+  "frase": 3
+ },
+ {
+  "text": "mete",
+  "start": 9.659,
+  "end": 9.939,
+  "frase": 3
+ },
+ {
+  "text": "en",
+  "start": 9.949,
+  "end": 10.037,
+  "frase": 3
+ },
+ {
+  "text": "medio.",
+  "start": 10.047,
+  "end": 10.336,
+  "frase": 3
+ },
+ {
+  "text": "¡El",
+  "start": 10.576,
+  "end": 10.676,
+  "frase": 4
+ },
+ {
+  "text": "whey",
+  "start": 10.686,
+  "end": 10.88,
+  "frase": 4
+ },
+ {
+  "text": "era",
+  "start": 10.89,
+  "end": 11.106,
+  "frase": 4
+ },
+ {
+  "text": "mi",
+  "start": 11.116,
+  "end": 11.27,
+  "frase": 4
+ },
+ {
+  "text": "compañero",
+  "start": 11.28,
+  "end": 11.844,
+  "frase": 4
+ },
+ {
+  "text": "de",
+  "start": 11.854,
+  "end": 11.976,
+  "frase": 4
+ },
+ {
+  "text": "balda!",
+  "start": 11.986,
+  "end": 12.376,
+  "frase": 4
+ },
+ {
+  "text": "¡Pues",
+  "start": 12.616,
+  "end": 12.842,
+  "frase": 5
+ },
+ {
+  "text": "ven",
+  "start": 12.852,
+  "end": 13.077,
+  "frase": 5
+ },
+ {
+  "text": "a",
+  "start": 13.087,
+  "end": 13.18,
+  "frase": 5
+ },
+ {
+  "text": "cenar",
+  "start": 13.19,
+  "end": 13.57,
+  "frase": 5
+ },
+ {
+  "text": "con",
+  "start": 13.58,
+  "end": 13.725,
+  "frase": 5
+ },
+ {
+  "text": "nosotros!",
+  "start": 13.735,
+  "end": 14.436,
+  "frase": 5
+ },
+ {
+  "text": "Y",
+  "start": 14.676,
+  "end": 14.827,
+  "frase": 6
+ },
+ {
+  "text": "al",
+  "start": 14.837,
+  "end": 14.968,
+  "frase": 6
+ },
+ {
+  "text": "final…",
+  "start": 14.978,
+  "end": 15.3,
+  "frase": 6
+ },
+ {
+  "text": "cena",
+  "start": 15.31,
+  "end": 15.72,
+  "frase": 6
+ },
+ {
+  "text": "para",
+  "start": 15.73,
+  "end": 15.95,
+  "frase": 6
+ },
+ {
+  "text": "tres",
+  "start": 15.96,
+  "end": 16.238,
+  "frase": 6
+ },
+ {
+  "text": "en",
+  "start": 16.248,
+  "end": 16.353,
+  "frase": 6
+ },
+ {
+  "text": "el",
+  "start": 16.363,
+  "end": 16.468,
+  "frase": 6
+ },
+ {
+  "text": "bol",
+  "start": 16.478,
+  "end": 16.625,
+  "frase": 6
+ },
+ {
+  "text": "de",
+  "start": 16.635,
+  "end": 16.72,
+  "frase": 6
+ },
+ {
+  "text": "cereales.",
+  "start": 16.73,
+  "end": 17.333,
+  "frase": 6
+ },
+ {
+  "text": "¿Qué",
+  "start": 17.573,
+  "end": 17.71,
+  "frase": 7
+ },
+ {
+  "text": "pasa",
+  "start": 17.72,
+  "end": 17.971,
+  "frase": 7
+ },
+ {
+  "text": "en",
+  "start": 17.981,
+  "end": 18.077,
+  "frase": 7
+ },
+ {
+  "text": "el",
+  "start": 18.087,
+  "end": 18.2,
+  "frase": 7
+ },
+ {
+  "text": "capítulo",
+  "start": 18.21,
+  "end": 18.73,
+  "frase": 7
+ },
+ {
+  "text": "treinta?",
+  "start": 18.74,
+  "end": 19.3,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 19.31,
+  "end": 19.868,
+  "frase": 7
+ }
+]

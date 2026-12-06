@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Anteriormente, en El Armario: la primera cita… y el pre-entreno lo vio todo.",
+   "inicio": 0.12,
+   "fin": 4.377
+  },
+  {
+   "n": 2,
+   "texto": "Hoy: ¡los celos! El pre-entreno se pone rojo… todavía más rojo.",
+   "inicio": 4.617,
+   "fin": 8.037
+  },
+  {
+   "n": 3,
+   "texto": "Salta a la encimera… y se mete en medio.",
+   "inicio": 8.277,
+   "fin": 10.336
+  },
+  {
+   "n": 4,
+   "texto": "¡El whey era mi compañero de balda!",
+   "inicio": 10.576,
+   "fin": 12.376
+  },
+  {
+   "n": 5,
+   "texto": "¡Pues ven a cenar con nosotros!",
+   "inicio": 12.616,
+   "fin": 14.436
+  },
+  {
+   "n": 6,
+   "texto": "Y al final… cena para tres en el bol de cereales.",
+   "inicio": 14.676,
+   "fin": 17.333
+  },
+  {
+   "n": 7,
+   "texto": "¿Qué pasa en el capítulo treinta? Comenta.",
+   "inicio": 17.573,
+   "fin": 19.868
+  }
+ ],
+ "duracion": 20.418
+}
