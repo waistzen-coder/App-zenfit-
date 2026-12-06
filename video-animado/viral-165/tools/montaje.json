@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Y con hielo? ¡Claro que sí!",
+   "inicio": 0.12,
+   "fin": 1.646
+  },
+  {
+   "n": 2,
+   "texto": "Fría, con hielo… o del tiempo: a mí me da igual.",
+   "inicio": 1.886,
+   "fin": 4.326
+  },
+  {
+   "n": 3,
+   "texto": "Eso sí: remueve bien… que no queden grumos.",
+   "inicio": 4.566,
+   "fin": 6.806
+  },
+  {
+   "n": 4,
+   "texto": "¿Y en verano?",
+   "inicio": 7.046,
+   "fin": 7.876
+  },
+  {
+   "n": 5,
+   "texto": "¡Pues con hielo… más fresquita!",
+   "inicio": 8.116,
+   "fin": 9.814
+  },
+  {
+   "n": 6,
+   "texto": "Lo que cuenta: tres gramos al día… como más te guste.",
+   "inicio": 10.054,
+   "fin": 13.073
+  },
+  {
+   "n": 7,
+   "texto": "¿Otra duda? Comenta.",
+   "inicio": 13.313,
+   "fin": 14.541
+  }
+ ],
+ "duracion": 15.091
+}

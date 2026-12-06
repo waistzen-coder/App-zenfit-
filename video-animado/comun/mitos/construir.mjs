@@ -427,6 +427,8 @@ export async function construir(RAIZ, EP) {
           vaso: vasoSVG(false),
           // vaso de leche: el mismo vaso, con leche
           vasoLeche: vasoSVG(false).replace("#B9DDF5", "#FAFAF5"),
+          // vaso de agua con cubitos de hielo
+          vasoHielo: vasoSVG(false) + [[-20, -112, -12], [14, -98, 14], [-8, -66, 6]].map(([x, y, r]) => `<g transform="translate(${x} ${y}) rotate(${r})"><rect x="-17" y="-17" width="34" height="34" rx="7" fill="#F4FBFF" stroke="#8FB5D3" stroke-width="3.5" opacity="0.95"/><rect x="-10" y="-11" width="9" height="9" rx="3" fill="#fff"/></g>`).join(""),
           // balda de madera en la pared (origen arriba en el centro, 1100 de ancho), con dos escuadras
           balda: `<rect x="-560" y="34" width="1120" height="14" fill="#000" opacity="0.18"/><path d="M-430 30 L-430 120 L-350 30 Z" fill="#8A5B3A"/><path d="M430 30 L430 120 L350 30 Z" fill="#8A5B3A"/><rect x="-550" y="0" width="1100" height="30" rx="6" fill="#B07A52"/><rect x="-550" y="24" width="1100" height="8" fill="#8A5B3A"/>`,
           // chancla suelta (origen abajo en el centro, de lado, la puntera a la derecha)

@@ -1,0 +1,284 @@
+[
+ {
+  "text": "¿Y",
+  "start": 0.12,
+  "end": 0.22,
+  "frase": 1
+ },
+ {
+  "text": "con",
+  "start": 0.23,
+  "end": 0.43,
+  "frase": 1
+ },
+ {
+  "text": "hielo?",
+  "start": 0.44,
+  "end": 0.83,
+  "frase": 1
+ },
+ {
+  "text": "¡Claro",
+  "start": 0.84,
+  "end": 1.17,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 1.18,
+  "end": 1.27,
+  "frase": 1
+ },
+ {
+  "text": "sí!",
+  "start": 1.28,
+  "end": 1.646,
+  "frase": 1
+ },
+ {
+  "text": "Fría,",
+  "start": 1.886,
+  "end": 2.28,
+  "frase": 2
+ },
+ {
+  "text": "con",
+  "start": 2.29,
+  "end": 2.417,
+  "frase": 2
+ },
+ {
+  "text": "hielo…",
+  "start": 2.427,
+  "end": 2.745,
+  "frase": 2
+ },
+ {
+  "text": "o",
+  "start": 2.755,
+  "end": 2.815,
+  "frase": 2
+ },
+ {
+  "text": "del",
+  "start": 2.825,
+  "end": 3.01,
+  "frase": 2
+ },
+ {
+  "text": "tiempo:",
+  "start": 3.02,
+  "end": 3.564,
+  "frase": 2
+ },
+ {
+  "text": "a",
+  "start": 3.574,
+  "end": 3.634,
+  "frase": 2
+ },
+ {
+  "text": "mí",
+  "start": 3.644,
+  "end": 3.748,
+  "frase": 2
+ },
+ {
+  "text": "me",
+  "start": 3.757,
+  "end": 3.866,
+  "frase": 2
+ },
+ {
+  "text": "da",
+  "start": 3.876,
+  "end": 4.01,
+  "frase": 2
+ },
+ {
+  "text": "igual.",
+  "start": 4.02,
+  "end": 4.326,
+  "frase": 2
+ },
+ {
+  "text": "Eso",
+  "start": 4.566,
+  "end": 4.74,
+  "frase": 3
+ },
+ {
+  "text": "sí:",
+  "start": 4.75,
+  "end": 5.133,
+  "frase": 3
+ },
+ {
+  "text": "remueve",
+  "start": 5.143,
+  "end": 5.55,
+  "frase": 3
+ },
+ {
+  "text": "bien…",
+  "start": 5.56,
+  "end": 5.83,
+  "frase": 3
+ },
+ {
+  "text": "que",
+  "start": 5.84,
+  "end": 5.929,
+  "frase": 3
+ },
+ {
+  "text": "no",
+  "start": 5.939,
+  "end": 6.09,
+  "frase": 3
+ },
+ {
+  "text": "queden",
+  "start": 6.1,
+  "end": 6.378,
+  "frase": 3
+ },
+ {
+  "text": "grumos.",
+  "start": 6.388,
+  "end": 6.806,
+  "frase": 3
+ },
+ {
+  "text": "¿Y",
+  "start": 7.046,
+  "end": 7.216,
+  "frase": 4
+ },
+ {
+  "text": "en",
+  "start": 7.226,
+  "end": 7.373,
+  "frase": 4
+ },
+ {
+  "text": "verano?",
+  "start": 7.383,
+  "end": 7.876,
+  "frase": 4
+ },
+ {
+  "text": "¡Pues",
+  "start": 8.116,
+  "end": 8.307,
+  "frase": 5
+ },
+ {
+  "text": "con",
+  "start": 8.317,
+  "end": 8.517,
+  "frase": 5
+ },
+ {
+  "text": "hielo…",
+  "start": 8.527,
+  "end": 8.816,
+  "frase": 5
+ },
+ {
+  "text": "más",
+  "start": 8.826,
+  "end": 9.02,
+  "frase": 5
+ },
+ {
+  "text": "fresquita!",
+  "start": 9.03,
+  "end": 9.814,
+  "frase": 5
+ },
+ {
+  "text": "Lo",
+  "start": 10.054,
+  "end": 10.14,
+  "frase": 6
+ },
+ {
+  "text": "que",
+  "start": 10.15,
+  "end": 10.3,
+  "frase": 6
+ },
+ {
+  "text": "cuenta:",
+  "start": 10.31,
+  "end": 10.88,
+  "frase": 6
+ },
+ {
+  "text": "tres",
+  "start": 10.89,
+  "end": 11.107,
+  "frase": 6
+ },
+ {
+  "text": "gramos",
+  "start": 11.117,
+  "end": 11.521,
+  "frase": 6
+ },
+ {
+  "text": "al",
+  "start": 11.531,
+  "end": 11.718,
+  "frase": 6
+ },
+ {
+  "text": "día…",
+  "start": 11.728,
+  "end": 12.06,
+  "frase": 6
+ },
+ {
+  "text": "como",
+  "start": 12.07,
+  "end": 12.288,
+  "frase": 6
+ },
+ {
+  "text": "más",
+  "start": 12.298,
+  "end": 12.505,
+  "frase": 6
+ },
+ {
+  "text": "te",
+  "start": 12.515,
+  "end": 12.645,
+  "frase": 6
+ },
+ {
+  "text": "guste.",
+  "start": 12.655,
+  "end": 13.073,
+  "frase": 6
+ },
+ {
+  "text": "¿Otra",
+  "start": 13.313,
+  "end": 13.582,
+  "frase": 7
+ },
+ {
+  "text": "duda?",
+  "start": 13.592,
+  "end": 13.93,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 13.94,
+  "end": 14.541,
+  "frase": 7
+ }
+]

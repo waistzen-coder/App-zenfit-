@@ -172,8 +172,8 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 162 | viral-162 | El Armario · cap. 32: ¡las vacaciones! | microdrama (lo pidió la llamada del cap. 31) | hecho |
 | 163 | viral-163 | POV: eres la crema de cacahuete del armario (todos te comen a cucharadas) | objeto que habla | hecho |
 | 164 | viral-164 | Expectativa vs realidad: hacer saltos de tijera | expectativa/realidad | hecho |
-| 165 | viral-165 | La creatina responde: «¿Y con hielo?» | responder comentarios (ejemplo del 160) | en curso |
-| 166 | viral-166 | Tipos de gente del gym · Nº 34: el que descansa diez minutos entre serie y serie | tipos de gente + documental | pendiente |
+| 165 | viral-165 | La creatina responde: «¿Y con hielo?» | responder comentarios (ejemplo del 160) | hecho |
+| 166 | viral-166 | Tipos de gente del gym · Nº 34: el que descansa diez minutos entre serie y serie | tipos de gente + documental | en curso |
 | 167 | viral-167 | El Armario · cap. 33: ¡vuelve la rutina! | microdrama (lo pidió la llamada del cap. 32) | pendiente |
 | 168 | viral-168 | POV: eres el step del gym (todos se tropiezan contigo) | objeto que habla | pendiente |
 | 169 | viral-169 | Expectativa vs realidad: hacer burpees | expectativa/realidad | pendiente |

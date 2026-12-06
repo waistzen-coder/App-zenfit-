@@ -1,0 +1,167 @@
+{
+  "duracion": 15.1,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.84,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -15,
+      "que": "¡claro que sí!",
+      "dur": null
+    },
+    {
+      "t": 1.886,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 7.046,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 1.886,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "vaso frío",
+      "dur": null
+    },
+    {
+      "t": 2.427,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "vaso con hielo",
+      "dur": null
+    },
+    {
+      "t": 3.02,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "vaso del tiempo",
+      "dur": null
+    },
+    {
+      "t": 3.644,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -16,
+      "que": "me da igual",
+      "dur": null
+    },
+    {
+      "t": 4.566,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "eso sí",
+      "dur": null
+    },
+    {
+      "t": 5.143,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -19,
+      "que": "remueve",
+      "dur": null
+    },
+    {
+      "t": 6.388,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "sin grumos",
+      "dur": null
+    },
+    {
+      "t": 7.383,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "¿y en verano?",
+      "dur": null
+    },
+    {
+      "t": 8.116,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -15,
+      "que": "¡pues con hielo!",
+      "dur": null
+    },
+    {
+      "t": 9.33,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -16,
+      "que": "las gafas",
+      "dur": null
+    },
+    {
+      "t": 10.104,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -12,
+      "que": "tarjeta",
+      "dur": null
+    },
+    {
+      "t": 10.89,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 12.07,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 13.013,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 14.04,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 14.19,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "claro": 0.84,
+    "fria": 1.886,
+    "hielo2": 2.427,
+    "o": 2.755,
+    "tiempo": 3.02,
+    "mi": 3.644,
+    "eso": 4.566,
+    "remueve": 5.143,
+    "que2": 5.84,
+    "grumos": 6.388,
+    "y2": 7.046,
+    "verano": 7.383,
+    "pues": 8.116,
+    "mas1": 8.826,
+    "fresquita": 9.03,
+    "lo": 10.054,
+    "tres": 10.89,
+    "como": 12.07,
+    "otra": 13.313,
+    "comenta": 13.94,
+    "fin": 14.541
+  }
+}
