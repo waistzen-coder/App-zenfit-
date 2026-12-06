@@ -1,0 +1,284 @@
+[
+ {
+  "text": "Expectativa",
+  "start": 0.12,
+  "end": 1.034,
+  "frase": 1
+ },
+ {
+  "text": "vs",
+  "start": 1.044,
+  "end": 1.187,
+  "frase": 1
+ },
+ {
+  "text": "realidad:",
+  "start": 1.197,
+  "end": 1.93,
+  "frase": 1
+ },
+ {
+  "text": "hacer",
+  "start": 1.94,
+  "end": 2.23,
+  "frase": 1
+ },
+ {
+  "text": "flexiones.",
+  "start": 2.24,
+  "end": 3.01,
+  "frase": 1
+ },
+ {
+  "text": "Expectativa:",
+  "start": 3.25,
+  "end": 4.061,
+  "frase": 2
+ },
+ {
+  "text": "bajo",
+  "start": 4.071,
+  "end": 4.351,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 4.361,
+  "end": 4.421,
+  "frase": 2
+ },
+ {
+  "text": "subo",
+  "start": 4.431,
+  "end": 4.73,
+  "frase": 2
+ },
+ {
+  "text": "como",
+  "start": 4.74,
+  "end": 4.985,
+  "frase": 2
+ },
+ {
+  "text": "un",
+  "start": 4.995,
+  "end": 5.089,
+  "frase": 2
+ },
+ {
+  "text": "muelle…",
+  "start": 5.099,
+  "end": 5.402,
+  "frase": 2
+ },
+ {
+  "text": "veinte",
+  "start": 5.412,
+  "end": 5.71,
+  "frase": 2
+ },
+ {
+  "text": "seguidas.",
+  "start": 5.72,
+  "end": 6.312,
+  "frase": 2
+ },
+ {
+  "text": "Realidad:",
+  "start": 6.552,
+  "end": 7.265,
+  "frase": 3
+ },
+ {
+  "text": "bajo…",
+  "start": 7.275,
+  "end": 7.642,
+  "frase": 3
+ },
+ {
+  "text": "y",
+  "start": 7.652,
+  "end": 7.719,
+  "frase": 3
+ },
+ {
+  "text": "ya",
+  "start": 7.729,
+  "end": 7.867,
+  "frase": 3
+ },
+ {
+  "text": "no",
+  "start": 7.877,
+  "end": 7.97,
+  "frase": 3
+ },
+ {
+  "text": "subo.",
+  "start": 7.98,
+  "end": 8.462,
+  "frase": 3
+ },
+ {
+  "text": "Expectativa:",
+  "start": 8.702,
+  "end": 9.602,
+  "frase": 4
+ },
+ {
+  "text": "aplaudo",
+  "start": 9.612,
+  "end": 10.062,
+  "frase": 4
+ },
+ {
+  "text": "entre",
+  "start": 10.072,
+  "end": 10.29,
+  "frase": 4
+ },
+ {
+  "text": "flexión",
+  "start": 10.3,
+  "end": 10.843,
+  "frase": 4
+ },
+ {
+  "text": "y",
+  "start": 10.853,
+  "end": 10.92,
+  "frase": 4
+ },
+ {
+  "text": "flexión.",
+  "start": 10.93,
+  "end": 11.602,
+  "frase": 4
+ },
+ {
+  "text": "Realidad:",
+  "start": 11.842,
+  "end": 12.397,
+  "frase": 5
+ },
+ {
+  "text": "lo",
+  "start": 12.407,
+  "end": 12.569,
+  "frase": 5
+ },
+ {
+  "text": "intento…",
+  "start": 12.579,
+  "end": 13.141,
+  "frase": 5
+ },
+ {
+  "text": "y",
+  "start": 13.151,
+  "end": 13.213,
+  "frase": 5
+ },
+ {
+  "text": "me",
+  "start": 13.223,
+  "end": 13.37,
+  "frase": 5
+ },
+ {
+  "text": "como",
+  "start": 13.38,
+  "end": 13.582,
+  "frase": 5
+ },
+ {
+  "text": "el",
+  "start": 13.592,
+  "end": 13.652,
+  "frase": 5
+ },
+ {
+  "text": "suelo.",
+  "start": 13.662,
+  "end": 14.092,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 14.332,
+  "end": 14.97,
+  "frase": 6
+ },
+ {
+  "text": "empieza",
+  "start": 14.98,
+  "end": 15.45,
+  "frase": 6
+ },
+ {
+  "text": "con",
+  "start": 15.46,
+  "end": 15.587,
+  "frase": 6
+ },
+ {
+  "text": "las",
+  "start": 15.597,
+  "end": 15.776,
+  "frase": 6
+ },
+ {
+  "text": "rodillas",
+  "start": 15.786,
+  "end": 16.207,
+  "frase": 6
+ },
+ {
+  "text": "apoyadas…",
+  "start": 16.217,
+  "end": 16.863,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 16.873,
+  "end": 16.944,
+  "frase": 6
+ },
+ {
+  "text": "baja",
+  "start": 16.954,
+  "end": 17.257,
+  "frase": 6
+ },
+ {
+  "text": "despacio.",
+  "start": 17.267,
+  "end": 17.922,
+  "frase": 6
+ },
+ {
+  "text": "¿Cuántas",
+  "start": 18.162,
+  "end": 18.581,
+  "frase": 7
+ },
+ {
+  "text": "haces",
+  "start": 18.591,
+  "end": 18.956,
+  "frase": 7
+ },
+ {
+  "text": "tú?",
+  "start": 18.966,
+  "end": 19.18,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 19.19,
+  "end": 19.822,
+  "frase": 7
+ }
+]

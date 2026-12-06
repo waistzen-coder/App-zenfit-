@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Expectativa vs realidad: hacer flexiones.",
+   "inicio": 0.12,
+   "fin": 3.01
+  },
+  {
+   "n": 2,
+   "texto": "Expectativa: bajo y subo como un muelle… veinte seguidas.",
+   "inicio": 3.25,
+   "fin": 6.312
+  },
+  {
+   "n": 3,
+   "texto": "Realidad: bajo… y ya no subo.",
+   "inicio": 6.552,
+   "fin": 8.462
+  },
+  {
+   "n": 4,
+   "texto": "Expectativa: aplaudo entre flexión y flexión.",
+   "inicio": 8.702,
+   "fin": 11.602
+  },
+  {
+   "n": 5,
+   "texto": "Realidad: lo intento… y me como el suelo.",
+   "inicio": 11.842,
+   "fin": 14.092
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: empieza con las rodillas apoyadas… y baja despacio.",
+   "inicio": 14.332,
+   "fin": 17.922
+  },
+  {
+   "n": 7,
+   "texto": "¿Cuántas haces tú? Comenta.",
+   "inicio": 18.162,
+   "fin": 19.822
+  }
+ ],
+ "duracion": 20.372
+}
