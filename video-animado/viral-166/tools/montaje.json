@@ -1,0 +1,41 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym, número treinta y cuatro: el que descansa diez minutos entre serie y serie.",
+   "inicio": 0.12,
+   "fin": 6.23
+  },
+  {
+   "n": 2,
+   "texto": "Observen al ejemplar. Termina una serie… mira el móvil… charla un rato… y vuelve a mirar el móvil.",
+   "inicio": 6.47,
+   "fin": 12.32
+  },
+  {
+   "n": 3,
+   "texto": "¿Te queda mucho?",
+   "inicio": 12.56,
+   "fin": 13.649
+  },
+  {
+   "n": 4,
+   "texto": "¡Estoy descansando!",
+   "inicio": 13.889,
+   "fin": 15.181
+  },
+  {
+   "n": 5,
+   "texto": "Consejo: descansa uno o dos minutos… y pon un temporizador.",
+   "inicio": 15.421,
+   "fin": 19.291
+  },
+  {
+   "n": 6,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 19.531,
+   "fin": 21.461
+  }
+ ],
+ "duracion": 22.011
+}

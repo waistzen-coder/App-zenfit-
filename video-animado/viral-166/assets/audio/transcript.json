@@ -1,0 +1,332 @@
+[
+ {
+  "text": "Tipos",
+  "start": 0.12,
+  "end": 0.453,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.463,
+  "end": 0.586,
+  "frase": 1
+ },
+ {
+  "text": "gente",
+  "start": 0.596,
+  "end": 0.933,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 0.943,
+  "end": 1.131,
+  "frase": 1
+ },
+ {
+  "text": "gym,",
+  "start": 1.141,
+  "end": 1.558,
+  "frase": 1
+ },
+ {
+  "text": "número",
+  "start": 1.568,
+  "end": 2.01,
+  "frase": 1
+ },
+ {
+  "text": "treinta",
+  "start": 2.02,
+  "end": 2.6,
+  "frase": 1
+ },
+ {
+  "text": "y",
+  "start": 2.61,
+  "end": 2.82,
+  "frase": 1
+ },
+ {
+  "text": "cuatro:",
+  "start": 2.83,
+  "end": 3.4,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 3.41,
+  "end": 3.54,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 3.55,
+  "end": 3.637,
+  "frase": 1
+ },
+ {
+  "text": "descansa",
+  "start": 3.647,
+  "end": 4.2,
+  "frase": 1
+ },
+ {
+  "text": "diez",
+  "start": 4.21,
+  "end": 4.505,
+  "frase": 1
+ },
+ {
+  "text": "minutos",
+  "start": 4.515,
+  "end": 5.051,
+  "frase": 1
+ },
+ {
+  "text": "entre",
+  "start": 5.061,
+  "end": 5.3,
+  "frase": 1
+ },
+ {
+  "text": "serie",
+  "start": 5.31,
+  "end": 5.731,
+  "frase": 1
+ },
+ {
+  "text": "y",
+  "start": 5.741,
+  "end": 5.801,
+  "frase": 1
+ },
+ {
+  "text": "serie.",
+  "start": 5.811,
+  "end": 6.23,
+  "frase": 1
+ },
+ {
+  "text": "Observen",
+  "start": 6.47,
+  "end": 7.072,
+  "frase": 2
+ },
+ {
+  "text": "al",
+  "start": 7.082,
+  "end": 7.24,
+  "frase": 2
+ },
+ {
+  "text": "ejemplar.",
+  "start": 7.25,
+  "end": 8.09,
+  "frase": 2
+ },
+ {
+  "text": "Termina",
+  "start": 8.1,
+  "end": 8.436,
+  "frase": 2
+ },
+ {
+  "text": "una",
+  "start": 8.446,
+  "end": 8.65,
+  "frase": 2
+ },
+ {
+  "text": "serie…",
+  "start": 8.66,
+  "end": 9.048,
+  "frase": 2
+ },
+ {
+  "text": "mira",
+  "start": 9.058,
+  "end": 9.402,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 9.412,
+  "end": 9.552,
+  "frase": 2
+ },
+ {
+  "text": "móvil…",
+  "start": 9.562,
+  "end": 10.02,
+  "frase": 2
+ },
+ {
+  "text": "charla",
+  "start": 10.03,
+  "end": 10.304,
+  "frase": 2
+ },
+ {
+  "text": "un",
+  "start": 10.314,
+  "end": 10.443,
+  "frase": 2
+ },
+ {
+  "text": "rato…",
+  "start": 10.453,
+  "end": 10.76,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 10.77,
+  "end": 10.861,
+  "frase": 2
+ },
+ {
+  "text": "vuelve",
+  "start": 10.871,
+  "end": 11.369,
+  "frase": 2
+ },
+ {
+  "text": "a",
+  "start": 11.379,
+  "end": 11.451,
+  "frase": 2
+ },
+ {
+  "text": "mirar",
+  "start": 11.461,
+  "end": 11.747,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 11.757,
+  "end": 11.894,
+  "frase": 2
+ },
+ {
+  "text": "móvil.",
+  "start": 11.904,
+  "end": 12.32,
+  "frase": 2
+ },
+ {
+  "text": "¿Te",
+  "start": 12.56,
+  "end": 12.75,
+  "frase": 3
+ },
+ {
+  "text": "queda",
+  "start": 12.76,
+  "end": 13.051,
+  "frase": 3
+ },
+ {
+  "text": "mucho?",
+  "start": 13.061,
+  "end": 13.649,
+  "frase": 3
+ },
+ {
+  "text": "¡Estoy",
+  "start": 13.889,
+  "end": 14.216,
+  "frase": 4
+ },
+ {
+  "text": "descansando!",
+  "start": 14.226,
+  "end": 15.181,
+  "frase": 4
+ },
+ {
+  "text": "Consejo:",
+  "start": 15.421,
+  "end": 16.059,
+  "frase": 5
+ },
+ {
+  "text": "descansa",
+  "start": 16.069,
+  "end": 16.69,
+  "frase": 5
+ },
+ {
+  "text": "uno",
+  "start": 16.7,
+  "end": 16.972,
+  "frase": 5
+ },
+ {
+  "text": "o",
+  "start": 16.982,
+  "end": 17.045,
+  "frase": 5
+ },
+ {
+  "text": "dos",
+  "start": 17.055,
+  "end": 17.255,
+  "frase": 5
+ },
+ {
+  "text": "minutos…",
+  "start": 17.265,
+  "end": 17.865,
+  "frase": 5
+ },
+ {
+  "text": "y",
+  "start": 17.875,
+  "end": 18.09,
+  "frase": 5
+ },
+ {
+  "text": "pon",
+  "start": 18.1,
+  "end": 18.271,
+  "frase": 5
+ },
+ {
+  "text": "un",
+  "start": 18.281,
+  "end": 18.47,
+  "frase": 5
+ },
+ {
+  "text": "temporizador.",
+  "start": 18.48,
+  "end": 19.291,
+  "frase": 5
+ },
+ {
+  "text": "¿Conoces",
+  "start": 19.531,
+  "end": 20.025,
+  "frase": 6
+ },
+ {
+  "text": "a",
+  "start": 20.035,
+  "end": 20.199,
+  "frase": 6
+ },
+ {
+  "text": "alguno?",
+  "start": 20.209,
+  "end": 20.7,
+  "frase": 6
+ },
+ {
+  "text": "Etiquétalo.",
+  "start": 20.71,
+  "end": 21.461,
+  "frase": 6
+ }
+]

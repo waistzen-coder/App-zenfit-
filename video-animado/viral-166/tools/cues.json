@@ -1,0 +1,152 @@
+{
+  "duracion": 22,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 2.02,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "Nº 34",
+      "dur": null
+    },
+    {
+      "t": 4.21,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -17,
+      "que": "diez minutos",
+      "dur": null
+    },
+    {
+      "t": 6.47,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 12.56,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 8.3,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -15,
+      "que": "deja la mancuerna",
+      "dur": null
+    },
+    {
+      "t": 9.058,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "el móvil",
+      "dur": null
+    },
+    {
+      "t": 10.03,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "charla",
+      "dur": null
+    },
+    {
+      "t": 10.871,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "otra vez el móvil",
+      "dur": null
+    },
+    {
+      "t": 11.271,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -16,
+      "que": "10 minutos en el reloj",
+      "dur": null
+    },
+    {
+      "t": 13.061,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "¿te queda mucho?",
+      "dur": null
+    },
+    {
+      "t": 13.889,
+      "archivo": "assets/sfx/punch.mp3",
+      "db": -16,
+      "que": "¡estoy descansando!",
+      "dur": null
+    },
+    {
+      "t": 15.421,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 16.069,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 18.1,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 19.631,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 20.81,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 20.96,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "treinta": 2.02,
+    "descansa1": 3.647,
+    "diez": 4.21,
+    "entre": 5.061,
+    "observen": 6.47,
+    "termina": 8.1,
+    "mira": 9.058,
+    "charla": 10.03,
+    "rato": 10.453,
+    "vuelve": 10.871,
+    "te": 12.56,
+    "mucho": 13.061,
+    "estoy": 13.889,
+    "descansando": 14.226,
+    "consejo": 15.421,
+    "descansa2": 16.069,
+    "pon": 18.1,
+    "conoces": 19.531,
+    "etiquetalo": 20.71,
+    "fin": 21.461
+  }
+}
