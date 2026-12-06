@@ -1,0 +1,362 @@
+[
+ {
+  "text": "Tipos",
+  "start": 0.12,
+  "end": 0.464,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.474,
+  "end": 0.588,
+  "frase": 1
+ },
+ {
+  "text": "gente",
+  "start": 0.598,
+  "end": 0.914,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 0.924,
+  "end": 1.106,
+  "frase": 1
+ },
+ {
+  "text": "gym,",
+  "start": 1.116,
+  "end": 1.52,
+  "frase": 1
+ },
+ {
+  "text": "número",
+  "start": 1.53,
+  "end": 1.95,
+  "frase": 1
+ },
+ {
+  "text": "treinta",
+  "start": 1.96,
+  "end": 2.47,
+  "frase": 1
+ },
+ {
+  "text": "y",
+  "start": 2.48,
+  "end": 2.565,
+  "frase": 1
+ },
+ {
+  "text": "tres:",
+  "start": 2.575,
+  "end": 3.09,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 3.1,
+  "end": 3.23,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 3.24,
+  "end": 3.39,
+  "frase": 1
+ },
+ {
+  "text": "trae",
+  "start": 3.4,
+  "end": 3.615,
+  "frase": 1
+ },
+ {
+  "text": "media",
+  "start": 3.625,
+  "end": 4.02,
+  "frase": 1
+ },
+ {
+  "text": "casa",
+  "start": 4.03,
+  "end": 4.286,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 4.296,
+  "end": 4.393,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 4.403,
+  "end": 4.499,
+  "frase": 1
+ },
+ {
+  "text": "mochila.",
+  "start": 4.509,
+  "end": 5.03,
+  "frase": 1
+ },
+ {
+  "text": "Observen",
+  "start": 5.27,
+  "end": 5.734,
+  "frase": 2
+ },
+ {
+  "text": "al",
+  "start": 5.744,
+  "end": 5.859,
+  "frase": 2
+ },
+ {
+  "text": "ejemplar.",
+  "start": 5.869,
+  "end": 6.366,
+  "frase": 2
+ },
+ {
+  "text": "Abre",
+  "start": 6.376,
+  "end": 6.615,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 6.625,
+  "end": 6.761,
+  "frase": 2
+ },
+ {
+  "text": "mochila…",
+  "start": 6.771,
+  "end": 7.29,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 7.3,
+  "end": 7.36,
+  "frase": 2
+ },
+ {
+  "text": "saca",
+  "start": 7.37,
+  "end": 7.819,
+  "frase": 2
+ },
+ {
+  "text": "una",
+  "start": 7.829,
+  "end": 8.1,
+  "frase": 2
+ },
+ {
+  "text": "toalla…",
+  "start": 8.11,
+  "end": 8.663,
+  "frase": 2
+ },
+ {
+  "text": "unas",
+  "start": 8.673,
+  "end": 9.031,
+  "frase": 2
+ },
+ {
+  "text": "chanclas…",
+  "start": 9.041,
+  "end": 9.565,
+  "frase": 2
+ },
+ {
+  "text": "un",
+  "start": 9.575,
+  "end": 9.687,
+  "frase": 2
+ },
+ {
+  "text": "altavoz…",
+  "start": 9.697,
+  "end": 10.258,
+  "frase": 2
+ },
+ {
+  "text": "¡y",
+  "start": 10.268,
+  "end": 10.35,
+  "frase": 2
+ },
+ {
+  "text": "una",
+  "start": 10.36,
+  "end": 10.63,
+  "frase": 2
+ },
+ {
+  "text": "tortilla,",
+  "start": 10.64,
+  "end": 11.34,
+  "frase": 2
+ },
+ {
+  "text": "con",
+  "start": 11.35,
+  "end": 11.49,
+  "frase": 2
+ },
+ {
+  "text": "sartén",
+  "start": 11.5,
+  "end": 11.935,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 11.945,
+  "end": 12.07,
+  "frase": 2
+ },
+ {
+  "text": "todo!",
+  "start": 12.08,
+  "end": 12.45,
+  "frase": 2
+ },
+ {
+  "text": "¿Vienes",
+  "start": 12.69,
+  "end": 13.026,
+  "frase": 3
+ },
+ {
+  "text": "a",
+  "start": 13.036,
+  "end": 13.2,
+  "frase": 3
+ },
+ {
+  "text": "entrenar…",
+  "start": 13.21,
+  "end": 13.727,
+  "frase": 3
+ },
+ {
+  "text": "o",
+  "start": 13.737,
+  "end": 13.85,
+  "frase": 3
+ },
+ {
+  "text": "te",
+  "start": 13.86,
+  "end": 13.983,
+  "frase": 3
+ },
+ {
+  "text": "mudas?",
+  "start": 13.993,
+  "end": 14.48,
+  "frase": 3
+ },
+ {
+  "text": "¡Por",
+  "start": 14.72,
+  "end": 14.85,
+  "frase": 4
+ },
+ {
+  "text": "si",
+  "start": 14.86,
+  "end": 15.057,
+  "frase": 4
+ },
+ {
+  "text": "acaso!",
+  "start": 15.067,
+  "end": 15.65,
+  "frase": 4
+ },
+ {
+  "text": "Consejo:",
+  "start": 15.89,
+  "end": 16.391,
+  "frase": 5
+ },
+ {
+  "text": "lleva",
+  "start": 16.401,
+  "end": 16.65,
+  "frase": 5
+ },
+ {
+  "text": "solo",
+  "start": 16.66,
+  "end": 16.966,
+  "frase": 5
+ },
+ {
+  "text": "lo",
+  "start": 16.976,
+  "end": 17.098,
+  "frase": 5
+ },
+ {
+  "text": "justo:",
+  "start": 17.108,
+  "end": 17.71,
+  "frase": 5
+ },
+ {
+  "text": "agua,",
+  "start": 17.72,
+  "end": 18.15,
+  "frase": 5
+ },
+ {
+  "text": "toalla",
+  "start": 18.16,
+  "end": 18.555,
+  "frase": 5
+ },
+ {
+  "text": "y",
+  "start": 18.565,
+  "end": 18.65,
+  "frase": 5
+ },
+ {
+  "text": "candado.",
+  "start": 18.66,
+  "end": 19.25,
+  "frase": 5
+ },
+ {
+  "text": "¿Conoces",
+  "start": 19.49,
+  "end": 19.985,
+  "frase": 6
+ },
+ {
+  "text": "a",
+  "start": 19.995,
+  "end": 20.157,
+  "frase": 6
+ },
+ {
+  "text": "alguno?",
+  "start": 20.167,
+  "end": 20.65,
+  "frase": 6
+ },
+ {
+  "text": "Etiquétalo.",
+  "start": 20.66,
+  "end": 21.42,
+  "frase": 6
+ }
+]

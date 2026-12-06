@@ -1,0 +1,41 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym, número treinta y tres: el que trae media casa en la mochila.",
+   "inicio": 0.12,
+   "fin": 5.03
+  },
+  {
+   "n": 2,
+   "texto": "Observen al ejemplar. Abre la mochila… y saca una toalla… unas chanclas… un altavoz… ¡y una tortilla, con sartén y todo!",
+   "inicio": 5.27,
+   "fin": 12.45
+  },
+  {
+   "n": 3,
+   "texto": "¿Vienes a entrenar… o te mudas?",
+   "inicio": 12.69,
+   "fin": 14.48
+  },
+  {
+   "n": 4,
+   "texto": "¡Por si acaso!",
+   "inicio": 14.72,
+   "fin": 15.65
+  },
+  {
+   "n": 5,
+   "texto": "Consejo: lleva solo lo justo: agua, toalla y candado.",
+   "inicio": 15.89,
+   "fin": 19.25
+  },
+  {
+   "n": 6,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 19.49,
+   "fin": 21.42
+  }
+ ],
+ "duracion": 21.97
+}

@@ -1,0 +1,172 @@
+{
+  "duracion": 21.966666666666665,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.96,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "Nº 33",
+      "dur": null
+    },
+    {
+      "t": 4.509,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -17,
+      "que": "en la mochila",
+      "dur": null
+    },
+    {
+      "t": 5.27,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 12.69,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 6.376,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -13,
+      "que": "abre la mochila",
+      "dur": null
+    },
+    {
+      "t": 8.11,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -14,
+      "que": "la toalla",
+      "dur": null
+    },
+    {
+      "t": 9.041,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "las chanclas",
+      "dur": null
+    },
+    {
+      "t": 10.047,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -17,
+      "que": "caen las chanclas",
+      "dur": null
+    },
+    {
+      "t": 9.697,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "el altavoz",
+      "dur": null
+    },
+    {
+      "t": 10.64,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "¡una tortilla!",
+      "dur": null
+    },
+    {
+      "t": 11.5,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -18,
+      "que": "la sartén",
+      "dur": null
+    },
+    {
+      "t": 13.993,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "¿te mudas?",
+      "dur": null
+    },
+    {
+      "t": 14.72,
+      "archivo": "assets/sfx/punch.mp3",
+      "db": -16,
+      "que": "¡por si acaso!",
+      "dur": null
+    },
+    {
+      "t": 15.89,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 16.401,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 17.72,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 19.59,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 20.76,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 20.91,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "treinta": 1.96,
+    "media": 3.625,
+    "casa": 4.03,
+    "mochila1": 4.509,
+    "observen": 5.27,
+    "abre": 6.376,
+    "saca": 7.37,
+    "toalla1": 8.11,
+    "unas": 8.673,
+    "chanclas": 9.041,
+    "altavoz": 9.697,
+    "tortilla": 10.64,
+    "con": 11.35,
+    "sarten": 11.5,
+    "todo": 12.08,
+    "vienes": 12.69,
+    "o": 13.737,
+    "mudas": 13.993,
+    "por": 14.72,
+    "acaso": 15.067,
+    "consejo": 15.89,
+    "lleva": 16.401,
+    "agua": 17.72,
+    "conoces": 19.49,
+    "etiquetalo": 20.66,
+    "fin": 21.42
+  }
+}
