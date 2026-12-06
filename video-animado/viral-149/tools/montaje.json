@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Expectativa vs realidad: hacer sentadillas.",
+   "inicio": 0.12,
+   "fin": 3.054
+  },
+  {
+   "n": 2,
+   "texto": "Expectativa: bajo hasta abajo… y subo de un salto.",
+   "inicio": 3.294,
+   "fin": 6.164
+  },
+  {
+   "n": 3,
+   "texto": "Realidad: bajo… me atasco… y me caigo.",
+   "inicio": 6.404,
+   "fin": 8.684
+  },
+  {
+   "n": 4,
+   "texto": "Expectativa: con la barra cargada… y ni me despeino.",
+   "inicio": 8.924,
+   "fin": 11.774
+  },
+  {
+   "n": 5,
+   "texto": "Realidad: con la barra vacía… y me tiemblan hasta las orejas.",
+   "inicio": 12.014,
+   "fin": 15.396
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: espalda recta… y baja solo hasta donde controles.",
+   "inicio": 15.636,
+   "fin": 19.146
+  },
+  {
+   "n": 7,
+   "texto": "¿Con barra o sin barra? Comenta.",
+   "inicio": 19.386,
+   "fin": 21.306
+  }
+ ],
+ "duracion": 21.856
+}

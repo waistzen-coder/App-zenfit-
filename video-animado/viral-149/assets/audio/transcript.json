@@ -1,0 +1,338 @@
+[
+ {
+  "text": "Expectativa",
+  "start": 0.12,
+  "end": 0.991,
+  "frase": 1
+ },
+ {
+  "text": "vs",
+  "start": 1.001,
+  "end": 1.138,
+  "frase": 1
+ },
+ {
+  "text": "realidad:",
+  "start": 1.148,
+  "end": 1.897,
+  "frase": 1
+ },
+ {
+  "text": "hacer",
+  "start": 1.907,
+  "end": 2.2,
+  "frase": 1
+ },
+ {
+  "text": "sentadillas.",
+  "start": 2.21,
+  "end": 3.054,
+  "frase": 1
+ },
+ {
+  "text": "Expectativa:",
+  "start": 3.294,
+  "end": 4.099,
+  "frase": 2
+ },
+ {
+  "text": "bajo",
+  "start": 4.109,
+  "end": 4.387,
+  "frase": 2
+ },
+ {
+  "text": "hasta",
+  "start": 4.397,
+  "end": 4.705,
+  "frase": 2
+ },
+ {
+  "text": "abajo…",
+  "start": 4.715,
+  "end": 5.083,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 5.093,
+  "end": 5.153,
+  "frase": 2
+ },
+ {
+  "text": "subo",
+  "start": 5.163,
+  "end": 5.383,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 5.393,
+  "end": 5.549,
+  "frase": 2
+ },
+ {
+  "text": "un",
+  "start": 5.559,
+  "end": 5.63,
+  "frase": 2
+ },
+ {
+  "text": "salto.",
+  "start": 5.64,
+  "end": 6.164,
+  "frase": 2
+ },
+ {
+  "text": "Realidad:",
+  "start": 6.404,
+  "end": 7.051,
+  "frase": 3
+ },
+ {
+  "text": "bajo…",
+  "start": 7.061,
+  "end": 7.319,
+  "frase": 3
+ },
+ {
+  "text": "me",
+  "start": 7.329,
+  "end": 7.518,
+  "frase": 3
+ },
+ {
+  "text": "atasco…",
+  "start": 7.528,
+  "end": 8.042,
+  "frase": 3
+ },
+ {
+  "text": "y",
+  "start": 8.052,
+  "end": 8.112,
+  "frase": 3
+ },
+ {
+  "text": "me",
+  "start": 8.122,
+  "end": 8.24,
+  "frase": 3
+ },
+ {
+  "text": "caigo.",
+  "start": 8.25,
+  "end": 8.684,
+  "frase": 3
+ },
+ {
+  "text": "Expectativa:",
+  "start": 8.924,
+  "end": 9.81,
+  "frase": 4
+ },
+ {
+  "text": "con",
+  "start": 9.82,
+  "end": 9.933,
+  "frase": 4
+ },
+ {
+  "text": "la",
+  "start": 9.943,
+  "end": 10.062,
+  "frase": 4
+ },
+ {
+  "text": "barra",
+  "start": 10.072,
+  "end": 10.34,
+  "frase": 4
+ },
+ {
+  "text": "cargada…",
+  "start": 10.35,
+  "end": 10.812,
+  "frase": 4
+ },
+ {
+  "text": "y",
+  "start": 10.822,
+  "end": 10.888,
+  "frase": 4
+ },
+ {
+  "text": "ni",
+  "start": 10.898,
+  "end": 11.023,
+  "frase": 4
+ },
+ {
+  "text": "me",
+  "start": 11.033,
+  "end": 11.159,
+  "frase": 4
+ },
+ {
+  "text": "despeino.",
+  "start": 11.169,
+  "end": 11.774,
+  "frase": 4
+ },
+ {
+  "text": "Realidad:",
+  "start": 12.014,
+  "end": 12.71,
+  "frase": 5
+ },
+ {
+  "text": "con",
+  "start": 12.72,
+  "end": 12.812,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 12.822,
+  "end": 12.952,
+  "frase": 5
+ },
+ {
+  "text": "barra",
+  "start": 12.962,
+  "end": 13.223,
+  "frase": 5
+ },
+ {
+  "text": "vacía…",
+  "start": 13.233,
+  "end": 13.76,
+  "frase": 5
+ },
+ {
+  "text": "y",
+  "start": 13.77,
+  "end": 13.853,
+  "frase": 5
+ },
+ {
+  "text": "me",
+  "start": 13.863,
+  "end": 14.01,
+  "frase": 5
+ },
+ {
+  "text": "tiemblan",
+  "start": 14.02,
+  "end": 14.438,
+  "frase": 5
+ },
+ {
+  "text": "hasta",
+  "start": 14.448,
+  "end": 14.682,
+  "frase": 5
+ },
+ {
+  "text": "las",
+  "start": 14.692,
+  "end": 14.865,
+  "frase": 5
+ },
+ {
+  "text": "orejas.",
+  "start": 14.875,
+  "end": 15.396,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 15.636,
+  "end": 16.248,
+  "frase": 6
+ },
+ {
+  "text": "espalda",
+  "start": 16.258,
+  "end": 16.741,
+  "frase": 6
+ },
+ {
+  "text": "recta…",
+  "start": 16.751,
+  "end": 17.21,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 17.22,
+  "end": 17.311,
+  "frase": 6
+ },
+ {
+  "text": "baja",
+  "start": 17.321,
+  "end": 17.59,
+  "frase": 6
+ },
+ {
+  "text": "solo",
+  "start": 17.6,
+  "end": 17.982,
+  "frase": 6
+ },
+ {
+  "text": "hasta",
+  "start": 17.992,
+  "end": 18.232,
+  "frase": 6
+ },
+ {
+  "text": "donde",
+  "start": 18.242,
+  "end": 18.48,
+  "frase": 6
+ },
+ {
+  "text": "controles.",
+  "start": 18.49,
+  "end": 19.146,
+  "frase": 6
+ },
+ {
+  "text": "¿Con",
+  "start": 19.386,
+  "end": 19.583,
+  "frase": 7
+ },
+ {
+  "text": "barra",
+  "start": 19.593,
+  "end": 19.936,
+  "frase": 7
+ },
+ {
+  "text": "o",
+  "start": 19.946,
+  "end": 20.006,
+  "frase": 7
+ },
+ {
+  "text": "sin",
+  "start": 20.016,
+  "end": 20.313,
+  "frase": 7
+ },
+ {
+  "text": "barra?",
+  "start": 20.323,
+  "end": 20.73,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 20.74,
+  "end": 21.306,
+  "frase": 7
+ }
+]

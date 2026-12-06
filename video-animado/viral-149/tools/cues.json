@@ -1,0 +1,218 @@
+{
+  "duracion": 21.866666666666667,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.907,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "título",
+      "dur": null
+    },
+    {
+      "t": 3.294,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 6.404,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 8.924,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 12.014,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 4.109,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -19,
+      "que": "baja",
+      "dur": null
+    },
+    {
+      "t": 5.163,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "salto",
+      "dur": null
+    },
+    {
+      "t": 5.79,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -17,
+      "que": "aterriza",
+      "dur": null
+    },
+    {
+      "t": 5.84,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -16,
+      "que": "¡perfecto!",
+      "dur": null
+    },
+    {
+      "t": 7.061,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -19,
+      "que": "baja",
+      "dur": null
+    },
+    {
+      "t": 7.528,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "se atasca",
+      "dur": null
+    },
+    {
+      "t": 8.6,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -13,
+      "que": "se cae",
+      "dur": null
+    },
+    {
+      "t": 8.7,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -18,
+      "que": "estrellitas",
+      "dur": null
+    },
+    {
+      "t": 8.924,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -15,
+      "que": "la barra cargada",
+      "dur": null
+    },
+    {
+      "t": 10.62,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -19,
+      "que": "repetición",
+      "dur": null
+    },
+    {
+      "t": 11.622,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -19,
+      "que": "repetición",
+      "dur": null
+    },
+    {
+      "t": 11.169,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "ni se despeina",
+      "dur": null
+    },
+    {
+      "t": 13.233,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "barra vacía",
+      "dur": null
+    },
+    {
+      "t": 14.875,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -16,
+      "que": "las orejas",
+      "dur": null
+    },
+    {
+      "t": 15.636,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 16.258,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 17.321,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 19.086,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 20.84,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 20.99,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "hacer": 1.907,
+    "e1": 3.294,
+    "bajo1": 4.109,
+    "abajo": 4.715,
+    "y1": 5.093,
+    "subo": 5.163,
+    "salto": 5.64,
+    "r1": 6.404,
+    "bajo2": 7.061,
+    "atasco": 7.528,
+    "y2": 8.052,
+    "caigo": 8.25,
+    "e2": 8.924,
+    "con1": 9.82,
+    "y3": 10.822,
+    "despeino": 11.169,
+    "r2": 12.014,
+    "con2": 12.72,
+    "vacia": 13.233,
+    "y4": 13.77,
+    "tiemblan": 14.02,
+    "hasta2": 14.448,
+    "orejas": 14.875,
+    "consejo": 15.636,
+    "espalda": 16.258,
+    "baja": 17.321,
+    "controles": 18.49,
+    "con3": 19.386,
+    "comenta": 20.74,
+    "fin": 21.306
+  }
+}
