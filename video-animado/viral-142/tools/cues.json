@@ -1,0 +1,192 @@
+{
+  "duracion": 16.766666666666666,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.12,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -14,
+      "que": "anteriormente",
+      "dur": null
+    },
+    {
+      "t": 3.123,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 4.51,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 5.72,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 7.955,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 11.663,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 2.575,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -14,
+      "que": "se enamoró",
+      "dur": null
+    },
+    {
+      "t": 2.725,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -18,
+      "que": "corazón",
+      "dur": null
+    },
+    {
+      "t": 4.95,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -14,
+      "que": "¡una cita!",
+      "dur": null
+    },
+    {
+      "t": 6.47,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -12,
+      "que": "las gafas",
+      "dur": null
+    },
+    {
+      "t": 6.475,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -16,
+      "que": "guapo",
+      "dur": null
+    },
+    {
+      "t": 7.218,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -17,
+      "que": "se lanza",
+      "dur": null
+    },
+    {
+      "t": 7.638,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -18,
+      "que": "cae",
+      "dur": null
+    },
+    {
+      "t": 9.467,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "el bol",
+      "dur": null
+    },
+    {
+      "t": 10.663,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -13,
+      "que": "¡sí!",
+      "dur": null
+    },
+    {
+      "t": 10.813,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -17,
+      "que": "corazón",
+      "dur": null
+    },
+    {
+      "t": 11.247,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -17,
+      "que": "bajan",
+      "dur": null
+    },
+    {
+      "t": 11.667,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -15,
+      "que": "llegan a la encimera",
+      "dur": null
+    },
+    {
+      "t": 12.902,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -15,
+      "que": "lo ha visto todo",
+      "dur": null
+    },
+    {
+      "t": 13.513,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 15.75,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 15.9,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "anteriormente": 0.12,
+    "el2": 2.17,
+    "enamoro": 2.575,
+    "la1": 3.123,
+    "cacahuete": 3.66,
+    "hoy": 4.51,
+    "cita": 4.95,
+    "el3": 5.72,
+    "pone": 6.22,
+    "guapo": 6.475,
+    "y1": 6.95,
+    "lanza": 7.218,
+    "quieres": 7.955,
+    "conmigo": 8.58,
+    "en2": 9.15,
+    "bol": 9.467,
+    "si": 10.663,
+    "quiero": 11.047,
+    "pero": 11.663,
+    "lo": 12.636,
+    "visto": 12.902,
+    "todo": 13.22,
+    "que": 13.813,
+    "comenta": 15.65,
+    "fin": 16.213
+  }
+}

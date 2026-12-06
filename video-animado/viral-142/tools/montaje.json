@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Anteriormente, en El Armario: el whey se enamoró de la crema de cacahuete.",
+   "inicio": 0.12,
+   "fin": 4.27
+  },
+  {
+   "n": 2,
+   "texto": "Hoy: ¡una cita!",
+   "inicio": 4.51,
+   "fin": 5.48
+  },
+  {
+   "n": 3,
+   "texto": "El whey se pone guapo… y se lanza.",
+   "inicio": 5.72,
+   "fin": 7.715
+  },
+  {
+   "n": 4,
+   "texto": "¿Quieres cenar conmigo… en el bol de cereales?",
+   "inicio": 7.955,
+   "fin": 10.423
+  },
+  {
+   "n": 5,
+   "texto": "¡Sí, quiero!",
+   "inicio": 10.663,
+   "fin": 11.423
+  },
+  {
+   "n": 6,
+   "texto": "Pero el pre-entreno… lo ha visto todo.",
+   "inicio": 11.663,
+   "fin": 13.573
+  },
+  {
+   "n": 7,
+   "texto": "¿Qué pasa en el capítulo veintinueve? Comenta.",
+   "inicio": 13.813,
+   "fin": 16.213
+  }
+ ],
+ "duracion": 16.763
+}
