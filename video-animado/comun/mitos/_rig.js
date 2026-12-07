@@ -6,7 +6,7 @@
     "root", "cuerpo", "superior", "pelvis", "tronco", "detalle", "logo",
     "piernaL", "musloL", "espL", "tibiaL", "zapL", "piernaR", "musloR", "espR", "tibiaR", "zapR",
     "brazoL", "humL", "mangaL", "antL", "radL", "manoL", "brazoR", "humR", "mangaR", "antR", "radR", "manoR",
-    "cuello", "cabeza", "ojoL", "ojoR", "pupL", "pupR", "cejaL", "cejaR", "boca", "pelo", "gsol", "cintu", "cintuB", "hebilla",
+    "cuello", "cabeza", "ojoL", "ojoR", "pupL", "pupR", "cejaL", "cejaR", "boca", "pelo", "gsol", "cintu", "cintuB", "hebilla", "capA", "capD",
   ];
   function capsula(L, w, b = 0) {
     const h = w / 2;
@@ -118,6 +118,11 @@
     tr(e.root, st.x, st.y, st.s, st.gira || 0, st.face * (st.sqx ?? 1));
     e.root.setAttribute("opacity", st.oculto ? 0 : 1);
     if (e.gsol) e.gsol.setAttribute("opacity", st.sinGafas ? 0 : 1); // gafas de sol (EP.ropa … gafasSol), fuera en «sinGafas»
+    if (e.capA) {
+      // capucha (EP.ropa … capucha): 1 puesta, 0 quitada (se va hacia atrás y desaparece)
+      const v = st.capucha ?? 1, tc = `translate(${f2(-56 * (1 - v))} ${f2(-26 * (1 - v))}) rotate(${f2(-25 * (1 - v))})`;
+      for (const g of [e.capA, e.capD]) { g.setAttribute("opacity", f2(Math.min(1, v * 2.5))); g.setAttribute("transform", tc); }
+    }
     e.cuerpo.setAttribute("transform", `translate(${f2(temblor - atras)} ${f2(bob + agache)})`);
     e.superior.setAttribute(
       "transform",

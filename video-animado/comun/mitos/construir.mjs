@@ -281,8 +281,17 @@ export async function construir(RAIZ, EP) {
     } else if (p.peinado === "abuelo") {
       delante += `<path d="M-62 -10 Q-66 -40 -40 -52 M62 -10 Q66 -40 40 -52" stroke="${p.pelo}" stroke-width="16" stroke-linecap="round" fill="none"/><ellipse cx="0" cy="-58" rx="74" ry="26" fill="#2B2B33"/><circle cx="0" cy="-84" r="9" fill="#2B2B33"/>`;
       delante += `<path d="M${fx * 0.7 - 34} 22 Q${fx * 0.7} 6 ${fx * 0.7 + 34} 22 Q${fx * 0.7} 32 ${fx * 0.7 - 34} 22 Z" fill="${p.pelo}"/>`;
+    } else if (p.peinado === "corto") {
+      delante += `<path d="M-64 -16 Q-62 -80 2 -82 Q66 -80 64 -18 Q34 -50 -2 -52 Q-36 -50 -64 -16 Z" fill="${p.pelo}"/>`;
     } else if (p.peinado === "cinta") {
       delante += `<path d="M-64 -16 Q-62 -80 2 -82 Q66 -80 64 -18 Q34 -50 -2 -52 Q-36 -50 -64 -16 Z" fill="${p.pelo}"/><rect x="-66" y="-40" width="132" height="18" rx="9" fill="${p.cinta || "#34C759"}"/>`;
+    }
+    // capucha de sudadera (EP.ropa: { quien: { capucha: "#color" } }): la parte de atrás va detrás de la cabeza y el borde
+    // enmarca la cara, con los cordones; el actor se la quita con «capucha» (claves 1 → 0: se le cae hacia atrás)
+    if (p.capucha) {
+      const bc = oscurece(p.capucha, 0.72);
+      atras = `<g id="${id}-capA"><path d="M-86 50 Q-104 -104 2 -108 Q100 -104 88 44 Q62 74 0 76 Q-62 74 -86 50 Z" fill="${p.capucha}"/></g>` + atras;
+      delante += `<g id="${id}-capD"><path d="M-82 34 Q-98 -100 2 -104 Q94 -100 82 28 L64 22 Q70 -64 6 -70 Q-66 -66 -62 30 Z" fill="${p.capucha}"/><path d="M64 22 Q70 -64 6 -70 Q-66 -66 -62 30" stroke="${bc}" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M40 60 L44 118 M58 52 L64 112" stroke="#E5E7EB" stroke-width="5" stroke-linecap="round"/><circle cx="44" cy="122" r="6" fill="#E5E7EB"/><circle cx="64" cy="116" r="6" fill="#E5E7EB"/></g>`;
     }
     // cascos (EP.ropa: { quien: { cascos: "#color" } }): diadema y dos orejeras
     if (p.cascos) delante += `<path d="M-68 0 Q-74 -104 0 -106 Q74 -104 68 0" stroke="${p.cascos}" stroke-width="13" fill="none" stroke-linecap="round"/><rect x="-90" y="-26" width="34" height="60" rx="14" fill="#111317"/><rect x="56" y="-26" width="34" height="60" rx="14" fill="#111317"/><rect x="-84" y="-14" width="8" height="36" rx="4" fill="${p.cascos}"/><rect x="76" y="-14" width="8" height="36" rx="4" fill="${p.cascos}"/>`;

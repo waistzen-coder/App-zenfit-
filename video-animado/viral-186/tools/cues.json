@@ -1,0 +1,157 @@
+{
+  "duracion": 28.933333333333334,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.95,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "Nº 38",
+      "dur": null
+    },
+    {
+      "t": 6.25,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 10.448,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 17.145,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 7.64,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -16,
+      "que": "capucha",
+      "dur": null
+    },
+    {
+      "t": 8.36,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -16,
+      "que": "cascos",
+      "dur": null
+    },
+    {
+      "t": 8.896,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -17,
+      "que": "cara de pocos amigos",
+      "dur": null
+    },
+    {
+      "t": 13.098,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -18,
+      "que": "perdona",
+      "dur": null
+    },
+    {
+      "t": 14.875,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -17,
+      "que": "¡una serie!",
+      "dur": null
+    },
+    {
+      "t": 17.92,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -18,
+      "que": "se quita la capucha",
+      "dur": null
+    },
+    {
+      "t": 19.746,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -17,
+      "que": "¡el más majo!",
+      "dur": null
+    },
+    {
+      "t": 20.835,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 22.75,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 24.72,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 26.565,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 27.74,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 27.89,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "treinta": 1.95,
+    "el1": 3.37,
+    "y2": 4.782,
+    "observen": 6.25,
+    "capucha2": 7.64,
+    "cascos1": 8.36,
+    "y3": 8.896,
+    "nadie2": 10.448,
+    "perdona": 13.098,
+    "mucho": 14.087,
+    "una1": 14.875,
+    "quieres1": 15.49,
+    "conmigo": 16.36,
+    "se2": 17.145,
+    "quita": 17.31,
+    "capucha3": 17.82,
+    "y4": 18.36,
+    "majo": 19.746,
+    "consejo": 20.835,
+    "pregunta": 22.75,
+    "llevas": 23.625,
+    "quitate": 24.72,
+    "conoces": 26.465,
+    "etiquetalo": 27.64,
+    "fin": 28.395
+  }
+}

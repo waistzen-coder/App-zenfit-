@@ -1,0 +1,53 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym, número treinta y ocho: el que entrena con capucha y no habla con nadie.",
+   "inicio": 0.12,
+   "fin": 6.01
+  },
+  {
+   "n": 2,
+   "texto": "Observen al ejemplar. Capucha, cascos… y cara de pocos amigos.",
+   "inicio": 6.25,
+   "fin": 10.208
+  },
+  {
+   "n": 3,
+   "texto": "Nadie se atreve a pedirle la máquina.",
+   "inicio": 10.448,
+   "fin": 12.858
+  },
+  {
+   "n": 4,
+   "texto": "Perdona… ¿te queda mucho?",
+   "inicio": 13.098,
+   "fin": 14.635
+  },
+  {
+   "n": 5,
+   "texto": "¡Una serie! ¿Quieres turnarte conmigo?",
+   "inicio": 14.875,
+   "fin": 16.905
+  },
+  {
+   "n": 6,
+   "texto": "Se quita la capucha… y resulta que es el más majo del gym.",
+   "inicio": 17.145,
+   "fin": 20.595
+  },
+  {
+   "n": 7,
+   "texto": "Consejo: si quieres una máquina, pregunta… y si llevas cascos, quítate uno para contestar.",
+   "inicio": 20.835,
+   "fin": 26.225
+  },
+  {
+   "n": 8,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 26.465,
+   "fin": 28.395
+  }
+ ],
+ "duracion": 28.945
+}

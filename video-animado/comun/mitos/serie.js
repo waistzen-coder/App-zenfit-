@@ -56,6 +56,7 @@
       oculto: rangos(a.oculto),
       sinGafas: rangos(a.sinGafas), // se quita las gafas de sol (EP.ropa: { quien: { gafasSol: true } })
       sinCinturon: rangos(a.sinCinturon), // se quita el cinturón de pesas (EP.ropa: { quien: { cinturon: "#color" } })
+      capucha: resolver(a.capucha), // capucha puesta (1) o quitada (0) (EP.ropa: { quien: { capucha: "#color" } })
       sinPasos: rangos(a.sinPasos), // se desplaza sin mover las piernas al paso (saltos a la pata coja, deslizarse…)
       trota: rangos(a.trota),
       anda: rangos(a.anda), // andar en el sitio (en la cinta): como «trota», pero andando
@@ -93,6 +94,7 @@
       oculto: dentro(A.oculto, t),
       sinGafas: dentro(A.sinGafas, t),
       sinCinturon: dentro(A.sinCinturon, t),
+      capucha: Kd(t, A.capucha, 1),
       agacha: Kd(t, A.agacha, 0),
       piernas: A.patas.length ? K(t, A.patas) : undefined,
       pedal: A.bici && dentro(A.pedal, t) ? { ...A.bici, f: fasePedal(A, t) } : null,

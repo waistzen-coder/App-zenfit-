@@ -1,0 +1,458 @@
+[
+ {
+  "text": "Tipos",
+  "start": 0.12,
+  "end": 0.463,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.473,
+  "end": 0.583,
+  "frase": 1
+ },
+ {
+  "text": "gente",
+  "start": 0.593,
+  "end": 0.901,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 0.911,
+  "end": 1.089,
+  "frase": 1
+ },
+ {
+  "text": "gym,",
+  "start": 1.099,
+  "end": 1.52,
+  "frase": 1
+ },
+ {
+  "text": "número",
+  "start": 1.53,
+  "end": 1.94,
+  "frase": 1
+ },
+ {
+  "text": "treinta",
+  "start": 1.95,
+  "end": 2.455,
+  "frase": 1
+ },
+ {
+  "text": "y",
+  "start": 2.465,
+  "end": 2.598,
+  "frase": 1
+ },
+ {
+  "text": "ocho:",
+  "start": 2.608,
+  "end": 3.36,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 3.37,
+  "end": 3.43,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 3.44,
+  "end": 3.51,
+  "frase": 1
+ },
+ {
+  "text": "entrena",
+  "start": 3.52,
+  "end": 4.03,
+  "frase": 1
+ },
+ {
+  "text": "con",
+  "start": 4.04,
+  "end": 4.22,
+  "frase": 1
+ },
+ {
+  "text": "capucha",
+  "start": 4.23,
+  "end": 4.772,
+  "frase": 1
+ },
+ {
+  "text": "y",
+  "start": 4.782,
+  "end": 4.86,
+  "frase": 1
+ },
+ {
+  "text": "no",
+  "start": 4.87,
+  "end": 5.111,
+  "frase": 1
+ },
+ {
+  "text": "habla",
+  "start": 5.121,
+  "end": 5.45,
+  "frase": 1
+ },
+ {
+  "text": "con",
+  "start": 5.46,
+  "end": 5.615,
+  "frase": 1
+ },
+ {
+  "text": "nadie.",
+  "start": 5.625,
+  "end": 6.01,
+  "frase": 1
+ },
+ {
+  "text": "Observen",
+  "start": 6.25,
+  "end": 6.784,
+  "frase": 2
+ },
+ {
+  "text": "al",
+  "start": 6.794,
+  "end": 6.931,
+  "frase": 2
+ },
+ {
+  "text": "ejemplar.",
+  "start": 6.941,
+  "end": 7.63,
+  "frase": 2
+ },
+ {
+  "text": "Capucha,",
+  "start": 7.64,
+  "end": 8.35,
+  "frase": 2
+ },
+ {
+  "text": "cascos…",
+  "start": 8.36,
+  "end": 8.886,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 8.896,
+  "end": 9.01,
+  "frase": 2
+ },
+ {
+  "text": "cara",
+  "start": 9.02,
+  "end": 9.229,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 9.239,
+  "end": 9.4,
+  "frase": 2
+ },
+ {
+  "text": "pocos",
+  "start": 9.41,
+  "end": 9.718,
+  "frase": 2
+ },
+ {
+  "text": "amigos.",
+  "start": 9.728,
+  "end": 10.208,
+  "frase": 2
+ },
+ {
+  "text": "Nadie",
+  "start": 10.448,
+  "end": 10.78,
+  "frase": 3
+ },
+ {
+  "text": "se",
+  "start": 10.79,
+  "end": 11.1,
+  "frase": 3
+ },
+ {
+  "text": "atreve",
+  "start": 11.11,
+  "end": 11.56,
+  "frase": 3
+ },
+ {
+  "text": "a",
+  "start": 11.57,
+  "end": 11.7,
+  "frase": 3
+ },
+ {
+  "text": "pedirle",
+  "start": 11.71,
+  "end": 12.139,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 12.149,
+  "end": 12.293,
+  "frase": 3
+ },
+ {
+  "text": "máquina.",
+  "start": 12.303,
+  "end": 12.858,
+  "frase": 3
+ },
+ {
+  "text": "Perdona…",
+  "start": 13.098,
+  "end": 13.65,
+  "frase": 4
+ },
+ {
+  "text": "¿te",
+  "start": 13.66,
+  "end": 13.8,
+  "frase": 4
+ },
+ {
+  "text": "queda",
+  "start": 13.81,
+  "end": 14.077,
+  "frase": 4
+ },
+ {
+  "text": "mucho?",
+  "start": 14.087,
+  "end": 14.635,
+  "frase": 4
+ },
+ {
+  "text": "¡Una",
+  "start": 14.875,
+  "end": 15.03,
+  "frase": 5
+ },
+ {
+  "text": "serie!",
+  "start": 15.04,
+  "end": 15.48,
+  "frase": 5
+ },
+ {
+  "text": "¿Quieres",
+  "start": 15.49,
+  "end": 15.802,
+  "frase": 5
+ },
+ {
+  "text": "turnarte",
+  "start": 15.812,
+  "end": 16.35,
+  "frase": 5
+ },
+ {
+  "text": "conmigo?",
+  "start": 16.36,
+  "end": 16.905,
+  "frase": 5
+ },
+ {
+  "text": "Se",
+  "start": 17.145,
+  "end": 17.3,
+  "frase": 6
+ },
+ {
+  "text": "quita",
+  "start": 17.31,
+  "end": 17.587,
+  "frase": 6
+ },
+ {
+  "text": "la",
+  "start": 17.597,
+  "end": 17.81,
+  "frase": 6
+ },
+ {
+  "text": "capucha…",
+  "start": 17.82,
+  "end": 18.35,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 18.36,
+  "end": 18.456,
+  "frase": 6
+ },
+ {
+  "text": "resulta",
+  "start": 18.466,
+  "end": 19.05,
+  "frase": 6
+ },
+ {
+  "text": "que",
+  "start": 19.06,
+  "end": 19.197,
+  "frase": 6
+ },
+ {
+  "text": "es",
+  "start": 19.207,
+  "end": 19.339,
+  "frase": 6
+ },
+ {
+  "text": "el",
+  "start": 19.349,
+  "end": 19.488,
+  "frase": 6
+ },
+ {
+  "text": "más",
+  "start": 19.498,
+  "end": 19.736,
+  "frase": 6
+ },
+ {
+  "text": "majo",
+  "start": 19.746,
+  "end": 20.076,
+  "frase": 6
+ },
+ {
+  "text": "del",
+  "start": 20.086,
+  "end": 20.285,
+  "frase": 6
+ },
+ {
+  "text": "gym.",
+  "start": 20.295,
+  "end": 20.595,
+  "frase": 6
+ },
+ {
+  "text": "Consejo:",
+  "start": 20.835,
+  "end": 21.44,
+  "frase": 7
+ },
+ {
+  "text": "si",
+  "start": 21.45,
+  "end": 21.64,
+  "frase": 7
+ },
+ {
+  "text": "quieres",
+  "start": 21.65,
+  "end": 21.951,
+  "frase": 7
+ },
+ {
+  "text": "una",
+  "start": 21.961,
+  "end": 22.166,
+  "frase": 7
+ },
+ {
+  "text": "máquina,",
+  "start": 22.176,
+  "end": 22.74,
+  "frase": 7
+ },
+ {
+  "text": "pregunta…",
+  "start": 22.75,
+  "end": 23.37,
+  "frase": 7
+ },
+ {
+  "text": "y",
+  "start": 23.38,
+  "end": 23.45,
+  "frase": 7
+ },
+ {
+  "text": "si",
+  "start": 23.46,
+  "end": 23.615,
+  "frase": 7
+ },
+ {
+  "text": "llevas",
+  "start": 23.625,
+  "end": 24.007,
+  "frase": 7
+ },
+ {
+  "text": "cascos,",
+  "start": 24.017,
+  "end": 24.71,
+  "frase": 7
+ },
+ {
+  "text": "quítate",
+  "start": 24.72,
+  "end": 25.162,
+  "frase": 7
+ },
+ {
+  "text": "uno",
+  "start": 25.172,
+  "end": 25.38,
+  "frase": 7
+ },
+ {
+  "text": "para",
+  "start": 25.39,
+  "end": 25.56,
+  "frase": 7
+ },
+ {
+  "text": "contestar.",
+  "start": 25.57,
+  "end": 26.225,
+  "frase": 7
+ },
+ {
+  "text": "¿Conoces",
+  "start": 26.465,
+  "end": 26.96,
+  "frase": 8
+ },
+ {
+  "text": "a",
+  "start": 26.97,
+  "end": 27.132,
+  "frase": 8
+ },
+ {
+  "text": "alguno?",
+  "start": 27.142,
+  "end": 27.63,
+  "frase": 8
+ },
+ {
+  "text": "Etiquétalo.",
+  "start": 27.64,
+  "end": 28.395,
+  "frase": 8
+ }
+]
