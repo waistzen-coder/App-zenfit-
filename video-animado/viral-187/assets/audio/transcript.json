@@ -1,0 +1,278 @@
+[
+ {
+  "text": "Anteriormente,",
+  "start": 0.12,
+  "end": 1.081,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 1.091,
+  "end": 1.209,
+  "frase": 1
+ },
+ {
+  "text": "El",
+  "start": 1.219,
+  "end": 1.336,
+  "frase": 1
+ },
+ {
+  "text": "Armario:",
+  "start": 1.346,
+  "end": 1.939,
+  "frase": 1
+ },
+ {
+  "text": "¡noche",
+  "start": 1.949,
+  "end": 2.197,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 2.207,
+  "end": 2.35,
+  "frase": 1
+ },
+ {
+  "text": "pelis!",
+  "start": 2.36,
+  "end": 2.79,
+  "frase": 1
+ },
+ {
+  "text": "Hoy:",
+  "start": 3.03,
+  "end": 3.26,
+  "frase": 2
+ },
+ {
+  "text": "¡concurso",
+  "start": 3.27,
+  "end": 3.731,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 3.741,
+  "end": 3.83,
+  "frase": 2
+ },
+ {
+  "text": "talentos!",
+  "start": 3.84,
+  "end": 4.42,
+  "frase": 2
+ },
+ {
+  "text": "Primero,",
+  "start": 4.43,
+  "end": 4.981,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 4.991,
+  "end": 5.101,
+  "frase": 2
+ },
+ {
+  "text": "whey…",
+  "start": 5.111,
+  "end": 5.417,
+  "frase": 2
+ },
+ {
+  "text": "¡una",
+  "start": 5.427,
+  "end": 5.604,
+  "frase": 2
+ },
+ {
+  "text": "voltereta!",
+  "start": 5.614,
+  "end": 6.29,
+  "frase": 2
+ },
+ {
+  "text": "¡Me",
+  "start": 6.53,
+  "end": 6.64,
+  "frase": 3
+ },
+ {
+  "text": "toca!",
+  "start": 6.65,
+  "end": 6.926,
+  "frase": 3
+ },
+ {
+  "text": "¡Bailo",
+  "start": 6.936,
+  "end": 7.325,
+  "frase": 3
+ },
+ {
+  "text": "más",
+  "start": 7.335,
+  "end": 7.594,
+  "frase": 3
+ },
+ {
+  "text": "rápido",
+  "start": 7.604,
+  "end": 7.98,
+  "frase": 3
+ },
+ {
+  "text": "que",
+  "start": 7.99,
+  "end": 8.106,
+  "frase": 3
+ },
+ {
+  "text": "nadie!",
+  "start": 8.116,
+  "end": 8.55,
+  "frase": 3
+ },
+ {
+  "text": "…y",
+  "start": 8.79,
+  "end": 8.89,
+  "frase": 4
+ },
+ {
+  "text": "se",
+  "start": 8.9,
+  "end": 9.098,
+  "frase": 4
+ },
+ {
+  "text": "marea.",
+  "start": 9.108,
+  "end": 9.569,
+  "frase": 4
+ },
+ {
+  "text": "¿Y",
+  "start": 9.809,
+  "end": 9.95,
+  "frase": 5
+ },
+ {
+  "text": "tú",
+  "start": 9.96,
+  "end": 10.14,
+  "frase": 5
+ },
+ {
+  "text": "qué",
+  "start": 10.15,
+  "end": 10.3,
+  "frase": 5
+ },
+ {
+  "text": "sabes",
+  "start": 10.31,
+  "end": 10.693,
+  "frase": 5
+ },
+ {
+  "text": "hacer?",
+  "start": 10.703,
+  "end": 11.139,
+  "frase": 5
+ },
+ {
+  "text": "Yo…",
+  "start": 11.379,
+  "end": 11.546,
+  "frase": 6
+ },
+ {
+  "text": "estar",
+  "start": 11.556,
+  "end": 11.825,
+  "frase": 6
+ },
+ {
+  "text": "aquí",
+  "start": 11.835,
+  "end": 12.1,
+  "frase": 6
+ },
+ {
+  "text": "todos",
+  "start": 12.11,
+  "end": 12.443,
+  "frase": 6
+ },
+ {
+  "text": "los",
+  "start": 12.453,
+  "end": 12.69,
+  "frase": 6
+ },
+ {
+  "text": "días.",
+  "start": 12.7,
+  "end": 13.002,
+  "frase": 6
+ },
+ {
+  "text": "Tres",
+  "start": 13.012,
+  "end": 13.247,
+  "frase": 6
+ },
+ {
+  "text": "gramos,",
+  "start": 13.257,
+  "end": 13.79,
+  "frase": 6
+ },
+ {
+  "text": "sin",
+  "start": 13.8,
+  "end": 14.04,
+  "frase": 6
+ },
+ {
+  "text": "fallar.",
+  "start": 14.05,
+  "end": 14.548,
+  "frase": 6
+ },
+ {
+  "text": "¿Quién",
+  "start": 14.788,
+  "end": 14.999,
+  "frase": 7
+ },
+ {
+  "text": "gana",
+  "start": 15.009,
+  "end": 15.272,
+  "frase": 7
+ },
+ {
+  "text": "el",
+  "start": 15.282,
+  "end": 15.4,
+  "frase": 7
+ },
+ {
+  "text": "concurso?",
+  "start": 15.41,
+  "end": 16.03,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 16.04,
+  "end": 16.598,
+  "frase": 7
+ }
+]

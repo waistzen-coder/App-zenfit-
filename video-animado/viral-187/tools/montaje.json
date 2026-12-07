@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Anteriormente, en El Armario: ¡noche de pelis!",
+   "inicio": 0.12,
+   "fin": 2.79
+  },
+  {
+   "n": 2,
+   "texto": "Hoy: ¡concurso de talentos! Primero, el whey… ¡una voltereta!",
+   "inicio": 3.03,
+   "fin": 6.29
+  },
+  {
+   "n": 3,
+   "texto": "¡Me toca! ¡Bailo más rápido que nadie!",
+   "inicio": 6.53,
+   "fin": 8.55
+  },
+  {
+   "n": 4,
+   "texto": "…y se marea.",
+   "inicio": 8.79,
+   "fin": 9.569
+  },
+  {
+   "n": 5,
+   "texto": "¿Y tú qué sabes hacer?",
+   "inicio": 9.809,
+   "fin": 11.139
+  },
+  {
+   "n": 6,
+   "texto": "Yo… estar aquí todos los días. Tres gramos, sin fallar.",
+   "inicio": 11.379,
+   "fin": 14.548
+  },
+  {
+   "n": 7,
+   "texto": "¿Quién gana el concurso? Comenta.",
+   "inicio": 14.788,
+   "fin": 16.598
+  }
+ ],
+ "duracion": 17.148
+}
