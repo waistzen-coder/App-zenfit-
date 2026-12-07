@@ -1,0 +1,428 @@
+[
+ {
+  "text": "POV:",
+  "start": 0.12,
+  "end": 0.491,
+  "frase": 1
+ },
+ {
+  "text": "eres",
+  "start": 0.501,
+  "end": 0.744,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 0.754,
+  "end": 0.877,
+  "frase": 1
+ },
+ {
+  "text": "máquina",
+  "start": 0.887,
+  "end": 1.303,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 1.313,
+  "end": 1.438,
+  "frase": 1
+ },
+ {
+  "text": "remo.",
+  "start": 1.448,
+  "end": 1.77,
+  "frase": 1
+ },
+ {
+  "text": "Se",
+  "start": 2.01,
+  "end": 2.08,
+  "frase": 2
+ },
+ {
+  "text": "sienta",
+  "start": 2.09,
+  "end": 2.521,
+  "frase": 2
+ },
+ {
+  "text": "uno…",
+  "start": 2.531,
+  "end": 2.76,
+  "frase": 2
+ },
+ {
+  "text": "piernas",
+  "start": 2.77,
+  "end": 3.125,
+  "frase": 2
+ },
+ {
+  "text": "quietas…",
+  "start": 3.135,
+  "end": 3.587,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 3.597,
+  "end": 3.657,
+  "frase": 2
+ },
+ {
+  "text": "a",
+  "start": 3.667,
+  "end": 3.8,
+  "frase": 2
+ },
+ {
+  "text": "tirar",
+  "start": 3.81,
+  "end": 4.06,
+  "frase": 2
+ },
+ {
+  "text": "solo",
+  "start": 4.07,
+  "end": 4.4,
+  "frase": 2
+ },
+ {
+  "text": "con",
+  "start": 4.41,
+  "end": 4.631,
+  "frase": 2
+ },
+ {
+  "text": "los",
+  "start": 4.641,
+  "end": 4.91,
+  "frase": 2
+ },
+ {
+  "text": "brazos.",
+  "start": 4.92,
+  "end": 5.282,
+  "frase": 2
+ },
+ {
+  "text": "Uno,",
+  "start": 5.292,
+  "end": 5.675,
+  "frase": 2
+ },
+ {
+  "text": "dos,",
+  "start": 5.685,
+  "end": 6.072,
+  "frase": 2
+ },
+ {
+  "text": "uno,",
+  "start": 6.082,
+  "end": 6.465,
+  "frase": 2
+ },
+ {
+  "text": "dos…",
+  "start": 6.475,
+  "end": 6.75,
+  "frase": 2
+ },
+ {
+  "text": "¡Esta",
+  "start": 6.99,
+  "end": 7.296,
+  "frase": 3
+ },
+ {
+  "text": "máquina",
+  "start": 7.306,
+  "end": 7.825,
+  "frase": 3
+ },
+ {
+  "text": "no",
+  "start": 7.835,
+  "end": 8.013,
+  "frase": 3
+ },
+ {
+  "text": "va!",
+  "start": 8.023,
+  "end": 8.28,
+  "frase": 3
+ },
+ {
+  "text": "¡Que",
+  "start": 8.52,
+  "end": 8.677,
+  "frase": 4
+ },
+ {
+  "text": "no",
+  "start": 8.687,
+  "end": 8.9,
+  "frase": 4
+ },
+ {
+  "text": "estoy",
+  "start": 8.91,
+  "end": 9.222,
+  "frase": 4
+ },
+ {
+  "text": "rota!",
+  "start": 9.232,
+  "end": 9.554,
+  "frase": 4
+ },
+ {
+  "text": "¡Usa",
+  "start": 9.564,
+  "end": 9.787,
+  "frase": 4
+ },
+ {
+  "text": "las",
+  "start": 9.797,
+  "end": 9.975,
+  "frase": 4
+ },
+ {
+  "text": "piernas!",
+  "start": 9.985,
+  "end": 10.548,
+  "frase": 4
+ },
+ {
+  "text": "Luego",
+  "start": 10.788,
+  "end": 11.086,
+  "frase": 5
+ },
+ {
+  "text": "viene",
+  "start": 11.096,
+  "end": 11.468,
+  "frase": 5
+ },
+ {
+  "text": "otra:",
+  "start": 11.478,
+  "end": 12.05,
+  "frase": 5
+ },
+ {
+  "text": "empuja",
+  "start": 12.06,
+  "end": 12.53,
+  "frase": 5
+ },
+ {
+  "text": "con",
+  "start": 12.54,
+  "end": 12.649,
+  "frase": 5
+ },
+ {
+  "text": "las",
+  "start": 12.659,
+  "end": 12.822,
+  "frase": 5
+ },
+ {
+  "text": "piernas…",
+  "start": 12.832,
+  "end": 13.27,
+  "frase": 5
+ },
+ {
+  "text": "se",
+  "start": 13.28,
+  "end": 13.516,
+  "frase": 5
+ },
+ {
+  "text": "echa",
+  "start": 13.526,
+  "end": 13.74,
+  "frase": 5
+ },
+ {
+  "text": "atrás…",
+  "start": 13.75,
+  "end": 14.153,
+  "frase": 5
+ },
+ {
+  "text": "y",
+  "start": 14.163,
+  "end": 14.31,
+  "frase": 5
+ },
+ {
+  "text": "tira",
+  "start": 14.32,
+  "end": 14.58,
+  "frase": 5
+ },
+ {
+  "text": "con",
+  "start": 14.59,
+  "end": 14.732,
+  "frase": 5
+ },
+ {
+  "text": "los",
+  "start": 14.742,
+  "end": 14.927,
+  "frase": 5
+ },
+ {
+  "text": "brazos.",
+  "start": 14.937,
+  "end": 15.365,
+  "frase": 5
+ },
+ {
+  "text": "¡Eso",
+  "start": 15.605,
+  "end": 15.946,
+  "frase": 6
+ },
+ {
+  "text": "es",
+  "start": 15.956,
+  "end": 16.123,
+  "frase": 6
+ },
+ {
+  "text": "remar!",
+  "start": 16.133,
+  "end": 16.595,
+  "frase": 6
+ },
+ {
+  "text": "Consejo:",
+  "start": 16.835,
+  "end": 17.42,
+  "frase": 7
+ },
+ {
+  "text": "primero",
+  "start": 17.43,
+  "end": 17.78,
+  "frase": 7
+ },
+ {
+  "text": "piernas,",
+  "start": 17.79,
+  "end": 18.275,
+  "frase": 7
+ },
+ {
+  "text": "luego",
+  "start": 18.285,
+  "end": 18.593,
+  "frase": 7
+ },
+ {
+  "text": "espalda…",
+  "start": 18.603,
+  "end": 19.063,
+  "frase": 7
+ },
+ {
+  "text": "y",
+  "start": 19.073,
+  "end": 19.194,
+  "frase": 7
+ },
+ {
+  "text": "al",
+  "start": 19.204,
+  "end": 19.3,
+  "frase": 7
+ },
+ {
+  "text": "final,",
+  "start": 19.31,
+  "end": 19.764,
+  "frase": 7
+ },
+ {
+  "text": "brazos.",
+  "start": 19.774,
+  "end": 20.217,
+  "frase": 7
+ },
+ {
+  "text": "¿Tú",
+  "start": 20.457,
+  "end": 20.588,
+  "frase": 8
+ },
+ {
+  "text": "remas",
+  "start": 20.598,
+  "end": 20.906,
+  "frase": 8
+ },
+ {
+  "text": "con",
+  "start": 20.916,
+  "end": 21.042,
+  "frase": 8
+ },
+ {
+  "text": "las",
+  "start": 21.052,
+  "end": 21.215,
+  "frase": 8
+ },
+ {
+  "text": "piernas",
+  "start": 21.225,
+  "end": 21.73,
+  "frase": 8
+ },
+ {
+  "text": "o",
+  "start": 21.74,
+  "end": 21.8,
+  "frase": 8
+ },
+ {
+  "text": "solo",
+  "start": 21.81,
+  "end": 22.1,
+  "frase": 8
+ },
+ {
+  "text": "con",
+  "start": 22.11,
+  "end": 22.249,
+  "frase": 8
+ },
+ {
+  "text": "los",
+  "start": 22.259,
+  "end": 22.44,
+  "frase": 8
+ },
+ {
+  "text": "brazos?",
+  "start": 22.45,
+  "end": 22.85,
+  "frase": 8
+ },
+ {
+  "text": "Comenta.",
+  "start": 22.86,
+  "end": 23.455,
+  "frase": 8
+ }
+]

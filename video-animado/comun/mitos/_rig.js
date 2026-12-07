@@ -143,7 +143,7 @@
     e.pelvis.setAttribute("d", `M${f2(-M.Ww / 2 - 2)} ${f2(hipY - 18)}h${f2(M.Ww + 4)}v40q0 14 -14 14h${f2(-M.Ww + 24)}q-14 0 -14 -14Z`);
     // piernas
     const legX = M.Ww * 0.26;
-    const lp = st.pedal ? pedaleo(st, M, hipY, legX) : ag > 0.002 ? sentadilla(ag, M, agache, atras) : st.piernas || { L: 0, R: 0, kL: 0, kR: 0 };
+    const lp = st.pedal ? pedaleo(st, M, hipY, legX) : st.remo ? remada(st, M, hipY) : ag > 0.002 ? sentadilla(ag, M, agache, atras) : st.piernas || { L: 0, R: 0, kL: 0, kR: 0 };
     e.piernaL.setAttribute("transform", `translate(${f2(-legX)} ${f2(hipY + 6)}) rotate(${f2(-(sw + lp.L))})`);
     e.piernaR.setAttribute("transform", `translate(${f2(legX)} ${f2(hipY + 6)}) rotate(${f2(-(-sw + lp.R))})`);
     e.musloL.setAttribute("d", capsula(M.muslo, M.lw));
@@ -256,6 +256,18 @@
     };
     const [L, kL] = pierna(-legX, st.pedal.f + Math.PI), [R, kR] = pierna(legX, st.pedal.f);
     return { L, R, kL, kR };
+  }
+  // máquina de remo: st.remo = { x, y } (el reposapiés en el mundo); las dos piernas resuelven muslo y rodilla para que
+  // cada pie llegue al reposapiés (cada una a su lado, así que las dos doblan igual): con la cadera cerca, rodillas al pecho
+  function remada(st, M, hipY) {
+    const px = ((st.remo.x - st.x) * st.face) / st.s, py = (st.remo.y - st.y) / st.s - (hipY + 6);
+    const L1 = M.muslo, L2 = M.tibia + 2;
+    const d = clamp(Math.hypot(px, py), 20, L1 + L2 - 1);
+    const base = Math.atan2(px, py);
+    const a = Math.acos(clamp((L1 * L1 + d * d - L2 * L2) / (2 * L1 * d), -1, 1));
+    const k = Math.PI - Math.acos(clamp((L1 * L1 + L2 * L2 - d * d) / (2 * L1 * L2), -1, 1));
+    const L = ((base + a) * 180) / Math.PI, kk = (k * 180) / Math.PI;
+    return { L, R: L, kL: kk, kR: kk };
   }
   // sentadilla: la cadera baja «agache» y cada pierna dobla la rodilla para que el pie siga en su sitio del suelo
   function sentadilla(d, M, baja, atras) {

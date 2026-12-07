@@ -457,6 +457,10 @@ export async function construir(RAIZ, EP) {
           // el cacito de la creatina, suelto (origen abajo en el centro) y la esponja de fregar (amarilla, con estropajo verde)
           cacitoSuelto: `<g transform="translate(0 -52) scale(1.3)"><path d="M-46 -10 Q-46 40 0 40 Q46 40 46 -10 Z" fill="#F4F5F7" stroke="#7E8791" stroke-width="6"/><ellipse cx="0" cy="-12" rx="46" ry="14" fill="#E6E9ED" stroke="#7E8791" stroke-width="4"/><rect x="40" y="-22" width="64" height="16" rx="8" fill="#F4F5F7" stroke="#7E8791" stroke-width="5"/></g>`,
           esponja: `<rect x="-78" y="-58" width="156" height="58" rx="14" fill="#FFD23F" stroke="#D9A90F" stroke-width="5"/><circle cx="-40" cy="-30" r="6" fill="#E8B90F"/><circle cx="12" cy="-22" r="5" fill="#E8B90F"/><circle cx="44" cy="-36" r="6" fill="#E8B90F"/><rect x="-78" y="-82" width="156" height="28" rx="9" fill="#22A06B" stroke="#157A4F" stroke-width="5"/>${[[-60, -102, 12], [-30, -118, 9], [6, -106, 14], [40, -124, 9], [66, -100, 11]].map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#fff" stroke="#BFD3E6" stroke-width="3" opacity="0.95"/>`).join("")}`,
+          // silla de madera de perfil (el respaldo a la izquierda; el asiento arriba en -150, de -80 a 80)
+          silla: `<ellipse cx="0" cy="2" rx="110" ry="8" fill="#000" opacity="0.22"/><rect x="-76" y="-136" width="16" height="136" rx="5" fill="#8A5B33"/><rect x="58" y="-136" width="16" height="136" rx="5" fill="#8A5B33"/><rect x="-64" y="-60" width="126" height="10" rx="4" fill="#7A4A24"/><rect x="-84" y="-340" width="18" height="200" rx="6" fill="#8A5B33"/><rect x="-92" y="-330" width="30" height="96" rx="10" fill="${o.color || "#C8955C"}" stroke="#7A4A24" stroke-width="4"/><rect x="-84" y="-152" width="168" height="22" rx="8" fill="${o.color || "#C8955C"}" stroke="#7A4A24" stroke-width="4"/>`,
+          // silla de oficina con ruedas, de perfil (el respaldo a la izquierda; el asiento arriba en -160)
+          sillaRuedas: `<ellipse cx="0" cy="2" rx="110" ry="8" fill="#000" opacity="0.22"/><path d="M-84 -20 L0 -44 L84 -20" stroke="#9AA3AD" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-84" cy="-12" r="12" fill="#111317"/><circle cx="84" cy="-12" r="12" fill="#111317"/><circle cx="0" cy="-12" r="12" fill="#111317"/><rect x="-9" y="-128" width="18" height="88" rx="6" fill="#9AA3AD"/><rect x="-22" y="-132" width="44" height="14" rx="5" fill="#2A2F37"/><path d="M-70 -150 L-92 -250" stroke="#9AA3AD" stroke-width="14" stroke-linecap="round"/><rect x="-116" y="-372" width="44" height="140" rx="20" fill="${o.color || "#3B82F6"}" stroke="#1E3A8A" stroke-width="5"/><rect x="-86" y="-162" width="172" height="34" rx="14" fill="${o.color || "#3B82F6"}" stroke="#1E3A8A" stroke-width="5"/><rect x="-76" y="-158" width="150" height="7" rx="3" fill="#fff" opacity="0.12"/>`,
           vasoEspuma: vasoSVG(false) + `${[[-24, -30, 6], [10, -48, 5], [-6, -80, 4], [22, -96, 6], [-28, -104, 4], [4, -116, 3], [30, -60, 4], [-14, -52, 3]].map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="#fff" stroke-width="2.5" opacity="0.9"/>`).join("")}<path d="M-50 -165 Q-60 -128 -53 -106 Q-46 -96 -44 -110 L-46 -160 Z" fill="#FAFAF5" stroke="#D5DCE3" stroke-width="3"/><path d="M48 -160 Q60 -120 54 -94 Q47 -84 45 -98 L44 -160 Z" fill="#FAFAF5" stroke="#D5DCE3" stroke-width="3"/><path d="M-60 -160 Q-72 -190 -42 -198 Q-38 -228 -6 -218 Q14 -240 38 -216 Q68 -216 62 -188 Q76 -168 54 -156 Z" fill="#FAFAF5" stroke="#D5DCE3" stroke-width="4"/><circle cx="-20" cy="-200" r="7" fill="#fff"/><circle cx="18" cy="-210" r="5" fill="#fff"/>`,
           // altavoz portátil con asa (se coge como la bolsa: el asa llega a y −40; el cuerpo, de 0 a 130)
           altavoz: `<path d="M-30 0 Q-30 -40 0 -40 Q30 -40 30 0" stroke="#1A1C20" stroke-width="8" fill="none"/><rect x="-60" y="0" width="120" height="130" rx="18" fill="#111317"/><circle cx="0" cy="46" r="30" fill="#2A2E35" stroke="#4B5563" stroke-width="5"/><circle cx="0" cy="46" r="11" fill="#6B7280"/><circle cx="0" cy="102" r="16" fill="#2A2E35" stroke="#4B5563" stroke-width="4"/><rect x="-46" y="8" width="22" height="6" rx="3" fill="#22D3EE"/>`,
@@ -831,6 +835,34 @@ export async function construir(RAIZ, EP) {
             <rect id="o${o.i}-cejaL" x="-96" y="4" width="52" height="11" rx="5" fill="${cs}"/><rect id="o${o.i}-cejaR" x="44" y="4" width="52" height="11" rx="5" fill="${cs}"/>
             <ellipse id="o${o.i}-boca" cx="0" cy="96" rx="30" ry="4" fill="#3B2A05"/>
           </g></g></g></g></g></g>`;
+      }
+      case "removiva": {
+        // máquina de remo que habla (o.x = el reposapiés, o.y = suelo, o.s = escala, o.face = 1 mira a la derecha): el raíl,
+        // el asiento (o{i}-asiento, que va debajo de la cadera de o.quien mientras «rema»; si no, en o.asiento), el reposapiés
+        // y el volante con la cara (su centro, 260 por delante del reposapiés). La cadena sale del volante hasta el puño, que va entre las manos de quien tira (o.tira:
+        // [desde, hasta, quién]). Los pies de quien rema van a [o.x, o.y - 150 × s] y la cadera, a o.y - 198 × s (y del
+        // actor = o.y + 54 × s)
+        const c = o.color || "#22A06B", s = o.s || 1, fc = o.face || 1;
+        const rejilla = [0, 30, 60, 90, 120, 150].map((a) => `<rect x="-96" y="-6" width="192" height="12" rx="6" fill="#2A2F37" transform="rotate(${a})"/>`).join("");
+        return `<g id="o${o.i}" opacity="0"><g id="o${o.i}-mov"><g transform="translate(${o.x} ${o.y}) scale(${s * fc} ${s})">
+          <ellipse cx="-200" cy="0" rx="440" ry="14" fill="#000" opacity="0.25"/>
+          <rect x="-606" y="-16" width="112" height="16" rx="8" fill="#22262D"/><rect x="-568" y="-112" width="36" height="100" fill="#3A414B"/>
+          <rect x="110" y="-16" width="300" height="16" rx="8" fill="#22262D"/>
+          <path d="M40 -116 L190 -60 M195 -16 L245 -200" stroke="#3A414B" stroke-width="30" stroke-linecap="round" fill="none"/>
+          <rect x="-584" y="-130" width="660" height="26" rx="12" fill="#3A414B"/><rect x="-572" y="-127" width="636" height="6" rx="3" fill="#fff" opacity="0.14"/>
+          <g transform="translate(26 -150) rotate(-18)"><rect x="-8" y="-74" width="28" height="128" rx="10" fill="#111317"/><rect x="-26" y="-26" width="40" height="20" rx="7" fill="${c}"/></g>
+          <g transform="translate(260 -236)"><circle r="112" fill="#1B1F25" stroke="${c}" stroke-width="12"/><g id="o${o.i}-rueda">${rejilla}</g><circle r="86" fill="${c}"/><circle r="86" fill="#000" opacity="0.12"/><circle cx="-24" cy="-30" r="56" fill="#fff" opacity="0.10"/><circle cx="-95" cy="0" r="12" fill="#111317"/></g>
+          <g transform="translate(272 -268) scale(0.68 0.68) scale(${fc} 1)"><g id="o${o.i}-pad">
+            <circle cx="-70" cy="44" r="26" fill="#fff"/><circle cx="70" cy="44" r="26" fill="#fff"/>
+            <circle id="o${o.i}-pL" cx="-70" cy="46" r="12" fill="#111317"/><circle id="o${o.i}-pR" cx="70" cy="46" r="12" fill="#111317"/>
+            <rect id="o${o.i}-pa" x="-100" y="16" width="200" height="0" fill="${c}"/>
+            <rect id="o${o.i}-cejaL" x="-96" y="2" width="52" height="11" rx="5" fill="#111317"/><rect id="o${o.i}-cejaR" x="44" y="2" width="52" height="11" rx="5" fill="#111317"/>
+            <ellipse id="o${o.i}-boca" cx="0" cy="94" rx="30" ry="4" fill="#0B2A1C"/>
+          </g></g>
+          <g id="o${o.i}-asiento" transform="translate(${o.asiento ?? -230} 0)"><circle cx="-36" cy="-122" r="10" fill="#9AA3AD"/><circle cx="36" cy="-122" r="10" fill="#9AA3AD"/><rect x="-50" y="-140" width="100" height="14" rx="5" fill="#22262D"/><rect x="-66" y="-164" width="132" height="32" rx="14" fill="#111317"/><rect x="-56" y="-160" width="112" height="7" rx="3" fill="#fff" opacity="0.12"/></g>
+        </g></g>
+          <path id="o${o.i}-cable" d="M0 0" stroke="#9AA3AD" stroke-width="${f2(7 * s)}" stroke-dasharray="${f2(8 * s)} ${f2(4 * s)}" fill="none"/>
+          <g id="o${o.i}-agarre"><rect x="${f2(-40 * s)}" y="${f2(-10 * s)}" width="${f2(80 * s)}" height="${f2(20 * s)}" rx="${f2(10 * s)}" fill="#111317"/><rect x="${f2(-12 * s)}" y="${f2(-7 * s)}" width="${f2(24 * s)}" height="${f2(14 * s)}" rx="${f2(4 * s)}" fill="#9AA3AD"/></g></g>`;
       }
       case "poleaviva": {
         // máquina de poleas que habla (o.x = centro de la pila de discos, el suelo en 1800, o.s = escala). La cara va en los

@@ -1,0 +1,255 @@
+{
+  "duracion": 24,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.12,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -14,
+      "que": "la máquina",
+      "dur": null
+    },
+    {
+      "t": 2.01,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 6.99,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 8.52,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 10.788,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 15.605,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 2.31,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -19,
+      "que": "se sienta",
+      "dur": null
+    },
+    {
+      "t": 3.135,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -17,
+      "que": "piernas quietas",
+      "dur": null
+    },
+    {
+      "t": 3.91,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -22,
+      "que": "tirón con los brazos",
+      "dur": null
+    },
+    {
+      "t": 4.42,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -22,
+      "que": "tirón con los brazos",
+      "dur": null
+    },
+    {
+      "t": 4.92,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -22,
+      "que": "tirón con los brazos",
+      "dur": null
+    },
+    {
+      "t": 5.292,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -22,
+      "que": "tirón con los brazos",
+      "dur": null
+    },
+    {
+      "t": 5.685,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -22,
+      "que": "tirón con los brazos",
+      "dur": null
+    },
+    {
+      "t": 6.082,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -22,
+      "que": "tirón con los brazos",
+      "dur": null
+    },
+    {
+      "t": 6.475,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -22,
+      "que": "tirón con los brazos",
+      "dur": null
+    },
+    {
+      "t": 7.14,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -20,
+      "que": "suelta el puño",
+      "dur": null
+    },
+    {
+      "t": 9.232,
+      "archivo": "assets/sfx/crujido.mp3",
+      "db": -17,
+      "que": "¡no estoy rota!",
+      "dur": null
+    },
+    {
+      "t": 9.564,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -15,
+      "que": "¡usa las piernas!",
+      "dur": null
+    },
+    {
+      "t": 12.06,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -18,
+      "que": "piernas",
+      "dur": null
+    },
+    {
+      "t": 13.28,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -19,
+      "que": "espalda",
+      "dur": null
+    },
+    {
+      "t": 14.163,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -19,
+      "que": "brazos",
+      "dur": null
+    },
+    {
+      "t": 15.605,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "¡eso es remar!",
+      "dur": null
+    },
+    {
+      "t": 16.835,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 17.43,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 18.285,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 19.31,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 20.157,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 22.96,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 23.11,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "pov": 0.12,
+    "remo": 1.448,
+    "se": 2.01,
+    "sienta": 2.09,
+    "piernas1": 2.77,
+    "quietas": 3.135,
+    "y1": 3.597,
+    "tirar": 3.81,
+    "solo1": 4.07,
+    "brazos1": 4.92,
+    "uno2": 5.292,
+    "dos1": 5.685,
+    "uno3": 6.082,
+    "dos2": 6.475,
+    "esta": 6.99,
+    "va": 8.023,
+    "que": 8.52,
+    "rota": 9.232,
+    "usa": 9.564,
+    "piernas2": 9.985,
+    "luego": 10.788,
+    "viene": 11.096,
+    "otra": 11.478,
+    "empuja": 12.06,
+    "se2": 13.28,
+    "echa": 13.526,
+    "atras": 13.75,
+    "y2": 14.163,
+    "tira": 14.32,
+    "eso": 15.605,
+    "remar": 16.133,
+    "consejo": 16.835,
+    "primero": 17.43,
+    "luego2": 18.285,
+    "espalda": 18.603,
+    "final": 19.31,
+    "tu": 20.457,
+    "comenta": 22.86,
+    "fin": 23.455
+  }
+}
