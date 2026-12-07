@@ -1,0 +1,314 @@
+[
+ {
+  "text": "¿Y",
+  "start": 0.12,
+  "end": 0.18,
+  "frase": 1
+ },
+ {
+  "text": "si",
+  "start": 0.19,
+  "end": 0.373,
+  "frase": 1
+ },
+ {
+  "text": "un",
+  "start": 0.383,
+  "end": 0.477,
+  "frase": 1
+ },
+ {
+  "text": "día",
+  "start": 0.487,
+  "end": 0.61,
+  "frase": 1
+ },
+ {
+  "text": "se",
+  "start": 0.62,
+  "end": 0.785,
+  "frase": 1
+ },
+ {
+  "text": "me",
+  "start": 0.795,
+  "end": 1.0,
+  "frase": 1
+ },
+ {
+  "text": "olvida?",
+  "start": 1.01,
+  "end": 1.49,
+  "frase": 1
+ },
+ {
+  "text": "¡Tranquilo,",
+  "start": 1.5,
+  "end": 2.017,
+  "frase": 1
+ },
+ {
+  "text": "no",
+  "start": 2.027,
+  "end": 2.16,
+  "frase": 1
+ },
+ {
+  "text": "pasa",
+  "start": 2.17,
+  "end": 2.446,
+  "frase": 1
+ },
+ {
+  "text": "nada!",
+  "start": 2.456,
+  "end": 2.82,
+  "frase": 1
+ },
+ {
+  "text": "Al",
+  "start": 3.06,
+  "end": 3.174,
+  "frase": 2
+ },
+ {
+  "text": "día",
+  "start": 3.184,
+  "end": 3.35,
+  "frase": 2
+ },
+ {
+  "text": "siguiente…",
+  "start": 3.36,
+  "end": 4.05,
+  "frase": 2
+ },
+ {
+  "text": "tus",
+  "start": 4.06,
+  "end": 4.241,
+  "frase": 2
+ },
+ {
+  "text": "tres",
+  "start": 4.251,
+  "end": 4.448,
+  "frase": 2
+ },
+ {
+  "text": "gramos,",
+  "start": 4.458,
+  "end": 4.95,
+  "frase": 2
+ },
+ {
+  "text": "como",
+  "start": 4.96,
+  "end": 5.15,
+  "frase": 2
+ },
+ {
+  "text": "siempre.",
+  "start": 5.16,
+  "end": 5.653,
+  "frase": 2
+ },
+ {
+  "text": "¿Y",
+  "start": 5.893,
+  "end": 5.973,
+  "frase": 3
+ },
+ {
+  "text": "me",
+  "start": 5.983,
+  "end": 6.19,
+  "frase": 3
+ },
+ {
+  "text": "tomo",
+  "start": 6.2,
+  "end": 6.509,
+  "frase": 3
+ },
+ {
+  "text": "el",
+  "start": 6.519,
+  "end": 6.65,
+  "frase": 3
+ },
+ {
+  "text": "doble",
+  "start": 6.66,
+  "end": 7.0,
+  "frase": 3
+ },
+ {
+  "text": "para",
+  "start": 7.01,
+  "end": 7.19,
+  "frase": 3
+ },
+ {
+  "text": "compensar?",
+  "start": 7.2,
+  "end": 7.823,
+  "frase": 3
+ },
+ {
+  "text": "¡Eh,",
+  "start": 8.063,
+  "end": 8.299,
+  "frase": 4
+ },
+ {
+  "text": "eh,",
+  "start": 8.309,
+  "end": 8.545,
+  "frase": 4
+ },
+ {
+  "text": "eh!",
+  "start": 8.555,
+  "end": 8.615,
+  "frase": 4
+ },
+ {
+  "text": "Nada",
+  "start": 8.625,
+  "end": 8.824,
+  "frase": 4
+ },
+ {
+  "text": "de",
+  "start": 8.834,
+  "end": 8.928,
+  "frase": 4
+ },
+ {
+  "text": "doble.",
+  "start": 8.938,
+  "end": 9.247,
+  "frase": 4
+ },
+ {
+  "text": "Lo",
+  "start": 9.487,
+  "end": 9.57,
+  "frase": 5
+ },
+ {
+  "text": "que",
+  "start": 9.58,
+  "end": 9.73,
+  "frase": 5
+ },
+ {
+  "text": "cuenta:",
+  "start": 9.74,
+  "end": 10.23,
+  "frase": 5
+ },
+ {
+  "text": "tres",
+  "start": 10.24,
+  "end": 10.463,
+  "frase": 5
+ },
+ {
+  "text": "gramos",
+  "start": 10.473,
+  "end": 10.843,
+  "frase": 5
+ },
+ {
+  "text": "al",
+  "start": 10.853,
+  "end": 11.015,
+  "frase": 5
+ },
+ {
+  "text": "día…",
+  "start": 11.025,
+  "end": 11.33,
+  "frase": 5
+ },
+ {
+  "text": "todos",
+  "start": 11.34,
+  "end": 11.608,
+  "frase": 5
+ },
+ {
+  "text": "los",
+  "start": 11.618,
+  "end": 11.805,
+  "frase": 5
+ },
+ {
+  "text": "días.",
+  "start": 11.815,
+  "end": 12.226,
+  "frase": 5
+ },
+ {
+  "text": "Y",
+  "start": 12.236,
+  "end": 12.55,
+  "frase": 5
+ },
+ {
+  "text": "un",
+  "start": 12.56,
+  "end": 12.62,
+  "frase": 5
+ },
+ {
+  "text": "truco:",
+  "start": 12.63,
+  "end": 13.067,
+  "frase": 5
+ },
+ {
+  "text": "déjame",
+  "start": 13.077,
+  "end": 13.537,
+  "frase": 5
+ },
+ {
+  "text": "a",
+  "start": 13.547,
+  "end": 13.607,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 13.617,
+  "end": 13.732,
+  "frase": 5
+ },
+ {
+  "text": "vista.",
+  "start": 13.742,
+  "end": 14.147,
+  "frase": 5
+ },
+ {
+  "text": "¿Otra",
+  "start": 14.387,
+  "end": 14.668,
+  "frase": 6
+ },
+ {
+  "text": "duda?",
+  "start": 14.678,
+  "end": 15.0,
+  "frase": 6
+ },
+ {
+  "text": "Comenta.",
+  "start": 15.01,
+  "end": 15.615,
+  "frase": 6
+ }
+]

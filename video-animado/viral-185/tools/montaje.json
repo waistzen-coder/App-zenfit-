@@ -1,0 +1,41 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Y si un día se me olvida? ¡Tranquilo, no pasa nada!",
+   "inicio": 0.12,
+   "fin": 2.82
+  },
+  {
+   "n": 2,
+   "texto": "Al día siguiente… tus tres gramos, como siempre.",
+   "inicio": 3.06,
+   "fin": 5.653
+  },
+  {
+   "n": 3,
+   "texto": "¿Y me tomo el doble para compensar?",
+   "inicio": 5.893,
+   "fin": 7.823
+  },
+  {
+   "n": 4,
+   "texto": "¡Eh, eh, eh! Nada de doble.",
+   "inicio": 8.063,
+   "fin": 9.247
+  },
+  {
+   "n": 5,
+   "texto": "Lo que cuenta: tres gramos al día… todos los días. Y un truco: déjame a la vista.",
+   "inicio": 9.487,
+   "fin": 14.147
+  },
+  {
+   "n": 6,
+   "texto": "¿Otra duda? Comenta.",
+   "inicio": 14.387,
+   "fin": 15.615
+  }
+ ],
+ "duracion": 16.165
+}
