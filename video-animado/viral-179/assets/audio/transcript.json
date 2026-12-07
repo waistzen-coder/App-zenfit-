@@ -1,0 +1,332 @@
+[
+ {
+  "text": "Expectativa",
+  "start": 0.12,
+  "end": 1.004,
+  "frase": 1
+ },
+ {
+  "text": "vs",
+  "start": 1.014,
+  "end": 1.155,
+  "frase": 1
+ },
+ {
+  "text": "realidad:",
+  "start": 1.165,
+  "end": 1.942,
+  "frase": 1
+ },
+ {
+  "text": "hacer",
+  "start": 1.952,
+  "end": 2.24,
+  "frase": 1
+ },
+ {
+  "text": "fondos",
+  "start": 2.25,
+  "end": 2.707,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 2.717,
+  "end": 2.819,
+  "frase": 1
+ },
+ {
+  "text": "una",
+  "start": 2.829,
+  "end": 2.97,
+  "frase": 1
+ },
+ {
+  "text": "silla.",
+  "start": 2.98,
+  "end": 3.46,
+  "frase": 1
+ },
+ {
+  "text": "Expectativa:",
+  "start": 3.7,
+  "end": 4.506,
+  "frase": 2
+ },
+ {
+  "text": "manos",
+  "start": 4.516,
+  "end": 4.804,
+  "frase": 2
+ },
+ {
+  "text": "en",
+  "start": 4.814,
+  "end": 4.905,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 4.915,
+  "end": 4.98,
+  "frase": 2
+ },
+ {
+  "text": "silla…",
+  "start": 4.99,
+  "end": 5.443,
+  "frase": 2
+ },
+ {
+  "text": "bajo",
+  "start": 5.453,
+  "end": 5.763,
+  "frase": 2
+ },
+ {
+  "text": "despacio…",
+  "start": 5.773,
+  "end": 6.417,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 6.427,
+  "end": 6.487,
+  "frase": 2
+ },
+ {
+  "text": "subo.",
+  "start": 6.497,
+  "end": 6.825,
+  "frase": 2
+ },
+ {
+  "text": "¡Uno,",
+  "start": 6.835,
+  "end": 7.219,
+  "frase": 2
+ },
+ {
+  "text": "dos,",
+  "start": 7.229,
+  "end": 7.579,
+  "frase": 2
+ },
+ {
+  "text": "tres!",
+  "start": 7.589,
+  "end": 7.86,
+  "frase": 2
+ },
+ {
+  "text": "Realidad:",
+  "start": 8.1,
+  "end": 8.736,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 8.746,
+  "end": 8.83,
+  "frase": 3
+ },
+ {
+  "text": "silla",
+  "start": 8.84,
+  "end": 9.21,
+  "frase": 3
+ },
+ {
+  "text": "tenía",
+  "start": 9.22,
+  "end": 9.556,
+  "frase": 3
+ },
+ {
+  "text": "ruedas.",
+  "start": 9.566,
+  "end": 10.05,
+  "frase": 3
+ },
+ {
+  "text": "Expectativa:",
+  "start": 10.29,
+  "end": 11.2,
+  "frase": 4
+ },
+ {
+  "text": "veinte",
+  "start": 11.21,
+  "end": 11.58,
+  "frase": 4
+ },
+ {
+  "text": "fondos",
+  "start": 11.59,
+  "end": 12.0,
+  "frase": 4
+ },
+ {
+  "text": "seguidos.",
+  "start": 12.01,
+  "end": 12.499,
+  "frase": 4
+ },
+ {
+  "text": "Realidad:",
+  "start": 12.739,
+  "end": 13.391,
+  "frase": 5
+ },
+ {
+  "text": "al",
+  "start": 13.401,
+  "end": 13.55,
+  "frase": 5
+ },
+ {
+  "text": "tercero…",
+  "start": 13.56,
+  "end": 14.025,
+  "frase": 5
+ },
+ {
+  "text": "me",
+  "start": 14.035,
+  "end": 14.22,
+  "frase": 5
+ },
+ {
+  "text": "quedo",
+  "start": 14.23,
+  "end": 14.45,
+  "frase": 5
+ },
+ {
+  "text": "sentada",
+  "start": 14.46,
+  "end": 14.925,
+  "frase": 5
+ },
+ {
+  "text": "en",
+  "start": 14.935,
+  "end": 15.021,
+  "frase": 5
+ },
+ {
+  "text": "el",
+  "start": 15.031,
+  "end": 15.091,
+  "frase": 5
+ },
+ {
+  "text": "suelo.",
+  "start": 15.101,
+  "end": 15.539,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 15.779,
+  "end": 16.389,
+  "frase": 6
+ },
+ {
+  "text": "una",
+  "start": 16.399,
+  "end": 16.54,
+  "frase": 6
+ },
+ {
+  "text": "silla",
+  "start": 16.55,
+  "end": 16.9,
+  "frase": 6
+ },
+ {
+  "text": "fija,",
+  "start": 16.91,
+  "end": 17.53,
+  "frase": 6
+ },
+ {
+  "text": "que",
+  "start": 17.54,
+  "end": 17.6,
+  "frase": 6
+ },
+ {
+  "text": "no",
+  "start": 17.61,
+  "end": 17.76,
+  "frase": 6
+ },
+ {
+  "text": "se",
+  "start": 17.77,
+  "end": 17.918,
+  "frase": 6
+ },
+ {
+  "text": "mueva…",
+  "start": 17.928,
+  "end": 18.275,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 18.285,
+  "end": 18.345,
+  "frase": 6
+ },
+ {
+  "text": "baja",
+  "start": 18.355,
+  "end": 18.589,
+  "frase": 6
+ },
+ {
+  "text": "despacio,",
+  "start": 18.599,
+  "end": 19.33,
+  "frase": 6
+ },
+ {
+  "text": "sin",
+  "start": 19.34,
+  "end": 19.48,
+  "frase": 6
+ },
+ {
+  "text": "forzar.",
+  "start": 19.49,
+  "end": 19.839,
+  "frase": 6
+ },
+ {
+  "text": "¿Cuántos",
+  "start": 20.079,
+  "end": 20.447,
+  "frase": 7
+ },
+ {
+  "text": "haces",
+  "start": 20.457,
+  "end": 20.789,
+  "frase": 7
+ },
+ {
+  "text": "tú?",
+  "start": 20.799,
+  "end": 20.99,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 21.0,
+  "end": 21.617,
+  "frase": 7
+ }
+]

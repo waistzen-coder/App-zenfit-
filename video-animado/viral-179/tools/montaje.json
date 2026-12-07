@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Expectativa vs realidad: hacer fondos en una silla.",
+   "inicio": 0.12,
+   "fin": 3.46
+  },
+  {
+   "n": 2,
+   "texto": "Expectativa: manos en la silla… bajo despacio… y subo. ¡Uno, dos, tres!",
+   "inicio": 3.7,
+   "fin": 7.86
+  },
+  {
+   "n": 3,
+   "texto": "Realidad: la silla tenía ruedas.",
+   "inicio": 8.1,
+   "fin": 10.05
+  },
+  {
+   "n": 4,
+   "texto": "Expectativa: veinte fondos seguidos.",
+   "inicio": 10.29,
+   "fin": 12.499
+  },
+  {
+   "n": 5,
+   "texto": "Realidad: al tercero… me quedo sentada en el suelo.",
+   "inicio": 12.739,
+   "fin": 15.539
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: una silla fija, que no se mueva… y baja despacio, sin forzar.",
+   "inicio": 15.779,
+   "fin": 19.839
+  },
+  {
+   "n": 7,
+   "texto": "¿Cuántos haces tú? Comenta.",
+   "inicio": 20.079,
+   "fin": 21.617
+  }
+ ],
+ "duracion": 22.167
+}

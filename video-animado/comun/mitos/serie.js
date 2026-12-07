@@ -651,6 +651,12 @@
             setOp(el, Math.sin(Math.PI * u));
           });
         }
+      } else if (o.tipo === "polvareda") {
+        // la nube de tiza: crece desde un 30 % y se desvanece con «nivel»
+        const n = Kd(t, o.nivelK || [], 0);
+        setOp(g.root, t >= o.t0 && t < o.t1 ? Math.min(1, n * 1.6) * (o.opacidad ?? 0.96) : 0);
+        const k = 0.3 + 0.7 * Math.min(1, n);
+        if (g.in) g.in.setAttribute("transform", `translate(${o.x} ${o.y}) rotate(${f2(Math.sin(t * 1.3) * 3)}) scale(${f2(k)}) translate(${-o.x} ${-o.y})`);
       } else if (o.tipo === "oscuro") {
         setOp(g.root, Kd(t, o.nivelK || [], 0));
       } else if (o.tipo === "ventana") {
