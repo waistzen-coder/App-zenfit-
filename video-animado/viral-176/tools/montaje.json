@@ -1,0 +1,41 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym, número treinta y seis: el que no se quita el cinturón ni para beber agua.",
+   "inicio": 0.12,
+   "fin": 5.88
+  },
+  {
+   "n": 2,
+   "texto": "Observen al ejemplar. Se aprieta el cinturón… para beber agua… para mirar el móvil… y hasta para atarse las zapatillas.",
+   "inicio": 6.12,
+   "fin": 13.04
+  },
+  {
+   "n": 3,
+   "texto": "¿Vas a levantar algo?",
+   "inicio": 13.28,
+   "fin": 14.659
+  },
+  {
+   "n": 4,
+   "texto": "¡Voy a beber agua!",
+   "inicio": 14.899,
+   "fin": 16.019
+  },
+  {
+   "n": 5,
+   "texto": "Consejo: el cinturón, solo para las series más pesadas… y entre serie y serie, quítatelo.",
+   "inicio": 16.259,
+   "fin": 21.499
+  },
+  {
+   "n": 6,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 21.739,
+   "fin": 23.669
+  }
+ ],
+ "duracion": 24.219
+}

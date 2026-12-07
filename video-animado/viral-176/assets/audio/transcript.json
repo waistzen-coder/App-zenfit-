@@ -1,0 +1,404 @@
+[
+ {
+  "text": "Tipos",
+  "start": 0.12,
+  "end": 0.454,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.464,
+  "end": 0.578,
+  "frase": 1
+ },
+ {
+  "text": "gente",
+  "start": 0.588,
+  "end": 0.911,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 0.921,
+  "end": 1.115,
+  "frase": 1
+ },
+ {
+  "text": "gym,",
+  "start": 1.125,
+  "end": 1.584,
+  "frase": 1
+ },
+ {
+  "text": "número",
+  "start": 1.594,
+  "end": 2.04,
+  "frase": 1
+ },
+ {
+  "text": "treinta",
+  "start": 2.05,
+  "end": 2.515,
+  "frase": 1
+ },
+ {
+  "text": "y",
+  "start": 2.525,
+  "end": 2.585,
+  "frase": 1
+ },
+ {
+  "text": "seis:",
+  "start": 2.595,
+  "end": 3.3,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 3.31,
+  "end": 3.45,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 3.46,
+  "end": 3.573,
+  "frase": 1
+ },
+ {
+  "text": "no",
+  "start": 3.583,
+  "end": 3.72,
+  "frase": 1
+ },
+ {
+  "text": "se",
+  "start": 3.73,
+  "end": 3.93,
+  "frase": 1
+ },
+ {
+  "text": "quita",
+  "start": 3.94,
+  "end": 4.12,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 4.13,
+  "end": 4.25,
+  "frase": 1
+ },
+ {
+  "text": "cinturón",
+  "start": 4.26,
+  "end": 4.823,
+  "frase": 1
+ },
+ {
+  "text": "ni",
+  "start": 4.833,
+  "end": 5.03,
+  "frase": 1
+ },
+ {
+  "text": "para",
+  "start": 5.04,
+  "end": 5.24,
+  "frase": 1
+ },
+ {
+  "text": "beber",
+  "start": 5.25,
+  "end": 5.527,
+  "frase": 1
+ },
+ {
+  "text": "agua.",
+  "start": 5.537,
+  "end": 5.88,
+  "frase": 1
+ },
+ {
+  "text": "Observen",
+  "start": 6.12,
+  "end": 6.623,
+  "frase": 2
+ },
+ {
+  "text": "al",
+  "start": 6.633,
+  "end": 6.751,
+  "frase": 2
+ },
+ {
+  "text": "ejemplar.",
+  "start": 6.761,
+  "end": 7.292,
+  "frase": 2
+ },
+ {
+  "text": "Se",
+  "start": 7.302,
+  "end": 7.74,
+  "frase": 2
+ },
+ {
+  "text": "aprieta",
+  "start": 7.75,
+  "end": 8.24,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 8.25,
+  "end": 8.38,
+  "frase": 2
+ },
+ {
+  "text": "cinturón…",
+  "start": 8.39,
+  "end": 9.07,
+  "frase": 2
+ },
+ {
+  "text": "para",
+  "start": 9.08,
+  "end": 9.304,
+  "frase": 2
+ },
+ {
+  "text": "beber",
+  "start": 9.314,
+  "end": 9.616,
+  "frase": 2
+ },
+ {
+  "text": "agua…",
+  "start": 9.626,
+  "end": 9.97,
+  "frase": 2
+ },
+ {
+  "text": "para",
+  "start": 9.98,
+  "end": 10.185,
+  "frase": 2
+ },
+ {
+  "text": "mirar",
+  "start": 10.195,
+  "end": 10.474,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 10.484,
+  "end": 10.619,
+  "frase": 2
+ },
+ {
+  "text": "móvil…",
+  "start": 10.629,
+  "end": 10.962,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 10.972,
+  "end": 11.15,
+  "frase": 2
+ },
+ {
+  "text": "hasta",
+  "start": 11.16,
+  "end": 11.4,
+  "frase": 2
+ },
+ {
+  "text": "para",
+  "start": 11.41,
+  "end": 11.662,
+  "frase": 2
+ },
+ {
+  "text": "atarse",
+  "start": 11.672,
+  "end": 12.078,
+  "frase": 2
+ },
+ {
+  "text": "las",
+  "start": 12.088,
+  "end": 12.265,
+  "frase": 2
+ },
+ {
+  "text": "zapatillas.",
+  "start": 12.275,
+  "end": 13.04,
+  "frase": 2
+ },
+ {
+  "text": "¿Vas",
+  "start": 13.28,
+  "end": 13.551,
+  "frase": 3
+ },
+ {
+  "text": "a",
+  "start": 13.561,
+  "end": 13.644,
+  "frase": 3
+ },
+ {
+  "text": "levantar",
+  "start": 13.654,
+  "end": 14.252,
+  "frase": 3
+ },
+ {
+  "text": "algo?",
+  "start": 14.262,
+  "end": 14.659,
+  "frase": 3
+ },
+ {
+  "text": "¡Voy",
+  "start": 14.899,
+  "end": 15.212,
+  "frase": 4
+ },
+ {
+  "text": "a",
+  "start": 15.222,
+  "end": 15.299,
+  "frase": 4
+ },
+ {
+  "text": "beber",
+  "start": 15.309,
+  "end": 15.622,
+  "frase": 4
+ },
+ {
+  "text": "agua!",
+  "start": 15.632,
+  "end": 16.019,
+  "frase": 4
+ },
+ {
+  "text": "Consejo:",
+  "start": 16.259,
+  "end": 16.888,
+  "frase": 5
+ },
+ {
+  "text": "el",
+  "start": 16.898,
+  "end": 16.99,
+  "frase": 5
+ },
+ {
+  "text": "cinturón,",
+  "start": 17.0,
+  "end": 17.67,
+  "frase": 5
+ },
+ {
+  "text": "solo",
+  "start": 17.68,
+  "end": 18.05,
+  "frase": 5
+ },
+ {
+  "text": "para",
+  "start": 18.06,
+  "end": 18.224,
+  "frase": 5
+ },
+ {
+  "text": "las",
+  "start": 18.234,
+  "end": 18.399,
+  "frase": 5
+ },
+ {
+  "text": "series",
+  "start": 18.409,
+  "end": 18.732,
+  "frase": 5
+ },
+ {
+  "text": "más",
+  "start": 18.742,
+  "end": 18.916,
+  "frase": 5
+ },
+ {
+  "text": "pesadas…",
+  "start": 18.926,
+  "end": 19.505,
+  "frase": 5
+ },
+ {
+  "text": "y",
+  "start": 19.515,
+  "end": 19.65,
+  "frase": 5
+ },
+ {
+  "text": "entre",
+  "start": 19.66,
+  "end": 19.98,
+  "frase": 5
+ },
+ {
+  "text": "serie",
+  "start": 19.99,
+  "end": 20.387,
+  "frase": 5
+ },
+ {
+  "text": "y",
+  "start": 20.397,
+  "end": 20.457,
+  "frase": 5
+ },
+ {
+  "text": "serie,",
+  "start": 20.467,
+  "end": 20.9,
+  "frase": 5
+ },
+ {
+  "text": "quítatelo.",
+  "start": 20.91,
+  "end": 21.499,
+  "frase": 5
+ },
+ {
+  "text": "¿Conoces",
+  "start": 21.739,
+  "end": 22.235,
+  "frase": 6
+ },
+ {
+  "text": "a",
+  "start": 22.245,
+  "end": 22.405,
+  "frase": 6
+ },
+ {
+  "text": "alguno?",
+  "start": 22.415,
+  "end": 22.9,
+  "frase": 6
+ },
+ {
+  "text": "Etiquétalo.",
+  "start": 22.91,
+  "end": 23.669,
+  "frase": 6
+ }
+]
