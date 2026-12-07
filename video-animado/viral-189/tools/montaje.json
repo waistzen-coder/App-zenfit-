@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Expectativa vs realidad: hacer la plancha lateral.",
+   "inicio": 0.12,
+   "fin": 3.31
+  },
+  {
+   "n": 2,
+   "texto": "Expectativa: de lado, apoyada en el codo… el cuerpo recto… y el brazo arriba. ¡Treinta segundos!",
+   "inicio": 3.55,
+   "fin": 8.99
+  },
+  {
+   "n": 3,
+   "texto": "Realidad: a los cinco segundos… la cadera se cae sola. ¡Plof!",
+   "inicio": 9.23,
+   "fin": 12.42
+  },
+  {
+   "n": 4,
+   "texto": "Expectativa: cambio de lado, como si nada.",
+   "inicio": 12.66,
+   "fin": 15.08
+  },
+  {
+   "n": 5,
+   "texto": "Realidad: al otro lado… tiemblo como un flan.",
+   "inicio": 15.32,
+   "fin": 17.79
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: el codo debajo del hombro… y si cuesta, apoya las rodillas.",
+   "inicio": 18.03,
+   "fin": 21.988
+  },
+  {
+   "n": 7,
+   "texto": "¿Tú aguantas o te caes? Comenta.",
+   "inicio": 22.228,
+   "fin": 24.213
+  }
+ ],
+ "duracion": 24.763
+}

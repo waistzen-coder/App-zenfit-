@@ -1,0 +1,41 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Y de noche, también? ¡Claro que sí!",
+   "inicio": 0.12,
+   "fin": 2.02
+  },
+  {
+   "n": 2,
+   "texto": "Por la mañana… por la tarde… o por la noche: la hora la eliges tú.",
+   "inicio": 2.26,
+   "fin": 5.77
+  },
+  {
+   "n": 3,
+   "texto": "¿Y a las tres de la mañana?",
+   "inicio": 6.01,
+   "fin": 7.4
+  },
+  {
+   "n": 4,
+   "texto": "¡Eh! A esa hora… se duerme.",
+   "inicio": 7.64,
+   "fin": 9.12
+  },
+  {
+   "n": 5,
+   "texto": "Lo que cuenta: tres gramos al día… todos los días. Y un truco: tómala siempre a la misma hora.",
+   "inicio": 9.36,
+   "fin": 14.491
+  },
+  {
+   "n": 6,
+   "texto": "¿Otra duda? Comenta.",
+   "inicio": 14.731,
+   "fin": 15.959
+  }
+ ],
+ "duracion": 16.509
+}

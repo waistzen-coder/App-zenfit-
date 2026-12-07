@@ -1,0 +1,404 @@
+[
+ {
+  "text": "Expectativa",
+  "start": 0.12,
+  "end": 1.028,
+  "frase": 1
+ },
+ {
+  "text": "vs",
+  "start": 1.038,
+  "end": 1.185,
+  "frase": 1
+ },
+ {
+  "text": "realidad:",
+  "start": 1.195,
+  "end": 1.976,
+  "frase": 1
+ },
+ {
+  "text": "hacer",
+  "start": 1.986,
+  "end": 2.272,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 2.282,
+  "end": 2.46,
+  "frase": 1
+ },
+ {
+  "text": "plancha",
+  "start": 2.47,
+  "end": 2.768,
+  "frase": 1
+ },
+ {
+  "text": "lateral.",
+  "start": 2.778,
+  "end": 3.31,
+  "frase": 1
+ },
+ {
+  "text": "Expectativa:",
+  "start": 3.55,
+  "end": 4.344,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 4.354,
+  "end": 4.453,
+  "frase": 2
+ },
+ {
+  "text": "lado,",
+  "start": 4.463,
+  "end": 5.0,
+  "frase": 2
+ },
+ {
+  "text": "apoyada",
+  "start": 5.01,
+  "end": 5.384,
+  "frase": 2
+ },
+ {
+  "text": "en",
+  "start": 5.394,
+  "end": 5.508,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 5.518,
+  "end": 5.66,
+  "frase": 2
+ },
+ {
+  "text": "codo…",
+  "start": 5.67,
+  "end": 5.893,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 5.903,
+  "end": 6.02,
+  "frase": 2
+ },
+ {
+  "text": "cuerpo",
+  "start": 6.03,
+  "end": 6.346,
+  "frase": 2
+ },
+ {
+  "text": "recto…",
+  "start": 6.356,
+  "end": 6.727,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 6.737,
+  "end": 6.859,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 6.869,
+  "end": 6.974,
+  "frase": 2
+ },
+ {
+  "text": "brazo",
+  "start": 6.984,
+  "end": 7.391,
+  "frase": 2
+ },
+ {
+  "text": "arriba.",
+  "start": 7.401,
+  "end": 8.02,
+  "frase": 2
+ },
+ {
+  "text": "¡Treinta",
+  "start": 8.03,
+  "end": 8.33,
+  "frase": 2
+ },
+ {
+  "text": "segundos!",
+  "start": 8.34,
+  "end": 8.99,
+  "frase": 2
+ },
+ {
+  "text": "Realidad:",
+  "start": 9.23,
+  "end": 9.812,
+  "frase": 3
+ },
+ {
+  "text": "a",
+  "start": 9.822,
+  "end": 9.882,
+  "frase": 3
+ },
+ {
+  "text": "los",
+  "start": 9.892,
+  "end": 10.057,
+  "frase": 3
+ },
+ {
+  "text": "cinco",
+  "start": 10.067,
+  "end": 10.29,
+  "frase": 3
+ },
+ {
+  "text": "segundos…",
+  "start": 10.3,
+  "end": 10.824,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 10.834,
+  "end": 10.94,
+  "frase": 3
+ },
+ {
+  "text": "cadera",
+  "start": 10.95,
+  "end": 11.21,
+  "frase": 3
+ },
+ {
+  "text": "se",
+  "start": 11.22,
+  "end": 11.39,
+  "frase": 3
+ },
+ {
+  "text": "cae",
+  "start": 11.4,
+  "end": 11.58,
+  "frase": 3
+ },
+ {
+  "text": "sola.",
+  "start": 11.59,
+  "end": 12.12,
+  "frase": 3
+ },
+ {
+  "text": "¡Plof!",
+  "start": 12.13,
+  "end": 12.42,
+  "frase": 3
+ },
+ {
+  "text": "Expectativa:",
+  "start": 12.66,
+  "end": 13.53,
+  "frase": 4
+ },
+ {
+  "text": "cambio",
+  "start": 13.54,
+  "end": 13.785,
+  "frase": 4
+ },
+ {
+  "text": "de",
+  "start": 13.795,
+  "end": 13.884,
+  "frase": 4
+ },
+ {
+  "text": "lado,",
+  "start": 13.894,
+  "end": 14.29,
+  "frase": 4
+ },
+ {
+  "text": "como",
+  "start": 14.3,
+  "end": 14.48,
+  "frase": 4
+ },
+ {
+  "text": "si",
+  "start": 14.49,
+  "end": 14.685,
+  "frase": 4
+ },
+ {
+  "text": "nada.",
+  "start": 14.695,
+  "end": 15.08,
+  "frase": 4
+ },
+ {
+  "text": "Realidad:",
+  "start": 15.32,
+  "end": 15.956,
+  "frase": 5
+ },
+ {
+  "text": "al",
+  "start": 15.966,
+  "end": 16.079,
+  "frase": 5
+ },
+ {
+  "text": "otro",
+  "start": 16.089,
+  "end": 16.32,
+  "frase": 5
+ },
+ {
+  "text": "lado…",
+  "start": 16.33,
+  "end": 16.63,
+  "frase": 5
+ },
+ {
+  "text": "tiemblo",
+  "start": 16.64,
+  "end": 17.05,
+  "frase": 5
+ },
+ {
+  "text": "como",
+  "start": 17.06,
+  "end": 17.342,
+  "frase": 5
+ },
+ {
+  "text": "un",
+  "start": 17.352,
+  "end": 17.465,
+  "frase": 5
+ },
+ {
+  "text": "flan.",
+  "start": 17.475,
+  "end": 17.79,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 18.03,
+  "end": 18.685,
+  "frase": 6
+ },
+ {
+  "text": "el",
+  "start": 18.695,
+  "end": 18.84,
+  "frase": 6
+ },
+ {
+  "text": "codo",
+  "start": 18.85,
+  "end": 19.076,
+  "frase": 6
+ },
+ {
+  "text": "debajo",
+  "start": 19.086,
+  "end": 19.502,
+  "frase": 6
+ },
+ {
+  "text": "del",
+  "start": 19.512,
+  "end": 19.692,
+  "frase": 6
+ },
+ {
+  "text": "hombro…",
+  "start": 19.702,
+  "end": 20.072,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 20.082,
+  "end": 20.142,
+  "frase": 6
+ },
+ {
+  "text": "si",
+  "start": 20.152,
+  "end": 20.35,
+  "frase": 6
+ },
+ {
+  "text": "cuesta,",
+  "start": 20.36,
+  "end": 20.899,
+  "frase": 6
+ },
+ {
+  "text": "apoya",
+  "start": 20.909,
+  "end": 21.219,
+  "frase": 6
+ },
+ {
+  "text": "las",
+  "start": 21.229,
+  "end": 21.43,
+  "frase": 6
+ },
+ {
+  "text": "rodillas.",
+  "start": 21.44,
+  "end": 21.988,
+  "frase": 6
+ },
+ {
+  "text": "¿Tú",
+  "start": 22.228,
+  "end": 22.407,
+  "frase": 7
+ },
+ {
+  "text": "aguantas",
+  "start": 22.417,
+  "end": 22.918,
+  "frase": 7
+ },
+ {
+  "text": "o",
+  "start": 22.928,
+  "end": 23.03,
+  "frase": 7
+ },
+ {
+  "text": "te",
+  "start": 23.04,
+  "end": 23.17,
+  "frase": 7
+ },
+ {
+  "text": "caes?",
+  "start": 23.18,
+  "end": 23.568,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 23.578,
+  "end": 24.213,
+  "frase": 7
+ }
+]

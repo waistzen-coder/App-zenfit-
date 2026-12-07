@@ -196,8 +196,8 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 186 | viral-186 | Tipos de gente del gym · Nº 38: el que entrena con capucha y no habla con nadie | tipos de gente + documental | hecho |
 | 187 | viral-187 | El Armario · cap. 37: ¡concurso de talentos! | microdrama (lo pidió la llamada del cap. 36) | hecho |
 | 188 | viral-188 | POV: eres el balón medicinal (todos te lanzan contra la pared… y nadie te coge) | objeto que habla | hecho |
-| 189 | viral-189 | Expectativa vs realidad: hacer la plancha lateral | expectativa/realidad | en curso |
-| 190 | viral-190 | La creatina responde: «¿Y de noche, también?» | responder comentarios (ejemplo del 185) | pendiente |
+| 189 | viral-189 | Expectativa vs realidad: hacer la plancha lateral | expectativa/realidad | hecho |
+| 190 | viral-190 | La creatina responde: «¿Y de noche, también?» | responder comentarios (ejemplo del 185) | en curso |
 
 ## Reglas que no cambian
 
