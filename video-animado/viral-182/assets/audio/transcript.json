@@ -1,0 +1,314 @@
+[
+ {
+  "text": "Anteriormente,",
+  "start": 0.12,
+  "end": 1.057,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 1.067,
+  "end": 1.175,
+  "frase": 1
+ },
+ {
+  "text": "El",
+  "start": 1.185,
+  "end": 1.292,
+  "frase": 1
+ },
+ {
+  "text": "Armario:",
+  "start": 1.302,
+  "end": 1.849,
+  "frase": 1
+ },
+ {
+  "text": "¡limpieza",
+  "start": 1.859,
+  "end": 2.329,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 2.339,
+  "end": 2.506,
+  "frase": 1
+ },
+ {
+  "text": "armario!",
+  "start": 2.516,
+  "end": 2.93,
+  "frase": 1
+ },
+ {
+  "text": "Hoy:",
+  "start": 3.17,
+  "end": 3.378,
+  "frase": 2
+ },
+ {
+  "text": "¡noche",
+  "start": 3.388,
+  "end": 3.579,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 3.589,
+  "end": 3.73,
+  "frase": 2
+ },
+ {
+  "text": "pelis!",
+  "start": 3.74,
+  "end": 4.137,
+  "frase": 2
+ },
+ {
+  "text": "Todos",
+  "start": 4.147,
+  "end": 4.537,
+  "frase": 2
+ },
+ {
+  "text": "abajo…",
+  "start": 4.547,
+  "end": 4.949,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 4.959,
+  "end": 5.019,
+  "frase": 2
+ },
+ {
+  "text": "luces",
+  "start": 5.029,
+  "end": 5.39,
+  "frase": 2
+ },
+ {
+  "text": "fuera.",
+  "start": 5.4,
+  "end": 5.763,
+  "frase": 2
+ },
+ {
+  "text": "¿Qué",
+  "start": 6.003,
+  "end": 6.1,
+  "frase": 3
+ },
+ {
+  "text": "ponemos?",
+  "start": 6.11,
+  "end": 6.545,
+  "frase": 3
+ },
+ {
+  "text": "¡Una",
+  "start": 6.555,
+  "end": 6.754,
+  "frase": 3
+ },
+ {
+  "text": "de",
+  "start": 6.764,
+  "end": 6.879,
+  "frase": 3
+ },
+ {
+  "text": "miedo!",
+  "start": 6.889,
+  "end": 7.283,
+  "frase": 3
+ },
+ {
+  "text": "¡Esta!",
+  "start": 7.523,
+  "end": 7.795,
+  "frase": 4
+ },
+ {
+  "text": "«La",
+  "start": 7.805,
+  "end": 7.948,
+  "frase": 4
+ },
+ {
+  "text": "noche",
+  "start": 7.958,
+  "end": 8.25,
+  "frase": 4
+ },
+ {
+  "text": "del",
+  "start": 8.26,
+  "end": 8.443,
+  "frase": 4
+ },
+ {
+  "text": "bote",
+  "start": 8.453,
+  "end": 8.705,
+  "frase": 4
+ },
+ {
+  "text": "vacío».",
+  "start": 8.715,
+  "end": 9.213,
+  "frase": 4
+ },
+ {
+  "text": "¡Aaah!",
+  "start": 9.453,
+  "end": 9.681,
+  "frase": 5
+ },
+ {
+  "text": "¡No",
+  "start": 9.691,
+  "end": 9.85,
+  "frase": 5
+ },
+ {
+  "text": "queda",
+  "start": 9.86,
+  "end": 10.027,
+  "frase": 5
+ },
+ {
+  "text": "ni",
+  "start": 10.037,
+  "end": 10.185,
+  "frase": 5
+ },
+ {
+  "text": "un",
+  "start": 10.195,
+  "end": 10.284,
+  "frase": 5
+ },
+ {
+  "text": "cacito!",
+  "start": 10.294,
+  "end": 10.808,
+  "frase": 5
+ },
+ {
+  "text": "Tranquilos…",
+  "start": 11.048,
+  "end": 11.633,
+  "frase": 6
+ },
+ {
+  "text": "a",
+  "start": 11.643,
+  "end": 11.79,
+  "frase": 6
+ },
+ {
+  "text": "tres",
+  "start": 11.8,
+  "end": 12.052,
+  "frase": 6
+ },
+ {
+  "text": "gramos",
+  "start": 12.062,
+  "end": 12.449,
+  "frase": 6
+ },
+ {
+  "text": "al",
+  "start": 12.459,
+  "end": 12.597,
+  "frase": 6
+ },
+ {
+  "text": "día,",
+  "start": 12.607,
+  "end": 13.058,
+  "frase": 6
+ },
+ {
+  "text": "yo",
+  "start": 13.068,
+  "end": 13.27,
+  "frase": 6
+ },
+ {
+  "text": "tengo",
+  "start": 13.28,
+  "end": 13.58,
+  "frase": 6
+ },
+ {
+  "text": "para",
+  "start": 13.59,
+  "end": 13.813,
+  "frase": 6
+ },
+ {
+  "text": "rato.",
+  "start": 13.823,
+  "end": 14.158,
+  "frase": 6
+ },
+ {
+  "text": "¿Qué",
+  "start": 14.398,
+  "end": 14.5,
+  "frase": 7
+ },
+ {
+  "text": "pasa",
+  "start": 14.51,
+  "end": 14.784,
+  "frase": 7
+ },
+ {
+  "text": "en",
+  "start": 14.794,
+  "end": 14.861,
+  "frase": 7
+ },
+ {
+  "text": "el",
+  "start": 14.871,
+  "end": 14.95,
+  "frase": 7
+ },
+ {
+  "text": "capítulo",
+  "start": 14.96,
+  "end": 15.49,
+  "frase": 7
+ },
+ {
+  "text": "treinta",
+  "start": 15.5,
+  "end": 15.945,
+  "frase": 7
+ },
+ {
+  "text": "y",
+  "start": 15.955,
+  "end": 16.015,
+  "frase": 7
+ },
+ {
+  "text": "siete?",
+  "start": 16.025,
+  "end": 16.53,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 16.54,
+  "end": 17.097,
+  "frase": 7
+ }
+]

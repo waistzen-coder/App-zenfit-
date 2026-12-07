@@ -465,6 +465,9 @@ export async function construir(RAIZ, EP) {
           bolAvena: `<ellipse cx="0" cy="2" rx="104" ry="9" fill="#000" opacity="0.2"/><path d="M-116 -92 Q-110 0 0 0 Q110 0 116 -92 Z" fill="#3B82F6"/><path d="M-100 -40 Q0 -20 100 -40" stroke="#1E40AF" stroke-width="8" fill="none"/><ellipse cx="0" cy="-92" rx="116" ry="22" fill="#E9D3A8" stroke="#1E40AF" stroke-width="5"/>${[[-74, -94], [-40, -100], [-6, -92], [30, -100], [66, -94], [-52, -86], [14, -86], [48, -87], [-20, -104], [84, -90]].map(([x, y], k) => `<ellipse cx="${x}" cy="${y}" rx="13" ry="7" fill="#D4B27A" stroke="#A9834A" stroke-width="3" transform="rotate(${(k * 37) % 60 - 30} ${x} ${y})"/>`).join("")}`,
           bolAvenaMonte: `<ellipse cx="0" cy="2" rx="104" ry="9" fill="#000" opacity="0.2"/><path d="M-116 -92 Q-110 0 0 0 Q110 0 116 -92 Z" fill="#3B82F6"/><path d="M-100 -40 Q0 -20 100 -40" stroke="#1E40AF" stroke-width="8" fill="none"/><ellipse cx="0" cy="-92" rx="116" ry="22" fill="#E9D3A8" stroke="#1E40AF" stroke-width="5"/><path d="M-98 -94 Q-60 -150 -20 -200 Q0 -222 20 -200 Q60 -150 98 -94 Q0 -78 -98 -94 Z" fill="#FAFAFA" stroke="#C9CED6" stroke-width="5"/><path d="M-40 -150 Q-10 -170 10 -196" stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round" opacity="0.9"/>`,
           // cubo de tiza (magnesio) en su pie, a la altura de las manos: el cubo arriba, de -292 a -196, lleno de polvo blanco
+          // tableta apaisada en su soporte (origen abajo en el centro): en la pantalla, de noche, la luna y un bote vacío
+          // (la peli de miedo del cap. 36 de El Armario)
+          tabletPeli: `<ellipse cx="0" cy="0" rx="70" ry="8" fill="#000" opacity="0.3"/><path d="M-46 0 L46 0 L16 -44 L-16 -44 Z" fill="#2A2E35"/><rect x="-172" y="-262" width="344" height="226" rx="20" fill="#111317"/><rect x="-158" y="-248" width="316" height="198" rx="8" fill="#13224A"/><circle cx="92" cy="-206" r="22" fill="#F5F0C8"/><circle cx="102" cy="-212" r="18" fill="#13224A"/><rect x="-158" y="-92" width="316" height="42" fill="#0A1128"/><rect x="-46" y="-196" width="92" height="22" rx="7" fill="#2B3B66"/><rect x="-40" y="-176" width="80" height="96" rx="14" fill="none" stroke="#A9BCE6" stroke-width="5" stroke-dasharray="10 7"/><rect x="-158" y="-248" width="316" height="60" fill="#8FB4FF" opacity="0.08"/><circle cx="0" cy="-30" r="3" fill="#2A2E35"/>`,
           cuboTiza: `<ellipse cx="0" cy="2" rx="90" ry="8" fill="#000" opacity="0.22"/><rect x="-76" y="-14" width="152" height="14" rx="7" fill="#3A414B"/><rect x="-16" y="-200" width="32" height="190" fill="#5B636D"/><path d="M-80 -292 L80 -292 L64 -196 L-64 -196 Z" fill="#1D6BFF" stroke="#1E40AF" stroke-width="6" stroke-linejoin="round"/><ellipse cx="0" cy="-292" rx="80" ry="15" fill="#F4F5F7" stroke="#1E40AF" stroke-width="5"/><rect x="-40" y="-312" width="34" height="24" rx="6" fill="#FFFFFF" stroke="#D9DDE3" stroke-width="3" transform="rotate(-12 -23 -300)"/><rect x="10" y="-308" width="28" height="20" rx="5" fill="#FFFFFF" stroke="#D9DDE3" stroke-width="3" transform="rotate(10 24 -298)"/><path d="M-60 -250 H60" stroke="#fff" stroke-width="8" opacity="0.25"/>`,
           vasoEspuma: vasoSVG(false) + `${[[-24, -30, 6], [10, -48, 5], [-6, -80, 4], [22, -96, 6], [-28, -104, 4], [4, -116, 3], [30, -60, 4], [-14, -52, 3]].map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="#fff" stroke-width="2.5" opacity="0.9"/>`).join("")}<path d="M-50 -165 Q-60 -128 -53 -106 Q-46 -96 -44 -110 L-46 -160 Z" fill="#FAFAF5" stroke="#D5DCE3" stroke-width="3"/><path d="M48 -160 Q60 -120 54 -94 Q47 -84 45 -98 L44 -160 Z" fill="#FAFAF5" stroke="#D5DCE3" stroke-width="3"/><path d="M-60 -160 Q-72 -190 -42 -198 Q-38 -228 -6 -218 Q14 -240 38 -216 Q68 -216 62 -188 Q76 -168 54 -156 Z" fill="#FAFAF5" stroke="#D5DCE3" stroke-width="4"/><circle cx="-20" cy="-200" r="7" fill="#fff"/><circle cx="18" cy="-210" r="5" fill="#fff"/>`,
           // altavoz portátil con asa (se coge como la bolsa: el asa llega a y −40; el cuerpo, de 0 a 130)
@@ -759,6 +762,26 @@ export async function construir(RAIZ, EP) {
             <rect id="o${o.i}-cejaL" x="-96" y="2" width="52" height="11" rx="5" fill="${cs}"/><rect id="o${o.i}-cejaR" x="44" y="2" width="52" height="11" rx="5" fill="${cs}"/>
             <ellipse id="o${o.i}-boca" cx="0" cy="96" rx="30" ry="4" fill="#0B0F14"/>
           </g></g>
+        </g></g></g>`;
+      }
+      case "sacovivo": {
+        // saco de boxeo que habla, colgado de una viga (o.y = el enganche; cuelga hacia abajo unos 670 × s): la viga, las
+        // cadenas, el saco rojo con sus bandas negras y la cara (la del cajón). Se balancea con rot (pivote: el enganche)
+        const c = o.color || "#C62828", cs = o.colorOscuro || "#8E1B1B";
+        return `<g id="o${o.i}" opacity="0"><rect x="${o.x - 260 * (o.s || 1)}" y="${o.y - 44 * (o.s || 1)}" width="${520 * (o.s || 1)}" height="${30 * (o.s || 1)}" rx="8" fill="#1B2028"/><g id="o${o.i}-mov"><g transform="translate(${o.x} ${o.y}) scale(${o.s || 1})">
+          <rect x="-16" y="-16" width="32" height="22" rx="6" fill="#3A414B"/>
+          ${[-46, 0, 46].map((dx) => `<line x1="0" y1="0" x2="${dx}" y2="120" stroke="#9AA3AD" stroke-width="7" stroke-linecap="round"/>`).join("")}
+          <rect x="-70" y="112" width="140" height="22" rx="8" fill="#1B2028"/>
+          <rect x="-105" y="128" width="210" height="560" rx="48" fill="${c}"/>
+          <rect x="-105" y="128" width="210" height="64" rx="30" fill="#1B2028"/><rect x="-105" y="624" width="210" height="64" rx="30" fill="#1B2028"/>
+          <rect x="-74" y="440" width="34" height="160" rx="17" fill="#fff" opacity="0.14"/>
+          <g id="o${o.i}-caraC"><g transform="translate(0 222) scale(0.9)"><g id="o${o.i}-pad">
+            <circle cx="-62" cy="44" r="26" fill="#fff"/><circle cx="62" cy="44" r="26" fill="#fff"/>
+            <circle id="o${o.i}-pL" cx="-62" cy="46" r="12" fill="#111317"/><circle id="o${o.i}-pR" cx="62" cy="46" r="12" fill="#111317"/>
+            <rect id="o${o.i}-pa" x="-92" y="16" width="184" height="0" fill="${c}"/>
+            <rect id="o${o.i}-cejaL" x="-88" y="2" width="52" height="11" rx="5" fill="${cs}"/><rect id="o${o.i}-cejaR" x="36" y="2" width="52" height="11" rx="5" fill="${cs}"/>
+            <ellipse id="o${o.i}-boca" cx="0" cy="104" rx="30" ry="4" fill="#0B0F14"/>
+          </g></g></g>
         </g></g></g>`;
       }
       case "cajonvivo": {

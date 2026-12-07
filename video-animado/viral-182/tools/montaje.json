@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Anteriormente, en El Armario: ¡limpieza de armario!",
+   "inicio": 0.12,
+   "fin": 2.93
+  },
+  {
+   "n": 2,
+   "texto": "Hoy: ¡noche de pelis! Todos abajo… y luces fuera.",
+   "inicio": 3.17,
+   "fin": 5.763
+  },
+  {
+   "n": 3,
+   "texto": "¿Qué ponemos? ¡Una de miedo!",
+   "inicio": 6.003,
+   "fin": 7.283
+  },
+  {
+   "n": 4,
+   "texto": "¡Esta! «La noche del bote vacío».",
+   "inicio": 7.523,
+   "fin": 9.213
+  },
+  {
+   "n": 5,
+   "texto": "¡Aaah! ¡No queda ni un cacito!",
+   "inicio": 9.453,
+   "fin": 10.808
+  },
+  {
+   "n": 6,
+   "texto": "Tranquilos… a tres gramos al día, yo tengo para rato.",
+   "inicio": 11.048,
+   "fin": 14.158
+  },
+  {
+   "n": 7,
+   "texto": "¿Qué pasa en el capítulo treinta y siete? Comenta.",
+   "inicio": 14.398,
+   "fin": 17.097
+  }
+ ],
+ "duracion": 17.647
+}
