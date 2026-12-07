@@ -1,0 +1,332 @@
+[
+ {
+  "text": "POV:",
+  "start": 0.12,
+  "end": 0.472,
+  "frase": 1
+ },
+ {
+  "text": "eres",
+  "start": 0.482,
+  "end": 0.714,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 0.724,
+  "end": 0.844,
+  "frase": 1
+ },
+ {
+  "text": "balón",
+  "start": 0.854,
+  "end": 1.154,
+  "frase": 1
+ },
+ {
+  "text": "medicinal",
+  "start": 1.164,
+  "end": 1.784,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 1.794,
+  "end": 1.979,
+  "frase": 1
+ },
+ {
+  "text": "gym.",
+  "start": 1.989,
+  "end": 2.27,
+  "frase": 1
+ },
+ {
+  "text": "Llega",
+  "start": 2.51,
+  "end": 2.905,
+  "frase": 2
+ },
+ {
+  "text": "uno…",
+  "start": 2.915,
+  "end": 3.118,
+  "frase": 2
+ },
+ {
+  "text": "me",
+  "start": 3.128,
+  "end": 3.3,
+  "frase": 2
+ },
+ {
+  "text": "coge…",
+  "start": 3.31,
+  "end": 3.58,
+  "frase": 2
+ },
+ {
+  "text": "sentadilla…",
+  "start": 3.59,
+  "end": 4.42,
+  "frase": 2
+ },
+ {
+  "text": "¡y",
+  "start": 4.43,
+  "end": 4.49,
+  "frase": 2
+ },
+ {
+  "text": "me",
+  "start": 4.5,
+  "end": 4.615,
+  "frase": 2
+ },
+ {
+  "text": "lanza",
+  "start": 4.625,
+  "end": 4.99,
+  "frase": 2
+ },
+ {
+  "text": "contra",
+  "start": 5.0,
+  "end": 5.268,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 5.278,
+  "end": 5.41,
+  "frase": 2
+ },
+ {
+  "text": "pared!",
+  "start": 5.42,
+  "end": 5.75,
+  "frase": 2
+ },
+ {
+  "text": "¡Pum!",
+  "start": 5.99,
+  "end": 6.18,
+  "frase": 3
+ },
+ {
+  "text": "Reboto…",
+  "start": 6.19,
+  "end": 6.61,
+  "frase": 3
+ },
+ {
+  "text": "y…",
+  "start": 6.62,
+  "end": 6.727,
+  "frase": 3
+ },
+ {
+  "text": "¿nadie",
+  "start": 6.737,
+  "end": 7.124,
+  "frase": 3
+ },
+ {
+  "text": "me",
+  "start": 7.134,
+  "end": 7.33,
+  "frase": 3
+ },
+ {
+  "text": "coge?",
+  "start": 7.34,
+  "end": 7.75,
+  "frase": 3
+ },
+ {
+  "text": "¡Uy!",
+  "start": 7.99,
+  "end": 8.25,
+  "frase": 4
+ },
+ {
+  "text": "¡Perdona!",
+  "start": 8.26,
+  "end": 8.85,
+  "frase": 4
+ },
+ {
+  "text": "Y",
+  "start": 9.09,
+  "end": 9.154,
+  "frase": 5
+ },
+ {
+  "text": "yo,",
+  "start": 9.164,
+  "end": 9.515,
+  "frase": 5
+ },
+ {
+  "text": "rodando",
+  "start": 9.525,
+  "end": 9.96,
+  "frase": 5
+ },
+ {
+  "text": "por",
+  "start": 9.97,
+  "end": 10.16,
+  "frase": 5
+ },
+ {
+  "text": "todo",
+  "start": 10.17,
+  "end": 10.505,
+  "frase": 5
+ },
+ {
+  "text": "el",
+  "start": 10.515,
+  "end": 10.661,
+  "frase": 5
+ },
+ {
+  "text": "gym…",
+  "start": 10.671,
+  "end": 10.898,
+  "frase": 5
+ },
+ {
+  "text": "otra",
+  "start": 10.908,
+  "end": 11.192,
+  "frase": 5
+ },
+ {
+  "text": "vez.",
+  "start": 11.202,
+  "end": 11.51,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 11.75,
+  "end": 12.405,
+  "frase": 6
+ },
+ {
+  "text": "lánzalo",
+  "start": 12.415,
+  "end": 12.893,
+  "frase": 6
+ },
+ {
+  "text": "a",
+  "start": 12.903,
+  "end": 13.012,
+  "frase": 6
+ },
+ {
+  "text": "una",
+  "start": 13.022,
+  "end": 13.23,
+  "frase": 6
+ },
+ {
+  "text": "altura",
+  "start": 13.24,
+  "end": 13.47,
+  "frase": 6
+ },
+ {
+  "text": "que",
+  "start": 13.48,
+  "end": 13.6,
+  "frase": 6
+ },
+ {
+  "text": "controles…",
+  "start": 13.61,
+  "end": 14.237,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 14.247,
+  "end": 14.39,
+  "frase": 6
+ },
+ {
+  "text": "cógelo",
+  "start": 14.4,
+  "end": 14.81,
+  "frase": 6
+ },
+ {
+  "text": "con",
+  "start": 14.82,
+  "end": 14.946,
+  "frase": 6
+ },
+ {
+  "text": "las",
+  "start": 14.956,
+  "end": 15.128,
+  "frase": 6
+ },
+ {
+  "text": "dos",
+  "start": 15.138,
+  "end": 15.319,
+  "frase": 6
+ },
+ {
+  "text": "manos.",
+  "start": 15.329,
+  "end": 15.77,
+  "frase": 6
+ },
+ {
+  "text": "¿Tú",
+  "start": 16.01,
+  "end": 16.129,
+  "frase": 7
+ },
+ {
+  "text": "lo",
+  "start": 16.139,
+  "end": 16.29,
+  "frase": 7
+ },
+ {
+  "text": "coges",
+  "start": 16.3,
+  "end": 16.567,
+  "frase": 7
+ },
+ {
+  "text": "o",
+  "start": 16.577,
+  "end": 16.637,
+  "frase": 7
+ },
+ {
+  "text": "lo",
+  "start": 16.647,
+  "end": 16.824,
+  "frase": 7
+ },
+ {
+  "text": "esquivas?",
+  "start": 16.834,
+  "end": 17.368,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 17.378,
+  "end": 17.97,
+  "frase": 7
+ }
+]

@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "POV: eres el balón medicinal del gym.",
+   "inicio": 0.12,
+   "fin": 2.27
+  },
+  {
+   "n": 2,
+   "texto": "Llega uno… me coge… sentadilla… ¡y me lanza contra la pared!",
+   "inicio": 2.51,
+   "fin": 5.75
+  },
+  {
+   "n": 3,
+   "texto": "¡Pum! Reboto… y… ¿nadie me coge?",
+   "inicio": 5.99,
+   "fin": 7.75
+  },
+  {
+   "n": 4,
+   "texto": "¡Uy! ¡Perdona!",
+   "inicio": 7.99,
+   "fin": 8.85
+  },
+  {
+   "n": 5,
+   "texto": "Y yo, rodando por todo el gym… otra vez.",
+   "inicio": 9.09,
+   "fin": 11.51
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: lánzalo a una altura que controles… y cógelo con las dos manos.",
+   "inicio": 11.75,
+   "fin": 15.77
+  },
+  {
+   "n": 7,
+   "texto": "¿Tú lo coges o lo esquivas? Comenta.",
+   "inicio": 16.01,
+   "fin": 17.97
+  }
+ ],
+ "duracion": 18.52
+}

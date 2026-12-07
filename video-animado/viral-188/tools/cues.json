@@ -1,0 +1,154 @@
+{
+  "duracion": 18.533333333333335,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.12,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "el balón",
+      "dur": null
+    },
+    {
+      "t": 2.51,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 3.46,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -17,
+      "que": "lo coge",
+      "dur": null
+    },
+    {
+      "t": 4.745,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -15,
+      "que": "lo lanza",
+      "dur": null
+    },
+    {
+      "t": 5.99,
+      "archivo": "assets/sfx/punch.mp3",
+      "db": -12,
+      "que": "¡pum! en la diana",
+      "dur": null
+    },
+    {
+      "t": 7.04,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -13,
+      "que": "cae al suelo",
+      "dur": null
+    },
+    {
+      "t": 7.48,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -19,
+      "que": "rebota",
+      "dur": null
+    },
+    {
+      "t": 7.99,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -18,
+      "que": "¡uy!",
+      "dur": null
+    },
+    {
+      "t": 9.09,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -19,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 9.525,
+      "archivo": "assets/sfx/rebobinado.mp3",
+      "db": -20,
+      "que": "rueda",
+      "dur": null
+    },
+    {
+      "t": 11.75,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "consejo",
+      "dur": null
+    },
+    {
+      "t": 13.24,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 14.4,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 16.11,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 17.478,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 17.628,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "pov": 0.12,
+    "llega": 2.51,
+    "uno": 2.915,
+    "me1": 3.128,
+    "coge1": 3.31,
+    "sentadilla": 3.59,
+    "y1": 4.43,
+    "lanza": 4.625,
+    "pared": 5.42,
+    "pum": 5.99,
+    "reboto": 6.19,
+    "y2": 6.62,
+    "nadie": 6.737,
+    "coge2": 7.34,
+    "uy": 7.99,
+    "perdona": 8.26,
+    "y3": 9.09,
+    "rodando": 9.525,
+    "todo": 10.17,
+    "otra": 10.908,
+    "consejo": 11.75,
+    "lanzalo": 12.415,
+    "altura": 13.24,
+    "y4": 14.247,
+    "cogelo": 14.4,
+    "dos": 15.138,
+    "tu": 16.01,
+    "comenta": 17.378,
+    "fin": 17.97
+  }
+}
