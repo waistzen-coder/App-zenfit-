@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Expectativa vs realidad: hacer el puente de glúteo.",
+   "inicio": 0.12,
+   "fin": 3.32
+  },
+  {
+   "n": 2,
+   "texto": "Expectativa: tumbada, pies en el suelo… subo la cadera… y bajo. ¡Uno, dos, tres!",
+   "inicio": 3.56,
+   "fin": 8.233
+  },
+  {
+   "n": 3,
+   "texto": "Realidad: me tumbo… se está tan a gusto… que me quedo dormida.",
+   "inicio": 8.473,
+   "fin": 11.703
+  },
+  {
+   "n": 4,
+   "texto": "Expectativa: con una pesa encima, como en el gym.",
+   "inicio": 11.943,
+   "fin": 14.685
+  },
+  {
+   "n": 5,
+   "texto": "Realidad: con la pesa… no subo ni un centímetro.",
+   "inicio": 14.925,
+   "fin": 17.645
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: empieza sin peso… y aprieta arriba un segundo, sin arquear la espalda.",
+   "inicio": 17.885,
+   "fin": 22.465
+  },
+  {
+   "n": 7,
+   "texto": "¿Tú subes o te duermes? Comenta.",
+   "inicio": 22.705,
+   "fin": 24.675
+  }
+ ],
+ "duracion": 25.225
+}

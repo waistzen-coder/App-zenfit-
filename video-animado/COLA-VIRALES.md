@@ -191,8 +191,13 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 181 | viral-181 | Tipos de gente del gym · Nº 37: el que monta una nube de tiza en cada serie | tipos de gente + documental (el día de pierna ya salió en el 19) | hecho |
 | 182 | viral-182 | El Armario · cap. 36: ¡noche de pelis! | microdrama (lo pidió la llamada del cap. 35) | hecho |
 | 183 | viral-183 | POV: eres el saco de boxeo (todos te pegan flojito… y se hacen la foto) | objeto que habla | hecho |
-| 184 | viral-184 | Expectativa vs realidad: hacer el puente de glúteo | expectativa/realidad | en curso |
-| 185 | viral-185 | La creatina responde: «¿Y si un día se me olvida?» | responder comentarios (ejemplo del 180) | pendiente |
+| 184 | viral-184 | Expectativa vs realidad: hacer el puente de glúteo | expectativa/realidad | hecho |
+| 185 | viral-185 | La creatina responde: «¿Y si un día se me olvida?» | responder comentarios (ejemplo del 180) | en curso |
+| 186 | viral-186 | Tipos de gente del gym · Nº 38: el que entrena con capucha y no habla con nadie | tipos de gente + documental | pendiente |
+| 187 | viral-187 | El Armario · cap. 37: ¡concurso de talentos! | microdrama (lo pidió la llamada del cap. 36) | pendiente |
+| 188 | viral-188 | POV: eres el balón medicinal (todos te lanzan contra la pared… y nadie te coge) | objeto que habla | pendiente |
+| 189 | viral-189 | Expectativa vs realidad: hacer la plancha lateral | expectativa/realidad | pendiente |
+| 190 | viral-190 | La creatina responde: «¿Y de noche, también?» | responder comentarios (ejemplo del 185) | pendiente |
 
 ## Reglas que no cambian
 

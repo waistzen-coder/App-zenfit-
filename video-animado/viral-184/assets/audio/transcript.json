@@ -1,0 +1,428 @@
+[
+ {
+  "text": "Expectativa",
+  "start": 0.12,
+  "end": 1.059,
+  "frase": 1
+ },
+ {
+  "text": "vs",
+  "start": 1.069,
+  "end": 1.215,
+  "frase": 1
+ },
+ {
+  "text": "realidad:",
+  "start": 1.225,
+  "end": 2.011,
+  "frase": 1
+ },
+ {
+  "text": "hacer",
+  "start": 2.021,
+  "end": 2.297,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 2.307,
+  "end": 2.47,
+  "frase": 1
+ },
+ {
+  "text": "puente",
+  "start": 2.48,
+  "end": 2.768,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 2.778,
+  "end": 2.866,
+  "frase": 1
+ },
+ {
+  "text": "glúteo.",
+  "start": 2.876,
+  "end": 3.32,
+  "frase": 1
+ },
+ {
+  "text": "Expectativa:",
+  "start": 3.56,
+  "end": 4.31,
+  "frase": 2
+ },
+ {
+  "text": "tumbada,",
+  "start": 4.32,
+  "end": 4.89,
+  "frase": 2
+ },
+ {
+  "text": "pies",
+  "start": 4.9,
+  "end": 5.317,
+  "frase": 2
+ },
+ {
+  "text": "en",
+  "start": 5.327,
+  "end": 5.445,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 5.455,
+  "end": 5.55,
+  "frase": 2
+ },
+ {
+  "text": "suelo…",
+  "start": 5.56,
+  "end": 5.9,
+  "frase": 2
+ },
+ {
+  "text": "subo",
+  "start": 5.91,
+  "end": 6.15,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 6.16,
+  "end": 6.267,
+  "frase": 2
+ },
+ {
+  "text": "cadera…",
+  "start": 6.277,
+  "end": 6.655,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 6.665,
+  "end": 6.725,
+  "frase": 2
+ },
+ {
+  "text": "bajo.",
+  "start": 6.735,
+  "end": 7.18,
+  "frase": 2
+ },
+ {
+  "text": "¡Uno,",
+  "start": 7.19,
+  "end": 7.42,
+  "frase": 2
+ },
+ {
+  "text": "dos,",
+  "start": 7.43,
+  "end": 7.84,
+  "frase": 2
+ },
+ {
+  "text": "tres!",
+  "start": 7.85,
+  "end": 8.233,
+  "frase": 2
+ },
+ {
+  "text": "Realidad:",
+  "start": 8.473,
+  "end": 9.102,
+  "frase": 3
+ },
+ {
+  "text": "me",
+  "start": 9.112,
+  "end": 9.26,
+  "frase": 3
+ },
+ {
+  "text": "tumbo…",
+  "start": 9.27,
+  "end": 9.498,
+  "frase": 3
+ },
+ {
+  "text": "se",
+  "start": 9.508,
+  "end": 9.704,
+  "frase": 3
+ },
+ {
+  "text": "está",
+  "start": 9.714,
+  "end": 10.01,
+  "frase": 3
+ },
+ {
+  "text": "tan",
+  "start": 10.02,
+  "end": 10.199,
+  "frase": 3
+ },
+ {
+  "text": "a",
+  "start": 10.209,
+  "end": 10.286,
+  "frase": 3
+ },
+ {
+  "text": "gusto…",
+  "start": 10.296,
+  "end": 10.7,
+  "frase": 3
+ },
+ {
+  "text": "que",
+  "start": 10.71,
+  "end": 10.801,
+  "frase": 3
+ },
+ {
+  "text": "me",
+  "start": 10.811,
+  "end": 10.95,
+  "frase": 3
+ },
+ {
+  "text": "quedo",
+  "start": 10.96,
+  "end": 11.193,
+  "frase": 3
+ },
+ {
+  "text": "dormida.",
+  "start": 11.203,
+  "end": 11.703,
+  "frase": 3
+ },
+ {
+  "text": "Expectativa:",
+  "start": 11.943,
+  "end": 12.84,
+  "frase": 4
+ },
+ {
+  "text": "con",
+  "start": 12.85,
+  "end": 12.954,
+  "frase": 4
+ },
+ {
+  "text": "una",
+  "start": 12.964,
+  "end": 13.19,
+  "frase": 4
+ },
+ {
+  "text": "pesa",
+  "start": 13.2,
+  "end": 13.469,
+  "frase": 4
+ },
+ {
+  "text": "encima,",
+  "start": 13.479,
+  "end": 13.93,
+  "frase": 4
+ },
+ {
+  "text": "como",
+  "start": 13.94,
+  "end": 14.212,
+  "frase": 4
+ },
+ {
+  "text": "en",
+  "start": 14.222,
+  "end": 14.328,
+  "frase": 4
+ },
+ {
+  "text": "el",
+  "start": 14.338,
+  "end": 14.445,
+  "frase": 4
+ },
+ {
+  "text": "gym.",
+  "start": 14.455,
+  "end": 14.685,
+  "frase": 4
+ },
+ {
+  "text": "Realidad:",
+  "start": 14.925,
+  "end": 15.57,
+  "frase": 5
+ },
+ {
+  "text": "con",
+  "start": 15.58,
+  "end": 15.702,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 15.712,
+  "end": 15.89,
+  "frase": 5
+ },
+ {
+  "text": "pesa…",
+  "start": 15.9,
+  "end": 16.176,
+  "frase": 5
+ },
+ {
+  "text": "no",
+  "start": 16.186,
+  "end": 16.306,
+  "frase": 5
+ },
+ {
+  "text": "subo",
+  "start": 16.316,
+  "end": 16.585,
+  "frase": 5
+ },
+ {
+  "text": "ni",
+  "start": 16.595,
+  "end": 16.792,
+  "frase": 5
+ },
+ {
+  "text": "un",
+  "start": 16.802,
+  "end": 16.92,
+  "frase": 5
+ },
+ {
+  "text": "centímetro.",
+  "start": 16.93,
+  "end": 17.645,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 17.885,
+  "end": 18.555,
+  "frase": 6
+ },
+ {
+  "text": "empieza",
+  "start": 18.565,
+  "end": 18.97,
+  "frase": 6
+ },
+ {
+  "text": "sin",
+  "start": 18.98,
+  "end": 19.24,
+  "frase": 6
+ },
+ {
+  "text": "peso…",
+  "start": 19.25,
+  "end": 19.592,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 19.602,
+  "end": 19.725,
+  "frase": 6
+ },
+ {
+  "text": "aprieta",
+  "start": 19.735,
+  "end": 20.231,
+  "frase": 6
+ },
+ {
+  "text": "arriba",
+  "start": 20.241,
+  "end": 20.562,
+  "frase": 6
+ },
+ {
+  "text": "un",
+  "start": 20.572,
+  "end": 20.66,
+  "frase": 6
+ },
+ {
+  "text": "segundo,",
+  "start": 20.67,
+  "end": 21.31,
+  "frase": 6
+ },
+ {
+  "text": "sin",
+  "start": 21.32,
+  "end": 21.52,
+  "frase": 6
+ },
+ {
+  "text": "arquear",
+  "start": 21.53,
+  "end": 21.794,
+  "frase": 6
+ },
+ {
+  "text": "la",
+  "start": 21.804,
+  "end": 21.949,
+  "frase": 6
+ },
+ {
+  "text": "espalda.",
+  "start": 21.959,
+  "end": 22.465,
+  "frase": 6
+ },
+ {
+  "text": "¿Tú",
+  "start": 22.705,
+  "end": 22.81,
+  "frase": 7
+ },
+ {
+  "text": "subes",
+  "start": 22.82,
+  "end": 23.261,
+  "frase": 7
+ },
+ {
+  "text": "o",
+  "start": 23.271,
+  "end": 23.38,
+  "frase": 7
+ },
+ {
+  "text": "te",
+  "start": 23.39,
+  "end": 23.51,
+  "frase": 7
+ },
+ {
+  "text": "duermes?",
+  "start": 23.52,
+  "end": 24.043,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 24.053,
+  "end": 24.675,
+  "frase": 7
+ }
+]
