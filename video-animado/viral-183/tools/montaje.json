@@ -1,0 +1,59 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "POV: eres el saco de boxeo del gym.",
+   "inicio": 0.12,
+   "fin": 2.32
+  },
+  {
+   "n": 2,
+   "texto": "Llega uno: guantes nuevos… pose de campeón… y… toc. Un toquecito.",
+   "inicio": 2.56,
+   "fin": 6.14
+  },
+  {
+   "n": 3,
+   "texto": "Y ahora… ¡la foto!",
+   "inicio": 6.38,
+   "fin": 7.58
+  },
+  {
+   "n": 4,
+   "texto": "¡Esta va directa a mis historias!",
+   "inicio": 7.82,
+   "fin": 9.63
+  },
+  {
+   "n": 5,
+   "texto": "¡Si ni me he movido!",
+   "inicio": 9.87,
+   "fin": 11.14
+  },
+  {
+   "n": 6,
+   "texto": "Luego llega otra: guardia arriba… gira la cadera… ¡y pum!",
+   "inicio": 11.38,
+   "fin": 14.53
+  },
+  {
+   "n": 7,
+   "texto": "¡Uf! ¡Eso es pegar!",
+   "inicio": 14.77,
+   "fin": 15.89
+  },
+  {
+   "n": 8,
+   "texto": "Consejo: muñeca recta, guardia arriba… y empieza suave.",
+   "inicio": 16.13,
+   "fin": 19.43
+  },
+  {
+   "n": 9,
+   "texto": "¿Tú pegas o posas? Comenta.",
+   "inicio": 19.67,
+   "fin": 21.44
+  }
+ ],
+ "duracion": 21.99
+}

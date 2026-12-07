@@ -1,0 +1,368 @@
+[
+ {
+  "text": "POV:",
+  "start": 0.12,
+  "end": 0.488,
+  "frase": 1
+ },
+ {
+  "text": "eres",
+  "start": 0.498,
+  "end": 0.743,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 0.753,
+  "end": 0.86,
+  "frase": 1
+ },
+ {
+  "text": "saco",
+  "start": 0.87,
+  "end": 1.242,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 1.252,
+  "end": 1.353,
+  "frase": 1
+ },
+ {
+  "text": "boxeo",
+  "start": 1.363,
+  "end": 1.801,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 1.811,
+  "end": 2.01,
+  "frase": 1
+ },
+ {
+  "text": "gym.",
+  "start": 2.02,
+  "end": 2.32,
+  "frase": 1
+ },
+ {
+  "text": "Llega",
+  "start": 2.56,
+  "end": 2.937,
+  "frase": 2
+ },
+ {
+  "text": "uno:",
+  "start": 2.947,
+  "end": 3.354,
+  "frase": 2
+ },
+ {
+  "text": "guantes",
+  "start": 3.364,
+  "end": 3.83,
+  "frase": 2
+ },
+ {
+  "text": "nuevos…",
+  "start": 3.84,
+  "end": 4.251,
+  "frase": 2
+ },
+ {
+  "text": "pose",
+  "start": 4.261,
+  "end": 4.553,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 4.563,
+  "end": 4.677,
+  "frase": 2
+ },
+ {
+  "text": "campeón…",
+  "start": 4.687,
+  "end": 5.07,
+  "frase": 2
+ },
+ {
+  "text": "y…",
+  "start": 5.08,
+  "end": 5.16,
+  "frase": 2
+ },
+ {
+  "text": "toc.",
+  "start": 5.17,
+  "end": 5.351,
+  "frase": 2
+ },
+ {
+  "text": "Un",
+  "start": 5.361,
+  "end": 5.54,
+  "frase": 2
+ },
+ {
+  "text": "toquecito.",
+  "start": 5.55,
+  "end": 6.14,
+  "frase": 2
+ },
+ {
+  "text": "Y",
+  "start": 6.38,
+  "end": 6.55,
+  "frase": 3
+ },
+ {
+  "text": "ahora…",
+  "start": 6.56,
+  "end": 6.846,
+  "frase": 3
+ },
+ {
+  "text": "¡la",
+  "start": 6.856,
+  "end": 6.98,
+  "frase": 3
+ },
+ {
+  "text": "foto!",
+  "start": 6.99,
+  "end": 7.58,
+  "frase": 3
+ },
+ {
+  "text": "¡Esta",
+  "start": 7.82,
+  "end": 8.086,
+  "frase": 4
+ },
+ {
+  "text": "va",
+  "start": 8.096,
+  "end": 8.201,
+  "frase": 4
+ },
+ {
+  "text": "directa",
+  "start": 8.211,
+  "end": 8.68,
+  "frase": 4
+ },
+ {
+  "text": "a",
+  "start": 8.69,
+  "end": 8.759,
+  "frase": 4
+ },
+ {
+  "text": "mis",
+  "start": 8.769,
+  "end": 8.985,
+  "frase": 4
+ },
+ {
+  "text": "historias!",
+  "start": 8.995,
+  "end": 9.63,
+  "frase": 4
+ },
+ {
+  "text": "¡Si",
+  "start": 9.87,
+  "end": 10.06,
+  "frase": 5
+ },
+ {
+  "text": "ni",
+  "start": 10.07,
+  "end": 10.223,
+  "frase": 5
+ },
+ {
+  "text": "me",
+  "start": 10.233,
+  "end": 10.44,
+  "frase": 5
+ },
+ {
+  "text": "he",
+  "start": 10.45,
+  "end": 10.578,
+  "frase": 5
+ },
+ {
+  "text": "movido!",
+  "start": 10.588,
+  "end": 11.14,
+  "frase": 5
+ },
+ {
+  "text": "Luego",
+  "start": 11.38,
+  "end": 11.663,
+  "frase": 6
+ },
+ {
+  "text": "llega",
+  "start": 11.673,
+  "end": 12.013,
+  "frase": 6
+ },
+ {
+  "text": "otra:",
+  "start": 12.023,
+  "end": 12.48,
+  "frase": 6
+ },
+ {
+  "text": "guardia",
+  "start": 12.49,
+  "end": 12.91,
+  "frase": 6
+ },
+ {
+  "text": "arriba…",
+  "start": 12.92,
+  "end": 13.22,
+  "frase": 6
+ },
+ {
+  "text": "gira",
+  "start": 13.23,
+  "end": 13.432,
+  "frase": 6
+ },
+ {
+  "text": "la",
+  "start": 13.442,
+  "end": 13.58,
+  "frase": 6
+ },
+ {
+  "text": "cadera…",
+  "start": 13.59,
+  "end": 14.04,
+  "frase": 6
+ },
+ {
+  "text": "¡y",
+  "start": 14.05,
+  "end": 14.2,
+  "frase": 6
+ },
+ {
+  "text": "pum!",
+  "start": 14.21,
+  "end": 14.53,
+  "frase": 6
+ },
+ {
+  "text": "¡Uf!",
+  "start": 14.77,
+  "end": 14.893,
+  "frase": 7
+ },
+ {
+  "text": "¡Eso",
+  "start": 14.903,
+  "end": 15.234,
+  "frase": 7
+ },
+ {
+  "text": "es",
+  "start": 15.244,
+  "end": 15.436,
+  "frase": 7
+ },
+ {
+  "text": "pegar!",
+  "start": 15.446,
+  "end": 15.89,
+  "frase": 7
+ },
+ {
+  "text": "Consejo:",
+  "start": 16.13,
+  "end": 16.717,
+  "frase": 8
+ },
+ {
+  "text": "muñeca",
+  "start": 16.727,
+  "end": 17.096,
+  "frase": 8
+ },
+ {
+  "text": "recta,",
+  "start": 17.106,
+  "end": 17.627,
+  "frase": 8
+ },
+ {
+  "text": "guardia",
+  "start": 17.637,
+  "end": 18.079,
+  "frase": 8
+ },
+ {
+  "text": "arriba…",
+  "start": 18.089,
+  "end": 18.447,
+  "frase": 8
+ },
+ {
+  "text": "y",
+  "start": 18.457,
+  "end": 18.584,
+  "frase": 8
+ },
+ {
+  "text": "empieza",
+  "start": 18.594,
+  "end": 18.98,
+  "frase": 8
+ },
+ {
+  "text": "suave.",
+  "start": 18.99,
+  "end": 19.43,
+  "frase": 8
+ },
+ {
+  "text": "¿Tú",
+  "start": 19.67,
+  "end": 19.86,
+  "frase": 9
+ },
+ {
+  "text": "pegas",
+  "start": 19.87,
+  "end": 20.232,
+  "frase": 9
+ },
+ {
+  "text": "o",
+  "start": 20.242,
+  "end": 20.38,
+  "frase": 9
+ },
+ {
+  "text": "posas?",
+  "start": 20.39,
+  "end": 20.833,
+  "frase": 9
+ },
+ {
+  "text": "Comenta.",
+  "start": 20.843,
+  "end": 21.44,
+  "frase": 9
+ }
+]
