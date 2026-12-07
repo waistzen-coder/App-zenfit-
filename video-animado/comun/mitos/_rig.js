@@ -6,7 +6,7 @@
     "root", "cuerpo", "superior", "pelvis", "tronco", "detalle", "logo",
     "piernaL", "musloL", "espL", "tibiaL", "zapL", "piernaR", "musloR", "espR", "tibiaR", "zapR",
     "brazoL", "humL", "mangaL", "antL", "radL", "manoL", "brazoR", "humR", "mangaR", "antR", "radR", "manoR",
-    "cuello", "cabeza", "ojoL", "ojoR", "pupL", "pupR", "cejaL", "cejaR", "boca", "pelo", "gsol",
+    "cuello", "cabeza", "ojoL", "ojoR", "pupL", "pupR", "cejaL", "cejaR", "boca", "pelo", "gsol", "cintu", "cintuB", "hebilla",
   ];
   function capsula(L, w, b = 0) {
     const h = w / 2;
@@ -130,6 +130,14 @@
         `M${f2(-M.Ws * 0.24)} ${f2(sy + M.Ht * 0.34)}Q0 ${f2(sy + M.Ht * 0.44)} ${f2(M.Ws * 0.24)} ${f2(sy + M.Ht * 0.34)}M0 ${f2(sy + M.Ht * 0.42)}L0 ${f2(sy + M.Ht * 0.9)}`,
       );
       e.detalle.setAttribute("opacity", f2(clamp((st.m - 0.3) * 1.6) * 0.5));
+    }
+    if (e.cintu) {
+      // cinturón de pesas (EP.ropa … cinturon) en la cintura, con la hebilla delante; fuera en «sinCinturon»
+      const cw = M.Ww / 2 + 8, cy0 = hipY - 52, ch = 50;
+      e.cintuB.setAttribute("d", `M${f2(-cw)} ${f2(cy0 + 8)}Q${f2(-cw)} ${f2(cy0)} ${f2(-cw + 8)} ${f2(cy0)}L${f2(cw - 8)} ${f2(cy0)}Q${f2(cw)} ${f2(cy0)} ${f2(cw)} ${f2(cy0 + 8)}L${f2(cw)} ${f2(cy0 + ch - 8)}Q${f2(cw)} ${f2(cy0 + ch)} ${f2(cw - 8)} ${f2(cy0 + ch)}L${f2(-cw + 8)} ${f2(cy0 + ch)}Q${f2(-cw)} ${f2(cy0 + ch)} ${f2(-cw)} ${f2(cy0 + ch - 8)}Z`);
+      const hx = M.Ww * 0.18;
+      e.hebilla.setAttribute("d", `M${f2(hx - 17)} ${f2(cy0 + 7)}h34v${f2(ch - 14)}h-34Z M${f2(hx)} ${f2(cy0 + 7)}v${f2(ch - 14)}`);
+      e.cintu.setAttribute("opacity", st.sinCinturon ? 0 : 1);
     }
     if (e.logo) e.logo.setAttribute("transform", `translate(${f2(M.Ws * 0.18)} ${f2(sy + M.Ht * 0.3)}) scale(${f2(0.8 + 0.4 * st.m)})`);
     e.pelvis.setAttribute("d", `M${f2(-M.Ww / 2 - 2)} ${f2(hipY - 18)}h${f2(M.Ww + 4)}v40q0 14 -14 14h${f2(-M.Ww + 24)}q-14 0 -14 -14Z`);

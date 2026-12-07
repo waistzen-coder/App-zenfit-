@@ -311,9 +311,11 @@ export async function construir(RAIZ, EP) {
       `<g id="${id}-ojo${lado}"><ellipse rx="13" ry="16" fill="#fff"/><circle id="${id}-pup${lado}" r="7.5" fill="#1B1B1F"/></g>`;
     const ceja = (lado) => `<g id="${id}-ceja${lado}"><rect x="-15" y="-4" width="30" height="9" rx="4.5" fill="${p.pelo}"/></g>`;
     const logo = id === "dep" ? `<g id="dep-logo">${txt(0, 14, "IF", 38, C.azulClaro, 900, "middle", 'font-style="italic"')}</g>` : "";
+    // cinturón de pesas (EP.ropa: { quien: { cinturon: "#color" } }); el actor se lo quita en los tramos «sinCinturon»
+    const cintu = p.cinturon ? `<g id="${id}-cintu"><path id="${id}-cintuB" fill="${p.cinturon}" stroke="${oscurece(p.cinturon, 0.7)}" stroke-width="4"/><path id="${id}-hebilla" fill="none" stroke="#D9DDE3" stroke-width="7" stroke-linejoin="round"/></g>` : "";
     const detalle = id === "flaco" ? `<path id="flaco-detalle" fill="none" stroke="${oscurece(p.ropa, 0.75)}" stroke-width="6" stroke-linecap="round"/>` : "";
     return `<g id="${id}-root"><g id="${id}-cuerpo">${pierna("L")}${pierna("R")}<path id="${id}-pelvis" fill="${p.pantalon}"/>
-    <g id="${id}-superior">${brazo("L")}<path id="${id}-cuello" fill="${p.piel}"/><path id="${id}-tronco" fill="${p.ropa}"/>${detalle}${logo}
+    <g id="${id}-superior">${brazo("L")}<path id="${id}-cuello" fill="${p.piel}"/><path id="${id}-tronco" fill="${p.ropa}"/>${detalle}${logo}${cintu}
     <g id="${id}-cabeza">${atras}<circle r="66" fill="${p.piel}"/><circle cx="-52" cy="6" r="14" fill="${oscurece(p.piel, 0.9)}"/><ellipse cx="32" cy="10" rx="10" ry="12" fill="${oscurece(p.piel, 0.88)}"/>
     ${ojo("L")}${ojo("R")}${ceja("L")}${ceja("R")}<path id="${id}-boca" fill="#4A1E1E" stroke="#4A1E1E" stroke-width="3" stroke-linejoin="round"/>${delante}</g>
     ${brazo("R")}</g></g></g>`;
@@ -450,6 +452,9 @@ export async function construir(RAIZ, EP) {
           // micro de karaoke en su pie (origen abajo en el centro, 300 de alto); el micro mira a la izquierda
           micro: `<ellipse cx="0" cy="-8" rx="62" ry="14" fill="#111317"/><rect x="-7" y="-236" width="14" height="230" rx="7" fill="#6B7280"/><g transform="translate(0 -244) rotate(-35)"><rect x="-13" y="0" width="26" height="74" rx="10" fill="#1F2937"/><ellipse cx="0" cy="-10" rx="28" ry="32" fill="#C9CED6" stroke="#6B7280" stroke-width="5"/><path d="M-20 -22 H20 M-26 -8 H26 M-20 6 H20" stroke="#6B7280" stroke-width="4"/></g>`,
           vasoArena: vasoSVG(true),
+          // vaso de agua con gas: el mismo vaso, con burbujas; «vasoEspuma», además, con la espuma rebosando por el borde
+          vasoGas: vasoSVG(false) + `${[[-24, -30, 6], [10, -48, 5], [-6, -80, 4], [22, -96, 6], [-28, -104, 4], [4, -116, 3], [30, -60, 4], [-14, -52, 3]].map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="#fff" stroke-width="2.5" opacity="0.9"/>`).join("")}`,
+          vasoEspuma: vasoSVG(false) + `${[[-24, -30, 6], [10, -48, 5], [-6, -80, 4], [22, -96, 6], [-28, -104, 4], [4, -116, 3], [30, -60, 4], [-14, -52, 3]].map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="#fff" stroke-width="2.5" opacity="0.9"/>`).join("")}<path d="M-50 -165 Q-60 -128 -53 -106 Q-46 -96 -44 -110 L-46 -160 Z" fill="#FAFAF5" stroke="#D5DCE3" stroke-width="3"/><path d="M48 -160 Q60 -120 54 -94 Q47 -84 45 -98 L44 -160 Z" fill="#FAFAF5" stroke="#D5DCE3" stroke-width="3"/><path d="M-60 -160 Q-72 -190 -42 -198 Q-38 -228 -6 -218 Q14 -240 38 -216 Q68 -216 62 -188 Q76 -168 54 -156 Z" fill="#FAFAF5" stroke="#D5DCE3" stroke-width="4"/><circle cx="-20" cy="-200" r="7" fill="#fff"/><circle cx="18" cy="-210" r="5" fill="#fff"/>`,
           // altavoz portátil con asa (se coge como la bolsa: el asa llega a y −40; el cuerpo, de 0 a 130)
           altavoz: `<path d="M-30 0 Q-30 -40 0 -40 Q30 -40 30 0" stroke="#1A1C20" stroke-width="8" fill="none"/><rect x="-60" y="0" width="120" height="130" rx="18" fill="#111317"/><circle cx="0" cy="46" r="30" fill="#2A2E35" stroke="#4B5563" stroke-width="5"/><circle cx="0" cy="46" r="11" fill="#6B7280"/><circle cx="0" cy="102" r="16" fill="#2A2E35" stroke="#4B5563" stroke-width="4"/><rect x="-46" y="8" width="22" height="6" rx="3" fill="#22D3EE"/>`,
           // ropa colgada de una barra (origen = la barra, en el centro): toalla, sudadera y mochila

@@ -55,6 +55,7 @@
       habla: rangos(a.habla),
       oculto: rangos(a.oculto),
       sinGafas: rangos(a.sinGafas), // se quita las gafas de sol (EP.ropa: { quien: { gafasSol: true } })
+      sinCinturon: rangos(a.sinCinturon), // se quita el cinturón de pesas (EP.ropa: { quien: { cinturon: "#color" } })
       sinPasos: rangos(a.sinPasos), // se desplaza sin mover las piernas al paso (saltos a la pata coja, deslizarse…)
       trota: rangos(a.trota),
       anda: rangos(a.anda), // andar en el sitio (en la cinta): como «trota», pero andando
@@ -89,6 +90,7 @@
       temblor: Kd(t, A.temblor, 0), ojos: Kd(t, A.ojos, 1), globo: Kd(t, A.globo, 0), lean: Kd(t, A.lean, 0), gira: Kd(t, A.gira, 0),
       oculto: dentro(A.oculto, t),
       sinGafas: dentro(A.sinGafas, t),
+      sinCinturon: dentro(A.sinCinturon, t),
       agacha: Kd(t, A.agacha, 0),
       piernas: A.patas.length ? K(t, A.patas) : undefined,
       pedal: A.bici && dentro(A.pedal, t) ? { ...A.bici, f: fasePedal(A, t) } : null,

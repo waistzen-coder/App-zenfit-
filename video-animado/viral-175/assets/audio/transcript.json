@@ -1,0 +1,314 @@
+[
+ {
+  "text": "¿Y",
+  "start": 0.12,
+  "end": 0.21,
+  "frase": 1
+ },
+ {
+  "text": "con",
+  "start": 0.22,
+  "end": 0.379,
+  "frase": 1
+ },
+ {
+  "text": "agua",
+  "start": 0.389,
+  "end": 0.67,
+  "frase": 1
+ },
+ {
+  "text": "con",
+  "start": 0.68,
+  "end": 0.892,
+  "frase": 1
+ },
+ {
+  "text": "gas?",
+  "start": 0.902,
+  "end": 1.155,
+  "frase": 1
+ },
+ {
+  "text": "¡Pues",
+  "start": 1.165,
+  "end": 1.414,
+  "frase": 1
+ },
+ {
+  "text": "claro!",
+  "start": 1.424,
+  "end": 1.859,
+  "frase": 1
+ },
+ {
+  "text": "Con",
+  "start": 2.099,
+  "end": 2.33,
+  "frase": 2
+ },
+ {
+  "text": "gas",
+  "start": 2.34,
+  "end": 2.579,
+  "frase": 2
+ },
+ {
+  "text": "o",
+  "start": 2.589,
+  "end": 2.649,
+  "frase": 2
+ },
+ {
+  "text": "sin",
+  "start": 2.659,
+  "end": 2.86,
+  "frase": 2
+ },
+ {
+  "text": "gas:",
+  "start": 2.87,
+  "end": 3.27,
+  "frase": 2
+ },
+ {
+  "text": "a",
+  "start": 3.28,
+  "end": 3.34,
+  "frase": 2
+ },
+ {
+  "text": "mí",
+  "start": 3.35,
+  "end": 3.453,
+  "frase": 2
+ },
+ {
+  "text": "me",
+  "start": 3.463,
+  "end": 3.577,
+  "frase": 2
+ },
+ {
+  "text": "da",
+  "start": 3.587,
+  "end": 3.766,
+  "frase": 2
+ },
+ {
+  "text": "igual.",
+  "start": 3.776,
+  "end": 4.139,
+  "frase": 2
+ },
+ {
+  "text": "Eso",
+  "start": 4.379,
+  "end": 4.55,
+  "frase": 3
+ },
+ {
+  "text": "sí:",
+  "start": 4.56,
+  "end": 4.888,
+  "frase": 3
+ },
+ {
+  "text": "échame",
+  "start": 4.898,
+  "end": 5.19,
+  "frase": 3
+ },
+ {
+  "text": "despacio…",
+  "start": 5.2,
+  "end": 5.89,
+  "frase": 3
+ },
+ {
+  "text": "que",
+  "start": 5.9,
+  "end": 6.01,
+  "frase": 3
+ },
+ {
+  "text": "con",
+  "start": 6.02,
+  "end": 6.176,
+  "frase": 3
+ },
+ {
+  "text": "el",
+  "start": 6.186,
+  "end": 6.299,
+  "frase": 3
+ },
+ {
+  "text": "gas",
+  "start": 6.309,
+  "end": 6.485,
+  "frase": 3
+ },
+ {
+  "text": "hago",
+  "start": 6.495,
+  "end": 6.674,
+  "frase": 3
+ },
+ {
+  "text": "espuma.",
+  "start": 6.684,
+  "end": 7.164,
+  "frase": 3
+ },
+ {
+  "text": "¡Uy!",
+  "start": 7.404,
+  "end": 7.63,
+  "frase": 4
+ },
+ {
+  "text": "¡Cuánta",
+  "start": 7.64,
+  "end": 8.08,
+  "frase": 4
+ },
+ {
+  "text": "espuma!",
+  "start": 8.09,
+  "end": 8.461,
+  "frase": 4
+ },
+ {
+  "text": "¿Ves?",
+  "start": 8.701,
+  "end": 8.964,
+  "frase": 5
+ },
+ {
+  "text": "Despacito…",
+  "start": 8.974,
+  "end": 9.685,
+  "frase": 5
+ },
+ {
+  "text": "y",
+  "start": 9.695,
+  "end": 9.756,
+  "frase": 5
+ },
+ {
+  "text": "remueve",
+  "start": 9.766,
+  "end": 10.16,
+  "frase": 5
+ },
+ {
+  "text": "suave.",
+  "start": 10.17,
+  "end": 10.631,
+  "frase": 5
+ },
+ {
+  "text": "Lo",
+  "start": 10.871,
+  "end": 10.97,
+  "frase": 6
+ },
+ {
+  "text": "que",
+  "start": 10.98,
+  "end": 11.14,
+  "frase": 6
+ },
+ {
+  "text": "cuenta:",
+  "start": 11.15,
+  "end": 11.75,
+  "frase": 6
+ },
+ {
+  "text": "tres",
+  "start": 11.76,
+  "end": 11.973,
+  "frase": 6
+ },
+ {
+  "text": "gramos",
+  "start": 11.983,
+  "end": 12.346,
+  "frase": 6
+ },
+ {
+  "text": "al",
+  "start": 12.356,
+  "end": 12.5,
+  "frase": 6
+ },
+ {
+  "text": "día…",
+  "start": 12.51,
+  "end": 12.727,
+  "frase": 6
+ },
+ {
+  "text": "con",
+  "start": 12.737,
+  "end": 12.955,
+  "frase": 6
+ },
+ {
+  "text": "el",
+  "start": 12.965,
+  "end": 13.108,
+  "frase": 6
+ },
+ {
+  "text": "agua",
+  "start": 13.118,
+  "end": 13.45,
+  "frase": 6
+ },
+ {
+  "text": "que",
+  "start": 13.46,
+  "end": 13.567,
+  "frase": 6
+ },
+ {
+  "text": "más",
+  "start": 13.577,
+  "end": 13.792,
+  "frase": 6
+ },
+ {
+  "text": "te",
+  "start": 13.802,
+  "end": 13.925,
+  "frase": 6
+ },
+ {
+  "text": "guste.",
+  "start": 13.935,
+  "end": 14.338,
+  "frase": 6
+ },
+ {
+  "text": "¿Otra",
+  "start": 14.578,
+  "end": 14.852,
+  "frase": 7
+ },
+ {
+  "text": "duda?",
+  "start": 14.862,
+  "end": 15.2,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 15.21,
+  "end": 15.805,
+  "frase": 7
+ }
+]

@@ -182,7 +182,17 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 172 | viral-172 | El Armario · cap. 34: ¡llega un bote nuevo! | microdrama (lo pidió la llamada del cap. 33) | hecho |
 | 173 | viral-173 | POV: eres el cajón de saltos (todos te miran… y nadie salta) | objeto que habla | hecho |
 | 174 | viral-174 | Expectativa vs realidad: hacer mountain climbers | expectativa/realidad | hecho |
-| 175 | viral-175 | La creatina responde: «¿Y con agua con gas?» | responder comentarios (ejemplo del 170) | en curso |
+| 175 | viral-175 | La creatina responde: «¿Y con agua con gas?» | responder comentarios (ejemplo del 170) | hecho |
+| 176 | viral-176 | Tipos de gente del gym · Nº 36: el que no se quita el cinturón ni para beber agua | tipos de gente + documental | en curso |
+| 177 | viral-177 | El Armario · cap. 35: ¡limpieza de armario! | microdrama (lo pidió la llamada del cap. 34) | pendiente |
+| 178 | viral-178 | POV: eres la máquina de remo (todos tiran solo con los brazos) | objeto que habla | pendiente |
+| 179 | viral-179 | Expectativa vs realidad: hacer fondos en una silla | expectativa/realidad | pendiente |
+| 180 | viral-180 | La creatina responde: «¿Y en la avena?» | responder comentarios (ejemplo del 175) | pendiente |
+| 181 | viral-181 | Tipos de gente del gym · Nº 37: el que se salta siempre el día de pierna | tipos de gente + documental | pendiente |
+| 182 | viral-182 | El Armario · cap. 36 | microdrama (lo pedirá la llamada del cap. 35) | pendiente |
+| 183 | viral-183 | POV: eres el saco de boxeo (todos te pegan flojito… y se hacen la foto) | objeto que habla | pendiente |
+| 184 | viral-184 | Expectativa vs realidad: hacer el puente de glúteo | expectativa/realidad | pendiente |
+| 185 | viral-185 | La creatina responde: (el ejemplo de la llamada del 180) | responder comentarios | pendiente |
 
 ## Reglas que no cambian
 

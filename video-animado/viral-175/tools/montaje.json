@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Y con agua con gas? ¡Pues claro!",
+   "inicio": 0.12,
+   "fin": 1.859
+  },
+  {
+   "n": 2,
+   "texto": "Con gas o sin gas: a mí me da igual.",
+   "inicio": 2.099,
+   "fin": 4.139
+  },
+  {
+   "n": 3,
+   "texto": "Eso sí: échame despacio… que con el gas hago espuma.",
+   "inicio": 4.379,
+   "fin": 7.164
+  },
+  {
+   "n": 4,
+   "texto": "¡Uy! ¡Cuánta espuma!",
+   "inicio": 7.404,
+   "fin": 8.461
+  },
+  {
+   "n": 5,
+   "texto": "¿Ves? Despacito… y remueve suave.",
+   "inicio": 8.701,
+   "fin": 10.631
+  },
+  {
+   "n": 6,
+   "texto": "Lo que cuenta: tres gramos al día… con el agua que más te guste.",
+   "inicio": 10.871,
+   "fin": 14.338
+  },
+  {
+   "n": 7,
+   "texto": "¿Otra duda? Comenta.",
+   "inicio": 14.578,
+   "fin": 15.805
+  }
+ ],
+ "duracion": 16.355
+}
