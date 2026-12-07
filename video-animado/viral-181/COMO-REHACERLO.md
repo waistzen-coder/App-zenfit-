@@ -25,6 +25,10 @@ encima de todo hasta el consejo) → «¿ENTRENAR… O NEVAR?» → «¡PARA AGA
 tarjeta (UN POCO DE TIZA BASTA · FRÓTATE ENCIMA DEL CUBO · SIN PALMADAS), con Rubén frotándose las manos encima del
 cubo y una nubecilla que no sale de ahí. Llamada: «¿CONOCES A ALGUNO?» con el ejemplo «@el_de_la_tiza».
 
+El `check` de HyperFrames da un error de contraste (1,5:1) en «ABIERTO 24 H» y un aviso en «GYM»: son los letreros
+de la fachada, que en todo el vídeo quedan tapados por la pared del interior (el check los mide contra el velo blanco).
+Es el mismo falso positivo del 173 y el 178. El resto de comprobaciones, sin errores.
+
 ```bash
 VOZ=em_alex VEL=0.92 python3 ../comun/mitos/voz.py && python3 tools/alinear.py
 cd .. && bash comun/mitos/rehacer.sh viral-181
