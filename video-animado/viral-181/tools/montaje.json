@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Tipos de gente del gym, número treinta y siete: el que monta una nube de tiza en cada serie.",
+   "inicio": 0.12,
+   "fin": 5.78
+  },
+  {
+   "n": 2,
+   "texto": "Observen al ejemplar. Mete las manos en el cubo… da una palmada… ¡y desaparece!",
+   "inicio": 6.02,
+   "fin": 10.87
+  },
+  {
+   "n": 3,
+   "texto": "Cuando se despeja… el gym entero está blanco.",
+   "inicio": 11.11,
+   "fin": 13.85
+  },
+  {
+   "n": 4,
+   "texto": "¿Vas a entrenar… o a nevar?",
+   "inicio": 14.09,
+   "fin": 15.67
+  },
+  {
+   "n": 5,
+   "texto": "¡Es para agarrar mejor!",
+   "inicio": 15.91,
+   "fin": 17.17
+  },
+  {
+   "n": 6,
+   "texto": "Consejo: un poco de tiza basta… y frótate las manos encima del cubo, sin palmadas.",
+   "inicio": 17.41,
+   "fin": 22.45
+  },
+  {
+   "n": 7,
+   "texto": "¿Conoces a alguno? Etiquétalo.",
+   "inicio": 22.69,
+   "fin": 24.62
+  }
+ ],
+ "duracion": 25.17
+}

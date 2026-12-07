@@ -1,0 +1,422 @@
+[
+ {
+  "text": "Tipos",
+  "start": 0.12,
+  "end": 0.464,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 0.474,
+  "end": 0.586,
+  "frase": 1
+ },
+ {
+  "text": "gente",
+  "start": 0.596,
+  "end": 0.914,
+  "frase": 1
+ },
+ {
+  "text": "del",
+  "start": 0.924,
+  "end": 1.114,
+  "frase": 1
+ },
+ {
+  "text": "gym,",
+  "start": 1.124,
+  "end": 1.573,
+  "frase": 1
+ },
+ {
+  "text": "número",
+  "start": 1.583,
+  "end": 2.02,
+  "frase": 1
+ },
+ {
+  "text": "treinta",
+  "start": 2.03,
+  "end": 2.501,
+  "frase": 1
+ },
+ {
+  "text": "y",
+  "start": 2.511,
+  "end": 2.571,
+  "frase": 1
+ },
+ {
+  "text": "siete:",
+  "start": 2.581,
+  "end": 3.38,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 3.39,
+  "end": 3.45,
+  "frase": 1
+ },
+ {
+  "text": "que",
+  "start": 3.46,
+  "end": 3.52,
+  "frase": 1
+ },
+ {
+  "text": "monta",
+  "start": 3.53,
+  "end": 3.9,
+  "frase": 1
+ },
+ {
+  "text": "una",
+  "start": 3.91,
+  "end": 4.173,
+  "frase": 1
+ },
+ {
+  "text": "nube",
+  "start": 4.183,
+  "end": 4.463,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 4.473,
+  "end": 4.65,
+  "frase": 1
+ },
+ {
+  "text": "tiza",
+  "start": 4.66,
+  "end": 4.978,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 4.988,
+  "end": 5.11,
+  "frase": 1
+ },
+ {
+  "text": "cada",
+  "start": 5.12,
+  "end": 5.35,
+  "frase": 1
+ },
+ {
+  "text": "serie.",
+  "start": 5.36,
+  "end": 5.78,
+  "frase": 1
+ },
+ {
+  "text": "Observen",
+  "start": 6.02,
+  "end": 6.498,
+  "frase": 2
+ },
+ {
+  "text": "al",
+  "start": 6.508,
+  "end": 6.626,
+  "frase": 2
+ },
+ {
+  "text": "ejemplar.",
+  "start": 6.636,
+  "end": 7.199,
+  "frase": 2
+ },
+ {
+  "text": "Mete",
+  "start": 7.209,
+  "end": 7.567,
+  "frase": 2
+ },
+ {
+  "text": "las",
+  "start": 7.577,
+  "end": 7.847,
+  "frase": 2
+ },
+ {
+  "text": "manos",
+  "start": 7.857,
+  "end": 8.296,
+  "frase": 2
+ },
+ {
+  "text": "en",
+  "start": 8.306,
+  "end": 8.464,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 8.474,
+  "end": 8.68,
+  "frase": 2
+ },
+ {
+  "text": "cubo…",
+  "start": 8.69,
+  "end": 8.934,
+  "frase": 2
+ },
+ {
+  "text": "da",
+  "start": 8.944,
+  "end": 9.15,
+  "frase": 2
+ },
+ {
+  "text": "una",
+  "start": 9.16,
+  "end": 9.48,
+  "frase": 2
+ },
+ {
+  "text": "palmada…",
+  "start": 9.49,
+  "end": 10.01,
+  "frase": 2
+ },
+ {
+  "text": "¡y",
+  "start": 10.02,
+  "end": 10.101,
+  "frase": 2
+ },
+ {
+  "text": "desaparece!",
+  "start": 10.111,
+  "end": 10.87,
+  "frase": 2
+ },
+ {
+  "text": "Cuando",
+  "start": 11.11,
+  "end": 11.34,
+  "frase": 3
+ },
+ {
+  "text": "se",
+  "start": 11.35,
+  "end": 11.498,
+  "frase": 3
+ },
+ {
+  "text": "despeja…",
+  "start": 11.508,
+  "end": 12.2,
+  "frase": 3
+ },
+ {
+  "text": "el",
+  "start": 12.21,
+  "end": 12.343,
+  "frase": 3
+ },
+ {
+  "text": "gym",
+  "start": 12.353,
+  "end": 12.551,
+  "frase": 3
+ },
+ {
+  "text": "entero",
+  "start": 12.561,
+  "end": 13.018,
+  "frase": 3
+ },
+ {
+  "text": "está",
+  "start": 13.028,
+  "end": 13.341,
+  "frase": 3
+ },
+ {
+  "text": "blanco.",
+  "start": 13.351,
+  "end": 13.85,
+  "frase": 3
+ },
+ {
+  "text": "¿Vas",
+  "start": 14.09,
+  "end": 14.325,
+  "frase": 4
+ },
+ {
+  "text": "a",
+  "start": 14.335,
+  "end": 14.497,
+  "frase": 4
+ },
+ {
+  "text": "entrenar…",
+  "start": 14.507,
+  "end": 15.017,
+  "frase": 4
+ },
+ {
+  "text": "o",
+  "start": 15.027,
+  "end": 15.189,
+  "frase": 4
+ },
+ {
+  "text": "a",
+  "start": 15.199,
+  "end": 15.272,
+  "frase": 4
+ },
+ {
+  "text": "nevar?",
+  "start": 15.282,
+  "end": 15.67,
+  "frase": 4
+ },
+ {
+  "text": "¡Es",
+  "start": 15.91,
+  "end": 16.066,
+  "frase": 5
+ },
+ {
+  "text": "para",
+  "start": 16.076,
+  "end": 16.395,
+  "frase": 5
+ },
+ {
+  "text": "agarrar",
+  "start": 16.405,
+  "end": 16.765,
+  "frase": 5
+ },
+ {
+  "text": "mejor!",
+  "start": 16.775,
+  "end": 17.17,
+  "frase": 5
+ },
+ {
+  "text": "Consejo:",
+  "start": 17.41,
+  "end": 18.076,
+  "frase": 6
+ },
+ {
+  "text": "un",
+  "start": 18.086,
+  "end": 18.23,
+  "frase": 6
+ },
+ {
+  "text": "poco",
+  "start": 18.24,
+  "end": 18.452,
+  "frase": 6
+ },
+ {
+  "text": "de",
+  "start": 18.462,
+  "end": 18.58,
+  "frase": 6
+ },
+ {
+  "text": "tiza",
+  "start": 18.59,
+  "end": 18.897,
+  "frase": 6
+ },
+ {
+  "text": "basta…",
+  "start": 18.907,
+  "end": 19.58,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 19.59,
+  "end": 19.66,
+  "frase": 6
+ },
+ {
+  "text": "frótate",
+  "start": 19.67,
+  "end": 20.101,
+  "frase": 6
+ },
+ {
+  "text": "las",
+  "start": 20.111,
+  "end": 20.268,
+  "frase": 6
+ },
+ {
+  "text": "manos",
+  "start": 20.278,
+  "end": 20.611,
+  "frase": 6
+ },
+ {
+  "text": "encima",
+  "start": 20.621,
+  "end": 20.992,
+  "frase": 6
+ },
+ {
+  "text": "del",
+  "start": 21.002,
+  "end": 21.18,
+  "frase": 6
+ },
+ {
+  "text": "cubo,",
+  "start": 21.19,
+  "end": 21.54,
+  "frase": 6
+ },
+ {
+  "text": "sin",
+  "start": 21.55,
+  "end": 21.8,
+  "frase": 6
+ },
+ {
+  "text": "palmadas.",
+  "start": 21.81,
+  "end": 22.45,
+  "frase": 6
+ },
+ {
+  "text": "¿Conoces",
+  "start": 22.69,
+  "end": 23.185,
+  "frase": 7
+ },
+ {
+  "text": "a",
+  "start": 23.195,
+  "end": 23.357,
+  "frase": 7
+ },
+ {
+  "text": "alguno?",
+  "start": 23.367,
+  "end": 23.85,
+  "frase": 7
+ },
+ {
+  "text": "Etiquétalo.",
+  "start": 23.86,
+  "end": 24.62,
+  "frase": 7
+ }
+]

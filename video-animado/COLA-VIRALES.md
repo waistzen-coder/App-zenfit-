@@ -188,8 +188,8 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 178 | viral-178 | POV: eres la máquina de remo (todos tiran solo con los brazos) | objeto que habla | hecho |
 | 179 | viral-179 | Expectativa vs realidad: hacer fondos en una silla | expectativa/realidad | hecho |
 | 180 | viral-180 | La creatina responde: «¿Y en la avena?» | responder comentarios (ejemplo del 175) | hecho |
-| 181 | viral-181 | Tipos de gente del gym · Nº 37: el que monta una nube de tiza en cada serie | tipos de gente + documental (el día de pierna ya salió en el 19) | en curso |
-| 182 | viral-182 | El Armario · cap. 36 | microdrama (lo pedirá la llamada del cap. 35) | pendiente |
+| 181 | viral-181 | Tipos de gente del gym · Nº 37: el que monta una nube de tiza en cada serie | tipos de gente + documental (el día de pierna ya salió en el 19) | hecho |
+| 182 | viral-182 | El Armario · cap. 36: ¡noche de pelis! | microdrama (lo pidió la llamada del cap. 35) | en curso |
 | 183 | viral-183 | POV: eres el saco de boxeo (todos te pegan flojito… y se hacen la foto) | objeto que habla | pendiente |
 | 184 | viral-184 | Expectativa vs realidad: hacer el puente de glúteo | expectativa/realidad | pendiente |
 | 185 | viral-185 | La creatina responde: «¿Y si un día se me olvida?» | responder comentarios (ejemplo del 180) | pendiente |
