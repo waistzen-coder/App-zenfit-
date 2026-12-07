@@ -184,7 +184,7 @@ Seguir hasta que el usuario diga «ya». Al acabar cada vídeo: commit, push y e
 | 174 | viral-174 | Expectativa vs realidad: hacer mountain climbers | expectativa/realidad | hecho |
 | 175 | viral-175 | La creatina responde: «¿Y con agua con gas?» | responder comentarios (ejemplo del 170) | hecho |
 | 176 | viral-176 | Tipos de gente del gym · Nº 36: el que no se quita el cinturón ni para beber agua | tipos de gente + documental | hecho |
-| 177 | viral-177 | El Armario · cap. 35: ¡limpieza de armario! | microdrama (lo pidió la llamada del cap. 34) | en curso |
+| 177 | viral-177 | El Armario · cap. 35: ¡limpieza de armario! | microdrama (lo pidió la llamada del cap. 34) | hecho |
 | 178 | viral-178 | POV: eres la máquina de remo (todos tiran solo con los brazos) | objeto que habla | pendiente |
 | 179 | viral-179 | Expectativa vs realidad: hacer fondos en una silla | expectativa/realidad | pendiente |
 | 180 | viral-180 | La creatina responde: «¿Y en la avena?» | responder comentarios (ejemplo del 175) | pendiente |

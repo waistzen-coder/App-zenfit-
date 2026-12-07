@@ -1,0 +1,308 @@
+[
+ {
+  "text": "Anteriormente,",
+  "start": 0.12,
+  "end": 0.985,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 0.995,
+  "end": 1.106,
+  "frase": 1
+ },
+ {
+  "text": "El",
+  "start": 1.116,
+  "end": 1.227,
+  "frase": 1
+ },
+ {
+  "text": "Armario:",
+  "start": 1.237,
+  "end": 1.87,
+  "frase": 1
+ },
+ {
+  "text": "¡llegó",
+  "start": 1.88,
+  "end": 2.16,
+  "frase": 1
+ },
+ {
+  "text": "un",
+  "start": 2.17,
+  "end": 2.281,
+  "frase": 1
+ },
+ {
+  "text": "bote",
+  "start": 2.291,
+  "end": 2.529,
+  "frase": 1
+ },
+ {
+  "text": "nuevo!",
+  "start": 2.539,
+  "end": 2.93,
+  "frase": 1
+ },
+ {
+  "text": "Hoy:",
+  "start": 3.17,
+  "end": 3.434,
+  "frase": 2
+ },
+ {
+  "text": "¡limpieza",
+  "start": 3.444,
+  "end": 3.898,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 3.908,
+  "end": 4.101,
+  "frase": 2
+ },
+ {
+  "text": "armario!",
+  "start": 4.111,
+  "end": 4.59,
+  "frase": 2
+ },
+ {
+  "text": "Todos",
+  "start": 4.6,
+  "end": 4.894,
+  "frase": 2
+ },
+ {
+  "text": "abajo…",
+  "start": 4.904,
+  "end": 5.33,
+  "frase": 2
+ },
+ {
+  "text": "que",
+  "start": 5.34,
+  "end": 5.5,
+  "frase": 2
+ },
+ {
+  "text": "pasa",
+  "start": 5.51,
+  "end": 5.722,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 5.732,
+  "end": 5.833,
+  "frase": 2
+ },
+ {
+  "text": "esponja.",
+  "start": 5.843,
+  "end": 6.37,
+  "frase": 2
+ },
+ {
+  "text": "¡Eh!",
+  "start": 6.61,
+  "end": 6.76,
+  "frase": 3
+ },
+ {
+  "text": "¿Qué",
+  "start": 6.77,
+  "end": 6.892,
+  "frase": 3
+ },
+ {
+  "text": "es",
+  "start": 6.902,
+  "end": 7.017,
+  "frase": 3
+ },
+ {
+  "text": "eso",
+  "start": 7.027,
+  "end": 7.235,
+  "frase": 3
+ },
+ {
+  "text": "del",
+  "start": 7.245,
+  "end": 7.38,
+  "frase": 3
+ },
+ {
+  "text": "fondo?",
+  "start": 7.39,
+  "end": 7.89,
+  "frase": 3
+ },
+ {
+  "text": "¡Mi",
+  "start": 8.13,
+  "end": 8.24,
+  "frase": 4
+ },
+ {
+  "text": "cacito!",
+  "start": 8.25,
+  "end": 8.711,
+  "frase": 4
+ },
+ {
+  "text": "¡Llevaba",
+  "start": 8.721,
+  "end": 9.18,
+  "frase": 4
+ },
+ {
+  "text": "meses",
+  "start": 9.19,
+  "end": 9.546,
+  "frase": 4
+ },
+ {
+  "text": "perdido!",
+  "start": 9.556,
+  "end": 10.1,
+  "frase": 4
+ },
+ {
+  "text": "¿Y",
+  "start": 10.34,
+  "end": 10.42,
+  "frase": 5
+ },
+ {
+  "text": "para",
+  "start": 10.43,
+  "end": 10.65,
+  "frase": 5
+ },
+ {
+  "text": "qué",
+  "start": 10.66,
+  "end": 10.79,
+  "frase": 5
+ },
+ {
+  "text": "sirve?",
+  "start": 10.8,
+  "end": 11.37,
+  "frase": 5
+ },
+ {
+  "text": "Para",
+  "start": 11.61,
+  "end": 11.824,
+  "frase": 6
+ },
+ {
+  "text": "medir",
+  "start": 11.834,
+  "end": 12.09,
+  "frase": 6
+ },
+ {
+  "text": "mis",
+  "start": 12.1,
+  "end": 12.304,
+  "frase": 6
+ },
+ {
+  "text": "tres",
+  "start": 12.314,
+  "end": 12.586,
+  "frase": 6
+ },
+ {
+  "text": "gramos…",
+  "start": 12.596,
+  "end": 12.997,
+  "frase": 6
+ },
+ {
+  "text": "sin",
+  "start": 13.007,
+  "end": 13.23,
+  "frase": 6
+ },
+ {
+  "text": "adivinar.",
+  "start": 13.24,
+  "end": 13.737,
+  "frase": 6
+ },
+ {
+  "text": "¡Armario",
+  "start": 13.747,
+  "end": 14.172,
+  "frase": 6
+ },
+ {
+  "text": "limpio!",
+  "start": 14.182,
+  "end": 14.64,
+  "frase": 6
+ },
+ {
+  "text": "¿Qué",
+  "start": 14.88,
+  "end": 15.01,
+  "frase": 7
+ },
+ {
+  "text": "pasa",
+  "start": 15.02,
+  "end": 15.291,
+  "frase": 7
+ },
+ {
+  "text": "en",
+  "start": 15.301,
+  "end": 15.369,
+  "frase": 7
+ },
+ {
+  "text": "el",
+  "start": 15.379,
+  "end": 15.46,
+  "frase": 7
+ },
+ {
+  "text": "capítulo",
+  "start": 15.47,
+  "end": 15.99,
+  "frase": 7
+ },
+ {
+  "text": "treinta",
+  "start": 16.0,
+  "end": 16.385,
+  "frase": 7
+ },
+ {
+  "text": "y",
+  "start": 16.395,
+  "end": 16.455,
+  "frase": 7
+ },
+ {
+  "text": "seis?",
+  "start": 16.465,
+  "end": 16.822,
+  "frase": 7
+ },
+ {
+  "text": "Comenta.",
+  "start": 16.832,
+  "end": 17.45,
+  "frase": 7
+ }
+]

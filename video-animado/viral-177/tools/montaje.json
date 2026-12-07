@@ -1,0 +1,47 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Anteriormente, en El Armario: ¡llegó un bote nuevo!",
+   "inicio": 0.12,
+   "fin": 2.93
+  },
+  {
+   "n": 2,
+   "texto": "Hoy: ¡limpieza de armario! Todos abajo… que pasa la esponja.",
+   "inicio": 3.17,
+   "fin": 6.37
+  },
+  {
+   "n": 3,
+   "texto": "¡Eh! ¿Qué es eso del fondo?",
+   "inicio": 6.61,
+   "fin": 7.89
+  },
+  {
+   "n": 4,
+   "texto": "¡Mi cacito! ¡Llevaba meses perdido!",
+   "inicio": 8.13,
+   "fin": 10.1
+  },
+  {
+   "n": 5,
+   "texto": "¿Y para qué sirve?",
+   "inicio": 10.34,
+   "fin": 11.37
+  },
+  {
+   "n": 6,
+   "texto": "Para medir mis tres gramos… sin adivinar. ¡Armario limpio!",
+   "inicio": 11.61,
+   "fin": 14.64
+  },
+  {
+   "n": 7,
+   "texto": "¿Qué pasa en el capítulo treinta y seis? Comenta.",
+   "inicio": 14.88,
+   "fin": 17.45
+  }
+ ],
+ "duracion": 18.0
+}
