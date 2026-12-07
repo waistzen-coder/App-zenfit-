@@ -1,0 +1,260 @@
+[
+ {
+  "text": "¿Y",
+  "start": 0.12,
+  "end": 0.232,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 0.242,
+  "end": 0.338,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 0.348,
+  "end": 0.508,
+  "frase": 1
+ },
+ {
+  "text": "avena?",
+  "start": 0.518,
+  "end": 0.81,
+  "frase": 1
+ },
+ {
+  "text": "¡Pues",
+  "start": 0.82,
+  "end": 1.015,
+  "frase": 1
+ },
+ {
+  "text": "claro!",
+  "start": 1.025,
+  "end": 1.475,
+  "frase": 1
+ },
+ {
+  "text": "Un",
+  "start": 1.715,
+  "end": 1.81,
+  "frase": 2
+ },
+ {
+  "text": "cacito",
+  "start": 1.82,
+  "end": 2.24,
+  "frase": 2
+ },
+ {
+  "text": "por",
+  "start": 2.25,
+  "end": 2.375,
+  "frase": 2
+ },
+ {
+  "text": "encima…",
+  "start": 2.385,
+  "end": 3.0,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 3.01,
+  "end": 3.171,
+  "frase": 2
+ },
+ {
+  "text": "a",
+  "start": 3.181,
+  "end": 3.246,
+  "frase": 2
+ },
+ {
+  "text": "remover.",
+  "start": 3.256,
+  "end": 3.712,
+  "frase": 2
+ },
+ {
+  "text": "¿Solo",
+  "start": 3.952,
+  "end": 4.311,
+  "frase": 3
+ },
+ {
+  "text": "uno?",
+  "start": 4.321,
+  "end": 4.515,
+  "frase": 3
+ },
+ {
+  "text": "¡Mejor",
+  "start": 4.525,
+  "end": 4.95,
+  "frase": 3
+ },
+ {
+  "text": "cuatro!",
+  "start": 4.96,
+  "end": 5.414,
+  "frase": 3
+ },
+ {
+  "text": "¡Eh,",
+  "start": 5.654,
+  "end": 5.838,
+  "frase": 4
+ },
+ {
+  "text": "eh,",
+  "start": 5.848,
+  "end": 6.031,
+  "frase": 4
+ },
+ {
+  "text": "eh!",
+  "start": 6.041,
+  "end": 6.11,
+  "frase": 4
+ },
+ {
+  "text": "Con",
+  "start": 6.12,
+  "end": 6.264,
+  "frase": 4
+ },
+ {
+  "text": "uno",
+  "start": 6.274,
+  "end": 6.466,
+  "frase": 4
+ },
+ {
+  "text": "basta.",
+  "start": 6.476,
+  "end": 6.944,
+  "frase": 4
+ },
+ {
+  "text": "Lo",
+  "start": 7.184,
+  "end": 7.27,
+  "frase": 5
+ },
+ {
+  "text": "que",
+  "start": 7.28,
+  "end": 7.43,
+  "frase": 5
+ },
+ {
+  "text": "cuenta:",
+  "start": 7.44,
+  "end": 8.06,
+  "frase": 5
+ },
+ {
+  "text": "tres",
+  "start": 8.07,
+  "end": 8.28,
+  "frase": 5
+ },
+ {
+  "text": "gramos",
+  "start": 8.29,
+  "end": 8.616,
+  "frase": 5
+ },
+ {
+  "text": "al",
+  "start": 8.626,
+  "end": 8.723,
+  "frase": 5
+ },
+ {
+  "text": "día…",
+  "start": 8.733,
+  "end": 8.945,
+  "frase": 5
+ },
+ {
+  "text": "en",
+  "start": 8.955,
+  "end": 9.052,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 9.062,
+  "end": 9.223,
+  "frase": 5
+ },
+ {
+  "text": "avena,",
+  "start": 9.233,
+  "end": 9.663,
+  "frase": 5
+ },
+ {
+  "text": "en",
+  "start": 9.673,
+  "end": 9.77,
+  "frase": 5
+ },
+ {
+  "text": "el",
+  "start": 9.78,
+  "end": 9.877,
+  "frase": 5
+ },
+ {
+  "text": "batido",
+  "start": 9.887,
+  "end": 10.265,
+  "frase": 5
+ },
+ {
+  "text": "o",
+  "start": 10.275,
+  "end": 10.395,
+  "frase": 5
+ },
+ {
+  "text": "en",
+  "start": 10.405,
+  "end": 10.509,
+  "frase": 5
+ },
+ {
+  "text": "el",
+  "start": 10.519,
+  "end": 10.622,
+  "frase": 5
+ },
+ {
+  "text": "agua.",
+  "start": 10.632,
+  "end": 10.914,
+  "frase": 5
+ },
+ {
+  "text": "¿Otra",
+  "start": 11.154,
+  "end": 11.422,
+  "frase": 6
+ },
+ {
+  "text": "duda?",
+  "start": 11.432,
+  "end": 11.77,
+  "frase": 6
+ },
+ {
+  "text": "Comenta.",
+  "start": 11.78,
+  "end": 12.381,
+  "frase": 6
+ }
+]

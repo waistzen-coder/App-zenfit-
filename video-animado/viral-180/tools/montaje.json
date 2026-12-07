@@ -1,0 +1,41 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "¿Y en la avena? ¡Pues claro!",
+   "inicio": 0.12,
+   "fin": 1.475
+  },
+  {
+   "n": 2,
+   "texto": "Un cacito por encima… y a remover.",
+   "inicio": 1.715,
+   "fin": 3.712
+  },
+  {
+   "n": 3,
+   "texto": "¿Solo uno? ¡Mejor cuatro!",
+   "inicio": 3.952,
+   "fin": 5.414
+  },
+  {
+   "n": 4,
+   "texto": "¡Eh, eh, eh! Con uno basta.",
+   "inicio": 5.654,
+   "fin": 6.944
+  },
+  {
+   "n": 5,
+   "texto": "Lo que cuenta: tres gramos al día… en la avena, en el batido o en el agua.",
+   "inicio": 7.184,
+   "fin": 10.914
+  },
+  {
+   "n": 6,
+   "texto": "¿Otra duda? Comenta.",
+   "inicio": 11.154,
+   "fin": 12.381
+  }
+ ],
+ "duracion": 12.931
+}

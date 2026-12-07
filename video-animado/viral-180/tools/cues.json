@@ -1,0 +1,138 @@
+{
+  "duracion": 12.933333333333334,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.82,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -15,
+      "que": "¡pues claro!",
+      "dur": null
+    },
+    {
+      "t": 1.715,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 3.952,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -18,
+      "que": "corte",
+      "dur": null
+    },
+    {
+      "t": 1.82,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "el cacito",
+      "dur": null
+    },
+    {
+      "t": 2.685,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -19,
+      "que": "echa el polvo",
+      "dur": null
+    },
+    {
+      "t": 3.256,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -16,
+      "que": "a remover",
+      "dur": null
+    },
+    {
+      "t": 4.96,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -16,
+      "que": "¡la montaña!",
+      "dur": null
+    },
+    {
+      "t": 5.654,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "¡eh!",
+      "dur": null
+    },
+    {
+      "t": 6.476,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -16,
+      "que": "con uno basta",
+      "dur": null
+    },
+    {
+      "t": 7.234,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -12,
+      "que": "tarjeta",
+      "dur": null
+    },
+    {
+      "t": 8.07,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 8.955,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila",
+      "dur": null
+    },
+    {
+      "t": 10.854,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "llamada",
+      "dur": null
+    },
+    {
+      "t": 11.88,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 12.03,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "ENVIAR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "avena1": 0.518,
+    "pues": 0.82,
+    "un": 1.715,
+    "cacito": 1.82,
+    "encima": 2.385,
+    "y1": 3.01,
+    "remover": 3.256,
+    "solo": 3.952,
+    "uno1": 4.321,
+    "mejor": 4.525,
+    "cuatro": 4.96,
+    "eh1": 5.654,
+    "con": 6.12,
+    "basta": 6.476,
+    "lo": 7.184,
+    "tres": 8.07,
+    "en2": 8.955,
+    "otra": 11.154,
+    "comenta": 11.78,
+    "fin": 12.381
+  }
+}
