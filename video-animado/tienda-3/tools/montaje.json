@@ -1,0 +1,77 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Javi trabaja en una oficina sin ventanas.",
+   "inicio": 0.12,
+   "fin": 2.777
+  },
+  {
+   "n": 2,
+   "texto": "En invierno sale de casa de noche, y vuelve de noche.",
+   "inicio": 3.017,
+   "fin": 5.947
+  },
+  {
+   "n": 3,
+   "texto": "El único sol que ve es el del fondo de pantalla.",
+   "inicio": 6.187,
+   "fin": 9.017
+  },
+  {
+   "n": 4,
+   "texto": "Así que fue a la tienda a preguntar.",
+   "inicio": 9.257,
+   "fin": 11.307
+  },
+  {
+   "n": 5,
+   "texto": "El dependiente le sacó un bote: vitamina D.",
+   "inicio": 11.547,
+   "fin": 14.127
+  },
+  {
+   "n": 6,
+   "texto": "Una cápsula al día, con la comida.",
+   "inicio": 14.367,
+   "fin": 16.377
+  },
+  {
+   "n": 7,
+   "texto": "Ayuda a mantener los huesos y los músculos en condiciones normales.",
+   "inicio": 16.617,
+   "fin": 20.468
+  },
+  {
+   "n": 8,
+   "texto": "Y le dijo lo de siempre: si tienes dudas, pregunta a tu médico.",
+   "inicio": 20.708,
+   "fin": 24.268
+  },
+  {
+   "n": 9,
+   "texto": "Semana uno: paseo al sol, a la hora de comer.",
+   "inicio": 24.508,
+   "fin": 27.008
+  },
+  {
+   "n": 10,
+   "texto": "Semana cuatro: al gimnasio, andando.",
+   "inicio": 27.248,
+   "fin": 29.578
+  },
+  {
+   "n": 11,
+   "texto": "¿Qué producto sacamos en el siguiente? Déjalo en los comentarios.",
+   "inicio": 30.678,
+   "fin": 34.248
+  },
+  {
+   "n": 12,
+   "texto": "Y síguenos para no perdértelo.",
+   "inicio": 34.488,
+   "fin": 36.308
+  }
+ ],
+ "duracion": 36.858
+}

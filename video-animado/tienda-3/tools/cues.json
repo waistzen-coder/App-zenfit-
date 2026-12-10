@@ -1,0 +1,184 @@
+{
+  "duracion": 36.86666666666667,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 3.56,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -13,
+      "que": "SALE: 8:00",
+      "dur": null
+    },
+    {
+      "t": 5.03,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -13,
+      "que": "VUELVE: 19:00",
+      "dur": null
+    },
+    {
+      "t": 6.71,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -15,
+      "que": "zoom al monitor",
+      "dur": null
+    },
+    {
+      "t": 9.357,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -13,
+      "que": "se va a la tienda",
+      "dur": null
+    },
+    {
+      "t": 10.41,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "entra en la tienda",
+      "dur": null
+    },
+    {
+      "t": 10.72,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -12,
+      "que": "¡NO VEO EL SOL!",
+      "dur": null
+    },
+    {
+      "t": 13.34,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -13,
+      "que": "el bote en el mostrador",
+      "dur": null
+    },
+    {
+      "t": 13.49,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "la tarjeta VITAMINA D",
+      "dur": null
+    },
+    {
+      "t": 14.367,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "fila 1 cápsula",
+      "dur": null
+    },
+    {
+      "t": 17.722,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila huesos y músculos",
+      "dur": null
+    },
+    {
+      "t": 22.621,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "fila médico",
+      "dur": null
+    },
+    {
+      "t": 23.919,
+      "archivo": "assets/sfx/datafono.mp3",
+      "db": -14,
+      "que": "paga",
+      "dur": null
+    },
+    {
+      "t": 24.408,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -12,
+      "que": "al parque",
+      "dur": null
+    },
+    {
+      "t": 25.37,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -13,
+      "que": "PASEO AL SOL",
+      "dur": null
+    },
+    {
+      "t": 27.198,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -12,
+      "que": "al gimnasio",
+      "dur": null
+    },
+    {
+      "t": 27.548,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -11,
+      "que": "marcador: semana 4",
+      "dur": null
+    },
+    {
+      "t": 28.411,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -12,
+      "que": "AL GIMNASIO, ANDANDO",
+      "dur": null
+    },
+    {
+      "t": 30.378,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "baja a la llamada",
+      "dur": null
+    },
+    {
+      "t": 34.68,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 34.83,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "SEGUIR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "javi": 0.12,
+    "oficina": 1.301,
+    "ventanas": 2.137,
+    "invierno": 3.137,
+    "sale": 3.56,
+    "vuelve": 5.03,
+    "unico": 6.312,
+    "sol1": 6.66,
+    "pantalla": 8.39,
+    "asi": 9.257,
+    "tienda": 10.21,
+    "preguntar": 10.72,
+    "dependiente": 11.651,
+    "bote": 12.873,
+    "vitamina": 13.34,
+    "una": 14.367,
+    "comida": 15.88,
+    "huesos": 17.722,
+    "musculos": 18.522,
+    "siempre": 21.43,
+    "dudas": 22.621,
+    "medico": 23.769,
+    "semana1": 24.508,
+    "paseo": 25.37,
+    "semana2": 27.248,
+    "gimnasio": 28.411,
+    "andando": 29.148,
+    "que": 30.678,
+    "comentarios": 33.463,
+    "siguenos": 34.58,
+    "fin": 36.308
+  }
+}

@@ -1,0 +1,77 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Antonio solo comía pescado en Navidad.",
+   "inicio": 0.12,
+   "fin": 2.42
+  },
+  {
+   "n": 2,
+   "texto": "El resto del año, croquetas.",
+   "inicio": 2.66,
+   "fin": 4.46
+  },
+  {
+   "n": 3,
+   "texto": "Así que fue a la tienda, bastón en mano.",
+   "inicio": 4.7,
+   "fin": 6.88
+  },
+  {
+   "n": 4,
+   "texto": "El dependiente le sacó un bote: omega tres.",
+   "inicio": 7.12,
+   "fin": 9.62
+  },
+  {
+   "n": 5,
+   "texto": "Con la comida, todos los días.",
+   "inicio": 9.86,
+   "fin": 11.76
+  },
+  {
+   "n": 6,
+   "texto": "El EPA y el DHA ayudan a que el corazón funcione con normalidad.",
+   "inicio": 12.0,
+   "fin": 16.3
+  },
+  {
+   "n": 7,
+   "texto": "Y le dijo lo de siempre: el bote no sustituye al pescado.",
+   "inicio": 16.54,
+   "fin": 19.84
+  },
+  {
+   "n": 8,
+   "texto": "Pescado dos veces por semana, y a caminar.",
+   "inicio": 20.08,
+   "fin": 22.57
+  },
+  {
+   "n": 9,
+   "texto": "Semana uno: diez minutos en la cinta.",
+   "inicio": 22.81,
+   "fin": 25.2
+  },
+  {
+   "n": 10,
+   "texto": "Semana cuatro: media hora, y hablando por teléfono.",
+   "inicio": 25.44,
+   "fin": 28.42
+  },
+  {
+   "n": 11,
+   "texto": "¿Qué producto sacamos en el siguiente? Déjalo en los comentarios.",
+   "inicio": 29.52,
+   "fin": 33.09
+  },
+  {
+   "n": 12,
+   "texto": "Y síguenos para no perdértelo.",
+   "inicio": 33.33,
+   "fin": 35.15
+  }
+ ],
+ "duracion": 35.7
+}

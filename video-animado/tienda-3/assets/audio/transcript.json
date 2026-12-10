@@ -1,0 +1,638 @@
+[
+ {
+  "text": "Javi",
+  "start": 0.12,
+  "end": 0.4,
+  "frase": 1
+ },
+ {
+  "text": "trabaja",
+  "start": 0.41,
+  "end": 0.888,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 0.898,
+  "end": 1.016,
+  "frase": 1
+ },
+ {
+  "text": "una",
+  "start": 1.026,
+  "end": 1.291,
+  "frase": 1
+ },
+ {
+  "text": "oficina",
+  "start": 1.301,
+  "end": 1.89,
+  "frase": 1
+ },
+ {
+  "text": "sin",
+  "start": 1.9,
+  "end": 2.127,
+  "frase": 1
+ },
+ {
+  "text": "ventanas.",
+  "start": 2.137,
+  "end": 2.777,
+  "frase": 1
+ },
+ {
+  "text": "En",
+  "start": 3.017,
+  "end": 3.127,
+  "frase": 2
+ },
+ {
+  "text": "invierno",
+  "start": 3.137,
+  "end": 3.55,
+  "frase": 2
+ },
+ {
+  "text": "sale",
+  "start": 3.56,
+  "end": 3.837,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 3.847,
+  "end": 3.98,
+  "frase": 2
+ },
+ {
+  "text": "casa",
+  "start": 3.99,
+  "end": 4.274,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 4.284,
+  "end": 4.393,
+  "frase": 2
+ },
+ {
+  "text": "noche,",
+  "start": 4.403,
+  "end": 4.95,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 4.96,
+  "end": 5.02,
+  "frase": 2
+ },
+ {
+  "text": "vuelve",
+  "start": 5.03,
+  "end": 5.391,
+  "frase": 2
+ },
+ {
+  "text": "de",
+  "start": 5.401,
+  "end": 5.524,
+  "frase": 2
+ },
+ {
+  "text": "noche.",
+  "start": 5.534,
+  "end": 5.947,
+  "frase": 2
+ },
+ {
+  "text": "El",
+  "start": 6.187,
+  "end": 6.302,
+  "frase": 3
+ },
+ {
+  "text": "único",
+  "start": 6.312,
+  "end": 6.65,
+  "frase": 3
+ },
+ {
+  "text": "sol",
+  "start": 6.66,
+  "end": 7.14,
+  "frase": 3
+ },
+ {
+  "text": "que",
+  "start": 7.15,
+  "end": 7.244,
+  "frase": 3
+ },
+ {
+  "text": "ve",
+  "start": 7.254,
+  "end": 7.475,
+  "frase": 3
+ },
+ {
+  "text": "es",
+  "start": 7.485,
+  "end": 7.649,
+  "frase": 3
+ },
+ {
+  "text": "el",
+  "start": 7.659,
+  "end": 7.766,
+  "frase": 3
+ },
+ {
+  "text": "del",
+  "start": 7.776,
+  "end": 7.9,
+  "frase": 3
+ },
+ {
+  "text": "fondo",
+  "start": 7.91,
+  "end": 8.24,
+  "frase": 3
+ },
+ {
+  "text": "de",
+  "start": 8.25,
+  "end": 8.38,
+  "frase": 3
+ },
+ {
+  "text": "pantalla.",
+  "start": 8.39,
+  "end": 9.017,
+  "frase": 3
+ },
+ {
+  "text": "Así",
+  "start": 9.257,
+  "end": 9.53,
+  "frase": 4
+ },
+ {
+  "text": "que",
+  "start": 9.54,
+  "end": 9.66,
+  "frase": 4
+ },
+ {
+  "text": "fue",
+  "start": 9.67,
+  "end": 9.976,
+  "frase": 4
+ },
+ {
+  "text": "a",
+  "start": 9.986,
+  "end": 10.046,
+  "frase": 4
+ },
+ {
+  "text": "la",
+  "start": 10.056,
+  "end": 10.2,
+  "frase": 4
+ },
+ {
+  "text": "tienda",
+  "start": 10.21,
+  "end": 10.604,
+  "frase": 4
+ },
+ {
+  "text": "a",
+  "start": 10.614,
+  "end": 10.71,
+  "frase": 4
+ },
+ {
+  "text": "preguntar.",
+  "start": 10.72,
+  "end": 11.307,
+  "frase": 4
+ },
+ {
+  "text": "El",
+  "start": 11.547,
+  "end": 11.641,
+  "frase": 5
+ },
+ {
+  "text": "dependiente",
+  "start": 11.651,
+  "end": 12.233,
+  "frase": 5
+ },
+ {
+  "text": "le",
+  "start": 12.243,
+  "end": 12.32,
+  "frase": 5
+ },
+ {
+  "text": "sacó",
+  "start": 12.33,
+  "end": 12.731,
+  "frase": 5
+ },
+ {
+  "text": "un",
+  "start": 12.741,
+  "end": 12.863,
+  "frase": 5
+ },
+ {
+  "text": "bote:",
+  "start": 12.873,
+  "end": 13.33,
+  "frase": 5
+ },
+ {
+  "text": "vitamina",
+  "start": 13.34,
+  "end": 13.9,
+  "frase": 5
+ },
+ {
+  "text": "D.",
+  "start": 13.91,
+  "end": 14.127,
+  "frase": 5
+ },
+ {
+  "text": "Una",
+  "start": 14.367,
+  "end": 14.58,
+  "frase": 6
+ },
+ {
+  "text": "cápsula",
+  "start": 14.59,
+  "end": 15.094,
+  "frase": 6
+ },
+ {
+  "text": "al",
+  "start": 15.104,
+  "end": 15.203,
+  "frase": 6
+ },
+ {
+  "text": "día,",
+  "start": 15.213,
+  "end": 15.57,
+  "frase": 6
+ },
+ {
+  "text": "con",
+  "start": 15.58,
+  "end": 15.717,
+  "frase": 6
+ },
+ {
+  "text": "la",
+  "start": 15.727,
+  "end": 15.87,
+  "frase": 6
+ },
+ {
+  "text": "comida.",
+  "start": 15.88,
+  "end": 16.377,
+  "frase": 6
+ },
+ {
+  "text": "Ayuda",
+  "start": 16.617,
+  "end": 16.963,
+  "frase": 7
+ },
+ {
+  "text": "a",
+  "start": 16.973,
+  "end": 17.033,
+  "frase": 7
+ },
+ {
+  "text": "mantener",
+  "start": 17.043,
+  "end": 17.487,
+  "frase": 7
+ },
+ {
+  "text": "los",
+  "start": 17.497,
+  "end": 17.712,
+  "frase": 7
+ },
+ {
+  "text": "huesos",
+  "start": 17.722,
+  "end": 18.176,
+  "frase": 7
+ },
+ {
+  "text": "y",
+  "start": 18.186,
+  "end": 18.261,
+  "frase": 7
+ },
+ {
+  "text": "los",
+  "start": 18.271,
+  "end": 18.512,
+  "frase": 7
+ },
+ {
+  "text": "músculos",
+  "start": 18.522,
+  "end": 19.105,
+  "frase": 7
+ },
+ {
+  "text": "en",
+  "start": 19.115,
+  "end": 19.26,
+  "frase": 7
+ },
+ {
+  "text": "condiciones",
+  "start": 19.27,
+  "end": 19.882,
+  "frase": 7
+ },
+ {
+  "text": "normales.",
+  "start": 19.892,
+  "end": 20.468,
+  "frase": 7
+ },
+ {
+  "text": "Y",
+  "start": 20.708,
+  "end": 20.771,
+  "frase": 8
+ },
+ {
+  "text": "le",
+  "start": 20.781,
+  "end": 20.903,
+  "frase": 8
+ },
+ {
+  "text": "dijo",
+  "start": 20.913,
+  "end": 21.187,
+  "frase": 8
+ },
+ {
+  "text": "lo",
+  "start": 21.197,
+  "end": 21.319,
+  "frase": 8
+ },
+ {
+  "text": "de",
+  "start": 21.329,
+  "end": 21.42,
+  "frase": 8
+ },
+ {
+  "text": "siempre:",
+  "start": 21.43,
+  "end": 22.1,
+  "frase": 8
+ },
+ {
+  "text": "si",
+  "start": 22.11,
+  "end": 22.3,
+  "frase": 8
+ },
+ {
+  "text": "tienes",
+  "start": 22.31,
+  "end": 22.611,
+  "frase": 8
+ },
+ {
+  "text": "dudas,",
+  "start": 22.621,
+  "end": 23.12,
+  "frase": 8
+ },
+ {
+  "text": "pregunta",
+  "start": 23.13,
+  "end": 23.48,
+  "frase": 8
+ },
+ {
+  "text": "a",
+  "start": 23.49,
+  "end": 23.65,
+  "frase": 8
+ },
+ {
+  "text": "tu",
+  "start": 23.66,
+  "end": 23.759,
+  "frase": 8
+ },
+ {
+  "text": "médico.",
+  "start": 23.769,
+  "end": 24.268,
+  "frase": 8
+ },
+ {
+  "text": "Semana",
+  "start": 24.508,
+  "end": 24.934,
+  "frase": 9
+ },
+ {
+  "text": "uno:",
+  "start": 24.944,
+  "end": 25.36,
+  "frase": 9
+ },
+ {
+  "text": "paseo",
+  "start": 25.37,
+  "end": 25.717,
+  "frase": 9
+ },
+ {
+  "text": "al",
+  "start": 25.727,
+  "end": 25.787,
+  "frase": 9
+ },
+ {
+  "text": "sol,",
+  "start": 25.797,
+  "end": 26.161,
+  "frase": 9
+ },
+ {
+  "text": "a",
+  "start": 26.171,
+  "end": 26.231,
+  "frase": 9
+ },
+ {
+  "text": "la",
+  "start": 26.241,
+  "end": 26.383,
+  "frase": 9
+ },
+ {
+  "text": "hora",
+  "start": 26.393,
+  "end": 26.521,
+  "frase": 9
+ },
+ {
+  "text": "de",
+  "start": 26.531,
+  "end": 26.64,
+  "frase": 9
+ },
+ {
+  "text": "comer.",
+  "start": 26.65,
+  "end": 27.008,
+  "frase": 9
+ },
+ {
+  "text": "Semana",
+  "start": 27.248,
+  "end": 27.67,
+  "frase": 10
+ },
+ {
+  "text": "cuatro:",
+  "start": 27.68,
+  "end": 28.259,
+  "frase": 10
+ },
+ {
+  "text": "al",
+  "start": 28.269,
+  "end": 28.401,
+  "frase": 10
+ },
+ {
+  "text": "gimnasio,",
+  "start": 28.411,
+  "end": 29.138,
+  "frase": 10
+ },
+ {
+  "text": "andando.",
+  "start": 29.148,
+  "end": 29.578,
+  "frase": 10
+ },
+ {
+  "text": "¿Qué",
+  "start": 30.678,
+  "end": 30.8,
+  "frase": 11
+ },
+ {
+  "text": "producto",
+  "start": 30.81,
+  "end": 31.24,
+  "frase": 11
+ },
+ {
+  "text": "sacamos",
+  "start": 31.25,
+  "end": 31.796,
+  "frase": 11
+ },
+ {
+  "text": "en",
+  "start": 31.806,
+  "end": 31.902,
+  "frase": 11
+ },
+ {
+  "text": "el",
+  "start": 31.913,
+  "end": 31.99,
+  "frase": 11
+ },
+ {
+  "text": "siguiente?",
+  "start": 32.0,
+  "end": 32.56,
+  "frase": 11
+ },
+ {
+  "text": "Déjalo",
+  "start": 32.57,
+  "end": 33.086,
+  "frase": 11
+ },
+ {
+  "text": "en",
+  "start": 33.096,
+  "end": 33.227,
+  "frase": 11
+ },
+ {
+  "text": "los",
+  "start": 33.237,
+  "end": 33.453,
+  "frase": 11
+ },
+ {
+  "text": "comentarios.",
+  "start": 33.463,
+  "end": 34.248,
+  "frase": 11
+ },
+ {
+  "text": "Y",
+  "start": 34.488,
+  "end": 34.57,
+  "frase": 12
+ },
+ {
+  "text": "síguenos",
+  "start": 34.58,
+  "end": 35.146,
+  "frase": 12
+ },
+ {
+  "text": "para",
+  "start": 35.156,
+  "end": 35.396,
+  "frase": 12
+ },
+ {
+  "text": "no",
+  "start": 35.406,
+  "end": 35.57,
+  "frase": 12
+ },
+ {
+  "text": "perdértelo.",
+  "start": 35.58,
+  "end": 36.308,
+  "frase": 12
+ }
+]

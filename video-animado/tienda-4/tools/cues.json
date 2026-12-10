@@ -1,0 +1,169 @@
+{
+  "duracion": 35.7,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 2.816,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -13,
+      "que": "RESTO DEL AÑO: CROQUETAS",
+      "dur": null
+    },
+    {
+      "t": 4.8,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -13,
+      "que": "se va a la tienda",
+      "dur": null
+    },
+    {
+      "t": 5.8,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "entra en la tienda",
+      "dur": null
+    },
+    {
+      "t": 8.877,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -13,
+      "que": "el bote en el mostrador",
+      "dur": null
+    },
+    {
+      "t": 9.027,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "la tarjeta OMEGA 3",
+      "dur": null
+    },
+    {
+      "t": 9.86,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "fila con la comida",
+      "dur": null
+    },
+    {
+      "t": 12.135,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila corazón",
+      "dur": null
+    },
+    {
+      "t": 18.166,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "fila no sustituye al pescado",
+      "dur": null
+    },
+    {
+      "t": 20.08,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila pescado y caminar",
+      "dur": null
+    },
+    {
+      "t": 22.31,
+      "archivo": "assets/sfx/datafono.mp3",
+      "db": -14,
+      "que": "paga",
+      "dur": null
+    },
+    {
+      "t": 22.71,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -12,
+      "que": "al gimnasio",
+      "dur": null
+    },
+    {
+      "t": 23.68,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -13,
+      "que": "10 MIN",
+      "dur": null
+    },
+    {
+      "t": 25.49,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -11,
+      "que": "marcador: semana 4",
+      "dur": null
+    },
+    {
+      "t": 26.4,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -12,
+      "que": "30 MIN",
+      "dur": null
+    },
+    {
+      "t": 27.276,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -14,
+      "que": "saca el móvil",
+      "dur": null
+    },
+    {
+      "t": 29.22,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "baja a la llamada",
+      "dur": null
+    },
+    {
+      "t": 33.52,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 33.67,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "SEGUIR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "antonio": 0.12,
+    "pescado1": 1.4,
+    "navidad": 1.988,
+    "resto": 2.816,
+    "croquetas": 3.8,
+    "asi": 4.7,
+    "tienda": 5.5,
+    "baston": 6,
+    "dependiente": 7.225,
+    "bote1": 8.435,
+    "omega": 8.877,
+    "con1": 9.86,
+    "todos": 10.76,
+    "epa": 12.135,
+    "corazon": 14.088,
+    "normalidad": 15.535,
+    "siempre": 17.29,
+    "bote2": 18.166,
+    "pescado3": 20.08,
+    "caminar": 22.11,
+    "sem1": 22.81,
+    "diez": 23.68,
+    "cinta": 24.67,
+    "sem4": 25.44,
+    "media": 26.4,
+    "hablando": 27.276,
+    "que": 29.52,
+    "comentarios": 32.312,
+    "siguenos": 33.42,
+    "fin": 35.15
+  }
+}

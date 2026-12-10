@@ -1,0 +1,77 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Rubén hacía spinning en pleno agosto.",
+   "inicio": 0.12,
+   "fin": 2.43
+  },
+  {
+   "n": 2,
+   "texto": "A la media hora, estaba seco.",
+   "inicio": 2.67,
+   "fin": 4.51
+  },
+  {
+   "n": 3,
+   "texto": "Y agua, solo cuando se acordaba.",
+   "inicio": 4.75,
+   "fin": 6.65
+  },
+  {
+   "n": 4,
+   "texto": "Así que fue a la tienda.",
+   "inicio": 6.89,
+   "fin": 8.352
+  },
+  {
+   "n": 5,
+   "texto": "El dependiente le sacó un bote: bebida isotónica, con hidratos y electrolitos.",
+   "inicio": 8.592,
+   "fin": 13.211
+  },
+  {
+   "n": 6,
+   "texto": "A sorbos, mientras entrenas.",
+   "inicio": 13.451,
+   "fin": 15.091
+  },
+  {
+   "n": 7,
+   "texto": "Ayuda a mantener la resistencia en los esfuerzos largos y a absorber mejor el agua.",
+   "inicio": 15.331,
+   "fin": 20.131
+  },
+  {
+   "n": 8,
+   "texto": "Y le recordó lo de siempre: con calor, bebe antes de tener sed.",
+   "inicio": 20.371,
+   "fin": 23.911
+  },
+  {
+   "n": 9,
+   "texto": "Semana uno: la clase entera.",
+   "inicio": 24.151,
+   "fin": 26.011
+  },
+  {
+   "n": 10,
+   "texto": "Semana cuatro: dos clases seguidas.",
+   "inicio": 26.251,
+   "fin": 28.381
+  },
+  {
+   "n": 11,
+   "texto": "¿Qué producto sacamos en el siguiente? Déjalo en los comentarios.",
+   "inicio": 29.481,
+   "fin": 33.051
+  },
+  {
+   "n": 12,
+   "texto": "Y síguenos para no perdértelo.",
+   "inicio": 33.291,
+   "fin": 35.111
+  }
+ ],
+ "duracion": 35.661
+}
