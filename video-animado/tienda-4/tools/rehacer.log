@@ -2,3 +2,22 @@
 Voz 35.700 s → vídeo 35.700 s (1071 fotogramas a 30 fps)
 34 grupos de subtítulos · 18 efectos · 30 momentos clave
 18 efectos colocados · duración 35.700 s
+check ok: False {'lint': 0, 'runtime': 0, 'layout': 0, 'contrast': 1, 'craft': 0, 'audio': 0}
+12/12 en su palabra · 6/6 dentro de la zona segura · 6/6 con letra de 46 px o más
+   19.1 MB · 35.7s video · rendered in 2m 23.1s
+   18.4 MB · 35.7s video · rendered in 2m 22.4s
+Voz: 35.700000 s
+== renders/video-FINAL.mp4
+   codec_name=h264|width=1080|height=1920|r_frame_rate=30/1
+   codec_name=aac|r_frame_rate=0/0
+   duration=35.700000
+   tramos en negro: 0
+      I:         -14.3 LUFS
+== renders/video-SIN-SUBTITULOS.mp4
+   codec_name=h264|width=1080|height=1920|r_frame_rate=30/1
+   codec_name=aac|r_frame_rate=0/0
+   duration=35.700000
+   tramos en negro: 0
+      I:         -14.3 LUFS
+Capturas: renders/capturas/hoja.png
+== tienda-4 terminado
