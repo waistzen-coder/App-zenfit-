@@ -1,0 +1,554 @@
+[
+ {
+  "text": "Marta",
+  "start": 0.12,
+  "end": 0.493,
+  "frase": 1
+ },
+ {
+  "text": "es",
+  "start": 0.503,
+  "end": 0.63,
+  "frase": 1
+ },
+ {
+  "text": "enfermera",
+  "start": 0.64,
+  "end": 1.38,
+  "frase": 1
+ },
+ {
+  "text": "y",
+  "start": 1.39,
+  "end": 1.538,
+  "frase": 1
+ },
+ {
+  "text": "hace",
+  "start": 1.548,
+  "end": 1.85,
+  "frase": 1
+ },
+ {
+  "text": "turnos",
+  "start": 1.86,
+  "end": 2.226,
+  "frase": 1
+ },
+ {
+  "text": "de",
+  "start": 2.236,
+  "end": 2.327,
+  "frase": 1
+ },
+ {
+  "text": "noche.",
+  "start": 2.337,
+  "end": 2.72,
+  "frase": 1
+ },
+ {
+  "text": "Llegaba",
+  "start": 2.96,
+  "end": 3.45,
+  "frase": 2
+ },
+ {
+  "text": "al",
+  "start": 3.46,
+  "end": 3.596,
+  "frase": 2
+ },
+ {
+  "text": "gimnasio",
+  "start": 3.606,
+  "end": 4.2,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 4.21,
+  "end": 4.27,
+  "frase": 2
+ },
+ {
+  "text": "bostezaba",
+  "start": 4.28,
+  "end": 4.88,
+  "frase": 2
+ },
+ {
+  "text": "entre",
+  "start": 4.89,
+  "end": 5.14,
+  "frase": 2
+ },
+ {
+  "text": "serie",
+  "start": 5.15,
+  "end": 5.575,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 5.585,
+  "end": 5.645,
+  "frase": 2
+ },
+ {
+  "text": "serie.",
+  "start": 5.655,
+  "end": 6.06,
+  "frase": 2
+ },
+ {
+  "text": "Así",
+  "start": 6.3,
+  "end": 6.57,
+  "frase": 3
+ },
+ {
+  "text": "que,",
+  "start": 6.58,
+  "end": 6.819,
+  "frase": 3
+ },
+ {
+  "text": "antes",
+  "start": 6.829,
+  "end": 7.094,
+  "frase": 3
+ },
+ {
+  "text": "del",
+  "start": 7.104,
+  "end": 7.3,
+  "frase": 3
+ },
+ {
+  "text": "turno,",
+  "start": 7.31,
+  "end": 7.79,
+  "frase": 3
+ },
+ {
+  "text": "pasó",
+  "start": 7.8,
+  "end": 8.14,
+  "frase": 3
+ },
+ {
+  "text": "por",
+  "start": 8.15,
+  "end": 8.273,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 8.283,
+  "end": 8.43,
+  "frase": 3
+ },
+ {
+  "text": "tienda.",
+  "start": 8.44,
+  "end": 8.92,
+  "frase": 3
+ },
+ {
+  "text": "El",
+  "start": 9.16,
+  "end": 9.252,
+  "frase": 4
+ },
+ {
+  "text": "dependiente",
+  "start": 9.262,
+  "end": 9.851,
+  "frase": 4
+ },
+ {
+  "text": "le",
+  "start": 9.861,
+  "end": 9.94,
+  "frase": 4
+ },
+ {
+  "text": "sacó",
+  "start": 9.95,
+  "end": 10.346,
+  "frase": 4
+ },
+ {
+  "text": "un",
+  "start": 10.356,
+  "end": 10.478,
+  "frase": 4
+ },
+ {
+  "text": "bote:",
+  "start": 10.488,
+  "end": 10.934,
+  "frase": 4
+ },
+ {
+  "text": "magnesio.",
+  "start": 10.944,
+  "end": 11.52,
+  "frase": 4
+ },
+ {
+  "text": "Uno",
+  "start": 11.76,
+  "end": 12.002,
+  "frase": 5
+ },
+ {
+  "text": "al",
+  "start": 12.012,
+  "end": 12.119,
+  "frase": 5
+ },
+ {
+  "text": "día,",
+  "start": 12.129,
+  "end": 12.52,
+  "frase": 5
+ },
+ {
+  "text": "con",
+  "start": 12.53,
+  "end": 12.668,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 12.678,
+  "end": 12.76,
+  "frase": 5
+ },
+ {
+  "text": "cena.",
+  "start": 12.77,
+  "end": 13.25,
+  "frase": 5
+ },
+ {
+  "text": "Ayuda",
+  "start": 13.49,
+  "end": 13.878,
+  "frase": 6
+ },
+ {
+  "text": "a",
+  "start": 13.888,
+  "end": 13.948,
+  "frase": 6
+ },
+ {
+  "text": "reducir",
+  "start": 13.958,
+  "end": 14.345,
+  "frase": 6
+ },
+ {
+  "text": "el",
+  "start": 14.355,
+  "end": 14.5,
+  "frase": 6
+ },
+ {
+  "text": "cansancio",
+  "start": 14.51,
+  "end": 15.42,
+  "frase": 6
+ },
+ {
+  "text": "y",
+  "start": 15.43,
+  "end": 15.497,
+  "frase": 6
+ },
+ {
+  "text": "a",
+  "start": 15.507,
+  "end": 15.59,
+  "frase": 6
+ },
+ {
+  "text": "que",
+  "start": 15.6,
+  "end": 15.677,
+  "frase": 6
+ },
+ {
+  "text": "los",
+  "start": 15.687,
+  "end": 15.857,
+  "frase": 6
+ },
+ {
+  "text": "músculos",
+  "start": 15.867,
+  "end": 16.409,
+  "frase": 6
+ },
+ {
+  "text": "funcionen",
+  "start": 16.419,
+  "end": 16.99,
+  "frase": 6
+ },
+ {
+  "text": "con",
+  "start": 17.0,
+  "end": 17.148,
+  "frase": 6
+ },
+ {
+  "text": "normalidad.",
+  "start": 17.158,
+  "end": 17.76,
+  "frase": 6
+ },
+ {
+  "text": "Y",
+  "start": 18.0,
+  "end": 18.069,
+  "frase": 7
+ },
+ {
+  "text": "le",
+  "start": 18.079,
+  "end": 18.212,
+  "frase": 7
+ },
+ {
+  "text": "recordó",
+  "start": 18.222,
+  "end": 18.608,
+  "frase": 7
+ },
+ {
+  "text": "lo",
+  "start": 18.618,
+  "end": 18.737,
+  "frase": 7
+ },
+ {
+  "text": "de",
+  "start": 18.747,
+  "end": 18.83,
+  "frase": 7
+ },
+ {
+  "text": "siempre:",
+  "start": 18.84,
+  "end": 19.54,
+  "frase": 7
+ },
+ {
+  "text": "el",
+  "start": 19.55,
+  "end": 19.644,
+  "frase": 7
+ },
+ {
+  "text": "descanso",
+  "start": 19.654,
+  "end": 20.236,
+  "frase": 7
+ },
+ {
+  "text": "no",
+  "start": 20.246,
+  "end": 20.372,
+  "frase": 7
+ },
+ {
+  "text": "viene",
+  "start": 20.382,
+  "end": 20.791,
+  "frase": 7
+ },
+ {
+  "text": "en",
+  "start": 20.801,
+  "end": 20.927,
+  "frase": 7
+ },
+ {
+  "text": "un",
+  "start": 20.937,
+  "end": 21.064,
+  "frase": 7
+ },
+ {
+  "text": "bote.",
+  "start": 21.074,
+  "end": 21.38,
+  "frase": 7
+ },
+ {
+  "text": "Semana",
+  "start": 21.62,
+  "end": 22.079,
+  "frase": 8
+ },
+ {
+  "text": "uno:",
+  "start": 22.089,
+  "end": 22.47,
+  "frase": 8
+ },
+ {
+  "text": "aguantaba",
+  "start": 22.48,
+  "end": 23.036,
+  "frase": 8
+ },
+ {
+  "text": "el",
+  "start": 23.046,
+  "end": 23.139,
+  "frase": 8
+ },
+ {
+  "text": "entreno",
+  "start": 23.149,
+  "end": 23.565,
+  "frase": 8
+ },
+ {
+  "text": "entero.",
+  "start": 23.575,
+  "end": 24.02,
+  "frase": 8
+ },
+ {
+  "text": "Semana",
+  "start": 24.26,
+  "end": 24.68,
+  "frase": 9
+ },
+ {
+  "text": "cuatro:",
+  "start": 24.69,
+  "end": 25.214,
+  "frase": 9
+ },
+ {
+  "text": "la",
+  "start": 25.224,
+  "end": 25.407,
+  "frase": 9
+ },
+ {
+  "text": "última",
+  "start": 25.417,
+  "end": 25.856,
+  "frase": 9
+ },
+ {
+  "text": "en",
+  "start": 25.866,
+  "end": 25.981,
+  "frase": 9
+ },
+ {
+  "text": "irse.",
+  "start": 25.991,
+  "end": 26.37,
+  "frase": 9
+ },
+ {
+  "text": "¿Qué",
+  "start": 27.47,
+  "end": 27.6,
+  "frase": 10
+ },
+ {
+  "text": "producto",
+  "start": 27.61,
+  "end": 28.03,
+  "frase": 10
+ },
+ {
+  "text": "sacamos",
+  "start": 28.04,
+  "end": 28.586,
+  "frase": 10
+ },
+ {
+  "text": "en",
+  "start": 28.596,
+  "end": 28.692,
+  "frase": 10
+ },
+ {
+  "text": "el",
+  "start": 28.703,
+  "end": 28.78,
+  "frase": 10
+ },
+ {
+  "text": "siguiente?",
+  "start": 28.79,
+  "end": 29.351,
+  "frase": 10
+ },
+ {
+  "text": "Déjalo",
+  "start": 29.361,
+  "end": 29.883,
+  "frase": 10
+ },
+ {
+  "text": "en",
+  "start": 29.893,
+  "end": 30.025,
+  "frase": 10
+ },
+ {
+  "text": "los",
+  "start": 30.035,
+  "end": 30.252,
+  "frase": 10
+ },
+ {
+  "text": "comentarios.",
+  "start": 30.262,
+  "end": 31.04,
+  "frase": 10
+ },
+ {
+  "text": "Y",
+  "start": 31.28,
+  "end": 31.36,
+  "frase": 11
+ },
+ {
+  "text": "síguenos",
+  "start": 31.37,
+  "end": 31.936,
+  "frase": 11
+ },
+ {
+  "text": "para",
+  "start": 31.946,
+  "end": 32.19,
+  "frase": 11
+ },
+ {
+  "text": "no",
+  "start": 32.2,
+  "end": 32.37,
+  "frase": 11
+ },
+ {
+  "text": "perdértelo.",
+  "start": 32.38,
+  "end": 33.1,
+  "frase": 11
+ }
+]

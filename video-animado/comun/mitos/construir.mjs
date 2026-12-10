@@ -259,6 +259,7 @@ export async function construir(RAIZ, EP) {
     gym: { piel: "#D9A27A", ropa: "#8C939C", pantalon: "#202327", tibia: "piel", zapato: "#E74C3C", pelo: "#2B1E16", m0: 0.5, seed: 8.8, sinMangas: true, peinado: "cinta", cinta: "#34C759" },
   };
   for (const [id, r] of Object.entries(EP.ropa || {})) PJS[id] = { ...PJS[id], ...r };
+  const E3D = EP.estilo === "3d";
   const PJ = {};
   for (const id of Object.keys(EP.actores)) PJ[id] = PJS[EP.actores[id].base || id];
   for (const o of EP.objetos) if (o.tipo === "nube") PJ[o.mini] = PJS[EP.actores[o.quien].base || o.quien];
@@ -308,25 +309,28 @@ export async function construir(RAIZ, EP) {
     const tib = p.tibia === "piel" ? p.piel : p.pantalon;
     const brazoCol = p.mangaLarga ? p.ropa : p.piel;
     const { atras, delante } = cabezaExtras(id, p);
+    const VOL = E3D ? ` filter="url(#vol3d)"` : "";
     // con «chanclas: color», el pie va descalzo sobre una suela fina con tira (el grupo -chan se puede quitar en serie.js)
     const zap = (lado) => p.chanclas
       ? `<g id="${id}-zap${lado}"><path d="M-14 -4 Q-16 14 0 14 L54 14 Q66 14 64 4 Q60 -8 32 -10 L-10 -12 Z" fill="${p.piel}"/><path d="M40 -6 Q48 -10 54 -6 M50 -2 Q58 -6 62 -1" stroke="${oscurece(p.piel, 0.8)}" stroke-width="3" fill="none" stroke-linecap="round"/><g id="${id}-chan${lado}"><rect x="-20" y="12" width="92" height="11" rx="5" fill="${p.chanclas}"/><path d="M44 12 Q36 -4 24 -8 M44 12 Q50 -2 46 -10" stroke="${oscurece(p.chanclas, 0.75)}" stroke-width="7" fill="none" stroke-linecap="round"/></g></g>`
       : `<g id="${id}-zap${lado}"><path d="M-18 -8 Q-20 18 0 20 L58 20 Q70 20 68 6 Q64 -10 32 -12 L-12 -14 Z" fill="${p.zapato}"/><rect x="-18" y="14" width="86" height="8" rx="4" fill="${oscurece(p.zapato, 0.7)}"/>${p.raya ? `<path d="M8 2 L40 -2" stroke="${p.raya}" stroke-width="6" stroke-linecap="round"/>` : ""}</g>`;
     const pierna = (lado) =>
-      `<g id="${id}-pierna${lado}"><path id="${id}-muslo${lado}" fill="${p.pantalon}"/><g id="${id}-esp${lado}"><path id="${id}-tibia${lado}" fill="${tib}"/>${zap(lado)}</g></g>`;
+      `<g id="${id}-pierna${lado}"><path id="${id}-muslo${lado}" fill="${p.pantalon}"${VOL}/><g id="${id}-esp${lado}"><path id="${id}-tibia${lado}" fill="${tib}"${VOL}/>${zap(lado)}</g></g>`;
     const brazo = (lado) =>
-      `<g id="${id}-brazo${lado}"><path id="${id}-hum${lado}" fill="${brazoCol}"/>${p.sinMangas ? "" : `<path id="${id}-manga${lado}" fill="${p.ropa}"/>`}<g id="${id}-ant${lado}"><path id="${id}-rad${lado}" fill="${p.mangaLarga ? p.ropa : p.piel}"/><circle id="${id}-mano${lado}" fill="${p.guantes || p.piel}"${p.guantes ? ` stroke="${oscurece(p.guantes, 0.7)}" stroke-width="6"` : ""}/></g></g>`;
-    const ojo = (lado) =>
-      `<g id="${id}-ojo${lado}"><ellipse rx="13" ry="16" fill="#fff"/><circle id="${id}-pup${lado}" r="7.5" fill="#1B1B1F"/></g>`;
-    const ceja = (lado) => `<g id="${id}-ceja${lado}"><rect x="-15" y="-4" width="30" height="9" rx="4.5" fill="${p.pelo}"/></g>`;
+      `<g id="${id}-brazo${lado}"><path id="${id}-hum${lado}" fill="${brazoCol}"${VOL}/>${p.sinMangas ? "" : `<path id="${id}-manga${lado}" fill="${p.ropa}"${VOL}/>`}<g id="${id}-ant${lado}"><path id="${id}-rad${lado}" fill="${p.mangaLarga ? p.ropa : p.piel}"${VOL}/><circle id="${id}-mano${lado}" fill="${p.guantes || p.piel}"${p.guantes ? ` stroke="${oscurece(p.guantes, 0.7)}" stroke-width="6"` : ""}/></g></g>`;
+    // estilo «3d» (EP.estilo): ojos grandes con iris de color y brillos, mejillas, volumen en cada pieza y sombra en el suelo
+    const ojo = (lado) => E3D
+      ? `<g id="${id}-ojo${lado}"><clipPath id="${id}-co${lado}"><ellipse rx="17" ry="21"/></clipPath><ellipse rx="17" ry="21" fill="url(#ojoBlanco)"/><g clip-path="url(#${id}-co${lado})"><g id="${id}-pup${lado}"><circle r="13.5" fill="${p.iris || "#5A3A22"}"/><circle r="9" fill="#fff" opacity="0.12"/><circle r="13.5" fill="none" stroke="#000" stroke-opacity="0.3" stroke-width="2.2"/><circle r="6.8" fill="#0E0E10"/><circle cx="-4.5" cy="-5.5" r="4.6" fill="#fff"/><circle cx="5" cy="4.5" r="2" fill="#fff" opacity="0.85"/></g><path d="M-17 -21 H17 V-11 Q0 -17 -17 -11 Z" fill="#000" opacity="0.12"/></g><path d="M-18 -3 Q-17 -23 0 -23 Q17 -23 18 -3" stroke="#2A1A14" stroke-width="3" fill="none" stroke-linecap="round"/></g>`
+      : `<g id="${id}-ojo${lado}"><ellipse rx="13" ry="16" fill="#fff"/><circle id="${id}-pup${lado}" r="7.5" fill="#1B1B1F"/></g>`;
+    const ceja = (lado) => `<g id="${id}-ceja${lado}"><rect x="-15" y="-4" width="30" height="${E3D ? 11 : 9}" rx="${E3D ? 5.5 : 4.5}" fill="${p.pelo}"/></g>`;
     const logo = id === "dep" ? `<g id="dep-logo">${txt(0, 14, "IF", 38, C.azulClaro, 900, "middle", 'font-style="italic"')}</g>` : "";
     // cinturón de pesas (EP.ropa: { quien: { cinturon: "#color" } }); el actor se lo quita en los tramos «sinCinturon»
     const cintu = p.cinturon ? `<g id="${id}-cintu"><path id="${id}-cintuB" fill="${p.cinturon}" stroke="${oscurece(p.cinturon, 0.7)}" stroke-width="4"/><path id="${id}-hebilla" fill="none" stroke="#D9DDE3" stroke-width="7" stroke-linejoin="round"/></g>` : "";
     const detalle = id === "flaco" ? `<path id="flaco-detalle" fill="none" stroke="${oscurece(p.ropa, 0.75)}" stroke-width="6" stroke-linecap="round"/>` : "";
-    return `<g id="${id}-root"><g id="${id}-cuerpo">${pierna("L")}${pierna("R")}<path id="${id}-pelvis" fill="${p.pantalon}"/>
-    <g id="${id}-superior">${brazo("L")}<path id="${id}-cuello" fill="${p.piel}"/><path id="${id}-tronco" fill="${p.ropa}"/>${detalle}${logo}${cintu}
-    <g id="${id}-cabeza">${atras}<circle r="66" fill="${p.piel}"/><circle cx="-52" cy="6" r="14" fill="${oscurece(p.piel, 0.9)}"/><ellipse cx="32" cy="10" rx="10" ry="12" fill="${oscurece(p.piel, 0.88)}"/>
-    ${ojo("L")}${ojo("R")}${ceja("L")}${ceja("R")}<path id="${id}-boca" fill="#4A1E1E" stroke="#4A1E1E" stroke-width="3" stroke-linejoin="round"/>${delante}</g>
+    return `<g id="${id}-root">${E3D ? `<ellipse id="${id}-suelo" cx="10" cy="6" rx="${Math.round(100 + 40 * (p.m0 || 0))}" ry="20" fill="#000" opacity="0.4" filter="url(#difu)"/>` : ""}<g id="${id}-cuerpo">${pierna("L")}${pierna("R")}<path id="${id}-pelvis" fill="${p.pantalon}"${VOL}/>
+    <g id="${id}-superior">${brazo("L")}<path id="${id}-cuello" fill="${p.piel}"/><path id="${id}-tronco" fill="${p.ropa}"${VOL}/>${detalle}${logo}${cintu}
+    <g id="${id}-cabeza">${E3D ? `<g transform="translate(0 -13) scale(1.2)">` : ""}${atras}<circle r="66" fill="${p.piel}"${VOL}/><circle cx="-52" cy="6" r="14" fill="${oscurece(p.piel, 0.9)}"/><ellipse cx="32" cy="10" rx="10" ry="12" fill="${oscurece(p.piel, 0.88)}"/>
+    ${E3D ? `<ellipse cx="-28" cy="22" rx="13" ry="8" fill="#FF6F7D" opacity="0.38"/><ellipse cx="52" cy="22" rx="11" ry="8" fill="#FF6F7D" opacity="0.38"/>` : ""}${ojo("L")}${ojo("R")}${ceja("L")}${ceja("R")}<path id="${id}-boca" fill="#4A1E1E" stroke="#4A1E1E" stroke-width="3" stroke-linejoin="round"/>${E3D ? `<g filter="url(#vol3dS)">${delante}</g></g>` : delante}</g>
     ${brazo("R")}</g></g></g>`;
   }
 
@@ -424,6 +428,8 @@ export async function construir(RAIZ, EP) {
         const que = {
           movil: `<rect x="-28" y="-54" width="56" height="104" rx="12" fill="#111"/><rect x="-22" y="-46" width="44" height="82" rx="6" fill="#3D7BD9"/><rect x="-16" y="-38" width="32" height="8" rx="4" fill="#fff" opacity="0.8"/><rect x="-16" y="-24" width="24" height="6" rx="3" fill="#fff" opacity="0.6"/>`,
           batido: `<rect x="-30" y="-120" width="60" height="120" rx="12" fill="${C.azul}"/><rect x="-34" y="-138" width="68" height="26" rx="8" fill="#111317"/><rect x="-6" y="-156" width="12" height="22" rx="4" fill="#111317"/>${txt(0, -48, "IF", 30, "#fff", 900, "middle", 'font-style="italic" data-layout-ignore')}`,
+          // bastón de madera (origen = el puño; la contera llega al suelo con la postura «baston»)
+          baston: `<path d="M0 250 L0 -6 Q0 -42 30 -42 Q60 -42 60 -12" stroke="#6B4423" stroke-width="13" fill="none" stroke-linecap="round"/><path d="M-3 240 L-3 -4" stroke="#8A5A33" stroke-width="4" stroke-linecap="round"/><rect x="-9" y="244" width="18" height="14" rx="5" fill="#1F2329"/>`,
           bolsa: `<path d="M-30 0 Q-30 -40 0 -40 Q30 -40 30 0" stroke="#1A1C20" stroke-width="8" fill="none"/><rect x="-70" y="0" width="140" height="150" rx="10" fill="#121418"/><rect x="-70" y="0" width="140" height="14" fill="${C.azul}"/>${logo(0, 80, 54)}`,
           maleta: `<path d="M-26 0 L-26 -26 L26 -26 L26 0" stroke="#1A1C20" stroke-width="10" fill="none"/><rect x="-110" y="0" width="220" height="250" rx="22" fill="#D97706"/><rect x="-110" y="40" width="220" height="14" fill="#9A5A06"/><rect x="-110" y="190" width="220" height="14" fill="#9A5A06"/><circle cx="-80" cy="250" r="14" fill="#1A1C20"/><circle cx="80" cy="250" r="14" fill="#1A1C20"/>`,
           taza: `<path d="M30 -52 Q62 -50 60 -26 Q58 -6 30 -12" stroke="#F4F5F7" stroke-width="11" fill="none"/><rect x="-36" y="-72" width="72" height="80" rx="14" fill="#F4F5F7"/><rect x="-36" y="-72" width="72" height="14" rx="7" fill="#5B3A29"/><rect x="-24" y="-40" width="48" height="10" rx="5" fill="${C.azul}"/><path d="M-12 -86 Q-22 -104 -10 -120 M8 -86 Q-2 -104 10 -122" stroke="#C9CED6" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.8"/>`,
@@ -963,11 +969,32 @@ export async function construir(RAIZ, EP) {
             <ellipse id="o${o.i}-boca" cx="0" cy="${f2((0.4 * R - fy) / sc)}" rx="30" ry="4" fill="#7F1D1D"/>
           </g></g></g></g></g>`;
       }
+      case "oficina": {
+        // oficina sin ventanas (decorado: ponlo con fondo: true): pared gris, fluorescentes, mesa y un monitor cuyo fondo
+        // de pantalla es un sol. o.x0 = borde izquierdo (1800 de ancho); el monitor en o.x0 + 1000; el suelo en 1800
+        const x0 = o.x0, mx = x0 + 1000;
+        let s = `<rect x="${x0}" y="-900" width="1800" height="2700" fill="#3B4351"/><rect x="${x0}" y="1500" width="1800" height="300" fill="#343B48"/><rect x="${x0}" y="1496" width="1800" height="10" fill="#4A5262"/>`;
+        for (const lx of [x0 + 450, x0 + 1350]) s += `<path d="M${lx - 120} 300 L${lx + 120} 300 L${lx + 330} 1800 L${lx - 330} 1800 Z" fill="url(#cono-frio)" opacity="0.6"/><rect x="${lx - 150}" y="286" width="300" height="26" rx="8" fill="#EAF6FF"/>`;
+        s += `<g transform="translate(${x0 + 330} 820)"><rect x="-110" y="-80" width="220" height="160" rx="10" fill="#E8ECF1"/><rect x="-92" y="-62" width="184" height="124" rx="6" fill="#CBD3DD"/>${[0, 1, 2].map((k) => `<rect x="-70" y="${-40 + k * 30}" width="${140 - k * 36}" height="12" rx="6" fill="#8D97A5"/>`).join("")}</g>`;
+        s += `<rect x="${x0 + 1550}" y="1580" width="110" height="220" rx="14" fill="#4E5868"/><ellipse cx="${x0 + 1605}" cy="1540" rx="90" ry="70" fill="#3E7A52"/><ellipse cx="${x0 + 1570}" cy="1500" rx="50" ry="60" fill="#4C9163"/>`;
+        s += `<rect x="${mx - 380}" y="1470" width="760" height="34" rx="8" fill="#C9A27A"/><rect x="${mx - 360}" y="1504" width="26" height="296" fill="#8A6A4C"/><rect x="${mx + 334}" y="1504" width="26" height="296" fill="#8A6A4C"/>`;
+        s += `<rect x="${mx - 20}" y="1380" width="40" height="92" fill="#2A2F37"/><rect x="${mx - 110}" y="1458" width="220" height="16" rx="8" fill="#2A2F37"/>`;
+        s += `<defs><linearGradient id="o${o.i}-pant" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4FA3E8"/><stop offset="1" stop-color="#CDEBFB"/></linearGradient><clipPath id="o${o.i}-clip"><rect x="${mx - 230}" y="1110" width="460" height="270" rx="6"/></clipPath></defs>`;
+        s += `<rect x="${mx - 250}" y="1092" width="500" height="306" rx="18" fill="#1E2229"/><g clip-path="url(#o${o.i}-clip)"><rect x="${mx - 230}" y="1110" width="460" height="270" fill="url(#o${o.i}-pant)"/>
+          <circle cx="${mx + 90}" cy="1190" r="70" fill="#FFF3B0" opacity="0.6"/><circle cx="${mx + 90}" cy="1190" r="44" fill="#FFD23F"/><ellipse cx="${mx - 80}" cy="1400" rx="260" ry="90" fill="#5DBB72"/><ellipse cx="${mx + 160}" cy="1410" rx="220" ry="80" fill="#3E9A5C"/></g>`;
+        s += `<rect x="${mx - 200}" y="1478" width="300" height="20" rx="6" fill="#2A2F37"/><rect x="${x0}" y="1800" width="1800" height="900" fill="#262B33"/>`;
+        return `<g id="o${o.i}">${s}</g>`;
+      }
       case "parque": {
         // un parque de noche, a la izquierda de la tienda (decorado: ponlo con fondo: true). o.x0 … o.x1 = de dónde a
         // dónde; o.arboles = [x, …]; o.banco = x del banco (null, sin banco). El suelo sigue siendo la acera (1800)
         const x0 = o.x0 ?? -2400, x1 = o.x1 ?? 160;
-        let s = `<rect x="${x0}" y="1540" width="${x1 - x0}" height="252" fill="#1D4630"/><rect x="${x0}" y="1536" width="${x1 - x0}" height="10" rx="5" fill="#2C6444"/>`;
+        // con «dia: true», a pleno sol: cielo azul, sol con halo y nubes (tapa el fondo de noche en ese tramo)
+        const dia = o.dia ? `<defs><linearGradient id="o${o.i}-cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4FA3E8"/><stop offset="1" stop-color="#BFE3FA"/></linearGradient><radialGradient id="o${o.i}-halo"><stop offset="0.35" stop-color="#FFF3B0" stop-opacity="0.9"/><stop offset="1" stop-color="#FFF3B0" stop-opacity="0"/></radialGradient></defs>
+          <rect x="${x0}" y="-900" width="${x1 - x0}" height="2700" fill="url(#o${o.i}-cielo)"/><circle cx="${o.sol ?? x1 - 700}" cy="${o.solY ?? 560}" r="330" fill="url(#o${o.i}-halo)"/><circle cx="${o.sol ?? x1 - 700}" cy="${o.solY ?? 560}" r="120" fill="#FFD23F"/>
+          ${[[x0 + 400, 380, 1], [x0 + 1300, 260, 0.8], [x1 - 300, 420, 0.9]].map(([x, y, k]) => `<g transform="translate(${x} ${y}) scale(${k})" fill="#fff" opacity="0.92"><circle r="70"/><circle cx="80" cy="12" r="56"/><circle cx="-80" cy="16" r="50"/><rect x="-130" y="10" width="260" height="56" rx="28"/></g>`).join("")}
+          <rect x="${x0}" y="1300" width="${x1 - x0}" height="500" fill="#7CCB8B" opacity="0.55"/>` : "";
+        let s = dia + `<rect x="${x0}" y="1540" width="${x1 - x0}" height="252" fill="${o.dia ? "#3E9A5C" : "#1D4630"}"/><rect x="${x0}" y="1536" width="${x1 - x0}" height="10" rx="5" fill="#2C6444"/>`;
         for (let x = x0 + 70, k = 0; x < x1 - 60; x += 140, k++) s += `<ellipse cx="${x}" cy="${1560 + (k % 2) * 10}" rx="96" ry="${54 + (k % 3) * 8}" fill="#183B28"/>`;
         for (let x = x0 + 30, k = 0; x < x1 - 20; x += 46, k++) s += `<path d="M${x} 1792 l8 -${18 + (k % 3) * 6} l8 ${18 + (k % 3) * 6} Z" fill="#2C6444"/>`;
         for (const ax of o.arboles || [x0 + 260, x0 + 1150, x1 - 380]) {
@@ -1132,6 +1159,10 @@ export async function construir(RAIZ, EP) {
       creatina: () => bote("producto", 160, 210, "#F4F5F7", C.azul, "#111317", "CREATINA", "#FFFFFF", "sub-prod", "", "MONOHIDRATO"),
       proteina: () => bote("producto", 180, 240, "#111317", C.azul, C.azul, "PROTEÍNA", "#FFFFFF", "sub-prod", "", "DE SUERO"),
       preentreno: () => bote("producto", 190, 210, "#B3261E", "#111317", "#111317", "PRE-WORK", "#FFFFFF", "sub-prod", "", "CON CAFEÍNA"),
+      magnesio: () => bote("producto", 190, 200, "#F4F5F7", "#7C3AED", "#111317", "MAGNESIO", "#FFFFFF", "sub-prod", "", "COMPRIMIDOS"),
+      vitaminaD: () => bote("producto", 214, 190, "#FFF7E0", "#F59E0B", "#111317", "VITAMINA D", "#FFFFFF", "sub-prod", "", "D3 · CÁPSULAS"),
+      omega3: () => bote("producto", 180, 200, "#F4F5F7", "#0EA5E9", "#111317", "OMEGA 3", "#FFFFFF", "sub-prod", "", "EPA + DHA"),
+      isotonica: () => bote("producto", 206, 240, "#F4F5F7", "#22C55E", "#111317", "ISOTÓNICA", "#FFFFFF", "sub-prod", "", "ELECTROLITOS"),
     };
     return tipos[pr.tipo]();
   }
@@ -1197,6 +1228,10 @@ export async function construir(RAIZ, EP) {
   <radialGradient id="charco"><stop offset="0" stop-color="#FFD98A" stop-opacity="0.35"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></radialGradient>
   <radialGradient id="brillo-suelo" cx="0.5" cy="1" r="0.7"><stop offset="0" stop-color="${C.azul}" stop-opacity="0.28"/><stop offset="1" stop-color="${C.azul}" stop-opacity="0"/></radialGradient>
   <filter id="sombra" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000" flood-opacity="0.38"/></filter>
+  ${E3D ? `<filter id="vol3d" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="8" result="b"/><feOffset in="b" dx="-6" dy="-8" result="o"/><feComposite in="SourceAlpha" in2="o" operator="out" result="rim"/><feFlood flood-color="#1A0E14" flood-opacity="0.34"/><feComposite in2="rim" operator="in" result="sh"/><feSpecularLighting in="b" surfaceScale="4" specularConstant="0.5" specularExponent="16" lighting-color="#FFF6EA" result="sp"><feDistantLight azimuth="225" elevation="52"/></feSpecularLighting><feComposite in="sp" in2="SourceAlpha" operator="in" result="spi"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="sh"/><feMergeNode in="spi"/></feMerge></filter>
+  <filter id="vol3dS" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="5" result="b"/><feSpecularLighting in="b" surfaceScale="3" specularConstant="0.45" specularExponent="20" lighting-color="#FFFFFF" result="sp"><feDistantLight azimuth="225" elevation="50"/></feSpecularLighting><feComposite in="sp" in2="SourceAlpha" operator="in" result="spi"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="spi"/></feMerge></filter>
+  <filter id="difu" x="-30%" y="-100%" width="160%" height="300%"><feGaussianBlur stdDeviation="7"/></filter>
+  <radialGradient id="ojoBlanco" cx="0.45" cy="0.55" r="0.6"><stop offset="0.6" stop-color="#FFFFFF"/><stop offset="1" stop-color="#DCE1EA"/></radialGradient>` : ""}
   <filter id="neon" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur in="SourceGraphic" stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   </defs>`;
 

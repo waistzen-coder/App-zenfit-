@@ -1,0 +1,189 @@
+{
+  "duracion": 33.666666666666664,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 1.86,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -13,
+      "que": "TURNOS DE NOCHE",
+      "dur": null
+    },
+    {
+      "t": 3.06,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -16,
+      "que": "coge la barra",
+      "dur": null
+    },
+    {
+      "t": 4.28,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "los zzz",
+      "dur": null
+    },
+    {
+      "t": 5.855,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -16,
+      "que": "levanta",
+      "dur": null
+    },
+    {
+      "t": 7.5,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -14,
+      "que": "se va a la tienda",
+      "dur": null
+    },
+    {
+      "t": 9.062,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "entra en la tienda",
+      "dur": null
+    },
+    {
+      "t": 9.262,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -12,
+      "que": "¡ESTOY AGOTADA!",
+      "dur": null
+    },
+    {
+      "t": 10.944,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -13,
+      "que": "el bote en el mostrador",
+      "dur": null
+    },
+    {
+      "t": 11.094,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "la tarjeta MAGNESIO",
+      "dur": null
+    },
+    {
+      "t": 11.76,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "fila 1 al día",
+      "dur": null
+    },
+    {
+      "t": 13.958,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila cansancio",
+      "dur": null
+    },
+    {
+      "t": 15.867,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "fila músculos",
+      "dur": null
+    },
+    {
+      "t": 19.654,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila descanso",
+      "dur": null
+    },
+    {
+      "t": 21.224,
+      "archivo": "assets/sfx/datafono.mp3",
+      "db": -14,
+      "que": "paga",
+      "dur": null
+    },
+    {
+      "t": 21.52,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -12,
+      "que": "al gimnasio",
+      "dur": null
+    },
+    {
+      "t": 22.48,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -13,
+      "que": "ENTRENO ENTERO",
+      "dur": null
+    },
+    {
+      "t": 24.31,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -11,
+      "que": "marcador: semana 4",
+      "dur": null
+    },
+    {
+      "t": 25.417,
+      "archivo": "assets/sfx/punch.mp3",
+      "db": -11,
+      "que": "LA ÚLTIMA EN IRSE",
+      "dur": null
+    },
+    {
+      "t": 27.17,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "baja a la llamada",
+      "dur": null
+    },
+    {
+      "t": 31.47,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 31.62,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "SEGUIR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "marta1": 0.12,
+    "enfermera": 0.64,
+    "turnos": 1.86,
+    "noche": 2.337,
+    "llegaba": 2.96,
+    "bostezaba": 4.28,
+    "serie2": 5.655,
+    "asi": 6.3,
+    "paso": 7.8,
+    "tienda": 8.44,
+    "dependiente": 9.262,
+    "bote1": 10.488,
+    "magnesio": 10.944,
+    "uno1": 11.76,
+    "cena": 12.77,
+    "reducir": 13.958,
+    "musculos": 15.867,
+    "normalidad": 17.158,
+    "siempre": 18.84,
+    "descanso": 19.654,
+    "bote2": 21.074,
+    "semana1": 21.62,
+    "aguantaba": 22.48,
+    "semana2": 24.26,
+    "ultima": 25.417,
+    "que": 27.47,
+    "comentarios": 30.262,
+    "siguenos": 31.37,
+    "fin": 33.1
+  }
+}

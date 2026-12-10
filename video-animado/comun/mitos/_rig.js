@@ -6,7 +6,7 @@
     "root", "cuerpo", "superior", "pelvis", "tronco", "detalle", "logo",
     "piernaL", "musloL", "espL", "tibiaL", "zapL", "piernaR", "musloR", "espR", "tibiaR", "zapR",
     "brazoL", "humL", "mangaL", "antL", "radL", "manoL", "brazoR", "humR", "mangaR", "antR", "radR", "manoR",
-    "cuello", "cabeza", "ojoL", "ojoR", "pupL", "pupR", "cejaL", "cejaR", "boca", "pelo", "gsol", "cintu", "cintuB", "hebilla", "capA", "capD",
+    "cuello", "cabeza", "ojoL", "ojoR", "pupL", "pupR", "cejaL", "cejaR", "boca", "pelo", "gsol", "cintu", "cintuB", "hebilla", "capA", "capD", "suelo",
   ];
   function capsula(L, w, b = 0) {
     const h = w / 2;
@@ -19,6 +19,8 @@
     return `M${f2(-Ws / 2)} ${f2(sy + r)}Q${f2(-Ws / 2)} ${f2(sy)} ${f2(-Ws / 2 + r)} ${f2(sy)}L${f2(Ws / 2 - r)} ${f2(sy)}Q${f2(Ws / 2)} ${f2(sy)} ${f2(Ws / 2)} ${f2(sy + r)}C${f2(Ws / 2 + bul)} ${f2(sy + H * 0.38)} ${f2(Ww / 2 + 4)} ${f2(hy - H * 0.32)} ${f2(Ww / 2)} ${f2(hy)}L${f2(-Ww / 2)} ${f2(hy)}C${f2(-Ww / 2 - 4)} ${f2(hy - H * 0.32)} ${f2(-Ws / 2 - bul)} ${f2(sy + H * 0.38)} ${f2(-Ws / 2)} ${f2(sy + r)}Z`;
   }
   // medidas según la musculatura m (0 = fideo, 1 = armario)
+  // estilo «3d»: extremidades más gruesas, como muñecos de vinilo
+  const G3 = window.__IF.EP && window.__IF.EP.estilo === "3d" ? 1.3 : 1;
   function medidas(p, m, globo = 0, mp = null) {
     const mpi = mp ?? m; // músculo de las piernas (para el que se salta el día de pierna)
     const g = p.genero === "f" ? 1 : 0;
@@ -30,11 +32,11 @@
       Ww: 92 + 54 * m + g * 16 + 300 * globo,
       hum: 108 + 10 * m,
       ant: 102 + 6 * m,
-      aw: 25 + 48 * m,
-      fw: 22 + 32 * m,
-      mano: (16 + 8 * m) * (p.guantes ? 2.3 : 1), // con guantes de boxeo (EP.ropa: { quien: { guantes: "#color" } }), puños grandes
-      lw: 34 + 28 * mpi,
-      sw: 29 + 17 * mpi,
+      aw: (25 + 48 * m) * G3,
+      fw: (22 + 32 * m) * G3,
+      mano: (16 + 8 * m) * (p.guantes ? 2.3 : 1) * (G3 > 1 ? 1.15 : 1), // con guantes de boxeo (EP.ropa: { quien: { guantes: "#color" } }), puños grandes
+      lw: (34 + 28 * mpi) * G3,
+      sw: (29 + 17 * mpi) * G3,
       cw: 30 + 40 * m,
       R: p.R || 66,
     };
@@ -117,6 +119,7 @@
     const atras = ag * 64; // en la sentadilla la cadera va hacia atrás y los pies no se mueven
     tr(e.root, st.x, st.y, st.s, st.gira || 0, st.face * (st.sqx ?? 1));
     e.root.setAttribute("opacity", st.oculto ? 0 : 1);
+    if (e.suelo) e.suelo.setAttribute("opacity", Math.abs(st.gira || 0) > 15 ? 0 : 0.4);
     if (e.gsol) e.gsol.setAttribute("opacity", st.sinGafas ? 0 : 1); // gafas de sol (EP.ropa … gafasSol), fuera en «sinGafas»
     if (e.capA) {
       // capucha (EP.ropa … capucha): 1 puesta, 0 quitada (se va hacia atrás y desaparece)
@@ -199,10 +202,16 @@
     const pa = parp * ojo * (st.parpado ?? 1);
     e.ojoL.setAttribute("transform", `translate(${fx - 23} -8) scale(${f2(ojo)} ${f2(pa)})`);
     e.ojoR.setAttribute("transform", `translate(${fx + 23} -8) scale(${f2(ojo)} ${f2(pa)})`);
-    e.pupL.setAttribute("cx", f2(lx));
-    e.pupL.setAttribute("cy", f2(ly));
-    e.pupR.setAttribute("cx", f2(lx));
-    e.pupR.setAttribute("cy", f2(ly));
+    if (e.pupL.tagName === "g") {
+      // estilo 3d: el iris con sus brillos es un grupo, se mueve entero
+      e.pupL.setAttribute("transform", `translate(${f2(lx)} ${f2(ly)})`);
+      e.pupR.setAttribute("transform", `translate(${f2(lx)} ${f2(ly)})`);
+    } else {
+      e.pupL.setAttribute("cx", f2(lx));
+      e.pupL.setAttribute("cy", f2(ly));
+      e.pupR.setAttribute("cx", f2(lx));
+      e.pupR.setAttribute("cy", f2(ly));
+    }
     const g = st.gesto;
     e.cejaL.setAttribute("transform", `translate(${fx - 23} ${f2(-36 + g.cy)}) rotate(${f2(-g.cr)})`);
     e.cejaR.setAttribute("transform", `translate(${fx + 23} ${f2(-36 + g.cy + (st.cejaR || 0))}) rotate(${f2(g.cr)})`);

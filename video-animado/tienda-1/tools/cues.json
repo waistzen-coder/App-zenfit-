@@ -1,0 +1,166 @@
+{
+  "duracion": 29.6,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 2.47,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -13,
+      "que": "SPRINT Nº 3",
+      "dur": null
+    },
+    {
+      "t": 3.197,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -15,
+      "que": "las gotas",
+      "dur": null
+    },
+    {
+      "t": 4.86,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -14,
+      "que": "se va a la tienda",
+      "dur": null
+    },
+    {
+      "t": 6.539,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -15,
+      "que": "entra en la tienda",
+      "dur": null
+    },
+    {
+      "t": 6.32,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -12,
+      "que": "¡ME QUEDO SIN GASOLINA!",
+      "dur": null
+    },
+    {
+      "t": 8.95,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -13,
+      "que": "el bote en el mostrador",
+      "dur": null
+    },
+    {
+      "t": 9.1,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "la tarjeta CREATINA",
+      "dur": null
+    },
+    {
+      "t": 9.84,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "fila 3 g",
+      "dur": null
+    },
+    {
+      "t": 12.867,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila rendimiento",
+      "dur": null
+    },
+    {
+      "t": 17.643,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "fila el bote no entrena",
+      "dur": null
+    },
+    {
+      "t": 18.92,
+      "archivo": "assets/sfx/datafono.mp3",
+      "db": -14,
+      "que": "paga",
+      "dur": null
+    },
+    {
+      "t": 19.129,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -12,
+      "que": "al gimnasio",
+      "dur": null
+    },
+    {
+      "t": 20.02,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -13,
+      "que": "3 SPRINTS",
+      "dur": null
+    },
+    {
+      "t": 21.089,
+      "archivo": "assets/sfx/click-2.mp3",
+      "db": -11,
+      "que": "marcador: semana 8",
+      "dur": null
+    },
+    {
+      "t": 21.87,
+      "archivo": "assets/sfx/punch.mp3",
+      "db": -10,
+      "que": "6 SPRINTS",
+      "dur": null
+    },
+    {
+      "t": 23.119,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "baja a la llamada",
+      "dur": null
+    },
+    {
+      "t": 27.42,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 27.57,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "SEGUIR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "laura1": 0.12,
+    "sprints1": 0.874,
+    "cinta1": 1.59,
+    "tercero": 2.47,
+    "ya": 3.197,
+    "mas1": 3.964,
+    "asi": 4.56,
+    "tienda": 5.38,
+    "conto": 6.32,
+    "dependiente": 6.789,
+    "bote1": 8.575,
+    "creatina": 8.95,
+    "tres1": 9.84,
+    "dias": 11.655,
+    "rendir": 12.867,
+    "intensos": 14.956,
+    "siempre": 16.76,
+    "bote2": 17.643,
+    "ti": 18.77,
+    "semana1": 19.229,
+    "tres2": 20.02,
+    "semana2": 21.039,
+    "seis": 21.87,
+    "que": 23.419,
+    "comentarios": 26.207,
+    "siguenos": 27.32,
+    "fin": 29.049
+  }
+}

@@ -1,0 +1,71 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Laura hacía sprints en la cinta.",
+   "inicio": 0.12,
+   "fin": 2.09
+  },
+  {
+   "n": 2,
+   "texto": "Al tercero, ya no podía más.",
+   "inicio": 2.33,
+   "fin": 4.32
+  },
+  {
+   "n": 3,
+   "texto": "Así que fue a la tienda y se lo contó al dependiente.",
+   "inicio": 4.56,
+   "fin": 7.54
+  },
+  {
+   "n": 4,
+   "texto": "Él le sacó un bote: creatina.",
+   "inicio": 7.78,
+   "fin": 9.6
+  },
+  {
+   "n": 5,
+   "texto": "Tres gramos al día, todos los días.",
+   "inicio": 9.84,
+   "fin": 12.08
+  },
+  {
+   "n": 6,
+   "texto": "Ayuda a rendir más en los esfuerzos cortos e intensos.",
+   "inicio": 12.32,
+   "fin": 15.659
+  },
+  {
+   "n": 7,
+   "texto": "Y le recordó lo de siempre: el bote no entrena por ti.",
+   "inicio": 15.899,
+   "fin": 18.989
+  },
+  {
+   "n": 8,
+   "texto": "Semana uno: tres sprints.",
+   "inicio": 19.229,
+   "fin": 20.799
+  },
+  {
+   "n": 9,
+   "texto": "Semana ocho: seis.",
+   "inicio": 21.039,
+   "fin": 22.319
+  },
+  {
+   "n": 10,
+   "texto": "¿Qué producto sacamos en el siguiente? Déjalo en los comentarios.",
+   "inicio": 23.419,
+   "fin": 26.989
+  },
+  {
+   "n": 11,
+   "texto": "Y síguenos para no perdértelo.",
+   "inicio": 27.229,
+   "fin": 29.049
+  }
+ ],
+ "duracion": 29.599
+}

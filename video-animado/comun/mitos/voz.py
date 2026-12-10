@@ -59,7 +59,7 @@ for n, texto in enumerate(lineas, 1):
 t, frases = INICIO, []
 for n, (texto, x) in enumerate(zip(lineas, clips), 1):
     if n > 1:
-        t += HUECO_LARGO if texto.startswith(("Veredicto", "¿Qué mito")) else HUECO
+        t += 1.1 if texto.startswith("¿Qué producto") else HUECO_LARGO if texto.startswith(("Veredicto", "¿Qué mito")) else HUECO
     frases.append({"n": n, "texto": texto, "inicio": round(t, 3), "fin": round(t + len(x) / SR, 3)})
     t += len(x) / SR
 total = t + COLA

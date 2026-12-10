@@ -1,0 +1,71 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Marta es enfermera y hace turnos de noche.",
+   "inicio": 0.12,
+   "fin": 2.72
+  },
+  {
+   "n": 2,
+   "texto": "Llegaba al gimnasio y bostezaba entre serie y serie.",
+   "inicio": 2.96,
+   "fin": 6.06
+  },
+  {
+   "n": 3,
+   "texto": "Así que, antes del turno, pasó por la tienda.",
+   "inicio": 6.3,
+   "fin": 8.92
+  },
+  {
+   "n": 4,
+   "texto": "El dependiente le sacó un bote: magnesio.",
+   "inicio": 9.16,
+   "fin": 11.52
+  },
+  {
+   "n": 5,
+   "texto": "Uno al día, con la cena.",
+   "inicio": 11.76,
+   "fin": 13.25
+  },
+  {
+   "n": 6,
+   "texto": "Ayuda a reducir el cansancio y a que los músculos funcionen con normalidad.",
+   "inicio": 13.49,
+   "fin": 17.76
+  },
+  {
+   "n": 7,
+   "texto": "Y le recordó lo de siempre: el descanso no viene en un bote.",
+   "inicio": 18.0,
+   "fin": 21.38
+  },
+  {
+   "n": 8,
+   "texto": "Semana uno: aguantaba el entreno entero.",
+   "inicio": 21.62,
+   "fin": 24.02
+  },
+  {
+   "n": 9,
+   "texto": "Semana cuatro: la última en irse.",
+   "inicio": 24.26,
+   "fin": 26.37
+  },
+  {
+   "n": 10,
+   "texto": "¿Qué producto sacamos en el siguiente? Déjalo en los comentarios.",
+   "inicio": 27.47,
+   "fin": 31.04
+  },
+  {
+   "n": 11,
+   "texto": "Y síguenos para no perdértelo.",
+   "inicio": 31.28,
+   "fin": 33.1
+  }
+ ],
+ "duracion": 33.65
+}

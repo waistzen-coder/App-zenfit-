@@ -1,0 +1,488 @@
+[
+ {
+  "text": "Laura",
+  "start": 0.12,
+  "end": 0.459,
+  "frase": 1
+ },
+ {
+  "text": "hacía",
+  "start": 0.469,
+  "end": 0.864,
+  "frase": 1
+ },
+ {
+  "text": "sprints",
+  "start": 0.874,
+  "end": 1.364,
+  "frase": 1
+ },
+ {
+  "text": "en",
+  "start": 1.374,
+  "end": 1.483,
+  "frase": 1
+ },
+ {
+  "text": "la",
+  "start": 1.493,
+  "end": 1.58,
+  "frase": 1
+ },
+ {
+  "text": "cinta.",
+  "start": 1.59,
+  "end": 2.09,
+  "frase": 1
+ },
+ {
+  "text": "Al",
+  "start": 2.33,
+  "end": 2.46,
+  "frase": 2
+ },
+ {
+  "text": "tercero,",
+  "start": 2.47,
+  "end": 3.187,
+  "frase": 2
+ },
+ {
+  "text": "ya",
+  "start": 3.197,
+  "end": 3.352,
+  "frase": 2
+ },
+ {
+  "text": "no",
+  "start": 3.362,
+  "end": 3.54,
+  "frase": 2
+ },
+ {
+  "text": "podía",
+  "start": 3.55,
+  "end": 3.954,
+  "frase": 2
+ },
+ {
+  "text": "más.",
+  "start": 3.964,
+  "end": 4.32,
+  "frase": 2
+ },
+ {
+  "text": "Así",
+  "start": 4.56,
+  "end": 4.83,
+  "frase": 3
+ },
+ {
+  "text": "que",
+  "start": 4.84,
+  "end": 4.9,
+  "frase": 3
+ },
+ {
+  "text": "fue",
+  "start": 4.91,
+  "end": 5.132,
+  "frase": 3
+ },
+ {
+  "text": "a",
+  "start": 5.142,
+  "end": 5.205,
+  "frase": 3
+ },
+ {
+  "text": "la",
+  "start": 5.215,
+  "end": 5.37,
+  "frase": 3
+ },
+ {
+  "text": "tienda",
+  "start": 5.38,
+  "end": 5.94,
+  "frase": 3
+ },
+ {
+  "text": "y",
+  "start": 5.95,
+  "end": 6.02,
+  "frase": 3
+ },
+ {
+  "text": "se",
+  "start": 6.03,
+  "end": 6.174,
+  "frase": 3
+ },
+ {
+  "text": "lo",
+  "start": 6.184,
+  "end": 6.31,
+  "frase": 3
+ },
+ {
+  "text": "contó",
+  "start": 6.32,
+  "end": 6.678,
+  "frase": 3
+ },
+ {
+  "text": "al",
+  "start": 6.688,
+  "end": 6.779,
+  "frase": 3
+ },
+ {
+  "text": "dependiente.",
+  "start": 6.789,
+  "end": 7.54,
+  "frase": 3
+ },
+ {
+  "text": "Él",
+  "start": 7.78,
+  "end": 7.899,
+  "frase": 4
+ },
+ {
+  "text": "le",
+  "start": 7.909,
+  "end": 8.01,
+  "frase": 4
+ },
+ {
+  "text": "sacó",
+  "start": 8.02,
+  "end": 8.426,
+  "frase": 4
+ },
+ {
+  "text": "un",
+  "start": 8.436,
+  "end": 8.565,
+  "frase": 4
+ },
+ {
+  "text": "bote:",
+  "start": 8.575,
+  "end": 8.94,
+  "frase": 4
+ },
+ {
+  "text": "creatina.",
+  "start": 8.95,
+  "end": 9.6,
+  "frase": 4
+ },
+ {
+  "text": "Tres",
+  "start": 9.84,
+  "end": 10.096,
+  "frase": 5
+ },
+ {
+  "text": "gramos",
+  "start": 10.106,
+  "end": 10.519,
+  "frase": 5
+ },
+ {
+  "text": "al",
+  "start": 10.529,
+  "end": 10.651,
+  "frase": 5
+ },
+ {
+  "text": "día,",
+  "start": 10.661,
+  "end": 11.15,
+  "frase": 5
+ },
+ {
+  "text": "todos",
+  "start": 11.16,
+  "end": 11.409,
+  "frase": 5
+ },
+ {
+  "text": "los",
+  "start": 11.419,
+  "end": 11.645,
+  "frase": 5
+ },
+ {
+  "text": "días.",
+  "start": 11.655,
+  "end": 12.08,
+  "frase": 5
+ },
+ {
+  "text": "Ayuda",
+  "start": 12.32,
+  "end": 12.775,
+  "frase": 6
+ },
+ {
+  "text": "a",
+  "start": 12.785,
+  "end": 12.857,
+  "frase": 6
+ },
+ {
+  "text": "rendir",
+  "start": 12.867,
+  "end": 13.208,
+  "frase": 6
+ },
+ {
+  "text": "más",
+  "start": 13.218,
+  "end": 13.444,
+  "frase": 6
+ },
+ {
+  "text": "en",
+  "start": 13.454,
+  "end": 13.56,
+  "frase": 6
+ },
+ {
+  "text": "los",
+  "start": 13.57,
+  "end": 13.745,
+  "frase": 6
+ },
+ {
+  "text": "esfuerzos",
+  "start": 13.755,
+  "end": 14.341,
+  "frase": 6
+ },
+ {
+  "text": "cortos",
+  "start": 14.351,
+  "end": 14.806,
+  "frase": 6
+ },
+ {
+  "text": "e",
+  "start": 14.816,
+  "end": 14.946,
+  "frase": 6
+ },
+ {
+  "text": "intensos.",
+  "start": 14.956,
+  "end": 15.659,
+  "frase": 6
+ },
+ {
+  "text": "Y",
+  "start": 15.899,
+  "end": 15.969,
+  "frase": 7
+ },
+ {
+  "text": "le",
+  "start": 15.979,
+  "end": 16.112,
+  "frase": 7
+ },
+ {
+  "text": "recordó",
+  "start": 16.122,
+  "end": 16.518,
+  "frase": 7
+ },
+ {
+  "text": "lo",
+  "start": 16.528,
+  "end": 16.651,
+  "frase": 7
+ },
+ {
+  "text": "de",
+  "start": 16.661,
+  "end": 16.75,
+  "frase": 7
+ },
+ {
+  "text": "siempre:",
+  "start": 16.76,
+  "end": 17.488,
+  "frase": 7
+ },
+ {
+  "text": "el",
+  "start": 17.498,
+  "end": 17.633,
+  "frase": 7
+ },
+ {
+  "text": "bote",
+  "start": 17.643,
+  "end": 17.889,
+  "frase": 7
+ },
+ {
+  "text": "no",
+  "start": 17.899,
+  "end": 18.062,
+  "frase": 7
+ },
+ {
+  "text": "entrena",
+  "start": 18.072,
+  "end": 18.54,
+  "frase": 7
+ },
+ {
+  "text": "por",
+  "start": 18.55,
+  "end": 18.76,
+  "frase": 7
+ },
+ {
+  "text": "ti.",
+  "start": 18.77,
+  "end": 18.989,
+  "frase": 7
+ },
+ {
+  "text": "Semana",
+  "start": 19.229,
+  "end": 19.634,
+  "frase": 8
+ },
+ {
+  "text": "uno:",
+  "start": 19.644,
+  "end": 20.01,
+  "frase": 8
+ },
+ {
+  "text": "tres",
+  "start": 20.02,
+  "end": 20.253,
+  "frase": 8
+ },
+ {
+  "text": "sprints.",
+  "start": 20.263,
+  "end": 20.799,
+  "frase": 8
+ },
+ {
+  "text": "Semana",
+  "start": 21.039,
+  "end": 21.54,
+  "frase": 9
+ },
+ {
+  "text": "ocho:",
+  "start": 21.55,
+  "end": 21.86,
+  "frase": 9
+ },
+ {
+  "text": "seis.",
+  "start": 21.87,
+  "end": 22.319,
+  "frase": 9
+ },
+ {
+  "text": "¿Qué",
+  "start": 23.419,
+  "end": 23.54,
+  "frase": 10
+ },
+ {
+  "text": "producto",
+  "start": 23.55,
+  "end": 23.98,
+  "frase": 10
+ },
+ {
+  "text": "sacamos",
+  "start": 23.99,
+  "end": 24.536,
+  "frase": 10
+ },
+ {
+  "text": "en",
+  "start": 24.546,
+  "end": 24.642,
+  "frase": 10
+ },
+ {
+  "text": "el",
+  "start": 24.652,
+  "end": 24.73,
+  "frase": 10
+ },
+ {
+  "text": "siguiente?",
+  "start": 24.74,
+  "end": 25.3,
+  "frase": 10
+ },
+ {
+  "text": "Déjalo",
+  "start": 25.31,
+  "end": 25.83,
+  "frase": 10
+ },
+ {
+  "text": "en",
+  "start": 25.84,
+  "end": 25.971,
+  "frase": 10
+ },
+ {
+  "text": "los",
+  "start": 25.981,
+  "end": 26.197,
+  "frase": 10
+ },
+ {
+  "text": "comentarios.",
+  "start": 26.207,
+  "end": 26.989,
+  "frase": 10
+ },
+ {
+  "text": "Y",
+  "start": 27.229,
+  "end": 27.31,
+  "frase": 11
+ },
+ {
+  "text": "síguenos",
+  "start": 27.32,
+  "end": 27.886,
+  "frase": 11
+ },
+ {
+  "text": "para",
+  "start": 27.896,
+  "end": 28.14,
+  "frase": 11
+ },
+ {
+  "text": "no",
+  "start": 28.15,
+  "end": 28.32,
+  "frase": 11
+ },
+ {
+  "text": "perdértelo.",
+  "start": 28.33,
+  "end": 29.049,
+  "frase": 11
+ }
+]
