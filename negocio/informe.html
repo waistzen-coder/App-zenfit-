@@ -98,10 +98,10 @@ footer{padding:28px 0 48px;color:var(--slate);font-size:14px;border-top:1px soli
   <h2 style="margin-top:28px;font-size:22px">Lo que necesito de ti, por orden</h2>
   <ol class="todo">
     <li>Aprobar PliegoYa como proyecto principal.</li>
-    <li>Crear una clave de la API de Claude con tope de gasto mensual (por ejemplo 50 €).</li>
-    <li>Crear la cuenta de Stripe y dos enlaces de pago: memoria 79 € y plan 39 €/mes.</li>
-    <li>Autorizarme a comprar pliegoya.com (11,90 $/año) y a publicar en tu Vercel (plan Pro para uso comercial).</li>
-    <li>Completar tu nombre o razón social, NIF y dirección en los textos legales, y comprobar la marca en la OEPM.</li>
+    <li>Crear una clave de la API de Claude con tope de gasto mensual (por ejemplo 50 €) y guardarla en Vercel como ANTHROPIC_API_KEY.</li>
+    <li>Crear la cuenta de Stripe, dos enlaces de pago (memoria 79 € y plan 39 €/mes) y una clave restringida de lectura.</li>
+    <li>Pasar Vercel al plan Pro cuando empieces a cobrar. El dominio pliegoya.com, más adelante.</li>
+    <li>Darme tu nombre o razón social, NIF, dirección y correo para los textos legales, y comprobar la marca en la OEPM.</li>
     <li>Waistzen: reconectar Shopify, activar el contrareembolso, publicar el tema y darme el coste real del producto.</li>
   </ol>
 </header>
@@ -156,12 +156,14 @@ footer{padding:28px 0 48px;color:var(--slate);font-size:14px;border-top:1px soli
 </section>
 
 <section id="hecho">
-  <h2>PliegoYa ya está programado y probado; falta la primera llamada real a Claude con tu clave</h2>
+  <h2>PliegoYa ya está publicado en pliegoya.vercel.app; falta la primera llamada real a Claude con tu clave</h2>
   <ul>
     <li><strong>Nombre y dominio:</strong> PliegoYa; pliegoya.com y pliegoya.es libres hoy. Marca sin comprobar (la OEPM no es accesible desde aquí).</li>
     <li><strong>Precios:</strong> análisis gratis, borrador de memoria 79 € + IVA, plan Licitador 39 €/mes + IVA con 2 memorias.</li>
     <li><strong>Producto:</strong> lee el PDF en el navegador, analiza con la página de cada dato, redacta la memoria en streaming con huecos <code>[COMPLETAR]</code>, y protege las memorias de pago con códigos firmados. 12 pruebas automáticas y una prueba completa en navegador con el modelo simulado.</li>
-    <li><strong>Web de venta y textos legales</strong> con los campos que debes completar marcados.</li>
+    <li><strong>Web de venta y textos legales</strong> con los campos que debes completar marcados, publicada en <a href="https://pliegoya.vercel.app">pliegoya.vercel.app</a>.</li>
+    <li><strong>Cobro automático:</strong> tras pagar en Stripe, la web comprueba el pago y entrega el código al momento, sin que nadie lo envíe a mano.</li>
+    <li><strong>Kit de lanzamiento:</strong> campaña de Google Ads con palabras clave, negativas y anuncios, publicaciones propias y medición sin cookies.</li>
     <li>Todo en la rama <code>claude/ai-profitable-business-z1n864</code> del repositorio, carpetas <code>negocio/</code> y <code>pliegoya/</code>.</li>
   </ul>
 </section>

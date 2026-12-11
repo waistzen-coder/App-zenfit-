@@ -546,14 +546,23 @@ hay que revisar el pliego.
 - **Web de venta** en `pliegoya/public/index.html` y textos legales en
   `pliegoya/public/legal.html`, con los campos que debes completar marcados.
   Cómo publicarla y cobrar: `pliegoya/README.md`.
+- **Publicada** en https://pliegoya.vercel.app (proyecto «pliegoya» de tu
+  Vercel), sin dominio propio por ahora.
+- **Cobro automático**: tras pagar en Stripe, la web comprueba el pago y entrega
+  el código al momento; el análisis y los datos de empresa no se pierden al ir a
+  pagar.
+- **Kit de lanzamiento** en `negocio/lanzamiento.md`: campaña de Google Ads,
+  publicaciones propias y cómo se mide la prueba sin cookies.
 
 **Lo que necesito de ti, por orden:**
 
 1. Decir si apruebas PliegoYa como proyecto principal.
-2. Crear una clave de la API de Claude con límite de gasto mensual (p. ej. 50 €).
-3. Crear la cuenta de Stripe y dos enlaces de pago (memoria 79 € y plan 39 €/mes).
-4. Autorizarme a comprar `pliegoya.com` y a desplegar en tu Vercel.
-5. Completar en el aviso legal tu nombre o razón social, NIF y dirección.
+2. Crear una clave de la API de Claude con límite de gasto mensual (p. ej. 50 €)
+   y guardarla en Vercel como `ANTHROPIC_API_KEY`.
+3. Crear la cuenta de Stripe, dos enlaces de pago (memoria 79 € y plan 39 €/mes)
+   y una clave restringida de lectura (pasos en `pliegoya/README.md`).
+4. Pasar Vercel al plan Pro cuando empieces a cobrar; el dominio, más adelante.
+5. Darme tu nombre o razón social, NIF, dirección y correo para el aviso legal.
 6. Para Waistzen: volver a conectar Shopify, activar el contrareembolso en
    Ajustes → Pagos y publicar el tema; y decirme el coste real del producto.
 
