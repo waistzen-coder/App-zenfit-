@@ -62,11 +62,11 @@ El análisis, los datos de empresa y el código se guardan en el navegador del v
 
 ## Coste por uso (estimación, compruébalo con el uso real)
 
-Con los precios de la API de noviembre de 2026 (Opus 5.5: 4 $ / 20 $ por millón de tokens de entrada / salida): un pliego de 40 páginas son unos 30.000–60.000 tokens de entrada, así que un análisis cuesta del orden de 0,20–0,50 € y una memoria (más salida y esfuerzo alto) del orden de 1–2 €. `api/analizar.js` devuelve los tokens usados en `uso` para medirlo.
+Con los precios de la API de noviembre de 2026 (Opus 5.5: 4 $ / 20 $ por millón de tokens de entrada / salida): un pliego de 40 páginas son unos 30.000–60.000 tokens de entrada, así que un análisis cuesta del orden de 0,20–0,50 € y una memoria (más salida, esfuerzo medio y tope de 32.000 tokens) del orden de 1 €, como mucho unos 1,50 €. `api/analizar.js` devuelve los tokens usados en `uso` para medirlo.
 
 ## Límites conocidos
 
 - Un PDF escaneado no tiene texto: la web lo detecta y pide pegar el contenido.
 - Los límites por IP y por código viven en la memoria de cada instancia del servidor: frenan el abuso casual, no son contables. Un código de borrador admite 3 intentos por instancia. Para un control exacto hace falta una base de datos (por ejemplo Upstash Redis).
-- No guarda historial: si el usuario cierra la página, pierde el análisis (puede descargar la memoria en `.md`).
+- No guarda historial en el servidor: el último análisis se conserva 7 días solo en el navegador del usuario. La memoria se descarga en `.md`.
 - La IA puede equivocarse. La web lo dice y cita la página de cada dato para comprobarlo.
