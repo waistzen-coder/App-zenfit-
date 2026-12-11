@@ -15,6 +15,7 @@ Todo lo necesario para producir los reels del canal desde código, sin derechos 
 | `video/herramientas/musica.py` | Música original y efectos de sonido, sintetizados (sin Content ID). |
 | `video/herramientas/revisar.mjs` | Hoja de contacto con un fotograma por escena, para revisar el reel sin renderizarlo entero. |
 | `video/herramientas/render.mjs` | Renderiza los MP4 finales y sus portadas en `video/out/`. |
+| `video/herramientas/publicar.py` | Publica un reel en YouTube, TikTok, Instagram y Facebook con la API de Upload-Post (textos en `publicar.json` de cada reel). `comprobar` revisa la clave y las redes conectadas. |
 | `video/src/motor/` | Nico (el muñeco), iconos, fondos, tipos de escena, subtítulos karaoke y el montaje. |
 
 ## Puesta en marcha (una vez)
@@ -35,7 +36,8 @@ Hace falta `ffmpeg` y Python 3.12 (la versión con la que está probado). Los mo
 3. Voz y tiempos: `.venv/bin/python herramientas/voz.py r04-taberna`. Debe durar más de 61 s y no dar "ERRORES de sincronía".
 4. Revisión: `node herramientas/revisar.mjs r04-taberna` y abre `out/pruebas/hoja-r04-taberna.png`.
 5. Render: `node herramientas/render.mjs r04-taberna` → `out/r04-taberna.mp4` y `out/r04-taberna-portada.png`.
-6. Textos de publicación en [PUBLICAR.md](PUBLICAR.md).
+6. Textos de publicación: crea `publicar.json` (mismo formato que el de `r01-sueldo`) y añádelos a [PUBLICAR.md](PUBLICAR.md).
+7. Publicar: `python3 herramientas/publicar.py r04-taberna --perfil asivivian --redes youtube,instagram,facebook` (añade `--privado` para probar, o `--programar "AAAA-MM-DD HH:MM"`).
 
 Para ver y retocar en directo: `npm run studio`.
 

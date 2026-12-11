@@ -152,13 +152,13 @@ Upload-Post (upload-post.com) es un servicio con **API oficial** que publica en 
 
 Pasos:
 
-1. **Tú**: aprobar que esta sesión pueda conectarse a upload-post.com (te sale un aviso para aceptarlo).
-2. **Tú**: crear la cuenta en upload-post.com, conectar tu canal de YouTube (y las demás redes que quieras) y generar una clave de API.
-3. **Tú**: pegar la clave en el formulario seguro que te aparecerá (no en el chat).
-4. **Yo**: escribo `video/herramientas/publicar.py`, hago una subida de prueba en privado para comprobar que todo funciona, y desde ahí publico cada reel con sus textos de [PUBLICAR.md](PUBLICAR.md).
+1. ~~**Tú**: aprobar que esta sesión pueda conectarse a upload-post.com.~~ Hecho.
+2. **Tú**: crear la cuenta en upload-post.com. En *Manage Users* (app.upload-post.com/manage-users), crear un perfil (por ejemplo `asivivian`) y conectar tu canal de YouTube, Instagram, Facebook y, si pagas el plan, TikTok. En *API Keys* (app.upload-post.com/api-keys), generar una clave.
+3. **Tú**: pegar la clave en el formulario seguro que te aparecerá (no en el chat). Se guarda cifrada en este entorno y yo no la veo.
+4. **Yo**: `python herramientas/publicar.py comprobar` (plan, subidas que quedan y redes conectadas). Luego una prueba en privado en YouTube y, si sale bien, la publicación de cada reel con sus textos.
 5. **Opcional**: una tarea programada que genere y publique reels nuevos con el calendario de arriba.
 
-Pendiente de comprobar cuando la red lo permita: la documentación exacta de la API (no se pudo leer desde esta sesión).
+El publicador (`video/herramientas/publicar.py`) ya está escrito con la documentación oficial de la API (`POST https://api.upload-post.com/api/upload`, cabecera `Authorization: Apikey …`). Para cada red manda sus propios textos (`video/src/reels/<reel>/publicar.json`), la portada a Instagram y Facebook, y el comentario con la pregunta. También puede programar la hora de publicación (`--programar "2026-12-13 20:00"`, hora de Madrid).
 
 ### Alternativa sin coste: subida manual
 

@@ -1,0 +1,234 @@
+"""Publica un reel en YouTube, TikTok, Instagram y Facebook con la API de Upload-Post.
+
+Uso (desde youtube-canal/video):
+    python herramientas/publicar.py comprobar
+        Comprueba la clave, el plan, las subidas que quedan y las cuentas conectadas.
+
+    python herramientas/publicar.py r01-sueldo --perfil asivivian --redes youtube,instagram,facebook
+        Publica ya en esas redes (tiktok exige plan de pago en Upload-Post).
+
+    python herramientas/publicar.py r01-sueldo --perfil asivivian --redes youtube --privado
+        Prueba: YouTube en privado y TikTok solo para ti (Instagram y Facebook no tienen modo privado).
+
+    python herramientas/publicar.py r02-cerveza --perfil asivivian --redes youtube,instagram --programar "2026-12-13 20:00"
+        Programa la publicación (hora de Madrid).
+
+Textos: src/reels/<reel>/publicar.json. Vídeo y portada: out/<reel>.mp4 y out/<reel>-portada.png.
+Resultado de cada publicación: out/publicaciones.jsonl.
+
+Clave: en la nube la pone el proxy de la sesión (no hace falta nada). En tu ordenador,
+exporta UPLOAD_POST_API_KEY antes de ejecutar.
+"""
+
+import argparse
+import json
+import mimetypes
+import os
+import subprocess
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+import uuid
+from datetime import datetime
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent.parent
+API = "https://api.upload-post.com/api"
+REDES = {"youtube", "tiktok", "instagram", "facebook"}
+ZONA = "Europe/Madrid"
+
+
+def cabeceras() -> dict:
+    # En la sesión en la nube el proxy sustituye este valor por la clave guardada.
+    clave = os.environ.get("UPLOAD_POST_API_KEY", "la-pone-el-proxy")
+    return {"Authorization": f"Apikey {clave}"}
+
+
+def pedir(metodo: str, ruta: str, cuerpo: bytes | None = None, tipo: str | None = None, espera: int = 60) -> tuple[int, dict]:
+    h = cabeceras()
+    if tipo:
+        h["Content-Type"] = tipo
+    req = urllib.request.Request(f"{API}{ruta}", data=cuerpo, method=metodo, headers=h)
+    try:
+        with urllib.request.urlopen(req, timeout=espera) as r:
+            return r.status, json.loads(r.read() or b"{}")
+    except urllib.error.HTTPError as e:
+        texto = e.read().decode("utf-8", "replace")
+        try:
+            return e.code, json.loads(texto)
+        except json.JSONDecodeError:
+            return e.code, {"message": texto[:500]}
+
+
+def multipart(campos: list[tuple[str, str]], archivos: list[tuple[str, Path]]) -> tuple[bytes, str]:
+    limite = f"----asivivian{uuid.uuid4().hex}"
+    partes: list[bytes] = []
+    for nombre, valor in campos:
+        partes.append(f'--{limite}\r\nContent-Disposition: form-data; name="{nombre}"\r\n\r\n'.encode() + valor.encode() + b"\r\n")
+    for nombre, ruta in archivos:
+        mime = mimetypes.guess_type(ruta.name)[0] or "application/octet-stream"
+        partes.append(
+            f'--{limite}\r\nContent-Disposition: form-data; name="{nombre}"; filename="{ruta.name}"\r\nContent-Type: {mime}\r\n\r\n'.encode()
+            + ruta.read_bytes() + b"\r\n"
+        )
+    partes.append(f"--{limite}--\r\n".encode())
+    return b"".join(partes), f"multipart/form-data; boundary={limite}"
+
+
+def comprobar() -> None:
+    codigo, yo = pedir("GET", "/uploadposts/me")
+    if codigo != 200:
+        sys.exit(f"La clave no funciona ({codigo}): {yo.get('message', yo)}")
+    uso = yo.get("api_usage") or {}
+    limite = "sin límite" if uso.get("unlimited") else f"{uso.get('remaining')} de {uso.get('limit')} (se renuevan {uso.get('resets_at')})"
+    print(f"Clave correcta. Plan: {yo.get('plan')}. Subidas que quedan este mes: {limite}")
+    codigo, usuarios = pedir("GET", "/uploadposts/users")
+    if codigo != 200:
+        sys.exit(f"No pude leer los perfiles ({codigo}): {usuarios.get('message', usuarios)}")
+    perfiles = usuarios.get("profiles") or []
+    if not perfiles:
+        print("No hay perfiles. Crea uno en app.upload-post.com/manage-users y conecta tus redes.")
+    for p in perfiles:
+        cuentas = p.get("social_accounts") or {}
+        partes = []
+        for red, c in cuentas.items():
+            if not c:
+                continue
+            nombre = c.get("handle") or c.get("display_name") or "" if isinstance(c, dict) else ""
+            aviso = " (hay que reconectarla)" if isinstance(c, dict) and c.get("reauth_required") else ""
+            partes.append(f"{red} {nombre}".strip() + aviso)
+        print(f"Perfil «{p.get('username')}»: {', '.join(partes) or 'ninguna red conectada'}")
+
+
+def portada_jpg(reel: str) -> Path:
+    png = RAIZ / "out" / f"{reel}-portada.png"
+    jpg = RAIZ / "out" / f"{reel}-portada.jpg"
+    if not png.exists():
+        sys.exit(f"Falta {png}: ejecuta antes node herramientas/render.mjs {reel}")
+    if not jpg.exists() or jpg.stat().st_mtime < png.stat().st_mtime:
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(png), "-q:v", "3", str(jpg)], check=True)
+    return jpg
+
+
+def publicar(reel: str, perfil: str, redes: list[str], privado: bool, programar: str | None) -> None:
+    video = RAIZ / "out" / f"{reel}.mp4"
+    textos_ruta = RAIZ / "src" / "reels" / reel / "publicar.json"
+    if not video.exists():
+        sys.exit(f"Falta {video}: ejecuta antes node herramientas/render.mjs {reel}")
+    if not textos_ruta.exists():
+        sys.exit(f"Falta {textos_ruta}")
+    t = json.loads(textos_ruta.read_text(encoding="utf-8"))
+    portada = portada_jpg(reel)
+    pedido = f"{reel}-{datetime.now():%Y%m%d%H%M%S}"
+
+    campos: list[tuple[str, str]] = [
+        ("user", perfil),
+        ("title", t["titulo"]),
+        ("description", t["descripcion"]),
+        ("async_upload", "true"),
+        ("request_id", pedido),
+        ("first_comment", t["comentario"]),
+    ]
+    campos += [("platform[]", r) for r in redes]
+    archivos: list[tuple[str, Path]] = [("video", video)]
+
+    if "youtube" in redes:
+        campos += [
+            ("youtube_title", t["titulo"]),
+            ("youtube_description", t["descripcion"]),
+            ("categoryId", "27"),  # Educación
+            ("privacyStatus", "private" if privado else "public"),
+            ("selfDeclaredMadeForKids", "false"),
+            ("containsSyntheticMedia", "false"),  # dibujos animados, nada realista
+            ("defaultLanguage", "es"),
+            ("defaultAudioLanguage", "es-ES"),
+        ]
+        campos += [("tags[]", tag) for tag in t.get("tags", [])]
+    if "tiktok" in redes:
+        campos += [
+            ("tiktok_title", t["tiktok"]),
+            ("is_aigc", "true"),  # la voz es sintética: etiqueta de IA por precaución
+            ("cover_timestamp", "500"),
+        ]
+        if privado:
+            campos.append(("privacy_level", "SELF_ONLY"))
+    if "instagram" in redes:
+        campos += [("instagram_description", t["instagram"]), ("media_type", "REELS"), ("share_to_feed", "true")]
+        archivos.append(("cover_image", portada))
+    if "facebook" in redes:
+        campos += [
+            ("facebook_title", t["facebook_titulo"]),
+            ("facebook_description", t["instagram"]),
+            ("facebook_media_type", "REELS"),
+        ]
+        archivos.append(("facebook_thumbnail", portada))
+    if programar:
+        fecha = datetime.strptime(programar, "%Y-%m-%d %H:%M")
+        campos += [("scheduled_date", fecha.strftime("%Y-%m-%dT%H:%M:%S")), ("timezone", ZONA)]
+
+    cuerpo, tipo = multipart(campos, archivos)
+    print(f"Subiendo {video.name} ({len(cuerpo) / 1e6:.1f} MB) a {', '.join(redes)}{' en privado' if privado else ''}…")
+    codigo, r = pedir("POST", "/upload", cuerpo, tipo, espera=600)
+    registro = RAIZ / "out" / "publicaciones.jsonl"
+    with registro.open("a", encoding="utf-8") as f:
+        f.write(json.dumps({"reel": reel, "redes": redes, "privado": privado, "programado": programar, "codigo": codigo, "respuesta": r}, ensure_ascii=False) + "\n")
+    if codigo not in (200, 202) or not r.get("success"):
+        sys.exit(f"Upload-Post rechazó la subida ({codigo}): {r.get('message', r)}")
+    if r.get("job_id"):
+        print(f"Programado para {programar} ({ZONA}). job_id={r['job_id']}")
+        return
+    if r.get("results"):
+        mostrar(r["results"])
+        return
+    seguir(r.get("request_id") or pedido)
+
+
+def mostrar(resultados: dict) -> None:
+    for red, res in resultados.items():
+        if res.get("success"):
+            print(f"  ✔ {red}: {res.get('url') or res.get('post_url') or 'publicado'}")
+        elif res.get("skipped"):
+            print(f"  – {red}: no está conectada en este perfil")
+        else:
+            print(f"  ✘ {red}: {res.get('error') or res.get('message') or res}")
+
+
+def seguir(peticion: str) -> None:
+    print(f"En proceso (request_id={peticion}). Esperando a las redes…")
+    for _ in range(90):
+        time.sleep(20)
+        codigo, s = pedir("GET", f"/uploadposts/status?request_id={urllib.parse.quote(peticion)}")
+        estado = s.get("status")
+        if estado in ("completed", "failed", "retryable", "not_found") or codigo >= 400:
+            print(f"Estado: {estado}")
+            resultados = s.get("results") or {}
+            if isinstance(resultados, list):
+                resultados = {x.get("platform", str(i)): x for i, x in enumerate(resultados)}
+            mostrar(resultados)
+            return
+    print("Sigue en proceso; mira el estado más tarde en app.upload-post.com.")
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("reel", help="comprobar, o el reel a publicar (p. ej. r01-sueldo)")
+    ap.add_argument("--perfil", help="nombre del perfil en Upload-Post")
+    ap.add_argument("--redes", default="youtube,instagram,facebook", help="lista separada por comas")
+    ap.add_argument("--privado", action="store_true", help="prueba: YouTube privado y TikTok solo para ti")
+    ap.add_argument("--programar", help='fecha y hora de Madrid, "AAAA-MM-DD HH:MM"')
+    a = ap.parse_args()
+    if a.reel == "comprobar":
+        comprobar()
+        return
+    if not a.perfil:
+        sys.exit("Falta --perfil (el nombre del perfil que creaste en Upload-Post).")
+    redes = [r.strip() for r in a.redes.split(",") if r.strip()]
+    if malas := set(redes) - REDES:
+        sys.exit(f"Redes desconocidas: {', '.join(sorted(malas))}. Usa: {', '.join(sorted(REDES))}")
+    publicar(a.reel, a.perfil, redes, a.privado, a.programar)
+
+
+if __name__ == "__main__":
+    main()
