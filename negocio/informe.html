@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plan de negocio operado por IA</title>
+<meta name="claude:search" content="Informe de negocio en español que compara 41 oportunidades de negocio con IA puntuadas sobre 100 y recomienda una herramienta de análisis de pliegos de licitaciones públicas. Abre con un gráfico de barras de puntuaciones y la cifra clave de beneficio, y sigue con escenarios financieros, criterios de validación y una tabla ordenable y filtrable. Parecido a un informe de auditoría o un estudio de viabilidad.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef1f4);--slate:light-dark(#56616d,#a3adb8);--line:light-dark(#e3e7eb,#2a3138);--soft:light-dark(#f4f6f8,#171d23);--bar:light-dark(#c3cbd3,#3d4751);--yellow:#ffd84a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+pre,.scroll{overflow-x:auto}.scroll a{flex:none}code{overflow-wrap:anywhere}html{scroll-padding-top:72px}
+a{color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+h1{font-size:clamp(30px,4vw,46px);line-height:1.08;font-weight:700;margin:0 0 16px;letter-spacing:-.015em;max-width:24ch}
+h2{font-size:clamp(24px,2.6vw,32px);line-height:1.12;margin:0 0 14px;letter-spacing:-.01em}
+h3{font-size:18px;margin:22px 0 8px}
+p,li{max-width:72ch}
+.muted,small{color:var(--slate)}
+section{padding:44px 0;border-top:1px solid var(--line)}
+.top{padding-top:28px;padding-bottom:36px}
+.fig{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:36px;align-items:center}
+.cap{font-weight:700;margin:0 0 12px}
+.rows{display:flex;flex-direction:column;gap:7px}
+.row{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 2.6em;gap:10px;align-items:center;font-size:15px}
+#top15 .row{grid-template-columns:minmax(0,21em) minmax(0,1fr) 2.6em;line-height:1.25}
+.row .track{height:16px;background:var(--soft);border-radius:3px}
+.row .track i{display:block;height:100%;background:var(--bar);border-radius:3px}
+.row.win{font-weight:700}.row.win .track i{background:var(--ink)}
+.row b{text-align:right}
+.key{display:flex;flex-direction:column;gap:6px}
+.slab{background:var(--yellow);color:#101418;padding:18px 20px;border-radius:6px}
+.slab .big{font-size:clamp(44px,6vw,68px);font-weight:700;line-height:1;letter-spacing:-.02em}
+.slab p{margin:8px 0 0;font-weight:500}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}
+.trio div{background:var(--soft);padding:10px 12px;border-radius:6px}
+.trio strong{display:block;font-size:20px}
+.todo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17em),1fr));gap:12px;padding:0;margin:20px 0 0;list-style:none;counter-reset:t}
+.todo li{background:var(--soft);border-radius:6px;padding:14px 16px;counter-increment:t}
+.todo li::before{content:counter(t);font-weight:700;display:inline-block;width:1.6em}
+nav.scroll{display:flex;gap:6px;padding:10px 0;white-space:nowrap;background:var(--bg);border-top:1px solid var(--line)}
+nav.scroll a{text-decoration:none;padding:8px 12px;border-radius:999px;background:var(--soft);font-size:15px;font-weight:500}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:3}}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-weight:700;white-space:nowrap}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.neg{color:light-dark(#b3261e,#ff8a80)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20em),1fr));gap:28px}
+.verdict td:first-child{font-weight:700}
+.esc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,26em),1fr));gap:28px}
+.esc .row{grid-template-columns:6.5em minmax(0,1fr) 6.5em}
+.esc .row b{white-space:nowrap}
+.dv{position:relative;height:16px;background:var(--soft);border-radius:3px}
+.dv i{position:absolute;top:0;bottom:0;background:var(--bar);border-radius:3px}
+.dv i.pos.win{background:var(--ink)}
+.dv i.neg{background:light-dark(#e8a29c,#7a3a35)}
+.dv u{position:absolute;top:-3px;bottom:-3px;width:1px;background:var(--slate)}
+.ctl{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 12px}
+input,select{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:10px 12px;min-height:44px}
+input{flex:1 1 16em}
+th button{all:unset;cursor:pointer;display:inline-flex;gap:4px;align-items:center;min-height:32px}
+th button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+#ops td:nth-child(2){min-width:16em}
+#ops tr.win td{font-weight:700}
+.src li{max-width:none;overflow-wrap:anywhere;margin-bottom:4px;font-size:15px}
+footer{padding:28px 0 48px;color:var(--slate);font-size:14px;border-top:1px solid var(--line)}
+@media(max-width:760px){.fig{grid-template-columns:minmax(0,1fr)}#top15 .row{grid-template-columns:minmax(0,1fr) 2.4em;gap:2px 10px}#top15 .row span:first-child{grid-column:1/-1}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
+<body>
+<header class="w top">
+  <div class="fig">
+    <div>
+      <p class="cap">Puntuación de las 15 mejores oportunidades, sobre 100</p>
+      <div class="rows" id="top15"></div>
+    </div>
+    <div class="key">
+      <div class="slab">
+        <div class="big">3.241 €</div>
+        <p>beneficio neto al mes 12 de PliegoYa en el escenario realista</p>
+      </div>
+      <div class="trio">
+        <div><small>Pesimista</small><strong>594 €</strong></div>
+        <div><small>Optimista</small><strong>10.767 €</strong></div>
+        <div><small>Prueba previa</small><strong>≤ 300 €</strong></div>
+      </div>
+      <small>Estimaciones del modelo financiero, no resultados. Hay un cuarto escenario: nadie paga y se pierden ~300 €.</small>
+    </div>
+  </div>
+  <h1 style="margin-top:32px">El proyecto principal es PliegoYa: una IA que lee pliegos de licitaciones públicas y redacta la memoria técnica</h1>
+  <p>Sacó 77 de 100 entre 41 ideas. La demanda está probada con dinero (al menos diez empresas españolas ya cobran por algo parecido), los datos de licitaciones son públicos y la IA hace casi todo el trabajo. El punto débil es la competencia: se gana con precio por uso (79 € frente a 290 €), respuesta inmediata y la página de cada dato. Si en cuatro semanas nadie paga, se abandona.</p>
+  <p>En paralelo, Waistzen es la vía más corta a la primera venta, pero con un producto de ~14 € de coste <strong>cada pedido que cueste más de ~18 € en anuncios pierde dinero</strong>.</p>
+  <h2 style="margin-top:28px;font-size:22px">Lo que necesito de ti, por orden</h2>
+  <ol class="todo">
+    <li>Aprobar PliegoYa como proyecto principal.</li>
+    <li>Crear una clave de la API de Claude con tope de gasto mensual (por ejemplo 50 €).</li>
+    <li>Crear la cuenta de Stripe y dos enlaces de pago: memoria 79 € y plan 39 €/mes.</li>
+    <li>Autorizarme a comprar pliegoya.com (11,90 $/año) y a publicar en tu Vercel (plan Pro para uso comercial).</li>
+    <li>Completar tu nombre o razón social, NIF y dirección en los textos legales, y comprobar la marca en la OEPM.</li>
+    <li>Waistzen: reconectar Shopify, activar el contrareembolso, publicar el tema y darme el coste real del producto.</li>
+  </ol>
+</header>
+
+<nav class="scroll w" aria-label="Secciones">
+  <a href="#decision">Decisión</a><a href="#escenarios">Escenarios</a><a href="#validacion">Validación</a><a href="#hecho">Ya hecho</a><a href="#oportunidades">41 oportunidades</a><a href="#capacidades">Qué puedo hacer</a><a href="#mercado">Mercado</a><a href="#fuentes">Fuentes</a>
+</nav>
+
+<main class="w">
+<section id="decision">
+  <h2>PliegoYa gana a la agencia de IA y a la accesibilidad por beneficio y automatización</h2>
+  <div class="scroll"><table>
+    <thead><tr><th></th><th>PliegoYa</th><th>Agencia de agentes IA</th><th>Accesibilidad EAA</th></tr></thead>
+    <tbody id="top3"></tbody>
+  </table></div>
+  <h3>El mejor en cada categoría</h3>
+  <table class="stack verdict"><thead><tr><th>Categoría</th><th>Elegido</th><th>Motivo</th></tr></thead><tbody id="sel"></tbody></table>
+</section>
+
+<section id="escenarios">
+  <h2>Tres de los cuatro finalistas ganan dinero en el escenario realista; Waistzen solo en el optimista</h2>
+  <p class="muted">Beneficio neto del mes 12, después de publicidad, producción, comisiones, devoluciones, software e IRPF estimado al 20 %. Sin IVA y sin cuota de autónomo. Calculado con <code>negocio/modelo.py</code>.</p>
+  <div class="esc" id="esc"></div>
+  <h3>Caja y recuperación</h3>
+  <div class="scroll"><table id="caja"></table></div>
+  <p class="muted">Waistzen supone un coste de producto de 14 € que hay que sustituir por el real. Margen por pedido antes de anuncios: 16,75 € con 25 % de rechazo, 18,55 € con 18 %, 20,10 € con 12 %.</p>
+</section>
+
+<section id="validacion">
+  <h2>Antes de invertir más, dos pruebas baratas con criterios para abandonar</h2>
+  <div class="cols">
+    <div>
+      <h3>PliegoYa: ¿alguien paga? 4 semanas, ≤ 300 €</h3>
+      <p>Web publicada con análisis gratis y memoria a 79 €. Anuncios de búsqueda a 8-10 €/día en «memoria técnica licitación», «analizar pliego» y similares. Se miden visitas, análisis, clics en comprar y pagos.</p>
+      <table class="stack verdict"><thead><tr><th>Decisión</th><th>Si a las 4 semanas…</th></tr></thead><tbody>
+        <tr><td>Seguir</td><td>≥ 5 memorias pagadas o ≥ 3 suscripciones: subir a 500 €/mes y crear páginas por sector</td></tr>
+        <tr><td>Ajustar</td><td>1-4 pagos y ≥ 100 análisis: probar 49 €, otro mensaje u otro sector, 4 semanas más</td></tr>
+        <tr><td>Abandonar</td><td>0 pagos y &lt; 50 análisis: pasar a la agencia de IA o a la accesibilidad</td></tr>
+      </tbody></table>
+    </div>
+    <div>
+      <h3>Waistzen: ¿es rentable? 2-3 semanas, ≤ 200 €</h3>
+      <p>Una campaña con tres creatividades. Se mide el coste por pedido y el porcentaje de pedidos contrareembolso rechazados.</p>
+      <table class="stack verdict"><thead><tr><th>Decisión</th><th>Si el coste por pedido es…</th></tr></thead><tbody>
+        <tr><td>Escalar</td><td>&lt; 15 € y rechazo &lt; 20 %</td></tr>
+        <tr><td>Subir ticket</td><td>15-18 €: packs y protección de envío antes de escalar</td></tr>
+        <tr><td>Parar</td><td>&gt; 18 €: cada pedido pierde dinero</td></tr>
+      </tbody></table>
+    </div>
+  </div>
+  <p class="muted">Sin testimonios inventados, sin promesas de adjudicación y sin correo comercial en frío, que la LSSI prohíbe también entre empresas.</p>
+</section>
+
+<section id="hecho">
+  <h2>PliegoYa ya está programado y probado; falta la primera llamada real a Claude con tu clave</h2>
+  <ul>
+    <li><strong>Nombre y dominio:</strong> PliegoYa; pliegoya.com y pliegoya.es libres hoy. Marca sin comprobar (la OEPM no es accesible desde aquí).</li>
+    <li><strong>Precios:</strong> análisis gratis, borrador de memoria 79 € + IVA, plan Licitador 39 €/mes + IVA con 2 memorias.</li>
+    <li><strong>Producto:</strong> lee el PDF en el navegador, analiza con la página de cada dato, redacta la memoria en streaming con huecos <code>[COMPLETAR]</code>, y protege las memorias de pago con códigos firmados. 12 pruebas automáticas y una prueba completa en navegador con el modelo simulado.</li>
+    <li><strong>Web de venta y textos legales</strong> con los campos que debes completar marcados.</li>
+    <li>Todo en la rama <code>claude/ai-profitable-business-z1n864</code> del repositorio, carpetas <code>negocio/</code> y <code>pliegoya/</code>.</li>
+  </ul>
+</section>
+
+<section id="oportunidades">
+  <h2>Las 41 oportunidades, puntuadas con tus pesos</h2>
+  <p class="muted">Beneficio 20, automatización 20, demanda 15, rapidez 10, escala 10, inversión baja 10, competencia 5, recurrencia 5, riesgo 5. En competencia y riesgo, más puntos significa menos competencia o menos riesgo. Son mi juicio sobre las fuentes, no una medición. Pulsa una cabecera para ordenar.</p>
+  <div class="ctl">
+    <label for="q" class="muted" hidden>Buscar</label>
+    <input id="q" type="search" placeholder="Buscar por nombre o nota" aria-label="Buscar oportunidad">
+    <select id="cat" aria-label="Categoría"><option value="">Todas las categorías</option></select>
+  </div>
+  <div class="scroll"><table id="ops"><thead><tr id="cab"></tr></thead><tbody></tbody></table></div>
+  <p class="muted" id="cuenta"></p>
+</section>
+
+<section id="capacidades">
+  <h2>Qué puedo hacer yo de verdad, comprobado en esta sesión</h2>
+  <div class="cols">
+    <div><h3>Directamente</h3><ul><li>Investigar en internet, con acceso limitado a algunos dominios.</li><li>Programar, probar y versionar en GitHub.</li><li>Consultar disponibilidad y precio de dominios.</li><li>Publicar páginas privadas como esta.</li><li>Leer tu Gmail y preparar borradores; leer y crear archivos en Drive.</li><li>Modelos financieros y hojas de cálculo.</li></ul></div>
+    <div><h3>Con tu autorización</h3><ul><li>Publicar la web en tu Vercel.</li><li>Comprar el dominio.</li><li>Enviar correos en tu nombre.</li><li>Gestionar campañas en Meta, Google o TikTok vía Supermetrics, cuando inicies sesión allí.</li></ul></div>
+    <div><h3>Si conectas una herramienta</h3><ul><li>Shopify pide volver a iniciar sesión.</li><li>Stripe, PayPal, HubSpot, Mailchimp, Canva, Notion, Zapier y TikTok fallan porque la red de este entorno no los deja pasar.</li></ul></div>
+    <div><h3>Solo tú</h3><ul><li>Darte de alta y facturar con tu NIF.</li><li>Crear Stripe y la clave de la API.</li><li>Activar el contrareembolso y publicar el tema.</li><li>Aprobar cualquier gasto.</li></ul></div>
+  </div>
+</section>
+
+<section id="mercado">
+  <h2>Lo que dicen los datos del mercado, con la fuente de cada cifra</h2>
+  <div class="cols">
+    <div><h3>Tamaño</h3><ul>
+      <li>Comercio electrónico en España: 29.296 M€ en el 3T de 2025, +19,3 % (CNMC) [1].</li>
+      <li>3.487.421 autónomos (julio 2026) [2] y 2.956.165 pymes (abril 2026) [3].</li>
+      <li>La contratación pública fue el 24,05 % del gasto público en 2024; el sector local concentra el 48 % de las licitaciones [4]. Los datos son abiertos [5].</li>
+    </ul></div>
+    <div><h3>Regulación con fecha</h3><ul>
+      <li>Verifactu: 2027, con un aplazamiento a 2028 anunciado pero no publicado en el BOE a 13 de noviembre [15]. Por eso no es la apuesta principal.</li>
+      <li>Factura electrónica B2B: octubre de 2027 y 2028 según tamaño [16].</li>
+      <li>Accesibilidad obligatoria para comercio electrónico desde el 28/6/2025, con unidad de vigilancia creada en 2026 [17].</li>
+      <li>El Kit Digital cerró solicitudes en 2025 [27].</li>
+    </ul></div>
+    <div><h3>Canales que se han estropeado</h3><ul>
+      <li>Tráfico de Google a editores: −34 % en un año; −47 % de clics con respuestas de IA [26].</li>
+      <li>YouTube endureció en 2026 su política contra contenido repetitivo hecho en serie [25].</li>
+      <li>Correo comercial en frío: prohibido por la LSSI y sancionado por la AEPD también entre empresas [21].</li>
+    </ul></div>
+    <div><h3>Costes que mueven los márgenes</h3><ul>
+      <li>API de Claude Opus 5.5: 4 $ / 20 $ por millón de tokens; ~0,40 € por análisis y ~1,20 € por memoria [34].</li>
+      <li>Apps de Shopify: 0 % de comisión hasta el primer millón de dólares [28].</li>
+      <li>Formularios contrareembolso y confirmación por WhatsApp: mercado saturado, apps de 1 a 15 $/mes [23].</li>
+    </ul></div>
+  </div>
+</section>
+
+<section id="fuentes">
+  <h2>Fuentes</h2>
+  <ol class="src"><li>CNMC, comercio electrónico 3T 2025: <a href="https://cnmc.es/prensa/datos-comercio-electronico-3T-2025-20260424">https://cnmc.es/prensa/datos-comercio-electronico-3T-2025-20260424</a></li>
+<li>Ministerio de Trabajo, autónomos julio 2026: <a href="https://www.mites.gob.es/estadisticas/AUT/AUT_07_2026.pdf">https://www.mites.gob.es/estadisticas/AUT/AUT_07_2026.pdf</a></li>
+<li>Ipyme, Cifras PYME abril 2026: <a href="https://ipyme.org/Publicaciones/Cifras%20PYME/CifrasPyme_abril_2026.pdf">https://ipyme.org/Publicaciones/Cifras%20PYME/CifrasPyme_abril_2026.pdf</a></li>
+<li>OIReScon, Informe anual de supervisión 2025: <a href="https://www.hacienda.gob.es/rsc/oirescon/informe-anual-supervision-2025/ias2025-resumen-ejecutivo-es.pdf">https://www.hacienda.gob.es/rsc/oirescon/informe-anual-supervision-2025/ias2025-resumen-ejecutivo-es.pdf</a></li>
+<li>Hacienda, datos abiertos de licitaciones: <a href="https://www.hacienda.gob.es/es-ES/GobiernoAbierto/Datos%20Abiertos/Paginas/LicitacionesContratante.aspx">https://www.hacienda.gob.es/es-ES/GobiernoAbierto/Datos%20Abiertos/Paginas/LicitacionesContratante.aspx</a> y especificación: <a href="https://www.hacienda.gob.es/Documentacion/Publico/D.G.%20PATRIMONIO/Plataforma_Contratacion/especificacion-sindicacion-1-3.pdf">https://www.hacienda.gob.es/Documentacion/Publico/D.G.%20PATRIMONIO/Plataforma_Contratacion/especificacion-sindicacion-1-3.pdf</a></li>
+<li>Jorpex, comparativas (es competidor: dato interesado): <a href="https://jorpex.com/es/compare/tendios-alternativa/">https://jorpex.com/es/compare/tendios-alternativa/</a> y <a href="https://jorpex.com/es/compare/alertas-licitaciones-comparativa/">https://jorpex.com/es/compare/alertas-licitaciones-comparativa/</a></li>
+<li>laLicita.ai: <a href="https://lalicita.ai/">https://lalicita.ai/</a></li>
+<li>Licita-ia: <a href="https://licita-ia.com/">https://licita-ia.com/</a></li>
+<li>El Vínculo: <a href="https://el-vinculo.com/analisis-de-pliegos-con-ia">https://el-vinculo.com/analisis-de-pliegos-con-ia</a></li>
+<li>Licitados: <a href="https://licitados.com/analisis-de-pliegos">https://licitados.com/analisis-de-pliegos</a></li>
+<li>LICITAI: <a href="https://licitacionesia.com/">https://licitacionesia.com/</a></li>
+<li>Pliego Claro: <a href="https://pliego-claro.github.io/">https://pliego-claro.github.io/</a></li>
+<li>Licitabot: <a href="https://licitabot.net/">https://licitabot.net/</a></li>
+<li>Diario de Avisos, memorias técnicas: <a href="https://diariodeavisos.elespanol.com/canariasenred/la-importancia-de-las-memorias-tecnicas-en-las-licitaciones-de-obra-publica-mucho-mas-que-una-cuestion-de-precio/">https://diariodeavisos.elespanol.com/canariasenred/la-importancia-de-las-memorias-tecnicas-en-las-licitaciones-de-obra-publica-mucho-mas-que-una-cuestion-de-precio/</a></li>
+<li>Verifactu: <a href="https://insovi.com/publicaciones/verifactu-aplazamiento-pendiente-plazos-2027/">https://insovi.com/publicaciones/verifactu-aplazamiento-pendiente-plazos-2027/</a> y <a href="https://www.qubiq.es/blog/blog-10/moratoria-verifactu-pyme-519">https://www.qubiq.es/blog/blog-10/moratoria-verifactu-pyme-519</a></li>
+<li>Factura electrónica B2B: <a href="https://www.wolterskluwer.com/es-es/expert-insights/factura-electronica-obligatoria-que-es-plazos">https://www.wolterskluwer.com/es-es/expert-insights/factura-electronica-obligatoria-que-es-plazos</a></li>
+<li>Accesibilidad: <a href="https://www.cuatrecasas.com/es/global/propiedad-intelectual/art/claves-proxima-entrada-vigor-ley-accesibilidad-espana">https://www.cuatrecasas.com/es/global/propiedad-intelectual/art/claves-proxima-entrada-vigor-ley-accesibilidad-espana</a> , <a href="https://www.boe.es/eli/es/rd/2026/02/25/143">https://www.boe.es/eli/es/rd/2026/02/25/143</a> y <a href="https://www.legalitas.com/actualidad/european-accessibility-act">https://www.legalitas.com/actualidad/european-accessibility-act</a></li>
+<li>Precios de recepcionistas IA: <a href="https://www.wellnessliving.com/blog/virtual-receptionist-pricing-costs-models/">https://www.wellnessliving.com/blog/virtual-receptionist-pricing-costs-models/</a> , <a href="https://www.javadex.es/blog/asistente-voz-ia-clinicas-dentales-centros-medicos-2026">https://www.javadex.es/blog/asistente-voz-ia-clinicas-dentales-centros-medicos-2026</a> y <a href="https://ainora.lt/es/blog/recepcionista-virtual-ia-clinicas-dentales-espana-2026">https://ainora.lt/es/blog/recepcionista-virtual-ia-clinicas-dentales-espana-2026</a></li>
+<li>Vozpópuli, ausencias en clínicas: <a href="https://www.vozpopuli.com/sanitatem/las-ausencias-a-citas-medicas-cuestan-hasta-7500-euros-al-mes-a-las-clinicas-privadas.html">https://www.vozpopuli.com/sanitatem/las-ausencias-a-citas-medicas-cuestan-hasta-7500-euros-al-mes-a-las-clinicas-privadas.html</a></li>
+<li>Mercado de recepcionistas IA: <a href="https://scoop.market.us/ai-receptionist-market-news/">https://scoop.market.us/ai-receptionist-market-news/</a></li>
+<li>AEPD, comunicaciones comerciales (LSSI art. 21): <a href="https://www.aepd.es/documento/a-00239-2014.pdf">https://www.aepd.es/documento/a-00239-2014.pdf</a></li>
+<li>Meta, precios de WhatsApp Business: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing">https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing</a></li>
+<li>App Store de Shopify: <a href="https://apps.shopify.com/easy-order-form">https://apps.shopify.com/easy-order-form</a> , <a href="https://apps.shopify.com/releasit-cod-order-form">https://apps.shopify.com/releasit-cod-order-form</a> , <a href="https://apps.shopify.com/confirmaya-1">https://apps.shopify.com/confirmaya-1</a> , <a href="https://apps.shopify.com/cod-confirm-3">https://apps.shopify.com/cod-confirm-3</a></li>
+<li>Contrareembolso: <a href="https://www.shopify.com/es/blog/envio-pago-contrareembolso">https://www.shopify.com/es/blog/envio-pago-contrareembolso</a> y (baja fiabilidad) <a href="https://www.andreybusiness.com/espana/blog/la-verdad-del-dropshipping-contrareembolso-en-espana-2026">https://www.andreybusiness.com/espana/blog/la-verdad-del-dropshipping-contrareembolso-en-espana-2026</a></li>
+<li>YouTube: <a href="https://www.tubefilter.com/2026/07/13/youtube-inauthentic-content-monetization-policy-update/">https://www.tubefilter.com/2026/07/13/youtube-inauthentic-content-monetization-policy-update/</a> y <a href="https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/">https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/</a></li>
+<li>Tráfico de Google: <a href="https://www.neowin.net/news/report-ai-overviews-are-crushing-small-publishers-as-google-search-traffic-drops-60">https://www.neowin.net/news/report-ai-overviews-are-crushing-small-publishers-as-google-search-traffic-drops-60</a> y <a href="https://www.searchenginejournal.com/google-ai-overviews-impact-on-publishers-how-to-adapt-into-2026/556843/">https://www.searchenginejournal.com/google-ai-overviews-impact-on-publishers-how-to-adapt-into-2026/556843/</a></li>
+<li>Kit Digital: <a href="https://espanadigital.gob.es/lineas-de-actuacion/programa-kit-digital">https://espanadigital.gob.es/lineas-de-actuacion/programa-kit-digital</a></li>
+<li>Shopify, comisión de apps: <a href="https://shopify.dev/docs/apps/launch/distribution/revenue-share">https://shopify.dev/docs/apps/launch/distribution/revenue-share</a></li>
+<li>Lemon Squeezy, IVA: <a href="https://docs.lemonsqueezy.com/help/payments/sales-tax-vat">https://docs.lemonsqueezy.com/help/payments/sales-tax-vat</a></li>
+<li>BDNS: <a href="https://datos.gob.es/es/catalogo/e05250001-base-de-datos-nacional-de-subvenciones">https://datos.gob.es/es/catalogo/e05250001-base-de-datos-nacional-de-subvenciones</a> y <a href="https://apify.com/flets_sv/subvenciones-bdns-espana">https://apify.com/flets_sv/subvenciones-bdns-espana</a></li>
+<li>Coste de vídeos UGC: <a href="https://fluxnote.io/guides/how-much-do-ugc-ads-cost">https://fluxnote.io/guides/how-much-do-ugc-ads-cost</a> y <a href="https://www.eesel.ai/en/blog/arcads-ai-pricing">https://www.eesel.ai/en/blog/arcads-ai-pricing</a></li>
+<li>beehiiv, estado de las newsletters 2026: <a href="https://www.beehiiv.com/blog/the-state-of-newsletters-2026">https://www.beehiiv.com/blog/the-state-of-newsletters-2026</a></li>
+<li>Habitissimo: <a href="https://www.habitissimo.com.mx/premium">https://www.habitissimo.com.mx/premium</a></li>
+<li>Tarifas de la API de Claude (documentación oficial de Anthropic, consultada el 11/12/2026): <a href="https://platform.claude.com/docs/en/about-claude/pricing">https://platform.claude.com/docs/en/about-claude/pricing</a></li>
+<li>Disponibilidad y precio de dominios: consulta directa al registro de Vercel en esta sesión.</li></ol>
+</section>
+</main>
+<footer class="w">Informe del 11 de diciembre de 2026. Las puntuaciones y los escenarios son estimaciones razonadas sobre las fuentes citadas; ninguna cifra de ingresos está garantizada.</footer>
+
+<script>
+{
+const OPS = [{"r": 1, "n": "IA para licitaciones: pliegos y memoria técnica", "c": "Micro-SaaS", "m": "España (luego PT y LATAM)", "p": [15, 17, 12, 6, 8, 9, 1, 5, 4], "t": 77, "nota": "Demanda probada por al menos 10 competidores de pago; datos públicos y gratuitos; coste de IA ~1 € por uso."}, {"r": 2, "n": "Agencia de agentes de IA para pymes locales", "c": "Servicio automatizado", "m": "España", "p": [15, 13, 13, 7, 6, 9, 3, 5, 3], "t": 74, "nota": "Cuota mensual real; exige vender cara a cara o por teléfono (la LSSI limita el correo en frío)."}, {"r": 3, "n": "Alertas de licitaciones por sector con IA", "c": "Suscripción", "m": "España", "p": [11, 18, 11, 5, 7, 9, 1, 5, 5], "t": 72, "nota": "Mercado ya servido por Tendios, Jorpex, Licitaciones.es y otros; útil como gancho del n.º 1."}, {"r": 4, "n": "Accesibilidad (EAA) para tiendas online", "c": "Servicio + SaaS", "m": "UE", "p": [13, 15, 10, 6, 7, 9, 3, 4, 3], "t": 70, "nota": "Obligación legal desde el 28/06/2025 y unidad de vigilancia creada en febrero de 2026; las microempresas de servicios quedan fuera."}, {"r": 5, "n": "Recepcionista de voz IA para clínicas", "c": "Agente de IA vertical", "m": "España", "p": [15, 13, 12, 5, 6, 8, 3, 5, 2], "t": 69, "nota": "Las ausencias cuestan 2.500-7.500 €/mes por clínica (Vozpópuli); datos de salud = riesgo RGPD alto."}, {"r": 6, "n": "Webs con IA para negocios locales", "c": "Servicio automatizado", "m": "España", "p": [11, 14, 12, 8, 5, 10, 1, 4, 4], "t": 69, "nota": "Mucha oferta; se gana por nicho y por velocidad de entrega."}, {"r": 7, "n": "Newsletter de pago B2B de nicho", "c": "Contenido", "m": "España", "p": [9, 17, 9, 5, 6, 10, 3, 5, 4], "t": 68, "nota": "Mediana de 10 $/mes y conversión a pago del 0,62 % (datos de beehiiv)."}, {"r": 8, "n": "Leads para reformistas e instaladores", "c": "Generación de leads", "m": "España", "p": [13, 13, 12, 6, 7, 7, 3, 4, 3], "t": 68, "nota": "Habitissimo cobra por solicitud; competir exige SEO local o anuncios."}, {"r": 9, "n": "Creatividades de anuncio UGC con IA", "c": "Servicio automatizado", "m": "Internacional", "p": [11, 14, 12, 8, 6, 9, 2, 3, 3], "t": 68, "nota": "Un creador humano cobra 150-500 $ por vídeo; las herramientas de IA, 1-15 $."}, {"r": 10, "n": "Subvenciones con IA (BDNS), cobro a éxito", "c": "Micro-SaaS", "m": "España", "p": [12, 15, 11, 5, 7, 9, 2, 3, 3], "t": 67, "nota": "API pública de la BDNS; competidores con IA ya activos."}, {"r": 11, "n": "Automatizaciones n8n/Make para pymes", "c": "Servicio automatizado", "m": "España", "p": [12, 12, 11, 7, 5, 10, 2, 4, 4], "t": 67, "nota": "Proyecto a medida + mantenimiento; depende de vender."}, {"r": 12, "n": "Informes de rentabilidad para tiendas Shopify", "c": "Micro-SaaS", "m": "Internacional", "p": [10, 16, 9, 5, 7, 9, 2, 5, 4], "t": 67, "nota": "Hay apps de beneficio real; hueco en contrareembolso (rechazos)."}, {"r": 13, "n": "Escalar Waistzen (un producto, ES/PT/IT)", "c": "Comercio electrónico", "m": "España", "p": [15, 12, 11, 10, 9, 4, 2, 1, 2], "t": 66, "nota": "Tienda ya construida: es la vía más corta a la primera venta, pero el margen por pedido es estrecho."}, {"r": 14, "n": "Plantillas Excel/Sheets para autónomos", "c": "Producto digital", "m": "España", "p": [6, 19, 9, 9, 5, 10, 2, 1, 5], "t": 66, "nota": "3,49 millones de autónomos; precio bajo, techo bajo."}, {"r": 15, "n": "Contenido de LinkedIn para profesionales", "c": "Servicio automatizado", "m": "España", "p": [9, 13, 10, 8, 5, 10, 2, 5, 4], "t": 66, "nota": "Barato de empezar; mucha competencia de freelancers."}, {"r": 16, "n": "Traducción de tiendas a PT, IT, FR", "c": "Servicio automatizado", "m": "UE", "p": [10, 16, 10, 7, 6, 9, 2, 2, 4], "t": 66, "nota": "Apps de traducción abundan; el valor está en adaptar oferta y pago local."}, {"r": 17, "n": "Chatbot de atención para tiendas", "c": "Micro-SaaS", "m": "Internacional", "p": [9, 15, 10, 6, 7, 9, 1, 5, 4], "t": 66, "nota": "Muy saturado en la App Store de Shopify."}, {"r": 18, "n": "API de datos públicos para desarrolladores", "c": "API comercial", "m": "España", "p": [9, 18, 7, 3, 8, 9, 3, 5, 4], "t": 66, "nota": "Ya hay scrapers en Apify a 3 $ por 1.000 resultados."}, {"r": 19, "n": "Calculadora de rentabilidad contrareembolso", "c": "Micro-SaaS", "m": "ES/LATAM", "p": [8, 17, 8, 5, 7, 9, 2, 5, 4], "t": 65, "nota": "Útil como gancho gratuito más que como producto."}, {"r": 20, "n": "Confirmación COD por WhatsApp (app)", "c": "Micro-SaaS", "m": "ES/LATAM/MENA", "p": [7, 18, 10, 5, 7, 8, 1, 5, 4], "t": 65, "nota": "Más de 15 apps ya listadas, de 1 a 15 $/mes."}, {"r": 21, "n": "Redes sociales con IA para comercios", "c": "Servicio automatizado", "m": "España", "p": [10, 13, 12, 7, 5, 9, 1, 5, 3], "t": 65, "nota": "Demanda alta, precios bajos, rotación alta."}, {"r": 22, "n": "Fotografía de producto con IA", "c": "Servicio automatizado", "m": "Internacional", "p": [8, 16, 10, 8, 6, 10, 1, 2, 4], "t": 65, "nota": "Herramientas self-service baratas compiten directamente."}, {"r": 23, "n": "Directorio especializado de pago", "c": "Directorio", "m": "España", "p": [8, 16, 8, 5, 7, 10, 3, 4, 4], "t": 65, "nota": "Depende de tráfico orgánico, castigado por las respuestas de IA de Google."}, {"r": 24, "n": "Verifactu: comparador con afiliación", "c": "Contenido / afiliación", "m": "España", "p": [9, 17, 9, 7, 6, 10, 2, 2, 3], "t": 65, "nota": "Fechas en vigor: 1/1/2027 sociedades y 1/7/2027 resto; Hacienda anunció otro aplazamiento a 2028 aún sin BOE."}, {"r": 25, "n": "Bases de datos comerciales B2B", "c": "Datos", "m": "España", "p": [10, 16, 10, 6, 7, 9, 2, 4, 0], "t": 64, "nota": "RGPD y LSSI hacen el riesgo legal muy alto en España."}, {"r": 26, "n": "Guía o curso de contrareembolso en España", "c": "Producto digital", "m": "España", "p": [8, 17, 8, 8, 6, 10, 2, 1, 4], "t": 64, "nota": "Activo propio: 117 pruebas y un formulario completo ya hechos."}, {"r": 27, "n": "Comparador de software para pymes", "c": "Comparador", "m": "España", "p": [9, 16, 9, 4, 7, 10, 2, 3, 4], "t": 64, "nota": "Tráfico SEO a la baja: -34 % de visitas desde Google en un año (Chartbeat)."}, {"r": 28, "n": "Extensión de navegador de nicho", "c": "Software", "m": "Internacional", "p": [7, 17, 7, 4, 7, 10, 3, 4, 4], "t": 63, "nota": "Monetizar extensiones es difícil."}, {"r": 29, "n": "Programmatic SEO con datos abiertos", "c": "Contenido", "m": "España", "p": [8, 17, 8, 3, 8, 10, 3, 2, 4], "t": 63, "nota": "Lento; depende de Google."}, {"r": 30, "n": "Plantillas de productividad internacionales", "c": "Producto digital", "m": "Internacional", "p": [5, 19, 8, 8, 6, 10, 1, 1, 5], "t": 63, "nota": "Mercado muy saturado."}, {"r": 31, "n": "Comunidad de pago para dropshippers", "c": "Comunidad", "m": "ES/LATAM", "p": [9, 13, 8, 6, 6, 10, 2, 5, 3], "t": 62, "nota": "Hace falta audiencia previa."}, {"r": 32, "n": "Motor de testeo de productos DTC", "c": "Comercio electrónico", "m": "España", "p": [15, 12, 10, 8, 9, 3, 2, 1, 2], "t": 62, "nota": "Exige presupuesto de anuncios por producto probado."}, {"r": 33, "n": "Tiendas contrareembolso llave en mano", "c": "Servicio", "m": "España", "p": [9, 13, 9, 8, 4, 10, 2, 1, 3], "t": 59, "nota": "Cliente principiante y de bajo presupuesto."}, {"r": 34, "n": "Licencia del formulario contrareembolso", "c": "Activo digital", "m": "España", "p": [5, 19, 7, 8, 4, 10, 1, 1, 4], "t": 59, "nota": "Ya existe y está probado, pero compite con apps gratuitas hasta 60 pedidos/mes."}, {"r": 35, "n": "Software Verifactu propio", "c": "SaaS", "m": "España", "p": [13, 14, 10, 2, 8, 5, 1, 5, 1], "t": 59, "nota": "Requisitos técnicos y responsabilidad legal altos; posible aplazamiento."}, {"r": 36, "n": "Blog de afiliación SEO", "c": "Contenido", "m": "Internacional", "p": [7, 16, 9, 2, 6, 10, 2, 3, 3], "t": 58, "nota": "Las respuestas de IA de Google reducen los clics en ~47 % donde aparecen (Pew)."}, {"r": 37, "n": "Canal de YouTube sin aparecer, con IA", "c": "Contenido", "m": "Internacional", "p": [9, 14, 9, 3, 8, 9, 2, 2, 2], "t": 58, "nota": "YouTube aclaró en julio de 2026 su política de contenido repetitivo; en enero cerró 16 canales con 35 M de suscriptores."}, {"r": 38, "n": "Print on demand de nicho", "c": "Comercio electrónico", "m": "Internacional", "p": [6, 15, 9, 7, 6, 9, 1, 1, 4], "t": 58, "nota": "Márgenes bajos y mercado lleno."}, {"r": 39, "n": "Marca propia en Amazon o Miravia", "c": "Marketplace", "m": "España", "p": [13, 10, 11, 5, 8, 3, 2, 2, 2], "t": 56, "nota": "Stock inicial y comisiones altas."}, {"r": 40, "n": "Distribución B2B de fabricantes españoles", "c": "Intermediación", "m": "UE", "p": [12, 9, 9, 4, 8, 4, 3, 3, 3], "t": 55, "nota": "Mucho trabajo comercial humano."}, {"r": 41, "n": "Reventa con arbitraje (Wallapop, Vinted)", "c": "Arbitraje", "m": "España", "p": [7, 8, 9, 8, 4, 8, 2, 1, 3], "t": 50, "nota": "Logística manual; no escala sin personas."}];
+const ESC = {"PliegoYa": {"pesimista": {"neto": 594, "ingresos": 1375, "acumulado": 1820, "inversion": 688, "recuperacion": 9}, "realista": {"neto": 3241, "ingresos": 5500, "acumulado": 16969, "inversion": 351, "recuperacion": 4}, "optimista": {"neto": 10767, "ingresos": 17280, "acumulado": 59350, "inversion": 210, "recuperacion": 3}}, "Agencia de agentes de IA para pymes": {"pesimista": {"neto": 369, "ingresos": 845, "acumulado": 1687, "inversion": 294, "recuperacion": 6}, "realista": {"neto": 1436, "ingresos": 2536, "acumulado": 9237, "inversion": 280, "recuperacion": 2}, "optimista": {"neto": 3766, "ingresos": 6341, "acumulado": 25447, "inversion": 280, "recuperacion": 2}}, "Accesibilidad (EAA) para tiendas online": {"pesimista": {"neto": 429, "ingresos": 844, "acumulado": 1307, "inversion": 505, "recuperacion": 9}, "realista": {"neto": 2305, "ingresos": 3435, "acumulado": 12217, "inversion": 225, "recuperacion": 4}, "optimista": {"neto": 7470, "ingresos": 10600, "acumulado": 42022, "inversion": 160, "recuperacion": 2}}, "Waistzen (tienda de un producto)": {"pesimista": {"neto": -506, "ingresos": 1445, "acumulado": -3597, "inversion": 3597, "recuperacion": null}, "realista": {"neto": -418, "ingresos": 9508, "acumulado": -3023, "inversion": 3023, "recuperacion": null}, "optimista": {"neto": 4849, "ingresos": 47598, "acumulado": 31275, "inversion": 0, "recuperacion": 2}}};
+const $ = (s) => document.querySelector(s);
+const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const eur = (v) => `${Math.round(v).toLocaleString("es-ES")} €`;
+
+$("#top15").innerHTML = OPS.slice(0, 15).map((o, i) => `<div class="row${i ? "" : " win"}"><span title="${esc(o.n)}">${esc(o.n)}</span><span class="track"><i style="width:${o.t}%"></i></span><b>${o.t}</b></div>`).join("");
+
+const top3 = [
+  ["Puntuación", "77", "74", "70"],
+  ["Beneficio neto mes 12, realista", "3.241 €", "1.436 €", "2.305 €"],
+  ["Trabajo que hace la IA", "90 %", "65 %", "75 %"],
+  ["Tus horas a la semana", "2-4 h", "6-10 h", "3-5 h"],
+  ["Demanda con precios publicados", "Sí, varios competidores", "Sí, sobre todo fuera de España", "Obligación legal; precios sin verificar"],
+  ["Competencia", "Alta", "Media", "Media"],
+  ["Riesgo principal", "Saturación", "Venta y RGPD", "Responsabilidad y exenciones"],
+];
+$("#top3").innerHTML = top3.map((r) => `<tr><th>${r[0]}</th>${r.slice(1).map((c, i) => `<td${i ? "" : ' style="font-weight:700"'}>${c}</td>`).join("")}</tr>`).join("");
+
+const sel = [
+  ["Dinero rápido", "Waistzen", "Ya construida; primera venta en días si el coste por pedido lo permite."],
+  ["Ingresos recurrentes", "PliegoYa", "Suscripción con margen cercano al 90 %."],
+  ["Automatización casi completa", "PliegoYa", "La IA hace ~90 % del trabajo."],
+  ["Sin inversión", "Plantillas para autónomos", "Se venden desde tu tienda actual."],
+  ["Escalar a largo plazo", "PliegoYa", "España, después Portugal y otros países con datos abiertos (por verificar)."],
+  ["Hasta 1.000 €", "PliegoYa", "Validación pagada con riesgo acotado."],
+  ["Hasta 5.000 €", "PliegoYa + agencia de IA vertical", "Dos líneas recurrentes."],
+];
+$("#sel").innerHTML = sel.map((r) => `<tr><td>${r[0]}</td><td><strong>${r[1]}</strong></td><td>${r[2]}</td></tr>`).join("");
+
+const NOMBRES = { pesimista: "Pesimista", realista: "Realista", optimista: "Optimista" };
+const todos = Object.values(ESC).flatMap((m) => Object.values(m).map((s) => s.neto));
+const max = Math.max(...todos), min = Math.min(0, ...todos), rango = max - min, cero = (-min / rango) * 100;
+$("#esc").innerHTML = Object.entries(ESC).map(([modelo, ss], k) => `<div><p class="cap">${esc(modelo)}</p><div class="rows">${Object.entries(ss).map(([n, s]) => {
+  const ancho = (Math.abs(s.neto) / rango) * 100;
+  const izq = s.neto < 0 ? cero - ancho : cero;
+  return `<div class="row"><span>${NOMBRES[n]}</span><span class="dv"><i class="${s.neto < 0 ? "neg" : "pos"}${k === 0 && n === "realista" ? " win" : ""}" style="left:${izq}%;width:${ancho}%"></i><u style="left:${cero}%"></u></span><b class="${s.neto < 0 ? "neg" : ""}">${eur(s.neto)}</b></div>`;
+}).join("")}</div></div>`).join("");
+
+const fila = (t, f) => `<tr><th>${t}</th>${Object.values(ESC).map((m) => ["pesimista", "realista", "optimista"].map((n) => `<td class="n">${f(m[n])}</td>`).join("")).join("")}</tr>`;
+$("#caja").innerHTML = `<thead><tr><th rowspan="2"></th>${Object.keys(ESC).map((m) => `<th colspan="3">${esc(m)}</th>`).join("")}</tr><tr>${Object.keys(ESC).map(() => "<th class='n'>Pes.</th><th class='n'>Real.</th><th class='n'>Opt.</th>").join("")}</tr></thead><tbody>
+${fila("Facturación mes 12", (s) => eur(s.ingresos))}
+${fila("Caja acumulada 12 meses", (s) => `<span class="${s.acumulado < 0 ? "neg" : ""}">${eur(s.acumulado)}</span>`)}
+${fila("Inversión máxima", (s) => eur(s.inversion))}
+${fila("Recupera lo invertido", (s) => (s.recuperacion ? `mes ${s.recuperacion}` : "no"))}
+</tbody>`;
+
+const COLS = [["r", "#", 1], ["n", "Oportunidad", 0], ["c", "Categoría", 0], ["t", "Total", 1], ...["Benef.", "Autom.", "Demanda", "Rapidez", "Escala", "Inversión", "Compet.", "Recurr.", "Riesgo"].map((h, i) => [i, h, 1])];
+let orden = ["r", 1];
+const cats = [...new Set(OPS.map((o) => o.c))].sort();
+$("#cat").innerHTML += cats.map((c) => `<option>${esc(c)}</option>`).join("");
+const val = (o, k) => (typeof k === "number" ? o.p[k] : o[k]);
+function pintar() {
+  const q = $("#q").value.trim().toLowerCase(), c = $("#cat").value;
+  const [k, dir] = orden;
+  const lista = OPS.filter((o) => (!c || o.c === c) && (!q || (o.n + " " + o.nota + " " + o.c).toLowerCase().includes(q)))
+    .sort((a, b) => { const x = val(a, k), y = val(b, k); return (typeof x === "string" ? x.localeCompare(y, "es") : x - y) * dir; });
+  $("#cab").innerHTML = COLS.map(([key, h, num]) => `<th class="${num ? "n" : ""}" aria-sort="${key === k ? (dir > 0 ? "ascending" : "descending") : "none"}"><button type="button" data-k="${key}">${h}${key === k ? (dir > 0 ? " ↑" : " ↓") : ""}</button></th>`).join("");
+  $("#ops tbody").innerHTML = lista.map((o) => `<tr class="${o.r === 1 ? "win" : ""}"><td class="n">${o.r}</td><td>${esc(o.n)}<br><small>${esc(o.nota)}</small></td><td>${esc(o.c)}<br><small>${esc(o.m)}</small></td><td class="n"><strong>${o.t}</strong></td>${o.p.map((v) => `<td class="n">${v}</td>`).join("")}</tr>`).join("");
+  $("#cuenta").textContent = `${lista.length} de ${OPS.length} oportunidades`;
+}
+$("#cab").addEventListener("click", (e) => {
+  const b = e.target.closest("button"); if (!b) return;
+  const k = /^\d+$/.test(b.dataset.k) ? Number(b.dataset.k) : b.dataset.k;
+  orden = orden[0] === k ? [k, -orden[1]] : [k, k === "r" || k === "n" || k === "c" ? 1 : -1];
+  pintar();
+  $(`#cab [data-k="${b.dataset.k}"]`).focus();
+});
+$("#q").addEventListener("input", pintar);
+$("#cat").addEventListener("change", pintar);
+pintar();
+}
+</script>
+</body>
+</html>

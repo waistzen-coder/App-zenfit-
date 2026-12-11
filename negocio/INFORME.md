@@ -24,7 +24,7 @@ Por qué este y no otro:
 El punto débil, dicho claro: **el mercado ya tiene competidores con IA lanzados
 en 2025-2026**. No ganamos por ser los primeros, sino por precio por uso,
 inmediatez y cita de página en cada dato. Si en la validación no se paga, se
-abandona (criterios en el apartado 8).
+abandona (criterios en el apartado 9).
 
 **En paralelo, la vía más corta a la primera venta es Waistzen**, que ya está
 construida: faltan dos ajustes tuyos en Shopify. Pero el modelo financiero
@@ -35,7 +35,7 @@ cuesta más de eso en anuncios, cada venta pierde dinero** (apartado 6).
 **Ya hecho en esta sesión**: investigación, puntuación de 41 oportunidades,
 modelo financiero ejecutable, nombre y dominio comprobados, identidad visual,
 precios, producto programado y probado, y web de venta.
-**Lo que necesito de ti** está en el apartado 9.
+**Lo que necesito de ti** está al final del apartado 10.
 
 ---
 
