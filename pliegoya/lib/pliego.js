@@ -122,7 +122,8 @@ Reglas:
 function cliente(opciones) {
   if (opciones?.client) return opciones.client;
   if (!process.env.ANTHROPIC_API_KEY) {
-    throw new ErrorPliego("El servicio no está configurado todavía (falta la clave de la API).", 503);
+    console.error("pliegoya: falta ANTHROPIC_API_KEY en las variables de entorno");
+    throw new ErrorPliego("El análisis no está disponible en este momento. Vuelve a intentarlo más tarde.", 503);
   }
   return new Anthropic();
 }
