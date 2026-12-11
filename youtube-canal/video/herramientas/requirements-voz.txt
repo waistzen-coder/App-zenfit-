@@ -1,0 +1,4 @@
+chatterbox-tts==0.1.7
+num2words==0.5.14
+# perth (la marca de agua de Chatterbox) aún usa pkg_resources
+setuptools<81

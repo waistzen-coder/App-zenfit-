@@ -21,29 +21,51 @@ const Titulo: React.FC<{ texto: string; y?: number }> = ({ texto, y = 0.17 }) =>
 };
 
 // ---------------------------------------------------------------- Gancho (primer segundo)
+/** Cada palabra del titular cae de golpe, una tras otra. La primera línea ya está asentada en el
+ *  fotograma 0 (es el que se ve al deslizar) y el resto de palabras cae cada 2 fotogramas desde el 1. */
+const PalabraGolpe: React.FC<{ texto: string; inicio: number; resaltada: boolean; tam: number }> = ({ texto, inicio, resaltada, tam }) => {
+  const f = useCurrentFrame();
+  const s = useAparicion(inicio, 520, 21);
+  if (f < inicio) return <span style={{ display: "inline-block", opacity: 0, fontSize: resaltada ? tam * 1.12 : tam }}>{texto}</span>;
+  const escala = interpolate(s, [0, 1], [1.4, 1]);
+  const meneo = resaltada ? Math.sin((f - inicio) * 0.35) * 3 : 0;
+  return (
+    <span style={{ display: "inline-block", transform: `scale(${escala}) rotate(${meneo}deg)`, color: resaltada ? C.amarilloSub : "#fff",
+      fontSize: resaltada ? tam * 1.12 : tam }}>
+      {texto}
+    </span>
+  );
+};
+
 export const Gancho: React.FC = () => {
   const { def } = useEscena();
   const f = useCurrentFrame();
   const lineas: string[] = def.titular ?? [];
   const resaltar: string[] = def.resaltar ?? [];
-  const latido = 1 + Math.sin(f * 0.18) * 0.015;
+  const latido = 1 + Math.sin(f * 0.2) * 0.02;
+  const enPrimera = (lineas[0] ?? "").split(" ").length;
+  let n = 0;
+  const turno = () => { const k = n++; return k < enPrimera ? -12 : 1 + 2 * (k - enPrimera); };
   return (
     <AbsoluteFill>
-      <Fondo tipo={def.fondo} />
-      <Actor def={{ ...(def.actor as ActorDef), x: 0.5, escala: 1.35 }} />
-      <div style={{ ...capa, width: ANCHO, top: 275, display: "flex", flexDirection: "column", alignItems: "center",
-        transform: `scale(${interpolate(f, [0, 6], [1.12, 1], clamp) * latido})` }}>
-        {lineas.map((l, k) => (
-          <div key={k} style={{ fontFamily: FUENTE_TITULO, fontSize: l.length > 13 ? 104 : 124, lineHeight: 1.02,
-            color: resaltar.includes(l) ? C.amarilloSub : "#fff", WebkitTextStroke: `16px ${C.tinta}`, paintOrder: "stroke fill",
-            transform: `rotate(${[-3, 2, -2][k % 3]}deg)`, whiteSpace: "nowrap", textShadow: `0 10px 0 rgba(0,0,0,0.18)` }}>
-            {l.split(" ").map((w, i) => (
-              <span key={i} style={{ color: resaltar.includes(w) || resaltar.includes(l) ? C.amarilloSub : "#fff" }}>{i ? " " : ""}{w}</span>
-            ))}
-          </div>
-        ))}
+      <Fondo tipo={def.fondo === "noche" ? "impacto_noche" : "impacto"} />
+      <Actor def={{ ...(def.actor as ActorDef), x: 0.5, escala: 1.45 }} />
+      <div style={{ ...capa, width: ANCHO, top: 275, display: "flex", flexDirection: "column", alignItems: "center", gap: 4,
+        transform: `scale(${latido})`, filter: "drop-shadow(0 14px 0 rgba(0,0,0,0.35))" }}>
+        {lineas.map((l, k) => {
+          const tam = l.length > 13 ? 108 : 128;
+          return (
+            <div key={k} style={{ fontFamily: FUENTE_TITULO, fontSize: tam, lineHeight: 1.04, WebkitTextStroke: `18px ${C.tinta}`, paintOrder: "stroke fill",
+              transform: `rotate(${[-3, 2, -2][k % 3]}deg)`, whiteSpace: "nowrap", display: "flex", gap: "0 26px" }}>
+              {l.split(" ").map((w, i) => (
+                <PalabraGolpe key={i} texto={w} inicio={turno()} tam={tam} resaltada={resaltar.includes(w) || resaltar.includes(l)} />
+              ))}
+            </div>
+          );
+        })}
       </div>
-      <Sfx src="golpe" en={0} vol={0.5} />
+      <Sfx src="golpe" en={0} vol={0.6} />
+      <Sfx src="whoosh" en={0} vol={0.35} />
     </AbsoluteFill>
   );
 };
@@ -165,7 +187,7 @@ export const Cifra: React.FC = () => {
   const monedas: number = def.monedas ?? 0;
   return (
     <AbsoluteFill>
-      <Fondo tipo={def.fondo ?? "papel"} />
+      <Fondo tipo={def.fondo ?? "papel"} rayos={C.oroClaro} />
       {monedas > 0 && <Monton n={monedas} inicio={inicio + 6} cx={conActor ? 330 : ANCHO / 2} base={SUELO - 10} ancho={conActor ? 520 : 760} />}
       {def.icono && (
         <svg style={capa} width={ANCHO} height={ALTO}>

@@ -11,9 +11,10 @@ Todo lo necesario para producir los reels del canal desde código, sin derechos 
 | Pieza | Qué hace |
 |---|---|
 | `video/src/reels/<reel>/guion.json` | El guion: escenas, frases, qué aparece en pantalla y en qué palabra. **Es lo único que se escribe a mano para un reel nuevo.** |
-| `video/herramientas/voz.py` | Voz en off (Piper, voz libre `es_ES-davefx`), tiempos de cada palabra (Whisper) y `timeline.json`. Avisa si el reel dura menos de 61 s o si una palabra de sincronía no existe en su frase. |
+| `video/herramientas/voz.py` | Voz en off, tiempos de cada palabra (Whisper) y `timeline.json`. Por defecto usa Chatterbox Multilingual (voz expresiva, licencia MIT) con la voz de referencia `herramientas/voces/narrador.wav`; si Whisper no entiende bien una frase, la repite (hasta 3 veces). Con `"voz": {"motor": "piper"}` en el guion usa la voz antigua (Piper `es_ES-davefx`). Avisa si el reel dura menos de 61 s o si una palabra de sincronía no existe en su frase. |
 | `video/herramientas/musica.py` | Música original y efectos de sonido, sintetizados (sin Content ID). |
 | `video/herramientas/revisar.mjs` | Hoja de contacto con un fotograma por escena, para revisar el reel sin renderizarlo entero. |
+| `video/herramientas/fotogramas.mjs` | Pone en fila fotogramas concretos (`node herramientas/fotogramas.mjs r02-cerveza 0 4 10`), para revisar el gancho u otro momento. |
 | `video/herramientas/render.mjs` | Renderiza los MP4 finales y sus portadas en `video/out/`. |
 | `video/herramientas/publicar.py` | Publica un reel en YouTube, TikTok, Instagram y Facebook con la API de Upload-Post (textos en `publicar.json` de cada reel). `comprobar` revisa la clave y las redes conectadas. |
 | `video/src/motor/` | Nico (el muñeco), iconos, fondos, tipos de escena, subtítulos karaoke y el montaje. |
@@ -27,7 +28,7 @@ uv venv --python 3.12 .venv && uv pip install --python .venv/bin/python -r herra
 .venv/bin/python herramientas/musica.py
 ```
 
-Hace falta `ffmpeg` y Python 3.12 (la versión con la que está probado). Los modelos de voz y de Whisper se descargan solos la primera vez.
+Hace falta `ffmpeg` y Python 3.12 (la versión con la que está probado). Los modelos de voz y de Whisper se descargan solos la primera vez. Chatterbox se instala solo en `.venv-voz` la primera vez que hace falta (unos 3 GB, con `herramientas/requirements-voz.txt`). En CPU tarda unos 20 minutos por reel.
 
 ## Hacer un reel nuevo
 

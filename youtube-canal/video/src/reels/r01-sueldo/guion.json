@@ -3,6 +3,7 @@
   "titulo": "¿Cuánto cobraba un soldado romano? (y lo que le quitaban)",
   "serie": "Roma por dentro · 1",
   "voz": {
+    "motor": "piper",
     "modelo": "es_ES-davefx-medium",
     "velocidad": 0.97
   },

@@ -9,9 +9,14 @@ Crea  public/<reel>/voz/<escena>-<n>.wav     una pista por frase
       src/reels/<reel>/timeline.json         fotogramas de cada escena, frase y palabra
       out/<reel>.srt                         subtítulos (por si la plataforma los pide)
 
+Voz: por defecto Chatterbox Multilingual (MIT), más expresiva, con el timbre de
+herramientas/voces/narrador.wav. Se instala sola en .venv-voz la primera vez. Las
+frases que Whisper no entiende bien se vuelven a generar (hasta 3 intentos).
+Con "voz": {"motor": "piper", ...} en el guion se usa la voz Piper de antes.
+
 Si existe grabaciones/<reel>/<escena>-<n>.wav (tu propia voz, o una de ElevenLabs),
 se usa esa grabación en vez de la voz sintética. Solo se vuelve a sintetizar
-una frase cuando cambia su texto.
+una frase cuando cambia su texto o la configuración de la voz.
 """
 
 import hashlib
@@ -19,6 +24,7 @@ import json
 import math
 import os
 import re
+import shutil
 import subprocess
 import sys
 import unicodedata
@@ -33,6 +39,10 @@ FPS = 30
 # Ritmo por defecto (fotogramas). Un guion puede cambiarlo con "ritmo".
 RITMO = {"entrada": 3, "entre_frases": 5, "salida": 3}
 VOCES_HF = "https://huggingface.co/rhasspy/piper-voices/resolve/main"
+VENV_VOZ = RAIZ / ".venv-voz"
+# Voz por defecto. Un guion puede cambiar cualquier valor en "voz".
+VOZ = {"motor": "chatterbox", "referencia": "narrador", "expresividad": 0.6, "cfg": 0.5, "tempo": 1.12}
+MIN_EXACTAS = 88  # por debajo, se repite la frase con otra semilla
 
 
 def ruta_modelo(nombre: str) -> Path:
@@ -59,9 +69,9 @@ def sintetizar(voz, texto: str, velocidad: float, destino: Path):
     crudo.unlink()
 
 
-def masterizar(origen: Path, destino: Path):
+def masterizar(origen: Path, destino: Path, tempo: float = 1.0):
     """Quita silencios de los extremos, da cuerpo a la voz y la deja a -16 LUFS."""
-    filtro = ",".join([
+    filtro = ",".join(([f"atempo={tempo}"] if tempo != 1.0 else []) + [
         "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05",
         "areverse",
         "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.08",
@@ -197,6 +207,62 @@ def validar(guion, timeline):
     return errores
 
 
+def python_voz() -> Path:
+    """Python del entorno de Chatterbox (lo crea la primera vez: unos minutos y varios GB)."""
+    py = VENV_VOZ / "bin" / "python"
+    if py.exists():
+        return py
+    print("Instalando Chatterbox en .venv-voz (solo la primera vez)…", flush=True)
+    req = RAIZ / "herramientas" / "requirements-voz.txt"
+    uv = shutil.which("uv") or ("/root/.local/bin/uv" if Path("/root/.local/bin/uv").exists() else None)
+    if uv:
+        subprocess.run([uv, "venv", "--python", "3.12", str(VENV_VOZ)], check=True)
+        subprocess.run([uv, "pip", "install", "--python", str(py), "-r", str(req)], check=True)
+    else:
+        subprocess.run(["python3.12", "-m", "venv", str(VENV_VOZ)], check=True)
+        subprocess.run([str(py), "-m", "pip", "install", "-r", str(req)], check=True)
+    return py
+
+
+def generar_chatterbox(items, cfg_voz, whisper):
+    """items: (ident, texto dicho, texto visible, wav). Genera, masteriza y repite las dudosas."""
+    ref = RAIZ / "herramientas" / "voces" / f"{cfg_voz['referencia']}.wav"
+    mejores = {}
+    pendientes = [(it, 1) for it in items]
+    for intento in range(3):
+        if not pendientes:
+            break
+        pedido = {
+            "referencia": str(ref), "expresividad": cfg_voz["expresividad"], "cfg": cfg_voz["cfg"],
+            "items": [{"texto": it[1], "destino": str(it[3].with_suffix(f".i{sem}.raw.wav")), "semilla": sem} for it, sem in pendientes],
+        }
+        print(f"  Chatterbox: {len(pendientes)} frases (intento {intento + 1})", flush=True)
+        subprocess.run([str(python_voz()), str(RAIZ / "herramientas" / "voz_chatterbox.py")],
+                       input=json.dumps(pedido), text=True, check=True)
+        siguientes = []
+        for it, sem in pendientes:
+            ident, _dicho, visible, wav = it
+            crudo = wav.with_suffix(f".i{sem}.raw.wav")
+            candidato = wav.with_suffix(f".i{sem}.wav")
+            masterizar(crudo, candidato, cfg_voz["tempo"])
+            crudo.unlink()
+            _, exactas = tiempos_palabras(whisper, candidato, visible, duracion(candidato))
+            previo = mejores.get(ident)
+            if previo is None or exactas > previo[0]:
+                if previo:
+                    previo[1].unlink(missing_ok=True)
+                mejores[ident] = (exactas, candidato)
+            else:
+                candidato.unlink()
+            if mejores[ident][0] < MIN_EXACTAS and intento < 2:
+                siguientes.append((it, sem + 1))
+        pendientes = siguientes
+    for it in items:
+        exactas, ruta = mejores[it[0]]
+        ruta.replace(it[3])
+        print(f"  voz {it[0]}: {exactas} % de palabras reconocidas")
+
+
 def procesar(reel, voz_cache, whisper):
     from piper import PiperVoice
 
@@ -209,11 +275,33 @@ def procesar(reel, voz_cache, whisper):
     cache_ruta = dir_voz / "cache.json"
     cache = json.loads(cache_ruta.read_text()) if cache_ruta.exists() else {}
 
-    modelo = guion["voz"]["modelo"]
-    velocidad = guion["voz"].get("velocidad", 1.0)
-    if modelo not in voz_cache:
-        voz_cache[modelo] = PiperVoice.load(str(ruta_modelo(modelo)))
-    voz = voz_cache[modelo]
+    cfg_voz = {**VOZ, **guion.get("voz", {})}
+    piper = cfg_voz["motor"] == "piper"
+    if piper:
+        modelo = cfg_voz["modelo"]
+        velocidad = cfg_voz.get("velocidad", 1.0)
+        if modelo not in voz_cache:
+            voz_cache[modelo] = PiperVoice.load(str(ruta_modelo(modelo)))
+        voz = voz_cache[modelo]
+        firma_voz = f"{modelo}|{velocidad}"
+    else:
+        firma_voz = "chatterbox|" + "|".join(str(cfg_voz[k]) for k in ("referencia", "expresividad", "cfg", "tempo"))
+
+    # Primero se generan todas las frases nuevas de Chatterbox de una vez (el modelo tarda en cargar).
+    if not piper:
+        nuevas = []
+        for esc in guion["escenas"]:
+            for n, lin in enumerate(esc["lineas"]):
+                ident = f"{esc['id']}-{n}"
+                wav = dir_voz / f"{ident}.wav"
+                dicho = lin.get("voz") or lin["texto"]
+                firma = hashlib.md5(f"{firma_voz}|{dicho}".encode()).hexdigest()
+                if not (dir_grab / f"{ident}.wav").exists() and (cache.get(ident, {}).get("firma") != firma or not wav.exists()):
+                    nuevas.append((ident, dicho, lin["texto"], wav))
+        if nuevas:
+            generar_chatterbox(nuevas, cfg_voz, whisper)
+            for ident, *_ in nuevas:
+                cache.pop(ident, None)
 
     cursor = 0
     timeline = {"fps": FPS, "reel": reel, "escenas": []}
@@ -232,8 +320,8 @@ def procesar(reel, voz_cache, whisper):
                 if cache.get(ident, {}).get("firma") != firma or not wav.exists():
                     masterizar(grabada, wav)
             else:
-                firma = hashlib.md5(f"{modelo}|{velocidad}|{dicho}".encode()).hexdigest()
-                if cache.get(ident, {}).get("firma") != firma or not wav.exists():
+                firma = hashlib.md5(f"{firma_voz}|{dicho}".encode()).hexdigest()
+                if piper and (cache.get(ident, {}).get("firma") != firma or not wav.exists()):
                     print(f"  voz {reel}/{ident}")
                     sintetizar(voz, dicho, velocidad, wav)
             d = duracion(wav)

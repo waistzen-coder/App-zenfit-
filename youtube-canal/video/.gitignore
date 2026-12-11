@@ -7,3 +7,5 @@ public/sfx/
 .venv/
 herramientas/modelos/
 grabaciones/**/*.wav
+.venv-voz
+__pycache__/

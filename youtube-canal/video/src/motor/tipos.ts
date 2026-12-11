@@ -41,7 +41,7 @@ export interface EscenaDef {
 export interface Guion { id: string; titulo: string; serie?: string; escenas: EscenaDef[] }
 
 // ---- Contexto de la escena que se está dibujando ----
-export interface Ctx { def: EscenaDef; t: EscenaT; oscuro: boolean }
+export interface Ctx { def: EscenaDef; t: EscenaT; oscuro: boolean; indice: number }
 export const EscenaCtx = createContext<Ctx | null>(null);
 export const useEscena = () => {
   const c = useContext(EscenaCtx);

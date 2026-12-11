@@ -3,8 +3,7 @@
   "titulo": "Lo que le pasaba a un soldado romano que se dormía de guardia",
   "serie": "Roma por dentro · 3",
   "voz": {
-    "modelo": "es_ES-davefx-medium",
-    "velocidad": 0.97
+    "motor": "chatterbox"
   },
   "fuentes": [
     "Polibio VI, 35-37: rondas nocturnas, testigos, juicio ante los tribunos y fustuarium; el que sobrevive no puede volver a su patria ni su familia lo acoge",

@@ -1,8 +1,43 @@
-import React from "react";
+import React, { useContext } from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
-import { ALTO, ANCHO, C, SUELO, semilla } from "./tema";
+import { ALTO, ANCHO, C, SUELO, TONOS, semilla } from "./tema";
+import { EscenaCtx } from "./tipos";
 
-export const esOscuro = (fondo?: string) => fondo === "noche";
+export const esOscuro = (fondo?: string) => fondo === "noche" || fondo === "impacto_noche";
+
+/** Rayos de sol que giran detrás de la escena: dan movimiento constante y dirigen la mirada al centro. */
+const Rayos: React.FC<{ color: string; opacidad: number; velocidad?: number; cx?: number; cy?: number; n?: number }> = ({ color, opacidad, velocidad = 0.12, cx = ANCHO / 2, cy = 820, n = 18 }) => {
+  const f = useCurrentFrame();
+  const r = 2200;
+  const paso = 360 / n;
+  return (
+    <g transform={`translate(${cx} ${cy}) rotate(${f * velocidad})`} opacity={opacidad}>
+      {Array.from({ length: n }).map((_, k) => {
+        const a1 = ((k * paso) * Math.PI) / 180;
+        const a2 = ((k * paso + paso / 2) * Math.PI) / 180;
+        return <path key={k} d={`M 0 0 L ${Math.cos(a1) * r} ${Math.sin(a1) * r} L ${Math.cos(a2) * r} ${Math.sin(a2) * r} Z`} fill={color} />;
+      })}
+    </g>
+  );
+};
+
+/** Motas de luz que suben despacio. */
+const Motas: React.FC<{ color: string; opacidad: number }> = ({ color, opacidad }) => {
+  const f = useCurrentFrame();
+  return (
+    <g opacity={opacidad}>
+      {Array.from({ length: 16 }).map((_, k) => {
+        const vel = 0.8 + semilla(`mv${k}`) * 1.6;
+        const x = semilla(`mx${k}`) * ANCHO + Math.sin(f * 0.04 + k) * 24;
+        const y = ALTO - ((semilla(`my${k}`) * ALTO + f * vel) % (ALTO + 100));
+        const r = 4 + (k % 4) * 3;
+        return k % 3 === 0
+          ? <path key={k} d={`M ${x} ${y - r * 1.8} L ${x + r * 0.5} ${y - r * 0.5} L ${x + r * 1.8} ${y} L ${x + r * 0.5} ${y + r * 0.5} L ${x} ${y + r * 1.8} L ${x - r * 0.5} ${y + r * 0.5} L ${x - r * 1.8} ${y} L ${x - r * 0.5} ${y - r * 0.5} Z`} fill={color} />
+          : <circle key={k} cx={x} cy={y} r={r * 0.7} fill={color} />;
+      })}
+    </g>
+  );
+};
 
 const Estaca: React.FC<{ x: number; y: number; h: number }> = ({ x, y, h }) => (
   <path d={`M ${x - 9} ${y} L ${x - 9} ${y - h} L ${x} ${y - h - 16} L ${x + 9} ${y - h} L ${x + 9} ${y} Z`} />
@@ -18,11 +53,15 @@ const Suelo: React.FC<{ color?: string; linea?: string }> = ({ color = "#EADDC4"
   </g>
 );
 
-export const Fondo: React.FC<{ tipo?: string }> = ({ tipo = "papel" }) => {
+export const Fondo: React.FC<{ tipo?: string; rayos?: string }> = ({ tipo = "papel", rayos }) => {
   const f = useCurrentFrame();
-  const noche = tipo === "noche";
+  const ctx = useContext(EscenaCtx);
+  const impacto = tipo === "impacto" || tipo === "impacto_noche";
+  const noche = tipo === "noche" || tipo === "impacto_noche";
   const nieve = tipo === "nieve";
-  const base = noche ? C.azulNoche : nieve ? C.nieve : C.papel;
+  const tono = TONOS[(ctx?.indice ?? 0) % TONOS.length];
+  const base = noche ? C.azulNoche : nieve ? C.nieve : tono.base;
+  const colorSuelo = noche ? "#232A48" : nieve ? "#FFFFFF" : tono.suelo;
   return (
     <AbsoluteFill>
       <svg width={ANCHO} height={ALTO} viewBox={`0 0 ${ANCHO} ${ALTO}`}>
@@ -42,6 +81,19 @@ export const Fondo: React.FC<{ tipo?: string }> = ({ tipo = "papel" }) => {
           </filter>
         </defs>
         <rect width={ANCHO} height={ALTO} fill={base} />
+        {impacto && !noche && (
+          <>
+            <radialGradient id="impacto" cx="50%" cy="42%" r="70%">
+              <stop offset="0%" stopColor="#FF6A3D" />
+              <stop offset="55%" stopColor="#D7322A" />
+              <stop offset="100%" stopColor="#7E1714" />
+            </radialGradient>
+            <rect width={ANCHO} height={ALTO} fill="url(#impacto)" />
+          </>
+        )}
+        {impacto
+          ? <Rayos color={noche ? "#FFD25A" : "#FFC53D"} opacidad={noche ? 0.16 : 0.32} velocidad={0.5} />
+          : <Rayos color={rayos ?? (noche ? "#9FB0FF" : nieve ? "#FFFFFF" : tono.rayos)} opacidad={rayos ? 0.75 : noche ? 0.06 : 0.55} />}
         {noche && (
           <g>
             <rect width={ANCHO} height={ALTO} fill="#2C365F" opacity={0.5} />
@@ -91,7 +143,9 @@ export const Fondo: React.FC<{ tipo?: string }> = ({ tipo = "papel" }) => {
             })}
           </g>
         )}
-        <Suelo color={noche ? "#232A48" : nieve ? "#FFFFFF" : "#EADDC4"} linea={noche ? "#9AA3C7" : C.tinta} />
+        {!impacto && <Suelo color={colorSuelo} linea={noche ? "#9AA3C7" : C.tinta} />}
+        {impacto && <Suelo color={noche ? "#141A33" : "#6E1510"} linea={noche ? "#9AA3C7" : C.tinta} />}
+        <Motas color={noche || impacto ? "#FFE9A8" : "#FFFFFF"} opacidad={noche || impacto ? 0.55 : 0.7} />
         <rect width={ANCHO} height={ALTO} filter="url(#grano)" opacity={noche ? 0.07 : 0.09} />
         <rect width={ANCHO} height={ALTO} fill="url(#vineta)" />
       </svg>

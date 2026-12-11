@@ -43,13 +43,17 @@ export const Subtitulos: React.FC<{ tl: Timeline }> = ({ tl }) => {
   const pop = local < 5 ? 0.78 + (local / 5) * 0.22 + Math.sin((local / 5) * Math.PI) * 0.08 : 1;
   return (
     <div style={{ position: "absolute", left: 60, width: ANCHO - 120, top: Y_SUBTITULOS, transform: `translateY(-50%) scale(${pop})`,
-      display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "0 52px", textAlign: "center" }}>
+      display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "10px 30px", textAlign: "center" }}>
       {b.palabras.map((p, k) => {
         const activa = f >= p.i && f < (b.palabras[k + 1]?.i ?? b.hasta);
+        const dentro = f - p.i;
+        const salto = activa && dentro < 4 ? 1.16 - dentro * 0.03 : activa ? 1.08 : 1;
         return (
-          <span key={k} style={{ fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: 84, lineHeight: 1.12, textTransform: "uppercase",
-            color: activa ? C.amarilloSub : "#fff", WebkitTextStroke: `14px ${C.tinta}`, paintOrder: "stroke fill",
-            transform: `scale(${activa ? 1.06 : 1})`, display: "inline-block", textShadow: "0 8px 0 rgba(0,0,0,0.25)" }}>
+          <span key={k} style={{ fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: 86, lineHeight: 1.16, textTransform: "uppercase",
+            display: "inline-block", padding: "0 16px", borderRadius: 18,
+            background: activa ? C.amarilloSub : "transparent", boxShadow: activa ? `0 8px 0 ${C.tinta}, 0 0 0 7px ${C.tinta}` : "none",
+            color: activa ? C.tinta : "#fff", WebkitTextStroke: activa ? "0px" : `14px ${C.tinta}`, paintOrder: "stroke fill",
+            transform: `scale(${salto}) rotate(${activa ? -2 : 0}deg)`, textShadow: activa ? "none" : "0 8px 0 rgba(0,0,0,0.25)" }}>
             {limpiar(p.t)}
           </span>
         );

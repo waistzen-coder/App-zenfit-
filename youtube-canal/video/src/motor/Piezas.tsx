@@ -54,9 +54,28 @@ export const Texto: React.FC<{ def: TextoDef }> = ({ def }) => {
   }
   return (
     <>
+      {sello && <Estallido x={def.x * ANCHO} y={def.y * ALTO} radio={Math.min(240, 90 + def.texto.length * 24)} local={f - inicio} />}
       {contenido}
       <Sfx src={sello ? "golpe" : "pop"} en={inicio} vol={sello ? 0.55 : 0.4} />
     </>
+  );
+};
+
+/** Estrella de cómic que estalla detrás de un sello. */
+const Estallido: React.FC<{ x: number; y: number; radio: number; local: number }> = ({ x, y, radio, local }) => {
+  const s = Math.min(1, local / 5) * (1 + Math.max(0, 0.25 - local * 0.03));
+  const puntas = 14;
+  const d = Array.from({ length: puntas * 2 }).map((_, k) => {
+    const a = (k / (puntas * 2)) * Math.PI * 2;
+    const r = k % 2 ? radio * 0.62 : radio;
+    return `${k ? "L" : "M"} ${Math.cos(a) * r} ${Math.sin(a) * r * 0.58}`;
+  }).join(" ") + " Z";
+  return (
+    <svg style={{ position: "absolute", left: 0, top: 0 }} width={ANCHO} height={ALTO}>
+      <g transform={`translate(${x} ${y}) rotate(${-6 + local * 0.6}) scale(${s})`}>
+        <path d={d} fill={C.oroClaro} stroke={C.tinta} strokeWidth={8} strokeLinejoin="round" />
+      </g>
+    </svg>
   );
 };
 

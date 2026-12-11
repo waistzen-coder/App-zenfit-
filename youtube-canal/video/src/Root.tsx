@@ -5,7 +5,7 @@ import { ALTO, ANCHO, FPS } from "./motor/tema";
 import { REELS } from "./reels";
 
 const Portada: React.FC<React.ComponentProps<typeof Reel>> = (p) => (
-  <Freeze frame={14}><Reel {...p} conAudio={false} conSubtitulos={false} /></Freeze>
+  <Freeze frame={26}><Reel {...p} conAudio={false} conSubtitulos={false} /></Freeze>
 );
 
 export const Root: React.FC = () => (

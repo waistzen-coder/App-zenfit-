@@ -3,8 +3,7 @@
   "titulo": "Un soldado romano pidió cerveza por carta (y es real)",
   "serie": "Roma por dentro · 2",
   "voz": {
-    "modelo": "es_ES-davefx-medium",
-    "velocidad": 0.97
+    "motor": "chatterbox"
   },
   "fuentes": [
     "Tablilla de Vindolanda 628 (Masclo, decurión, a Flavio Cerial, prefecto): 'commilitones cervesam non habunt quam rogo iubeas mitti'. Hacia el año 100",
@@ -82,7 +81,7 @@
           "texto": "ES REAL",
           "en": "real",
           "x": 0.5,
-          "y": 0.17,
+          "y": 0.185,
           "estilo": "sello",
           "color": "rojo"
         },

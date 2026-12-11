@@ -56,6 +56,15 @@ export const C = {
   nieve: "#EAF1F6",
 } as const;
 
+/** Colores de fondo de las escenas: se alternan para que cada plano se sienta nuevo. */
+export const TONOS = [
+  { base: "#FFD978", suelo: "#F2B84B", rayos: "#FFEDB8" }, // sol
+  { base: "#A7DBF5", suelo: "#78BFE4", rayos: "#DDF2FC" }, // cielo
+  { base: "#FFBFA6", suelo: "#F39A7A", rayos: "#FFE3D8" }, // coral
+  { base: "#B4E8C8", suelo: "#83D0A3", rayos: "#E2F7EA" }, // menta
+  { base: "#D9CBF5", suelo: "#B9A5EA", rayos: "#F0EAFC" }, // lila
+] as const;
+
 export const COLOR_NOMBRE: Record<string, string> = {
   rojo: C.rojo,
   oro: C.oro,

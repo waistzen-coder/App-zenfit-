@@ -5,7 +5,7 @@ import { esOscuro } from "./Fondo";
 import { Sfx } from "./Piezas";
 import { Subtitulos } from "./Subtitulos";
 import { ANCHO, C, FUENTE_TEXTO, clamp } from "./tema";
-import { EscenaCtx, EscenaT, Guion, Timeline } from "./tipos";
+import { Ctx, EscenaCtx, EscenaT, Guion, Timeline, resolver, useEscena } from "./tipos";
 
 /** Convierte los fotogramas absolutos de una escena en relativos a su inicio. */
 const relativa = (e: EscenaT): EscenaT => ({
@@ -16,17 +16,50 @@ const relativa = (e: EscenaT): EscenaT => ({
   })),
 });
 
-/** Entrada de cada escena: golpe de zoom y un leve barrido, más un zoom lento continuo. */
-const Plano: React.FC<{ children: React.ReactNode; duracion: number; primera: boolean }> = ({ children, duracion, primera }) => {
+/** Fotogramas (relativos) en que la escena da un golpe: sellos y cifras que aterrizan. */
+const golpes = (def: Ctx["def"], t: EscenaT): number[] => {
+  const res: number[] = [];
+  for (const tx of def.textos ?? []) if (tx.estilo === "sello") res.push(resolver(t, tx.en, tx.retraso ?? 0));
+  if (def.tipo === "cifra") res.push(resolver(t, def.en, 24));
+  return res;
+};
+
+const DIRECCIONES = [[1, 0], [-1, 0], [0, 1], [0, -1]];
+
+/** Cada plano entra con un barrido rápido (desplazamiento + desenfoque), destello y zoom lento; tiembla en los golpes. */
+const Plano: React.FC<{ children: React.ReactNode; duracion: number; indice: number }> = ({ children, duracion, indice }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const s = spring({ frame: f, fps, config: { stiffness: 260, damping: 18 } });
-  const entrada = primera ? 1 : interpolate(s, [0, 1], [1.12, 1]);
-  const lento = interpolate(f, [0, duracion], [1, 1.035], clamp);
-  const giro = primera ? 0 : interpolate(s, [0, 1], [-2.5, 0]);
+  const { def, t } = useEscena();
+  const primera = indice === 0;
+  const s = spring({ frame: f, fps, config: { stiffness: 300, damping: 22 } });
+  const [dx, dy] = DIRECCIONES[indice % DIRECCIONES.length];
+  const barrido = primera ? 0 : (1 - s) * 300;
+  const desenfoque = primera ? 0 : interpolate(f, [0, 6], [16, 0], clamp);
+  const entrada = primera ? interpolate(f, [0, 8], [1.08, 1], clamp) : interpolate(s, [0, 1], [1.14, 1]);
+  const lento = interpolate(f, [0, duracion], indice % 2 ? [1.05, 1] : [1, 1.05], clamp);
+  const giro = primera ? 0 : interpolate(s, [0, 1], [indice % 2 ? 3 : -3, 0]);
+  // Temblor: al empezar el gancho y en cada golpe de la escena.
+  const momentos = useMemo(() => [...(primera ? [0] : []), ...golpes(def, t)], [def, t, primera]);
+  let tx = 0, ty = 0;
+  for (const g of momentos) {
+    const k = f - g;
+    if (k >= 0 && k < 12) {
+      const a = 1 - k / 12;
+      tx += Math.sin(k * 2.7) * 16 * a;
+      ty += Math.cos(k * 2.1) * 12 * a;
+    }
+  }
+  const destello = primera ? 0 : interpolate(f, [0, 5], [0.45, 0], clamp);
   return (
-    <AbsoluteFill style={{ transform: `scale(${entrada * lento}) rotate(${giro}deg)`, transformOrigin: "50% 45%" }}>
-      {children}
+    <AbsoluteFill>
+      <AbsoluteFill style={{
+        transform: `translate(${dx * barrido + tx}px, ${dy * barrido + ty}px) scale(${entrada * lento}) rotate(${giro}deg)`,
+        transformOrigin: "50% 45%", filter: desenfoque > 0.5 ? `blur(${desenfoque}px)` : undefined,
+      }}>
+        {children}
+      </AbsoluteFill>
+      {destello > 0.01 && <AbsoluteFill style={{ background: "#FFFDF2", opacity: destello }} />}
     </AbsoluteFill>
   );
 };
@@ -66,8 +99,8 @@ export const Reel: React.FC<{ guion: Guion; timeline: Timeline; conAudio?: boole
         if (!Comp) throw new Error(`Tipo de escena desconocido: ${def.tipo}`);
         return (
           <Sequence key={e.id} from={e.inicio} durationInFrames={e.duracion} name={`${k + 1}. ${e.id}`}>
-            <EscenaCtx.Provider value={{ def, t: relativa(e), oscuro: esOscuro(def.fondo) }}>
-              <Plano duracion={e.duracion} primera={k === 0}><Comp /></Plano>
+            <EscenaCtx.Provider value={{ def, t: relativa(e), oscuro: esOscuro(def.tipo === "gancho" ? (def.fondo === "noche" ? "impacto_noche" : "impacto") : def.fondo), indice: k }}>
+              <Plano duracion={e.duracion} indice={k}><Comp /></Plano>
             </EscenaCtx.Provider>
             {k > 0 && conAudio && <Sfx src="whoosh" en={0} vol={0.28} />}
           </Sequence>

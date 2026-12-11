@@ -27,8 +27,8 @@ Ninguna plataforma publica cifras exactas. Esto es el consenso de guías de terc
 
 | Señal | Plataforma | Cómo lo hacen nuestros reels |
 |---|---|---|
-| No deslizar en los 1–3 primeros segundos | Todas | El titular gancho ya está en pantalla en el fotograma 0, con golpe de sonido. La primera frase dice el dato más fuerte ("le quitaban más de la mitad", "pidió cerveza por carta", "lo mataban a palos"). |
-| % visto y vídeos terminados | Todas | Un cambio de plano cada 3–5 s con zoom de entrada. Cada cosa aparece justo en la palabra que la nombra. La barra de progreso de arriba invita a acabar. |
+| No deslizar en los 1–3 primeros segundos | Todas | Fondo rojo (o azul noche) con rayos que giran y la primera línea del titular ya en pantalla en el fotograma 0, con temblor y golpe de sonido. El resto del titular cae palabra a palabra en menos de medio segundo. La primera frase dice el dato más fuerte ("le quitaban más de la mitad", "pidió cerveza por carta", "lo mataban a palos"). |
+| % visto y vídeos terminados | Todas | Un cambio de plano cada 3–5 s con barrido y desenfoque de entrada, y cada escena con un color distinto. Los sellos estallan con una estrella de cómic y sacuden la imagen. Cada cosa aparece justo en la palabra que la nombra. Voz expresiva (no robótica). La barra de progreso de arriba invita a acabar. |
 | Volver a verlo (bucle) | Shorts, TikTok | Muchos datos y cifras en poco tiempo. El final enlaza con la siguiente parte. |
 | **Envíos por mensaje privado** | Instagram (la señal más fuerte para llegar a desconocidos), TikTok | Cierre con botón "MÁNDASELO" y una persona concreta: "mándaselo a quien siempre se queja de su sueldo". |
 | Comentarios | Todas | Pregunta directa al final ("¿Te habrías alistado?") y comentario fijado con esa pregunta. |
@@ -81,6 +81,7 @@ Cómo lo cumplimos:
 - **Variedad real**: cada reel tiene escenas distintas (cifras, listas, documentos, peleas, mapas de soldados), no la misma plantilla con otro texto.
 - **Dibujos, música y efectos propios**, hechos en código para este canal.
 - No hace falta la etiqueta de "contenido alterado o sintético": son dibujos animados evidentes, no imágenes realistas de personas o hechos.
+- **Voz**: desde el reel 2 se usa Chatterbox Multilingual (licencia MIT, uso comercial permitido), más expresiva que la de los primeros vídeos. Lleva una marca de agua inaudible de "audio generado". En TikTok hay que activar la etiqueta de contenido de IA; en YouTube no hace falta la de "alterado o sintético" porque no imita a ninguna persona real.
 - **Mejora recomendada**: grabar tú la voz con el móvil. Da más originalidad y suele retener más. El sistema ya lo admite: deja tu grabación en `video/grabaciones/<reel>/<escena>-<n>.wav` y la usa en lugar de la voz sintética, con los subtítulos sincronizados igual.
 
 Fuentes: support.google.com/youtube/answer/1311392 · techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos · www.tubefilter.com/2026/07/13/youtube-inauthentic-content-monetization-policy-update.
