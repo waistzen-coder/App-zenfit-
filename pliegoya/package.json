@@ -1,0 +1,13 @@
+{
+  "name": "pliegoya",
+  "private": true,
+  "type": "module",
+  "description": "Análisis de pliegos de licitaciones y borradores de memoria técnica con IA",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0"
+  }
+}

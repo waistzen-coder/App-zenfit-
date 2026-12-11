@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PliegoYa · Analiza pliegos de licitaciones con IA</title>
+<meta name="description" content="Sube el pliego de una licitación pública y en dos minutos ves la solvencia exigida, el reparto de puntos, los plazos y los riesgos, con la página de cada dato. Borrador de memoria técnica por 79 € + IVA.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: herramienta profesional para quien licita
+   IDEA el pliego subrayado: lo que puntúa, marcado en rosa como con un rotulador
+   PICTURE la propia herramienta abierta con un análisis de ejemplo
+   COLOUR azul de expediente #0a2540, blanco papel, cielo #8fd3ff, rotulador #ff5c8a
+   TYPE Hanken Grotesk 300 grande para titulares, 400-600 para texto
+   LAYOUT título arriba a todo el ancho; debajo, carga a la izquierda y resultado a la derecha; en móvil, apilado */
+:root{color-scheme:light dark;--sea:#0a2540;--sky:#8fd3ff;--pink:#ff5c8a;--bg:light-dark(#ffffff,#061627);--panel:light-dark(#f3f7fb,#0c2440);--ink:light-dark(#0a2540,#eaf2fb);--muted:light-dark(#4a5d75,#a9bdd3);--line:light-dark(#d5dfe9,#1f3a5a);--sky-ink:light-dark(#0b5c8a,#8fd3ff);--pink-ink:light-dark(#c2185b,#ff8fab)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--sea);color:#fff;position:sticky;top:0;z-index:5}
+header .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding:12px max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;text-decoration:none;color:#fff}
+nav{display:flex;gap:18px;margin-left:auto;flex-wrap:wrap;align-items:center}
+nav a{text-decoration:none;color:#d6e6f5;font-size:15px}
+nav a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:8px;border:0;font-family:inherit;font-size:16px;font-weight:600;line-height:1.2;cursor:pointer;text-decoration:none}
+.btn.pink{background:var(--pink);color:#2a0612}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+.btn[disabled]{opacity:.55;cursor:not-allowed}
+.hero{background:var(--sea);color:#fff;padding-bottom:0}
+.hero h1{font-weight:300;font-size:clamp(34px,4.6vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0 0 14px;max-width:20ch}
+.hero h1 mark{background:linear-gradient(transparent 58%,var(--pink) 58%);color:inherit}
+.hero .intro{color:#cfe0f1;max-width:62ch;margin:0 0 24px;font-size:17px}
+.tool{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:20px;background:var(--bg);color:var(--ink);border-radius:14px 14px 0 0;padding:20px;box-shadow:0 -1px 0 var(--line)}
+.carga{display:flex;flex-direction:column;gap:12px}
+.zona{border:2px dashed var(--line);border-radius:12px;padding:20px;text-align:center;background:var(--panel);cursor:pointer}
+.zona.encima{border-color:var(--pink)}
+.zona strong{display:block;font-size:17px}
+.zona small{color:var(--muted)}
+textarea,input{width:100%;font-family:inherit;font-size:16px;line-height:1.4;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+textarea{min-height:110px;resize:vertical}
+label{font-weight:600;font-size:15px;display:block;margin-bottom:4px}
+.nota{color:var(--muted);font-size:14px;margin:0}
+.estado{font-size:15px;padding:10px 12px;border-radius:8px;background:var(--panel);display:none}
+.estado.ver{display:block}
+.estado.error{background:light-dark(#fde8ee,#3a1020);color:var(--pink-ink)}
+.trampa{position:absolute;left:-9999px}
+.resultado{border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:22px}
+.ejemplo{font-size:14px;color:var(--muted);margin:0}
+.resultado h2{font-size:clamp(22px,2.4vw,28px);line-height:1.15;margin:0;font-weight:600}
+.resultado h3{font-size:18px;margin:0 0 10px}
+.ficha{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.ficha div{background:var(--bg);padding:10px 12px}
+.ficha dt{font-size:13px;color:var(--muted)}
+.ficha dd{margin:2px 0 0;font-weight:600}
+.puntos{display:flex;flex-direction:column;gap:10px}
+.fila{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:baseline}
+.fila .barra{grid-column:1/-1;height:10px;border-radius:5px;background:var(--panel);overflow:hidden}
+.fila .barra i{display:block;height:100%;border-radius:5px}
+.fila.formula i{background:var(--sky)}
+.fila.juicio_de_valor i{background:var(--pink)}
+.fila b{white-space:nowrap}
+.fila p{grid-column:1/-1;margin:0;color:var(--muted);font-size:15px}
+.leyenda{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+.leyenda span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--sky)}
+.leyenda span+span::before{background:var(--pink)}
+.pag{display:inline-block;font-size:13px;color:var(--sky-ink);border:1px solid currentColor;border-radius:999px;padding:0 7px;margin-left:6px;white-space:nowrap}
+ul.limpia{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
+.dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:20px}
+.grav{font-size:13px;font-weight:700;border-radius:4px;padding:1px 7px;margin-right:8px;white-space:nowrap}
+.grav.alta{background:var(--pink);color:#2a0612}.grav.media{background:var(--sky);color:#06263b}.grav.baja{background:var(--panel);color:var(--muted)}
+.check label{display:flex;gap:10px;font-weight:500;align-items:flex-start}
+.check input{width:20px;height:20px;margin-top:3px;flex:none}
+.check small{display:block;color:var(--muted);font-weight:400}
+.cuenta{font-weight:600}
+.memoria{background:var(--panel);border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:12px}
+.memoria ol{margin:0;padding-left:20px}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:12px}
+.salida{white-space:pre-wrap;font:15px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:14px;max-height:520px;overflow:auto;display:none}
+.salida.ver{display:block}
+.acciones{display:flex;gap:10px;flex-wrap:wrap}
+section h2.t{font-weight:300;font-size:clamp(30px,3.6vw,44px);line-height:1.05;letter-spacing:-.02em;margin:0 0 24px}
+.pasos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;counter-reset:p}
+.pasos div{border-top:3px solid var(--sea);padding-top:14px}
+:root[data-theme=dark] .pasos div{border-color:var(--sky)}
+.pasos h3{margin:0 0 6px;font-size:19px}
+.pasos p{margin:0;color:var(--muted)}
+.precios{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.plan{border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.plan.destacado{border:2px solid var(--pink)}
+.plan .cifra{font-size:40px;font-weight:300;line-height:1}
+.plan .cifra small{font-size:16px;color:var(--muted)}
+.plan ul{margin:0;padding-left:18px;color:var(--muted)}
+.plan .btn{margin-top:auto}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font-weight:600;font-size:17px;min-height:28px}
+details p{color:var(--muted);margin:10px 0 0;max-width:75ch}
+.cierre{background:var(--sea);color:#fff}
+.cierre p{color:#cfe0f1}
+footer{background:var(--sea);color:#a9bdd3;font-size:14px;border-top:1px solid #1f3a5a}
+footer .wrap{display:flex;gap:16px 28px;flex-wrap:wrap;justify-content:space-between}
+@media(max-width:560px){.ficha{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.tool{grid-template-columns:minmax(0,1fr)}.precios,.pasos{grid-template-columns:minmax(0,1fr)}nav a.sec{display:none}}
+@media(prefers-reduced-motion:no-preference){.fila .barra i{transition:width .6s ease}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="PliegoYa, inicio">
+      <svg width="28" height="32" viewBox="0 0 28 32" aria-hidden="true"><path d="M3 1h15l7 7v22a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z" fill="#fff"/><path d="M18 1v7h7" fill="#cfe0f1"/><rect x="6" y="12" width="15" height="2" fill="#0a2540"/><rect x="5" y="17" width="17" height="5" rx="1" fill="#ff5c8a"/><rect x="6" y="19" width="12" height="1.6" fill="#0a2540"/><rect x="6" y="25" width="11" height="2" fill="#0a2540"/></svg>
+      PliegoYa
+    </a>
+    <nav>
+      <a class="sec" href="#como">Cómo funciona</a>
+      <a class="sec" href="#precios">Precios</a>
+      <a class="sec" href="#preguntas">Preguntas</a>
+      <a class="btn pink" href="#analizar">Analizar un pliego</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero band">
+  <div class="wrap">
+    <h1>Lee el pliego en dos minutos y <mark>decide si te presentas</mark></h1>
+    <p class="intro">Sube el PDF de la licitación. PliegoYa te dice qué solvencia piden, cómo se reparten los puntos, qué plazos corren y dónde está el riesgo, con la página de cada dato. Si te presentas, te redacta el borrador de la memoria técnica.</p>
+    <div class="tool" id="analizar">
+      <form class="carga" id="formulario" novalidate>
+        <div class="zona" id="zona" tabindex="0" role="button" aria-describedby="ayudaPdf">
+          <strong>Arrastra aquí el pliego en PDF</strong>
+          <small id="ayudaPdf">o pulsa para elegirlo. Puedes subir el administrativo y el técnico a la vez.</small>
+          <input type="file" id="archivo" accept="application/pdf" multiple hidden>
+        </div>
+        <div>
+          <label for="texto">O pega el texto del pliego</label>
+          <textarea id="texto" placeholder="Copia y pega aquí el contenido del pliego"></textarea>
+        </div>
+        <input class="trampa" type="text" id="web" name="web" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn pink" id="botonAnalizar" type="submit">Analizar gratis</button>
+        <p class="estado" id="estado" role="status" aria-live="polite"></p>
+        <p class="nota">El PDF se lee en tu navegador. Solo se envía el texto, que no guardamos. La IA puede equivocarse: comprueba cada dato en la página que te indicamos.</p>
+      </form>
+      <article class="resultado" id="resultado" aria-live="polite"></article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="como">
+  <div class="wrap">
+    <h2 class="t">Cómo funciona</h2>
+    <div class="pasos">
+      <div><h3>1. Sube el pliego</h3><p>El PDF del pliego administrativo, el técnico o los dos. Se convierte en texto en tu propio navegador.</p></div>
+      <div><h3>2. Decide con datos</h3><p>Ves el presupuesto, los plazos, la solvencia, el reparto de puntos y los riesgos, cada uno con su página. Marcas las preguntas previas y sabes si te compensa.</p></div>
+      <div><h3>3. Pide el borrador</h3><p>Con los datos de tu empresa, PliegoYa redacta la memoria técnica en el orden de los criterios que puntúan, con huecos marcados donde falta un dato tuyo.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="precios" style="background:var(--panel)">
+  <div class="wrap">
+    <h2 class="t">Precios claros, sin permanencia</h2>
+    <div class="precios">
+      <div class="plan">
+        <h3>Análisis del pliego</h3>
+        <div class="cifra">0 €</div>
+        <ul><li>Ficha, solvencia, puntos, plazos y riesgos</li><li>Página de cada dato</li><li>Preguntas para decidir si te presentas</li></ul>
+        <a class="btn ghost" href="#analizar">Analizar un pliego</a>
+      </div>
+      <div class="plan destacado">
+        <h3>Borrador de memoria técnica</h3>
+        <div class="cifra">79 € <small>+ IVA por licitación</small></div>
+        <ul><li>Ordenada por los criterios de juicio de valor</li><li>Con los datos de tu empresa</li><li>Huecos marcados donde falta información</li><li>Lista de comprobación antes de presentar</li></ul>
+        <a class="btn pink" data-pago="memoria" href="#analizar">Comprar un borrador</a>
+      </div>
+      <div class="plan">
+        <h3>Plan Licitador</h3>
+        <div class="cifra">39 € <small>+ IVA al mes</small></div>
+        <ul><li>Análisis sin límite (uso razonable)</li><li>2 borradores de memoria al mes</li><li>Te das de baja cuando quieras</li></ul>
+        <a class="btn ghost" data-pago="plan" href="#precios">Suscribirme</a>
+      </div>
+    </div>
+    <p class="nota" id="avisoPago" hidden style="margin-top:14px">El pago con tarjeta se activa en el lanzamiento. Mientras tanto, el análisis es gratuito.</p>
+  </div>
+</section>
+
+<section class="band" id="preguntas">
+  <div class="wrap">
+    <h2 class="t">Preguntas frecuentes</h2>
+    <details><summary>¿Puedo presentar la memoria tal cual sale?</summary><p>No. Es un borrador. Tienes que completar los huecos marcados con [COMPLETAR], revisar que todo lo que dice es cierto de tu empresa y ajustarlo al formato que pida el pliego. La firmas tú.</p></details>
+    <details><summary>¿Es fiable el análisis?</summary><p>Usa solo el texto del pliego y cita la página de cada dato para que lo compruebes en segundos. Si un dato no está, lo dice en lugar de inventarlo. Aun así, la IA puede equivocarse: no sustituye la lectura del pliego ni el asesoramiento jurídico.</p></details>
+    <details><summary>¿Guardáis mis pliegos o los datos de mi empresa?</summary><p>No los guardamos en nuestros servidores. El texto se envía a la API de Claude, de Anthropic, solo para generar la respuesta. Lo detallamos en la política de privacidad.</p></details>
+    <details><summary>¿Sirve para obras, suministros y servicios?</summary><p>Sí, para cualquier pliego de contratación pública española en texto. Donde más ayuda es en los criterios sujetos a juicio de valor, que es lo que se redacta en la memoria.</p></details>
+    <details><summary>Mi PDF está escaneado y no lo lee</summary><p>Un PDF escaneado es una imagen, sin texto. Busca en la plataforma de contratación la versión con texto o copia y pega el contenido en el recuadro.</p></details>
+    <details><summary>¿Garantiza que gane la licitación?</summary><p>No. Nadie puede garantizarlo. Te ahorra la lectura y el primer borrador para que dediques tu tiempo a la oferta y a los detalles que solo tú conoces.</p></details>
+    <details><summary>¿Emitís factura?</summary><p>Sí, con IVA desglosado, a nombre de tu empresa.</p></details>
+  </div>
+</section>
+
+<section class="band cierre">
+  <div class="wrap">
+    <h2 class="t">¿Tienes un pliego abierto ahora mismo?</h2>
+    <p>Súbelo y en dos minutos sabrás si te compensa presentarte.</p>
+    <a class="btn pink" href="#analizar">Analizar gratis</a>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <span>PliegoYa no está vinculado a ninguna administración pública.</span>
+    <span><a href="legal.html#aviso">Aviso legal</a> · <a href="legal.html#privacidad">Privacidad</a> · <a href="legal.html#condiciones">Condiciones</a></span>
+    <span id="contacto"></span>
+  </div>
+</footer>
+
+<script>
+{
+// Enlaces de pago de Stripe y correo de contacto: se rellenan antes del lanzamiento.
+const CONFIG = { pagoMemoria: "", pagoPlan: "", contacto: "" };
+
+const EJEMPLO = {
+  resumen: "Limpieza de cinco edificios municipales durante dos años, prorrogable uno más, por 120.000 € sin IVA. La memoria técnica vale 30 de 100 puntos. Lo más delicado es la subrogación de cuatro personas y el plazo de 15 días para presentar.",
+  objeto: "Servicio de limpieza de edificios municipales", organo: "Junta de Gobierno Local", expediente: "2026/EJ-001", procedimiento: "Abierto",
+  presupuesto_base: "120.000 € (IVA excluido)", valor_estimado: "180.000 €", duracion: "2 años + 1 de prórroga",
+  plazo_presentacion: "15 días naturales desde la publicación", garantia_provisional: "No se exige", garantia_definitiva: "5 % del importe de adjudicación",
+  clasificacion: "No obligatoria", baja_anormal: "Más de 10 puntos porcentuales por debajo de la media", subrogacion: "Sí, 4 personas",
+  criterios: [
+    { criterio: "Oferta económica", tipo: "formula", puntos: "60", como_puntuar: "Fórmula proporcional: la oferta más baja se lleva los 60 puntos.", pagina: 4 },
+    { criterio: "Memoria técnica: plan de trabajo y organización", tipo: "juicio_de_valor", puntos: "20", como_puntuar: "Frecuencias por edificio, turnos, supervisión y sustituciones.", pagina: 4 },
+    { criterio: "Memoria técnica: calidad y medio ambiente", tipo: "juicio_de_valor", puntos: "10", como_puntuar: "Controles de calidad medibles y productos con etiqueta ecológica.", pagina: 4 },
+    { criterio: "Bolsa de horas adicionales sin coste", tipo: "formula", puntos: "10", como_puntuar: "Dos puntos por cada 25 horas anuales ofrecidas, hasta 125.", pagina: 4 },
+  ],
+  solvencia_economica: [{ requisito: "Volumen anual de negocios ≥ 90.000 € en uno de los tres últimos ejercicios", pagina: 3 }],
+  solvencia_tecnica: [{ requisito: "Servicios similares en los tres últimos años por ≥ 63.000 € en el año de mayor ejecución", pagina: 3 }],
+  riesgos: [
+    { riesgo: "Subrogación de 4 personas: revisa antigüedad y convenio antes de calcular el precio.", gravedad: "alta", pagina: 4 },
+    { riesgo: "Si pones la bolsa de horas en el sobre técnico, te pueden excluir: va en el de fórmulas.", gravedad: "alta", pagina: 2 },
+    { riesgo: "Baja anormal a 10 puntos de la media: una oferta muy agresiva exigirá justificarla.", gravedad: "media", pagina: 4 },
+  ],
+  preguntas_previas: [
+    { pregunta: "¿Facturaste 90.000 € o más en alguno de los tres últimos años?", motivo: "Es la solvencia económica mínima." },
+    { pregunta: "¿Puedes acreditar servicios de limpieza similares por 63.000 € en un año?", motivo: "Solvencia técnica." },
+    { pregunta: "¿Te salen los números asumiendo a las 4 personas subrogadas?", motivo: "Es el mayor coste fijo del contrato." },
+    { pregunta: "¿Puedes preparar la oferta en 15 días?", motivo: "Plazo corto para la memoria." },
+  ],
+  indice_memoria: [
+    { apartado: "Plan de trabajo y organización del servicio", que_valora: "Frecuencias, turnos, supervisión y sustituciones", extension: "máx. 20 páginas en total" },
+    { apartado: "Calidad y medio ambiente", que_valora: "Controles medibles y productos ecológicos", extension: "incluido en las 20 páginas" },
+  ],
+  no_encontrado: ["Horario de prestación del servicio en cada edificio"],
+};
+
+const $ = (s) => document.querySelector(s);
+const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const pag = (n) => (Number(n) > 0 ? `<span class="pag">pág. ${Number(n)}</span>` : "");
+const num = (s) => { const m = String(s).replace(",", ".").match(/\d+(\.\d+)?/); return m ? Number(m[0]) : 0; };
+let actual = { analisis: EJEMPLO, texto: "", ejemplo: true };
+
+function pintar(a, ejemplo) {
+  const total = a.criterios.reduce((s, c) => s + num(c.puntos), 0) || 1;
+  const ficha = [["Presupuesto base", a.presupuesto_base], ["Valor estimado", a.valor_estimado], ["Duración", a.duracion], ["Plazo para presentar", a.plazo_presentacion], ["Garantía definitiva", a.garantia_definitiva], ["Subrogación", a.subrogacion]];
+  const lista = (xs, f) => xs.length ? `<ul class="limpia">${xs.map(f).join("")}</ul>` : `<p class="nota">No consta en el texto aportado.</p>`;
+  $("#resultado").innerHTML = `
+    ${ejemplo ? `<p class="ejemplo">Ejemplo con un pliego ficticio. Sube el tuyo para ver su análisis.</p>` : ""}
+    <h2>${esc(a.objeto)}</h2>
+    <p style="margin:0">${esc(a.resumen)}</p>
+    <dl class="ficha">${ficha.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>
+    <div><h3>Cómo se reparten los puntos</h3>
+      <div class="leyenda"><span>Por fórmula</span><span>Juicio de valor: se gana en la memoria</span></div>
+      <div class="puntos" style="margin-top:12px">${a.criterios.map((c) => `
+        <div class="fila ${c.tipo === "formula" ? "formula" : "juicio_de_valor"}">
+          <span>${esc(c.criterio)}${pag(c.pagina)}</span><b>${esc(c.puntos)} pts</b>
+          <span class="barra"><i style="width:${Math.min(100, (num(c.puntos) / total) * 100)}%"></i></span>
+          <p>${esc(c.como_puntuar)}</p>
+        </div>`).join("")}</div></div>
+    <div class="dos">
+      <div><h3>Solvencia económica</h3>${lista(a.solvencia_economica, (s) => `<li>${esc(s.requisito)}${pag(s.pagina)}</li>`)}</div>
+      <div><h3>Solvencia técnica</h3>${lista(a.solvencia_tecnica, (s) => `<li>${esc(s.requisito)}${pag(s.pagina)}</li>`)}</div>
+    </div>
+    <div><h3>Riesgos</h3>${lista(a.riesgos, (r) => `<li><span class="grav ${esc(r.gravedad)}">${esc(r.gravedad)}</span>${esc(r.riesgo)}${pag(r.pagina)}</li>`)}</div>
+    <div class="check"><h3>¿Te presentas? <span class="cuenta" id="cuenta"></span></h3>
+      <ul class="limpia">${a.preguntas_previas.map((p, i) => `<li><label><input type="checkbox" id="pp${i}"><span>${esc(p.pregunta)}<small>${esc(p.motivo)}</small></span></label></li>`).join("")}</ul></div>
+    ${a.no_encontrado.length ? `<div><h3>No está en el texto</h3>${lista(a.no_encontrado, (x) => `<li>${esc(x)}</li>`)}</div>` : ""}
+    <div class="memoria" id="memoria">
+      <h3>Borrador de la memoria técnica</h3>
+      <ol>${a.indice_memoria.map((m) => `<li><b>${esc(m.apartado)}</b>: ${esc(m.que_valora)} <span class="nota">(${esc(m.extension)})</span></li>`).join("")}</ol>
+      <div class="form">
+        <div><label for="eNombre">Empresa</label><input id="eNombre" autocomplete="organization"></div>
+        <div><label for="eActividad">Actividad</label><input id="eActividad" placeholder="Limpieza de edificios desde 2015"></div>
+        <div><label for="eExperiencia">Contratos parecidos</label><textarea id="eExperiencia" placeholder="Clientes, importes y años"></textarea></div>
+        <div><label for="eMedios">Personal y medios</label><textarea id="eMedios" placeholder="Plantilla, maquinaria, vehículos"></textarea></div>
+        <div><label for="eCertificaciones">Certificados</label><input id="eCertificaciones" placeholder="ISO 9001, ISO 14001…"></div>
+        <div><label for="eEnfoque">Lo que te diferencia</label><input id="eEnfoque"></div>
+        <div><label for="eCodigo">Código de acceso</label><input id="eCodigo" autocomplete="off" placeholder="Te llega al pagar"></div>
+      </div>
+      <div class="check"><label><input type="checkbox" id="eAcepto"><span>Acepto las <a href="legal.html#condiciones">condiciones</a> y pido que la redacción empiece ya.<small>Es un borrador: lo revisas, completas los huecos y lo firmas tú.</small></span></label></div>
+      <div class="acciones">
+        <button class="btn pink" type="button" id="botonMemoria"${ejemplo ? " disabled" : ""}>Redactar borrador</button>
+        <a class="btn ghost" data-pago="memoria" href="#precios">Comprar código · 79 € + IVA</a>
+      </div>
+      ${ejemplo ? `<p class="nota">Analiza tu pliego para activar la redacción.</p>` : ""}
+      <pre class="salida" id="salida"></pre>
+      <div class="acciones" id="accionesMemoria" hidden>
+        <button class="btn ghost" type="button" id="copiar">Copiar</button>
+        <button class="btn ghost" type="button" id="descargar">Descargar .md</button>
+      </div>
+    </div>`;
+  const contar = () => {
+    const marcadas = a.preguntas_previas.filter((_, i) => $(`#pp${i}`).checked).length;
+    $("#cuenta").textContent = `${marcadas} de ${a.preguntas_previas.length} con «sí»`;
+  };
+  a.preguntas_previas.forEach((_, i) => $(`#pp${i}`).addEventListener("change", contar));
+  contar();
+  $("#botonMemoria").addEventListener("click", redactar);
+  enlazarPagos();
+}
+
+function aviso(texto, error = false) {
+  const e = $("#estado");
+  e.textContent = texto;
+  e.className = `estado${texto ? " ver" : ""}${error ? " error" : ""}`;
+}
+
+let pdfjs = null;
+function cargarPdfjs() {
+  if (pdfjs) return pdfjs;
+  pdfjs = new Promise((ok, mal) => {
+    const s = document.createElement("script");
+    s.src = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js";
+    s.onload = () => {
+      window.pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+      ok(window.pdfjsLib);
+    };
+    s.onerror = () => { pdfjs = null; mal(new Error("No se pudo cargar el lector de PDF.")); };
+    document.head.appendChild(s);
+  });
+  return pdfjs;
+}
+
+async function leerPdfs(archivos) {
+  const lib = await cargarPdfjs();
+  let salida = "", paginaGlobal = 0;
+  for (const f of archivos) {
+    const doc = await lib.getDocument({ data: await f.arrayBuffer() }).promise;
+    salida += `\n\n=== ${f.name} ===\n`;
+    for (let n = 1; n <= doc.numPages; n++) {
+      aviso(`Leyendo ${f.name}: página ${n} de ${doc.numPages}…`);
+      const pagina = await doc.getPage(n);
+      const c = await pagina.getTextContent();
+      paginaGlobal++;
+      salida += `\n[[Página ${n}${archivos.length > 1 ? ` de ${f.name}` : ""}]]\n` + c.items.map((i) => i.str + (i.hasEOL ? "\n" : " ")).join("");
+    }
+  }
+  return salida.trim();
+}
+
+async function elegir(archivos) {
+  const pdfs = [...archivos].filter((f) => f.type === "application/pdf" || f.name.toLowerCase().endsWith(".pdf"));
+  if (!pdfs.length) return aviso("Elige un archivo PDF.", true);
+  try {
+    const t = await leerPdfs(pdfs);
+    if (t.replace(/\[\[Página[^\]]*\]\]|=== .* ===|\s/g, "").length < 500) return aviso("El PDF no tiene texto (parece escaneado). Pega el contenido en el recuadro.", true);
+    $("#texto").value = t;
+    aviso(`Listo: ${pdfs.length > 1 ? `${pdfs.length} documentos` : pdfs[0].name}. Pulsa «Analizar gratis».`);
+  } catch (e) {
+    aviso(e.message || "No se pudo leer el PDF.", true);
+  }
+}
+
+async function analizar(ev) {
+  ev.preventDefault();
+  const texto = $("#texto").value.trim();
+  if (texto.length < 1500) return aviso("Sube el PDF o pega el texto completo del pliego.", true);
+  const boton = $("#botonAnalizar");
+  boton.disabled = true;
+  aviso("Analizando el pliego. Suele tardar entre uno y dos minutos…");
+  try {
+    const r = await fetch("/api/analizar", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ texto, web: $("#web").value }) });
+    const datos = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(datos.error || "No se pudo analizar el pliego.");
+    actual = { analisis: datos.analisis, texto, ejemplo: false };
+    pintar(datos.analisis, false);
+    aviso("");
+    $("#resultado").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+  } catch (e) {
+    aviso(e.message, true);
+  } finally {
+    boton.disabled = false;
+  }
+}
+
+async function redactar() {
+  const empresa = Object.fromEntries(["Nombre", "Actividad", "Experiencia", "Medios", "Certificaciones", "Enfoque"].map((k) => [k.toLowerCase(), $(`#e${k}`).value]));
+  const codigo = $("#eCodigo").value.trim();
+  const salida = $("#salida");
+  if (!empresa.nombre) return alertaMemoria("Escribe el nombre de la empresa.");
+  if (!codigo) return alertaMemoria("Necesitas un código de acceso. Lo recibes al comprar el borrador.");
+  if (!$("#eAcepto").checked) return alertaMemoria("Marca la casilla de aceptación de las condiciones.");
+  const boton = $("#botonMemoria");
+  boton.disabled = true;
+  salida.textContent = "Redactando…\n";
+  salida.classList.add("ver");
+  try {
+    const r = await fetch("/api/memoria", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ texto: actual.texto, analisis: actual.analisis, empresa, codigo }) });
+    if (!r.ok) {
+      const d = await r.json().catch(() => ({}));
+      throw new Error(d.error || "No se pudo redactar la memoria.");
+    }
+    const lector = r.body.getReader();
+    const dec = new TextDecoder();
+    let texto = "";
+    for (;;) {
+      const { done, value } = await lector.read();
+      if (done) break;
+      texto += dec.decode(value, { stream: true });
+      salida.textContent = texto;
+      salida.scrollTop = salida.scrollHeight;
+    }
+    const corte = texto.indexOf("[[ERROR]]");
+    if (corte > -1) throw new Error(texto.slice(corte + 9).trim());
+    $("#accionesMemoria").hidden = false;
+  } catch (e) {
+    alertaMemoria(e.message);
+  } finally {
+    boton.disabled = false;
+  }
+}
+
+function alertaMemoria(texto) {
+  const s = $("#salida");
+  s.textContent = texto;
+  s.classList.add("ver");
+}
+
+function enlazarPagos() {
+  document.querySelectorAll("[data-pago]").forEach((a) => {
+    const url = a.dataset.pago === "plan" ? CONFIG.pagoPlan : CONFIG.pagoMemoria;
+    if (url) { a.href = url; a.rel = "noopener"; }
+    else a.onclick = (e) => { e.preventDefault(); $("#avisoPago").hidden = false; $("#avisoPago").scrollIntoView({ block: "center" }); };
+  });
+}
+
+$("#resultado").addEventListener("click", (e) => {
+  if (e.target.id === "copiar") navigator.clipboard?.writeText($("#salida").textContent).then(() => (e.target.textContent = "Copiado"), () => {});
+  if (e.target.id === "descargar") {
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([$("#salida").textContent], { type: "text/markdown" }));
+    a.download = "memoria-tecnica-borrador.md";
+    a.click();
+  }
+});
+const zona = $("#zona"), archivo = $("#archivo");
+zona.addEventListener("click", () => archivo.click());
+zona.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); archivo.click(); } });
+archivo.addEventListener("change", () => elegir(archivo.files));
+zona.addEventListener("dragover", (e) => { e.preventDefault(); zona.classList.add("encima"); });
+zona.addEventListener("dragleave", () => zona.classList.remove("encima"));
+zona.addEventListener("drop", (e) => { e.preventDefault(); zona.classList.remove("encima"); elegir(e.dataTransfer.files); });
+$("#formulario").addEventListener("submit", analizar);
+if (CONFIG.contacto) $("#contacto").textContent = `Contacto: ${CONFIG.contacto}`;
+pintar(EJEMPLO, true);
+}
+</script>
+</body>
+</html>
