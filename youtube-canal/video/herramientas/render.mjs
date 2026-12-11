@@ -37,6 +37,6 @@ for (const reel of lista) {
   });
   const portada = await selectComposition({ serveUrl, id: `Portada-${reel}`, browserExecutable: navegador });
   const png = path.join(out, `${reel}-portada.png`);
-  await renderStill({ serveUrl, composition: portada, frame: 0, output: png, browserExecutable: navegador });
+  await renderStill({ serveUrl, composition: portada, frame: 30, output: png, browserExecutable: navegador });
   console.log(`LISTO ${reel}: ${mp4} + portada (${Math.round((Date.now() - t0) / 1000)} s)`);
 }
