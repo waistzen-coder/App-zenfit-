@@ -1,0 +1,183 @@
+{
+  "id": "r02-cerveza",
+  "titulo": "Un soldado romano pidió cerveza por carta (y es real)",
+  "serie": "Roma por dentro · 2",
+  "voz": { "modelo": "es_ES-davefx-medium", "velocidad": 0.97 },
+  "fuentes": [
+    "Tablilla de Vindolanda 628 (Masclo, decurión, a Flavio Cerial, prefecto): 'commilitones cervesam non habunt quam rogo iubeas mitti'. Hacia el año 100",
+    "Tablilla de Vindolanda 346: 'paria udonum ab Sattua solearum duo et subligariorum duo' (calcetines, dos pares de sandalias, dos calzoncillos)",
+    "Polibio VI, 39: ración de trigo de 2/3 de medimno ático al mes (unos 0,85-1 kg al día)",
+    "Molino de mano por contubernio; dieta con legumbres, queso, tocino (lardum) y posca"
+  ],
+  "escenas": [
+    {
+      "id": "gancho",
+      "tipo": "gancho",
+      "fondo": "fuerte",
+      "titular": ["UN ROMANO", "PIDIÓ CERVEZA", "POR CARTA"],
+      "resaltar": ["CERVEZA"],
+      "actor": { "pose": "jarra", "expresion": "triste", "equipo": ["tunica", "casco", "jarra"],
+        "cambios": [ { "en": "cerveza", "expresion": "sorpresa" } ] },
+      "lineas": [
+        { "texto": "Hace casi 2.000 años, un soldado romano escribió una carta pidiendo… cerveza.", "voz": "Hace casi dos mil años, un soldado romano escribió una carta pidiendo… cerveza." }
+      ]
+    },
+    {
+      "id": "tablilla",
+      "tipo": "cita",
+      "soporte": "tablilla",
+      "original": "«commilitones cervesam non habunt quam rogo iubeas mitti»",
+      "traduccion": "«Los compañeros no tienen cerveza. Te ruego que ordenes que nos manden.»",
+      "en_traduccion": "compañeros",
+      "fuente": "Tablilla de Vindolanda 628",
+      "lineas": [ { "texto": "Decía así: «Los compañeros no tienen cerveza. Te ruego que ordenes que nos manden.»" } ]
+    },
+    {
+      "id": "vindolanda",
+      "tipo": "escena",
+      "fondo": "fuerte",
+      "actores": [
+        { "id": "nico", "x": 0.5, "pose": "senalar", "expresion": "feliz", "equipo": ["tunica", "casco"] }
+      ],
+      "textos": [
+        { "texto": "ES REAL", "en": "real", "x": 0.5, "y": 0.17, "estilo": "sello", "color": "rojo" },
+        { "texto": "VINDOLANDA", "en": "Vindolanda", "x": 0.5, "y": 0.25, "estilo": "grande" },
+        { "texto": "Norte de Britania · hacia el año 100", "en": "Britania", "x": 0.5, "y": 0.31, "estilo": "etiqueta" }
+      ],
+      "lineas": [ { "texto": "Es real. Apareció en Vindolanda, un fuerte romano en el norte de Britania." } ]
+    },
+    {
+      "id": "masclo",
+      "tipo": "escena",
+      "fondo": "fuerte",
+      "actores": [
+        { "id": "masclo", "x": 0.3, "pose": "escribir", "expresion": "concentrado", "equipo": ["tunica_azul", "casco_penacho", "tablilla"] },
+        { "id": "jefe", "x": 0.74, "mirar": "izq", "pose": "brazos_cruzados", "expresion": "serio", "equipo": ["tunica", "casco_centurion", "capa"], "entra": "comandante" }
+      ],
+      "textos": [
+        { "texto": "MASCLO", "en": "Masclo", "x": 0.3, "y": 0.27, "estilo": "grande" },
+        { "texto": "oficial de caballería", "en": "caballería", "x": 0.3, "y": 0.32, "estilo": "etiqueta" },
+        { "texto": "Su comandante", "en": "comandante", "x": 0.74, "y": 0.32, "estilo": "etiqueta", "color": "rojo" }
+      ],
+      "lineas": [ { "texto": "La firmó Masclo, un oficial de caballería, y se la mandó a su comandante." } ]
+    },
+    {
+      "id": "frio",
+      "tipo": "escena",
+      "fondo": "nieve",
+      "actores": [
+        { "id": "nico", "x": 0.5, "pose": "frio", "expresion": "frio", "equipo": ["tunica", "casco"] }
+      ],
+      "props": [
+        { "tipo": "calcetin", "x": 0.2, "y": 0.27, "escala": 1.3, "en": "calcetines", "anim": "flotar" },
+        { "tipo": "sandalia", "x": 0.5, "y": 0.22, "escala": 1.3, "en": "sandalias", "anim": "flotar" },
+        { "tipo": "calzoncillo", "x": 0.8, "y": 0.27, "escala": 1.4, "en": "calzoncillos", "anim": "latir" }
+      ],
+      "lineas": [ { "texto": "Allí hacía frío. En otra carta del mismo fuerte, alguien le manda a un soldado calcetines, sandalias… y dos calzoncillos." } ]
+    },
+    {
+      "id": "normal",
+      "tipo": "escena",
+      "fondo": "papel",
+      "actores": [
+        { "id": "nico", "x": 0.5, "pose": "pensar", "expresion": "pensativo", "equipo": ["tunica", "casco"] }
+      ],
+      "props": [
+        { "tipo": "interrogacion", "x": 0.78, "y": 0.27, "escala": 2, "en": "comía", "anim": "flotar" }
+      ],
+      "lineas": [ { "texto": "Pero la cerveza no era lo normal. ¿Qué comía de verdad un soldado?" } ]
+    },
+    {
+      "id": "trigo",
+      "tipo": "cifra",
+      "valor": 1,
+      "prefijo": "≈ ",
+      "sufijo": "KILO",
+      "etiqueta": "de trigo por soldado y día",
+      "en": "kilo",
+      "icono": "saco",
+      "monedas": 0,
+      "lineas": [ { "texto": "La base era el trigo: cerca de un kilo por cabeza y día." } ]
+    },
+    {
+      "id": "molino",
+      "tipo": "escena",
+      "fondo": "campamento",
+      "actores": [
+        { "id": "nico", "x": 0.36, "pose": "moler", "expresion": "concentrado", "equipo": ["tunica"] }
+      ],
+      "props": [
+        { "tipo": "molino", "x": 0.66, "y": 0.56, "escala": 1.7, "en": "molino", "anim": "girar" },
+        { "tipo": "saco", "x": 0.86, "y": 0.55, "escala": 1.1, "en": "grano" }
+      ],
+      "textos": [
+        { "texto": "MOLINO DE MANO", "en": "molino", "x": 0.5, "y": 0.24, "estilo": "grande" }
+      ],
+      "lineas": [ { "texto": "Pero no les llegaba pan: les llegaba grano, y lo molían ellos mismos con un molino de mano." } ]
+    },
+    {
+      "id": "panes",
+      "tipo": "lista",
+      "titulo": "Con la harina…",
+      "marca": "check",
+      "items": [
+        { "icono": "pan", "texto": "Pan", "en": "pan" },
+        { "icono": "cuenco", "texto": "Gachas", "en": "gachas" },
+        { "icono": "galleta", "texto": "Galletas duras", "en": "galletas" }
+      ],
+      "lineas": [ { "texto": "Con eso hacían pan, gachas y galletas duras para las marchas." } ]
+    },
+    {
+      "id": "acompanar",
+      "tipo": "lista",
+      "titulo": "Para acompañar",
+      "marca": "check",
+      "items": [
+        { "icono": "legumbres", "texto": "Legumbres", "en": "legumbres" },
+        { "icono": "queso", "texto": "Queso", "en": "queso" },
+        { "icono": "tocino", "texto": "Tocino", "en": "tocino" },
+        { "icono": "carne", "texto": "Carne (con suerte)", "en": "carne" }
+      ],
+      "lineas": [ { "texto": "Para acompañar: legumbres, queso, tocino… y carne, si había suerte." } ]
+    },
+    {
+      "id": "posca",
+      "tipo": "escena",
+      "fondo": "campamento",
+      "actores": [
+        { "id": "nico", "x": 0.42, "pose": "beber", "expresion": "feliz", "equipo": ["tunica", "casco", "jarra"],
+          "cambios": [ { "en": "vinagre", "expresion": "asco" } ] }
+      ],
+      "textos": [
+        { "texto": "POSCA", "en": "posca", "x": 0.5, "y": 0.2, "estilo": "sello", "color": "rojo" },
+        { "texto": "agua + vino agrio o vinagre", "en": "agua", "x": 0.5, "y": 0.28, "estilo": "etiqueta" }
+      ],
+      "lineas": [ { "texto": "¿Y para beber? Posca: agua mezclada con vino agrio o vinagre." } ]
+    },
+    {
+      "id": "barata",
+      "tipo": "escena",
+      "fondo": "campamento",
+      "actores": [
+        { "id": "nico", "x": 0.5, "pose": "encoger", "expresion": "pensativo", "equipo": ["tunica", "casco"] }
+      ],
+      "textos": [
+        { "texto": "Barata ✓", "en": "barata", "x": 0.25, "y": 0.27, "estilo": "etiqueta" },
+        { "texto": "Quitaba la sed ✓", "en": "sed", "x": 0.72, "y": 0.27, "estilo": "etiqueta" }
+      ],
+      "lineas": [ { "texto": "Suena fatal, pero era barata y quitaba la sed." } ]
+    },
+    {
+      "id": "cta",
+      "tipo": "cta",
+      "pregunta": "¡SALUD, MASCLO!",
+      "boton": "SÍGUEME",
+      "en_boton": "Sígueme",
+      "siguiente": "Más historias de cómo vivían",
+      "en_siguiente": "historias",
+      "actor": { "pose": "brindar", "expresion": "muy_feliz", "equipo": ["tunica", "casco", "jarra"] },
+      "lineas": [ { "texto": "Así que la próxima vez que pidas una cerveza, acuérdate de Masclo. Sígueme para más historias de cómo vivían." } ],
+      "pausa_final": 1.0
+    }
+  ]
+}

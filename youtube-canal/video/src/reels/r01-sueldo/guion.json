@@ -1,0 +1,519 @@
+{
+  "id": "r01-sueldo",
+  "titulo": "¿Cuánto cobraba un soldado romano? (y lo que le quitaban)",
+  "serie": "Roma por dentro · 1",
+  "voz": {
+    "modelo": "es_ES-davefx-medium",
+    "velocidad": 0.97
+  },
+  "fuentes": [
+    "Sueldo de 225 denarios al año en tiempos de Augusto, en tres pagos (Suetonio, Domiciano 7, sobre el cuarto pago que añadió Domiciano)",
+    "Jornal de un denario al día: Mateo 20, 2 (parábola de los viñadores)",
+    "Papiro latino de Ginebra 1 (P. Gen. Lat. 1, año 81): descuentos de faenaria, in victum, caligas fascias, vestitorium y saturnalicium kastrense",
+    "Tácito, Anales I, 17: 'denis in diem assibus animam et corpus aestimari' (10 ases x 360 días = 3.600 ases = 225 denarios)",
+    "Dion Casio LV, 23: premio de licencia de 12.000 sestercios (3.000 denarios) y 20 años de servicio"
+  ],
+  "escenas": [
+    {
+      "id": "gancho",
+      "tipo": "gancho",
+      "fondo": "campamento",
+      "titular": [
+        "¿CUÁNTO COBRABA",
+        "UN SOLDADO",
+        "ROMANO?"
+      ],
+      "resaltar": [
+        "ROMANO?"
+      ],
+      "actor": {
+        "pose": "bolsa",
+        "expresion": "orgulloso",
+        "equipo": [
+          "tunica",
+          "casco",
+          "bolsa"
+        ],
+        "cambios": [
+          {
+            "en": "quitaban",
+            "pose": "sorpresa",
+            "expresion": "sorpresa"
+          }
+        ]
+      },
+      "lineas": [
+        {
+          "texto": "Un soldado romano cobraba 225 denarios al año… y le quitaban más de la mitad.",
+          "voz": "Un soldado romano cobraba doscientos veinticinco denarios al año… y le quitaban más de la mitad."
+        }
+      ]
+    },
+    {
+      "id": "nico",
+      "tipo": "escena",
+      "fondo": "campamento",
+      "actores": [
+        {
+          "id": "nico",
+          "x": 0.5,
+          "pose": "saludar",
+          "expresion": "feliz",
+          "equipo": [
+            "tunica",
+            "casco",
+            "escudo"
+          ]
+        }
+      ],
+      "textos": [
+        {
+          "texto": "NICO",
+          "en": "Nico",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "grande"
+        },
+        {
+          "texto": "Legionario",
+          "en": "legionario",
+          "x": 0.5,
+          "y": 0.27,
+          "estilo": "etiqueta"
+        },
+        {
+          "texto": "Época de Augusto",
+          "en": "Augusto",
+          "x": 0.5,
+          "y": 0.33,
+          "estilo": "etiqueta",
+          "color": "rojo"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Este es Nico, legionario en tiempos del emperador Augusto."
+        }
+      ]
+    },
+    {
+      "id": "sueldo",
+      "tipo": "cifra",
+      "valor": 225,
+      "sufijo": "DENARIOS",
+      "etiqueta": "al año",
+      "en": "sueldo",
+      "monedas": 9,
+      "extras": [
+        {
+          "texto": "3 pagos de 75",
+          "en": "tres"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Su sueldo: 225 denarios al año, pagados en tres veces.",
+          "voz": "Su sueldo: doscientos veinticinco denarios al año, pagados en tres veces."
+        }
+      ]
+    },
+    {
+      "id": "jornalero",
+      "tipo": "barras",
+      "titulo": "Denarios al día",
+      "barras": [
+        {
+          "etiqueta": "Jornalero",
+          "valor": 1,
+          "texto_valor": "≈ 1",
+          "color": "gris",
+          "en": "jornalero",
+          "equipo": [
+            "tunica_marron",
+            "sombrero"
+          ],
+          "expresion": "feliz"
+        },
+        {
+          "etiqueta": "Nico",
+          "valor": 0.62,
+          "texto_valor": "0,62",
+          "color": "rojo",
+          "en": "Nico",
+          "equipo": [
+            "tunica",
+            "casco"
+          ],
+          "expresion": "triste"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Un jornalero ganaba más o menos un denario al día. Nico, poco más de la mitad."
+        }
+      ]
+    },
+    {
+      "id": "antes",
+      "tipo": "escena",
+      "fondo": "papel",
+      "actores": [
+        {
+          "id": "nico",
+          "x": 0.5,
+          "pose": "pensar",
+          "expresion": "preocupado",
+          "equipo": [
+            "tunica",
+            "casco"
+          ]
+        }
+      ],
+      "textos": [
+        {
+          "texto": "DESCUENTOS",
+          "en": "descuentos",
+          "x": 0.5,
+          "y": 0.24,
+          "estilo": "sello",
+          "color": "rojo"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Y eso, antes de los descuentos."
+        }
+      ]
+    },
+    {
+      "id": "papiro",
+      "tipo": "cita",
+      "soporte": "papiro",
+      "titulo": "Papiro · año 81 · Egipto (en dracmas)",
+      "renglones": [
+        {
+          "texto": "STIPENDIUM … 247 ½",
+          "en": "papiro"
+        },
+        {
+          "texto": "FAENARIA (heno) … 10",
+          "en": "cuentas"
+        },
+        {
+          "texto": "IN VICTUM (comida) … 80",
+          "en": "cuentas",
+          "retraso": 6
+        },
+        {
+          "texto": "CALIGAS (botas) … 12",
+          "en": "cuentas",
+          "retraso": 12
+        },
+        {
+          "texto": "SATURNALICIUM … 20",
+          "en": "dos"
+        },
+        {
+          "texto": "IN VESTITORIUM (ropa) … 60",
+          "en": "soldados"
+        }
+      ],
+      "fuente": "P. Gen. Lat. 1 (cuentas de dos legionarios)",
+      "lineas": [
+        {
+          "texto": "En Egipto apareció un papiro del año 81 con las cuentas de dos soldados.",
+          "voz": "En Egipto apareció un papiro del año ochenta y uno con las cuentas de dos soldados."
+        }
+      ]
+    },
+    {
+      "id": "lista",
+      "tipo": "lista",
+      "titulo": "Le quitaban…",
+      "marca": "menos",
+      "items": [
+        {
+          "icono": "heno",
+          "texto": "El heno",
+          "en": "heno"
+        },
+        {
+          "icono": "pan",
+          "texto": "La comida",
+          "en": "comida"
+        },
+        {
+          "icono": "bota",
+          "texto": "Las botas",
+          "en": "botas"
+        },
+        {
+          "icono": "tunica",
+          "texto": "La ropa",
+          "en": "ropa"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Les quitaban el heno, la comida, las botas, la ropa…"
+        }
+      ]
+    },
+    {
+      "id": "saturnales",
+      "tipo": "escena",
+      "fondo": "papel",
+      "actores": [
+        {
+          "id": "nico",
+          "x": 0.3,
+          "pose": "sorpresa",
+          "expresion": "sorpresa",
+          "equipo": [
+            "tunica",
+            "casco"
+          ]
+        }
+      ],
+      "props": [
+        {
+          "tipo": "fiesta",
+          "x": 0.7,
+          "y": 0.47,
+          "escala": 2.2,
+          "en": "fiesta",
+          "anim": "latir"
+        }
+      ],
+      "textos": [
+        {
+          "texto": "¡SATURNALES!",
+          "en": "Saturnales",
+          "x": 0.5,
+          "y": 0.22,
+          "estilo": "sello",
+          "color": "oro"
+        },
+        {
+          "texto": "(la gran fiesta)",
+          "en": "Saturnales",
+          "x": 0.5,
+          "y": 0.29,
+          "estilo": "etiqueta"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "¡Y hasta una cuota para la fiesta de las Saturnales!"
+        }
+      ]
+    },
+    {
+      "id": "mitad",
+      "tipo": "monedas",
+      "inicio": 12,
+      "final": 5,
+      "quitar_en": "iba",
+      "etiqueta": "MÁS DE LA MITAD",
+      "actor": {
+        "pose": "triste",
+        "expresion": "triste",
+        "equipo": [
+          "tunica",
+          "casco"
+        ]
+      },
+      "lineas": [
+        {
+          "texto": "En algunos pagos se les iba más de la mitad."
+        }
+      ]
+    },
+    {
+      "id": "tacito",
+      "tipo": "cita",
+      "soporte": "pergamino",
+      "original": "«denis in diem assibus animam et corpus aestimari»",
+      "traduccion": "«Diez ases al día. Eso valen nuestro cuerpo y nuestra alma.»",
+      "en_traduccion": "Diez",
+      "fuente": "Tácito, Anales I, 17 · motín del año 14",
+      "lineas": [
+        {
+          "texto": "Un legionario amotinado lo resumió así: «Diez ases al día. Eso valen nuestro cuerpo y nuestra alma.»"
+        }
+      ],
+      "pausa_final": 0.2
+    },
+    {
+      "id": "cuenta",
+      "tipo": "cifra",
+      "valor": 225,
+      "sufijo": "DENARIOS",
+      "etiqueta": "10 ases × 360 días",
+      "en": "doscientos",
+      "monedas": 0,
+      "extras": [
+        {
+          "texto": "¡La cuenta sale clavada!",
+          "en": "clavada",
+          "estilo": "rojo"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Y la cuenta sale clavada: 10 ases al día son justo 225 denarios al año.",
+          "voz": "Y la cuenta sale clavada: diez ases al día son justo doscientos veinticinco denarios al año."
+        }
+      ]
+    },
+    {
+      "id": "porque",
+      "tipo": "escena",
+      "fondo": "papel",
+      "actores": [
+        {
+          "id": "nico",
+          "x": 0.5,
+          "pose": "pensar",
+          "expresion": "pensativo",
+          "equipo": [
+            "tunica",
+            "casco"
+          ]
+        }
+      ],
+      "props": [
+        {
+          "tipo": "interrogacion",
+          "x": 0.22,
+          "y": 0.3,
+          "escala": 1.6,
+          "en": "por",
+          "anim": "flotar"
+        },
+        {
+          "tipo": "interrogacion",
+          "x": 0.8,
+          "y": 0.26,
+          "escala": 2.1,
+          "en": "alistaban",
+          "anim": "flotar"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Entonces… ¿por qué se alistaban?"
+        }
+      ]
+    },
+    {
+      "id": "premio",
+      "tipo": "cifra",
+      "valor": 3000,
+      "sufijo": "DENARIOS",
+      "etiqueta": "al licenciarse",
+      "en": "tres",
+      "monedas": 18,
+      "actor": {
+        "pose": "celebrar",
+        "expresion": "muy_feliz",
+        "equipo": [
+          "tunica",
+          "casco"
+        ]
+      },
+      "extras": [
+        {
+          "texto": "= 13 años de sueldo",
+          "en": "trece"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Por el premio final: al licenciarse, tres mil denarios. Más de trece años de sueldo de golpe."
+        }
+      ]
+    },
+    {
+      "id": "veinte",
+      "tipo": "escena",
+      "fondo": "campamento",
+      "actores": [
+        {
+          "id": "nico",
+          "x": 0.5,
+          "pose": "cansado",
+          "expresion": "cansado",
+          "equipo": [
+            "tunica",
+            "casco",
+            "escudo"
+          ],
+          "cambios": [
+            {
+              "en": "servicio",
+              "equipo": [
+                "tunica",
+                "casco",
+                "escudo",
+                "barba_gris"
+              ]
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "tipo": "contador",
+          "x": 0.5,
+          "y": 0.22,
+          "escala": 1,
+          "en": "veinte",
+          "desde": 0,
+          "hasta": 20,
+          "texto": "AÑOS",
+          "frames": 40
+        }
+      ],
+      "textos": [
+        {
+          "texto": "Muchos no llegaban",
+          "en": "muchos",
+          "x": 0.5,
+          "y": 0.31,
+          "estilo": "etiqueta",
+          "color": "rojo"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Eso sí: primero tenía que aguantar veinte años de servicio. Y muchos no llegaban."
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "tipo": "cta",
+      "pregunta": "¿TE HABRÍAS ALISTADO?",
+      "boton": "SÍGUEME",
+      "en_boton": "Sígueme",
+      "siguiente": "Próximo: ¿qué comían?",
+      "en_siguiente": "comían",
+      "actor": {
+        "pose": "saludar",
+        "expresion": "feliz",
+        "equipo": [
+          "tunica",
+          "casco",
+          "escudo"
+        ]
+      },
+      "lineas": [
+        {
+          "texto": "¿Tú te habrías alistado? Sígueme, que en el próximo te cuento qué comían."
+        }
+      ],
+      "pausa_final": 1.0
+    }
+  ]
+}

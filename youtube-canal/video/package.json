@@ -1,0 +1,25 @@
+{
+  "name": "asi-vivian-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Motor de vídeos del canal Así Vivían (Remotion)",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render:ep01": "remotion render src/index.ts Ep01 out/ep01-legionario.mp4",
+    "render:ep01-short": "remotion render src/index.ts Ep01Short out/ep01-short.mp4",
+    "miniatura:ep01": "remotion still src/index.ts Miniatura-Ep01 out/ep01-miniatura.png",
+    "tsc": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "@remotion/google-fonts": "4.0.549",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "typescript": "^5.7.0"
+  }
+}

@@ -1,0 +1,1113 @@
+{
+ "fps": 30,
+ "reel": "r02-cerveza",
+ "escenas": [
+  {
+   "id": "gancho",
+   "tipo": "gancho",
+   "inicio": 0,
+   "duracion": 133,
+   "lineas": [
+    {
+     "id": "gancho-0",
+     "archivo": "r02-cerveza/voz/gancho-0.wav",
+     "inicio": 3,
+     "duracion": 127,
+     "texto": "Hace casi 2.000 años, un soldado romano escribió una carta pidiendo… cerveza.",
+     "palabras": [
+      {
+       "t": "Hace",
+       "i": 3,
+       "f": 10
+      },
+      {
+       "t": "casi",
+       "i": 10,
+       "f": 16
+      },
+      {
+       "t": "2.000",
+       "i": 16,
+       "f": 27
+      },
+      {
+       "t": "años,",
+       "i": 27,
+       "f": 38
+      },
+      {
+       "t": "un",
+       "i": 46,
+       "f": 52
+      },
+      {
+       "t": "soldado",
+       "i": 52,
+       "f": 63
+      },
+      {
+       "t": "romano",
+       "i": 63,
+       "f": 75
+      },
+      {
+       "t": "escribió",
+       "i": 75,
+       "f": 88
+      },
+      {
+       "t": "una",
+       "i": 88,
+       "f": 93
+      },
+      {
+       "t": "carta",
+       "i": 93,
+       "f": 100
+      },
+      {
+       "t": "pidiendo…",
+       "i": 100,
+       "f": 112
+      },
+      {
+       "t": "cerveza.",
+       "i": 112,
+       "f": 124
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tablilla",
+   "tipo": "cita",
+   "inicio": 133,
+   "duracion": 145,
+   "lineas": [
+    {
+     "id": "tablilla-0",
+     "archivo": "r02-cerveza/voz/tablilla-0.wav",
+     "inicio": 136,
+     "duracion": 139,
+     "texto": "Decía así: «Los compañeros no tienen cerveza. Te ruego que ordenes que nos manden.»",
+     "palabras": [
+      {
+       "t": "Decía",
+       "i": 136,
+       "f": 146
+      },
+      {
+       "t": "así:",
+       "i": 146,
+       "f": 154
+      },
+      {
+       "t": "«Los",
+       "i": 163,
+       "f": 166
+      },
+      {
+       "t": "compañeros",
+       "i": 166,
+       "f": 182
+      },
+      {
+       "t": "no",
+       "i": 182,
+       "f": 186
+      },
+      {
+       "t": "tienen",
+       "i": 186,
+       "f": 193
+      },
+      {
+       "t": "cerveza.",
+       "i": 193,
+       "f": 207
+      },
+      {
+       "t": "Te",
+       "i": 220,
+       "f": 225
+      },
+      {
+       "t": "ruego",
+       "i": 225,
+       "f": 234
+      },
+      {
+       "t": "que",
+       "i": 234,
+       "f": 237
+      },
+      {
+       "t": "ordenes",
+       "i": 237,
+       "f": 248
+      },
+      {
+       "t": "que",
+       "i": 248,
+       "f": 252
+      },
+      {
+       "t": "nos",
+       "i": 252,
+       "f": 257
+      },
+      {
+       "t": "manden.»",
+       "i": 257,
+       "f": 268
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vindolanda",
+   "tipo": "escena",
+   "inicio": 278,
+   "duracion": 136,
+   "lineas": [
+    {
+     "id": "vindolanda-0",
+     "archivo": "r02-cerveza/voz/vindolanda-0.wav",
+     "inicio": 281,
+     "duracion": 130,
+     "texto": "Es real. Apareció en Vindolanda, un fuerte romano en el norte de Britania.",
+     "palabras": [
+      {
+       "t": "Es",
+       "i": 281,
+       "f": 287
+      },
+      {
+       "t": "real.",
+       "i": 287,
+       "f": 297
+      },
+      {
+       "t": "Apareció",
+       "i": 315,
+       "f": 328
+      },
+      {
+       "t": "en",
+       "i": 328,
+       "f": 331
+      },
+      {
+       "t": "Vindolanda,",
+       "i": 331,
+       "f": 344
+      },
+      {
+       "t": "un",
+       "i": 353,
+       "f": 355
+      },
+      {
+       "t": "fuerte",
+       "i": 355,
+       "f": 361
+      },
+      {
+       "t": "romano",
+       "i": 361,
+       "f": 375
+      },
+      {
+       "t": "en",
+       "i": 375,
+       "f": 378
+      },
+      {
+       "t": "el",
+       "i": 378,
+       "f": 381
+      },
+      {
+       "t": "norte",
+       "i": 381,
+       "f": 388
+      },
+      {
+       "t": "de",
+       "i": 388,
+       "f": 393
+      },
+      {
+       "t": "Britania.",
+       "i": 393,
+       "f": 406
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "masclo",
+   "tipo": "escena",
+   "inicio": 414,
+   "duracion": 120,
+   "lineas": [
+    {
+     "id": "masclo-0",
+     "archivo": "r02-cerveza/voz/masclo-0.wav",
+     "inicio": 417,
+     "duracion": 114,
+     "texto": "La firmó Masclo, un oficial de caballería, y se la mandó a su comandante.",
+     "palabras": [
+      {
+       "t": "La",
+       "i": 417,
+       "f": 420
+      },
+      {
+       "t": "firmó",
+       "i": 420,
+       "f": 432
+      },
+      {
+       "t": "Masclo,",
+       "i": 432,
+       "f": 447
+      },
+      {
+       "t": "un",
+       "i": 447,
+       "f": 451
+      },
+      {
+       "t": "oficial",
+       "i": 451,
+       "f": 460
+      },
+      {
+       "t": "de",
+       "i": 460,
+       "f": 465
+      },
+      {
+       "t": "caballería,",
+       "i": 465,
+       "f": 481
+      },
+      {
+       "t": "y",
+       "i": 488,
+       "f": 492
+      },
+      {
+       "t": "se",
+       "i": 492,
+       "f": 495
+      },
+      {
+       "t": "la",
+       "i": 495,
+       "f": 498
+      },
+      {
+       "t": "mandó",
+       "i": 498,
+       "f": 505
+      },
+      {
+       "t": "a",
+       "i": 505,
+       "f": 507
+      },
+      {
+       "t": "su",
+       "i": 507,
+       "f": 509
+      },
+      {
+       "t": "comandante.",
+       "i": 509,
+       "f": 526
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frio",
+   "tipo": "escena",
+   "inicio": 534,
+   "duracion": 208,
+   "lineas": [
+    {
+     "id": "frio-0",
+     "archivo": "r02-cerveza/voz/frio-0.wav",
+     "inicio": 537,
+     "duracion": 202,
+     "texto": "Allí hacía frío. En otra carta del mismo fuerte, alguien le manda a un soldado calcetines, sandalias… y dos calzoncillos.",
+     "palabras": [
+      {
+       "t": "Allí",
+       "i": 537,
+       "f": 545
+      },
+      {
+       "t": "hacía",
+       "i": 545,
+       "f": 556
+      },
+      {
+       "t": "frío.",
+       "i": 556,
+       "f": 567
+      },
+      {
+       "t": "En",
+       "i": 583,
+       "f": 588
+      },
+      {
+       "t": "otra",
+       "i": 588,
+       "f": 592
+      },
+      {
+       "t": "carta",
+       "i": 592,
+       "f": 600
+      },
+      {
+       "t": "del",
+       "i": 600,
+       "f": 605
+      },
+      {
+       "t": "mismo",
+       "i": 605,
+       "f": 613
+      },
+      {
+       "t": "fuerte,",
+       "i": 613,
+       "f": 623
+      },
+      {
+       "t": "alguien",
+       "i": 631,
+       "f": 637
+      },
+      {
+       "t": "le",
+       "i": 637,
+       "f": 642
+      },
+      {
+       "t": "manda",
+       "i": 642,
+       "f": 650
+      },
+      {
+       "t": "a",
+       "i": 650,
+       "f": 651
+      },
+      {
+       "t": "un",
+       "i": 651,
+       "f": 654
+      },
+      {
+       "t": "soldado",
+       "i": 654,
+       "f": 663
+      },
+      {
+       "t": "calcetines,",
+       "i": 663,
+       "f": 679
+      },
+      {
+       "t": "sandalias…",
+       "i": 690,
+       "f": 707
+      },
+      {
+       "t": "y",
+       "i": 707,
+       "f": 710
+      },
+      {
+       "t": "dos",
+       "i": 710,
+       "f": 714
+      },
+      {
+       "t": "calzoncillos.",
+       "i": 714,
+       "f": 734
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "normal",
+   "tipo": "escena",
+   "inicio": 742,
+   "duracion": 113,
+   "lineas": [
+    {
+     "id": "normal-0",
+     "archivo": "r02-cerveza/voz/normal-0.wav",
+     "inicio": 745,
+     "duracion": 107,
+     "texto": "Pero la cerveza no era lo normal. ¿Qué comía de verdad un soldado?",
+     "palabras": [
+      {
+       "t": "Pero",
+       "i": 745,
+       "f": 750
+      },
+      {
+       "t": "la",
+       "i": 750,
+       "f": 754
+      },
+      {
+       "t": "cerveza",
+       "i": 754,
+       "f": 767
+      },
+      {
+       "t": "no",
+       "i": 767,
+       "f": 773
+      },
+      {
+       "t": "era",
+       "i": 773,
+       "f": 777
+      },
+      {
+       "t": "lo",
+       "i": 777,
+       "f": 781
+      },
+      {
+       "t": "normal.",
+       "i": 781,
+       "f": 791
+      },
+      {
+       "t": "¿Qué",
+       "i": 805,
+       "f": 812
+      },
+      {
+       "t": "comía",
+       "i": 812,
+       "f": 823
+      },
+      {
+       "t": "de",
+       "i": 823,
+       "f": 826
+      },
+      {
+       "t": "verdad",
+       "i": 826,
+       "f": 832
+      },
+      {
+       "t": "un",
+       "i": 832,
+       "f": 837
+      },
+      {
+       "t": "soldado?",
+       "i": 837,
+       "f": 846
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trigo",
+   "tipo": "cifra",
+   "inicio": 855,
+   "duracion": 102,
+   "lineas": [
+    {
+     "id": "trigo-0",
+     "archivo": "r02-cerveza/voz/trigo-0.wav",
+     "inicio": 858,
+     "duracion": 96,
+     "texto": "La base era el trigo: cerca de un kilo por cabeza y día.",
+     "palabras": [
+      {
+       "t": "La",
+       "i": 858,
+       "f": 863
+      },
+      {
+       "t": "base",
+       "i": 863,
+       "f": 870
+      },
+      {
+       "t": "era",
+       "i": 870,
+       "f": 877
+      },
+      {
+       "t": "el",
+       "i": 877,
+       "f": 881
+      },
+      {
+       "t": "trigo:",
+       "i": 881,
+       "f": 891
+      },
+      {
+       "t": "cerca",
+       "i": 897,
+       "f": 904
+      },
+      {
+       "t": "de",
+       "i": 904,
+       "f": 910
+      },
+      {
+       "t": "un",
+       "i": 910,
+       "f": 914
+      },
+      {
+       "t": "kilo",
+       "i": 914,
+       "f": 921
+      },
+      {
+       "t": "por",
+       "i": 921,
+       "f": 927
+      },
+      {
+       "t": "cabeza",
+       "i": 927,
+       "f": 937
+      },
+      {
+       "t": "y",
+       "i": 937,
+       "f": 944
+      },
+      {
+       "t": "día.",
+       "i": 944,
+       "f": 949
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "molino",
+   "tipo": "escena",
+   "inicio": 957,
+   "duracion": 138,
+   "lineas": [
+    {
+     "id": "molino-0",
+     "archivo": "r02-cerveza/voz/molino-0.wav",
+     "inicio": 960,
+     "duracion": 132,
+     "texto": "Pero no les llegaba pan: les llegaba grano, y lo molían ellos mismos con un molino de mano.",
+     "palabras": [
+      {
+       "t": "Pero",
+       "i": 960,
+       "f": 964
+      },
+      {
+       "t": "no",
+       "i": 964,
+       "f": 969
+      },
+      {
+       "t": "les",
+       "i": 969,
+       "f": 973
+      },
+      {
+       "t": "llegaba",
+       "i": 973,
+       "f": 981
+      },
+      {
+       "t": "pan:",
+       "i": 981,
+       "f": 987
+      },
+      {
+       "t": "les",
+       "i": 997,
+       "f": 1001
+      },
+      {
+       "t": "llegaba",
+       "i": 1001,
+       "f": 1011
+      },
+      {
+       "t": "grano,",
+       "i": 1011,
+       "f": 1021
+      },
+      {
+       "t": "y",
+       "i": 1021,
+       "f": 1032
+      },
+      {
+       "t": "lo",
+       "i": 1032,
+       "f": 1035
+      },
+      {
+       "t": "molían",
+       "i": 1035,
+       "f": 1044
+      },
+      {
+       "t": "ellos",
+       "i": 1044,
+       "f": 1049
+      },
+      {
+       "t": "mismos",
+       "i": 1049,
+       "f": 1060
+      },
+      {
+       "t": "con",
+       "i": 1060,
+       "f": 1068
+      },
+      {
+       "t": "un",
+       "i": 1068,
+       "f": 1070
+      },
+      {
+       "t": "molino",
+       "i": 1070,
+       "f": 1078
+      },
+      {
+       "t": "de",
+       "i": 1078,
+       "f": 1081
+      },
+      {
+       "t": "mano.",
+       "i": 1081,
+       "f": 1087
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "panes",
+   "tipo": "lista",
+   "inicio": 1095,
+   "duracion": 102,
+   "lineas": [
+    {
+     "id": "panes-0",
+     "archivo": "r02-cerveza/voz/panes-0.wav",
+     "inicio": 1098,
+     "duracion": 96,
+     "texto": "Con eso hacían pan, gachas y galletas duras para las marchas.",
+     "palabras": [
+      {
+       "t": "Con",
+       "i": 1098,
+       "f": 1102
+      },
+      {
+       "t": "eso",
+       "i": 1102,
+       "f": 1108
+      },
+      {
+       "t": "hacían",
+       "i": 1108,
+       "f": 1117
+      },
+      {
+       "t": "pan,",
+       "i": 1117,
+       "f": 1122
+      },
+      {
+       "t": "gachas",
+       "i": 1122,
+       "f": 1139
+      },
+      {
+       "t": "y",
+       "i": 1139,
+       "f": 1144
+      },
+      {
+       "t": "galletas",
+       "i": 1144,
+       "f": 1153
+      },
+      {
+       "t": "duras",
+       "i": 1153,
+       "f": 1163
+      },
+      {
+       "t": "para",
+       "i": 1163,
+       "f": 1168
+      },
+      {
+       "t": "las",
+       "i": 1168,
+       "f": 1174
+      },
+      {
+       "t": "marchas.",
+       "i": 1174,
+       "f": 1187
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "acompanar",
+   "tipo": "lista",
+   "inicio": 1197,
+   "duracion": 93,
+   "lineas": [
+    {
+     "id": "acompanar-0",
+     "archivo": "r02-cerveza/voz/acompanar-0.wav",
+     "inicio": 1200,
+     "duracion": 87,
+     "texto": "Para acompañar: legumbres, queso, tocino… y carne, si había suerte.",
+     "palabras": [
+      {
+       "t": "Para",
+       "i": 1200,
+       "f": 1204
+      },
+      {
+       "t": "acompañar:",
+       "i": 1204,
+       "f": 1222
+      },
+      {
+       "t": "legumbres,",
+       "i": 1225,
+       "f": 1237
+      },
+      {
+       "t": "queso,",
+       "i": 1240,
+       "f": 1244
+      },
+      {
+       "t": "tocino…",
+       "i": 1246,
+       "f": 1254
+      },
+      {
+       "t": "y",
+       "i": 1254,
+       "f": 1255
+      },
+      {
+       "t": "carne,",
+       "i": 1255,
+       "f": 1261
+      },
+      {
+       "t": "si",
+       "i": 1261,
+       "f": 1266
+      },
+      {
+       "t": "había",
+       "i": 1266,
+       "f": 1269
+      },
+      {
+       "t": "suerte.",
+       "i": 1269,
+       "f": 1282
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "posca",
+   "tipo": "escena",
+   "inicio": 1290,
+   "duracion": 126,
+   "lineas": [
+    {
+     "id": "posca-0",
+     "archivo": "r02-cerveza/voz/posca-0.wav",
+     "inicio": 1293,
+     "duracion": 120,
+     "texto": "¿Y para beber? Posca: agua mezclada con vino agrio o vinagre.",
+     "palabras": [
+      {
+       "t": "¿Y",
+       "i": 1293,
+       "f": 1297
+      },
+      {
+       "t": "para",
+       "i": 1297,
+       "f": 1302
+      },
+      {
+       "t": "beber?",
+       "i": 1302,
+       "f": 1323
+      },
+      {
+       "t": "Posca:",
+       "i": 1323,
+       "f": 1338
+      },
+      {
+       "t": "agua",
+       "i": 1338,
+       "f": 1351
+      },
+      {
+       "t": "mezclada",
+       "i": 1351,
+       "f": 1366
+      },
+      {
+       "t": "con",
+       "i": 1366,
+       "f": 1373
+      },
+      {
+       "t": "vino",
+       "i": 1373,
+       "f": 1380
+      },
+      {
+       "t": "agrio",
+       "i": 1380,
+       "f": 1390
+      },
+      {
+       "t": "o",
+       "i": 1390,
+       "f": 1392
+      },
+      {
+       "t": "vinagre.",
+       "i": 1392,
+       "f": 1407
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "barata",
+   "tipo": "escena",
+   "inicio": 1416,
+   "duracion": 73,
+   "lineas": [
+    {
+     "id": "barata-0",
+     "archivo": "r02-cerveza/voz/barata-0.wav",
+     "inicio": 1419,
+     "duracion": 67,
+     "texto": "Suena fatal, pero era barata y quitaba la sed.",
+     "palabras": [
+      {
+       "t": "Suena",
+       "i": 1419,
+       "f": 1428
+      },
+      {
+       "t": "fatal,",
+       "i": 1428,
+       "f": 1436
+      },
+      {
+       "t": "pero",
+       "i": 1441,
+       "f": 1444
+      },
+      {
+       "t": "era",
+       "i": 1444,
+       "f": 1449
+      },
+      {
+       "t": "barata",
+       "i": 1449,
+       "f": 1459
+      },
+      {
+       "t": "y",
+       "i": 1459,
+       "f": 1463
+      },
+      {
+       "t": "quitaba",
+       "i": 1463,
+       "f": 1473
+      },
+      {
+       "t": "la",
+       "i": 1473,
+       "f": 1476
+      },
+      {
+       "t": "sed.",
+       "i": 1476,
+       "f": 1481
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "tipo": "cta",
+   "inicio": 1489,
+   "duracion": 207,
+   "lineas": [
+    {
+     "id": "cta-0",
+     "archivo": "r02-cerveza/voz/cta-0.wav",
+     "inicio": 1492,
+     "duracion": 171,
+     "texto": "Así que la próxima vez que pidas una cerveza, acuérdate de Masclo. Sígueme para más historias de cómo vivían.",
+     "palabras": [
+      {
+       "t": "Así",
+       "i": 1492,
+       "f": 1498
+      },
+      {
+       "t": "que",
+       "i": 1498,
+       "f": 1502
+      },
+      {
+       "t": "la",
+       "i": 1502,
+       "f": 1505
+      },
+      {
+       "t": "próxima",
+       "i": 1505,
+       "f": 1512
+      },
+      {
+       "t": "vez",
+       "i": 1512,
+       "f": 1520
+      },
+      {
+       "t": "que",
+       "i": 1520,
+       "f": 1524
+      },
+      {
+       "t": "pidas",
+       "i": 1524,
+       "f": 1532
+      },
+      {
+       "t": "una",
+       "i": 1532,
+       "f": 1537
+      },
+      {
+       "t": "cerveza,",
+       "i": 1537,
+       "f": 1550
+      },
+      {
+       "t": "acuérdate",
+       "i": 1550,
+       "f": 1564
+      },
+      {
+       "t": "de",
+       "i": 1564,
+       "f": 1568
+      },
+      {
+       "t": "Masclo.",
+       "i": 1568,
+       "f": 1591
+      },
+      {
+       "t": "Sígueme",
+       "i": 1591,
+       "f": 1605
+      },
+      {
+       "t": "para",
+       "i": 1605,
+       "f": 1612
+      },
+      {
+       "t": "más",
+       "i": 1612,
+       "f": 1618
+      },
+      {
+       "t": "historias",
+       "i": 1618,
+       "f": 1634
+      },
+      {
+       "t": "de",
+       "i": 1634,
+       "f": 1638
+      },
+      {
+       "t": "cómo",
+       "i": 1638,
+       "f": 1644
+      },
+      {
+       "t": "vivían.",
+       "i": 1644,
+       "f": 1657
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "total": 1696
+}

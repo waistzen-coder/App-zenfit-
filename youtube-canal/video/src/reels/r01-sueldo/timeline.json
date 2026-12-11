@@ -1,0 +1,1167 @@
+{
+ "fps": 30,
+ "reel": "r01-sueldo",
+ "escenas": [
+  {
+   "id": "gancho",
+   "tipo": "gancho",
+   "inicio": 0,
+   "duracion": 136,
+   "lineas": [
+    {
+     "id": "gancho-0",
+     "archivo": "r01-sueldo/voz/gancho-0.wav",
+     "inicio": 3,
+     "duracion": 130,
+     "texto": "Un soldado romano cobraba 225 denarios al año… y le quitaban más de la mitad.",
+     "palabras": [
+      {
+       "t": "Un",
+       "i": 3,
+       "f": 7
+      },
+      {
+       "t": "soldado",
+       "i": 7,
+       "f": 19
+      },
+      {
+       "t": "romano",
+       "i": 19,
+       "f": 30
+      },
+      {
+       "t": "cobraba",
+       "i": 30,
+       "f": 39
+      },
+      {
+       "t": "225",
+       "i": 39,
+       "f": 68
+      },
+      {
+       "t": "denarios",
+       "i": 68,
+       "f": 81
+      },
+      {
+       "t": "al",
+       "i": 81,
+       "f": 88
+      },
+      {
+       "t": "año…",
+       "i": 88,
+       "f": 93
+      },
+      {
+       "t": "y",
+       "i": 93,
+       "f": 96
+      },
+      {
+       "t": "le",
+       "i": 96,
+       "f": 98
+      },
+      {
+       "t": "quitaban",
+       "i": 98,
+       "f": 109
+      },
+      {
+       "t": "más",
+       "i": 109,
+       "f": 115
+      },
+      {
+       "t": "de",
+       "i": 115,
+       "f": 119
+      },
+      {
+       "t": "la",
+       "i": 119,
+       "f": 121
+      },
+      {
+       "t": "mitad.",
+       "i": 121,
+       "f": 125
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nico",
+   "tipo": "escena",
+   "inicio": 136,
+   "duracion": 89,
+   "lineas": [
+    {
+     "id": "nico-0",
+     "archivo": "r01-sueldo/voz/nico-0.wav",
+     "inicio": 139,
+     "duracion": 83,
+     "texto": "Este es Nico, legionario en tiempos del emperador Augusto.",
+     "palabras": [
+      {
+       "t": "Este",
+       "i": 139,
+       "f": 145
+      },
+      {
+       "t": "es",
+       "i": 145,
+       "f": 149
+      },
+      {
+       "t": "Nico,",
+       "i": 149,
+       "f": 155
+      },
+      {
+       "t": "legionario",
+       "i": 159,
+       "f": 173
+      },
+      {
+       "t": "en",
+       "i": 173,
+       "f": 178
+      },
+      {
+       "t": "tiempos",
+       "i": 178,
+       "f": 188
+      },
+      {
+       "t": "del",
+       "i": 188,
+       "f": 191
+      },
+      {
+       "t": "emperador",
+       "i": 191,
+       "f": 204
+      },
+      {
+       "t": "Augusto.",
+       "i": 204,
+       "f": 218
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sueldo",
+   "tipo": "cifra",
+   "inicio": 225,
+   "duracion": 115,
+   "lineas": [
+    {
+     "id": "sueldo-0",
+     "archivo": "r01-sueldo/voz/sueldo-0.wav",
+     "inicio": 228,
+     "duracion": 109,
+     "texto": "Su sueldo: 225 denarios al año, pagados en tres veces.",
+     "palabras": [
+      {
+       "t": "Su",
+       "i": 228,
+       "f": 232
+      },
+      {
+       "t": "sueldo:",
+       "i": 232,
+       "f": 243
+      },
+      {
+       "t": "225",
+       "i": 243,
+       "f": 268
+      },
+      {
+       "t": "denarios",
+       "i": 268,
+       "f": 288
+      },
+      {
+       "t": "al",
+       "i": 288,
+       "f": 294
+      },
+      {
+       "t": "año,",
+       "i": 294,
+       "f": 300
+      },
+      {
+       "t": "pagados",
+       "i": 300,
+       "f": 312
+      },
+      {
+       "t": "en",
+       "i": 312,
+       "f": 316
+      },
+      {
+       "t": "tres",
+       "i": 316,
+       "f": 321
+      },
+      {
+       "t": "veces.",
+       "i": 321,
+       "f": 327
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jornalero",
+   "tipo": "barras",
+   "inicio": 340,
+   "duracion": 138,
+   "lineas": [
+    {
+     "id": "jornalero-0",
+     "archivo": "r01-sueldo/voz/jornalero-0.wav",
+     "inicio": 343,
+     "duracion": 132,
+     "texto": "Un jornalero ganaba más o menos un denario al día. Nico, poco más de la mitad.",
+     "palabras": [
+      {
+       "t": "Un",
+       "i": 343,
+       "f": 347
+      },
+      {
+       "t": "jornalero",
+       "i": 347,
+       "f": 361
+      },
+      {
+       "t": "ganaba",
+       "i": 361,
+       "f": 373
+      },
+      {
+       "t": "más",
+       "i": 373,
+       "f": 379
+      },
+      {
+       "t": "o",
+       "i": 379,
+       "f": 383
+      },
+      {
+       "t": "menos",
+       "i": 383,
+       "f": 389
+      },
+      {
+       "t": "un",
+       "i": 389,
+       "f": 394
+      },
+      {
+       "t": "denario",
+       "i": 394,
+       "f": 405
+      },
+      {
+       "t": "al",
+       "i": 405,
+       "f": 411
+      },
+      {
+       "t": "día.",
+       "i": 411,
+       "f": 418
+      },
+      {
+       "t": "Nico,",
+       "i": 433,
+       "f": 442
+      },
+      {
+       "t": "poco",
+       "i": 442,
+       "f": 449
+      },
+      {
+       "t": "más",
+       "i": 449,
+       "f": 456
+      },
+      {
+       "t": "de",
+       "i": 456,
+       "f": 460
+      },
+      {
+       "t": "la",
+       "i": 460,
+       "f": 462
+      },
+      {
+       "t": "mitad.",
+       "i": 462,
+       "f": 467
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "antes",
+   "tipo": "escena",
+   "inicio": 478,
+   "duracion": 55,
+   "lineas": [
+    {
+     "id": "antes-0",
+     "archivo": "r01-sueldo/voz/antes-0.wav",
+     "inicio": 481,
+     "duracion": 49,
+     "texto": "Y eso, antes de los descuentos.",
+     "palabras": [
+      {
+       "t": "Y",
+       "i": 481,
+       "f": 485
+      },
+      {
+       "t": "eso,",
+       "i": 485,
+       "f": 490
+      },
+      {
+       "t": "antes",
+       "i": 490,
+       "f": 500
+      },
+      {
+       "t": "de",
+       "i": 500,
+       "f": 505
+      },
+      {
+       "t": "los",
+       "i": 505,
+       "f": 508
+      },
+      {
+       "t": "descuentos.",
+       "i": 508,
+       "f": 524
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "papiro",
+   "tipo": "cita",
+   "inicio": 533,
+   "duracion": 128,
+   "lineas": [
+    {
+     "id": "papiro-0",
+     "archivo": "r01-sueldo/voz/papiro-0.wav",
+     "inicio": 536,
+     "duracion": 122,
+     "texto": "En Egipto apareció un papiro del año 81 con las cuentas de dos soldados.",
+     "palabras": [
+      {
+       "t": "En",
+       "i": 536,
+       "f": 540
+      },
+      {
+       "t": "Egipto",
+       "i": 540,
+       "f": 551
+      },
+      {
+       "t": "apareció",
+       "i": 551,
+       "f": 562
+      },
+      {
+       "t": "un",
+       "i": 562,
+       "f": 566
+      },
+      {
+       "t": "papiro",
+       "i": 566,
+       "f": 576
+      },
+      {
+       "t": "del",
+       "i": 576,
+       "f": 582
+      },
+      {
+       "t": "año",
+       "i": 582,
+       "f": 587
+      },
+      {
+       "t": "81",
+       "i": 587,
+       "f": 612
+      },
+      {
+       "t": "con",
+       "i": 612,
+       "f": 618
+      },
+      {
+       "t": "las",
+       "i": 618,
+       "f": 621
+      },
+      {
+       "t": "cuentas",
+       "i": 621,
+       "f": 632
+      },
+      {
+       "t": "de",
+       "i": 632,
+       "f": 635
+      },
+      {
+       "t": "dos",
+       "i": 635,
+       "f": 638
+      },
+      {
+       "t": "soldados.",
+       "i": 638,
+       "f": 650
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lista",
+   "tipo": "lista",
+   "inicio": 661,
+   "duracion": 88,
+   "lineas": [
+    {
+     "id": "lista-0",
+     "archivo": "r01-sueldo/voz/lista-0.wav",
+     "inicio": 664,
+     "duracion": 82,
+     "texto": "Les quitaban el heno, la comida, las botas, la ropa…",
+     "palabras": [
+      {
+       "t": "Les",
+       "i": 664,
+       "f": 668
+      },
+      {
+       "t": "quitaban",
+       "i": 668,
+       "f": 681
+      },
+      {
+       "t": "el",
+       "i": 681,
+       "f": 686
+      },
+      {
+       "t": "heno,",
+       "i": 686,
+       "f": 693
+      },
+      {
+       "t": "la",
+       "i": 693,
+       "f": 694
+      },
+      {
+       "t": "comida,",
+       "i": 694,
+       "f": 704
+      },
+      {
+       "t": "las",
+       "i": 713,
+       "f": 716
+      },
+      {
+       "t": "botas,",
+       "i": 716,
+       "f": 727
+      },
+      {
+       "t": "la",
+       "i": 730,
+       "f": 732
+      },
+      {
+       "t": "ropa…",
+       "i": 732,
+       "f": 739
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saturnales",
+   "tipo": "escena",
+   "inicio": 749,
+   "duracion": 80,
+   "lineas": [
+    {
+     "id": "saturnales-0",
+     "archivo": "r01-sueldo/voz/saturnales-0.wav",
+     "inicio": 752,
+     "duracion": 74,
+     "texto": "¡Y hasta una cuota para la fiesta de las Saturnales!",
+     "palabras": [
+      {
+       "t": "¡Y",
+       "i": 752,
+       "f": 755
+      },
+      {
+       "t": "hasta",
+       "i": 755,
+       "f": 760
+      },
+      {
+       "t": "una",
+       "i": 760,
+       "f": 765
+      },
+      {
+       "t": "cuota",
+       "i": 765,
+       "f": 776
+      },
+      {
+       "t": "para",
+       "i": 776,
+       "f": 781
+      },
+      {
+       "t": "la",
+       "i": 781,
+       "f": 785
+      },
+      {
+       "t": "fiesta",
+       "i": 785,
+       "f": 795
+      },
+      {
+       "t": "de",
+       "i": 795,
+       "f": 799
+      },
+      {
+       "t": "las",
+       "i": 799,
+       "f": 801
+      },
+      {
+       "t": "Saturnales!",
+       "i": 801,
+       "f": 816
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mitad",
+   "tipo": "monedas",
+   "inicio": 829,
+   "duracion": 66,
+   "lineas": [
+    {
+     "id": "mitad-0",
+     "archivo": "r01-sueldo/voz/mitad-0.wav",
+     "inicio": 832,
+     "duracion": 60,
+     "texto": "En algunos pagos se les iba más de la mitad.",
+     "palabras": [
+      {
+       "t": "En",
+       "i": 832,
+       "f": 836
+      },
+      {
+       "t": "algunos",
+       "i": 836,
+       "f": 843
+      },
+      {
+       "t": "pagos",
+       "i": 843,
+       "f": 857
+      },
+      {
+       "t": "se",
+       "i": 857,
+       "f": 860
+      },
+      {
+       "t": "les",
+       "i": 860,
+       "f": 865
+      },
+      {
+       "t": "iba",
+       "i": 865,
+       "f": 869
+      },
+      {
+       "t": "más",
+       "i": 869,
+       "f": 875
+      },
+      {
+       "t": "de",
+       "i": 875,
+       "f": 878
+      },
+      {
+       "t": "la",
+       "i": 878,
+       "f": 880
+      },
+      {
+       "t": "mitad.",
+       "i": 880,
+       "f": 884
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tacito",
+   "tipo": "cita",
+   "inicio": 895,
+   "duracion": 177,
+   "lineas": [
+    {
+     "id": "tacito-0",
+     "archivo": "r01-sueldo/voz/tacito-0.wav",
+     "inicio": 898,
+     "duracion": 165,
+     "texto": "Un legionario amotinado lo resumió así: «Diez ases al día. Eso valen nuestro cuerpo y nuestra alma.»",
+     "palabras": [
+      {
+       "t": "Un",
+       "i": 898,
+       "f": 904
+      },
+      {
+       "t": "legionario",
+       "i": 904,
+       "f": 918
+      },
+      {
+       "t": "amotinado",
+       "i": 918,
+       "f": 934
+      },
+      {
+       "t": "lo",
+       "i": 934,
+       "f": 937
+      },
+      {
+       "t": "resumió",
+       "i": 937,
+       "f": 949
+      },
+      {
+       "t": "así:",
+       "i": 949,
+       "f": 955
+      },
+      {
+       "t": "«Diez",
+       "i": 968,
+       "f": 971
+      },
+      {
+       "t": "ases",
+       "i": 971,
+       "f": 978
+      },
+      {
+       "t": "al",
+       "i": 978,
+       "f": 982
+      },
+      {
+       "t": "día.",
+       "i": 982,
+       "f": 988
+      },
+      {
+       "t": "Eso",
+       "i": 1000,
+       "f": 1009
+      },
+      {
+       "t": "valen",
+       "i": 1009,
+       "f": 1020
+      },
+      {
+       "t": "nuestro",
+       "i": 1020,
+       "f": 1024
+      },
+      {
+       "t": "cuerpo",
+       "i": 1024,
+       "f": 1035
+      },
+      {
+       "t": "y",
+       "i": 1035,
+       "f": 1041
+      },
+      {
+       "t": "nuestra",
+       "i": 1041,
+       "f": 1049
+      },
+      {
+       "t": "alma.»",
+       "i": 1049,
+       "f": 1056
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cuenta",
+   "tipo": "cifra",
+   "inicio": 1072,
+   "duracion": 136,
+   "lineas": [
+    {
+     "id": "cuenta-0",
+     "archivo": "r01-sueldo/voz/cuenta-0.wav",
+     "inicio": 1075,
+     "duracion": 130,
+     "texto": "Y la cuenta sale clavada: 10 ases al día son justo 225 denarios al año.",
+     "palabras": [
+      {
+       "t": "Y",
+       "i": 1075,
+       "f": 1078
+      },
+      {
+       "t": "la",
+       "i": 1078,
+       "f": 1081
+      },
+      {
+       "t": "cuenta",
+       "i": 1081,
+       "f": 1085
+      },
+      {
+       "t": "sale",
+       "i": 1085,
+       "f": 1093
+      },
+      {
+       "t": "clavada:",
+       "i": 1093,
+       "f": 1108
+      },
+      {
+       "t": "10",
+       "i": 1116,
+       "f": 1120
+      },
+      {
+       "t": "ases",
+       "i": 1120,
+       "f": 1127
+      },
+      {
+       "t": "al",
+       "i": 1127,
+       "f": 1129
+      },
+      {
+       "t": "día",
+       "i": 1129,
+       "f": 1133
+      },
+      {
+       "t": "son",
+       "i": 1133,
+       "f": 1138
+      },
+      {
+       "t": "justo",
+       "i": 1138,
+       "f": 1145
+      },
+      {
+       "t": "225",
+       "i": 1145,
+       "f": 1175
+      },
+      {
+       "t": "denarios",
+       "i": 1175,
+       "f": 1188
+      },
+      {
+       "t": "al",
+       "i": 1188,
+       "f": 1193
+      },
+      {
+       "t": "año.",
+       "i": 1193,
+       "f": 1199
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "porque",
+   "tipo": "escena",
+   "inicio": 1208,
+   "duracion": 48,
+   "lineas": [
+    {
+     "id": "porque-0",
+     "archivo": "r01-sueldo/voz/porque-0.wav",
+     "inicio": 1211,
+     "duracion": 42,
+     "texto": "Entonces… ¿por qué se alistaban?",
+     "palabras": [
+      {
+       "t": "Entonces…",
+       "i": 1211,
+       "f": 1221
+      },
+      {
+       "t": "¿por",
+       "i": 1226,
+       "f": 1228
+      },
+      {
+       "t": "qué",
+       "i": 1228,
+       "f": 1232
+      },
+      {
+       "t": "se",
+       "i": 1232,
+       "f": 1235
+      },
+      {
+       "t": "alistaban?",
+       "i": 1235,
+       "f": 1246
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "premio",
+   "tipo": "cifra",
+   "inicio": 1256,
+   "duracion": 167,
+   "lineas": [
+    {
+     "id": "premio-0",
+     "archivo": "r01-sueldo/voz/premio-0.wav",
+     "inicio": 1259,
+     "duracion": 161,
+     "texto": "Por el premio final: al licenciarse, tres mil denarios. Más de trece años de sueldo de golpe.",
+     "palabras": [
+      {
+       "t": "Por",
+       "i": 1259,
+       "f": 1263
+      },
+      {
+       "t": "el",
+       "i": 1263,
+       "f": 1265
+      },
+      {
+       "t": "premio",
+       "i": 1265,
+       "f": 1274
+      },
+      {
+       "t": "final:",
+       "i": 1274,
+       "f": 1284
+      },
+      {
+       "t": "al",
+       "i": 1284,
+       "f": 1300
+      },
+      {
+       "t": "licenciarse,",
+       "i": 1300,
+       "f": 1317
+      },
+      {
+       "t": "tres",
+       "i": 1317,
+       "f": 1327
+      },
+      {
+       "t": "mil",
+       "i": 1327,
+       "f": 1334
+      },
+      {
+       "t": "denarios.",
+       "i": 1334,
+       "f": 1346
+      },
+      {
+       "t": "Más",
+       "i": 1361,
+       "f": 1371
+      },
+      {
+       "t": "de",
+       "i": 1371,
+       "f": 1376
+      },
+      {
+       "t": "trece",
+       "i": 1376,
+       "f": 1383
+      },
+      {
+       "t": "años",
+       "i": 1383,
+       "f": 1391
+      },
+      {
+       "t": "de",
+       "i": 1391,
+       "f": 1395
+      },
+      {
+       "t": "sueldo",
+       "i": 1395,
+       "f": 1404
+      },
+      {
+       "t": "de",
+       "i": 1404,
+       "f": 1407
+      },
+      {
+       "t": "golpe.",
+       "i": 1407,
+       "f": 1413
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "veinte",
+   "tipo": "escena",
+   "inicio": 1423,
+   "duracion": 133,
+   "lineas": [
+    {
+     "id": "veinte-0",
+     "archivo": "r01-sueldo/voz/veinte-0.wav",
+     "inicio": 1426,
+     "duracion": 127,
+     "texto": "Eso sí: primero tenía que aguantar veinte años de servicio. Y muchos no llegaban.",
+     "palabras": [
+      {
+       "t": "Eso",
+       "i": 1426,
+       "f": 1432
+      },
+      {
+       "t": "sí:",
+       "i": 1432,
+       "f": 1437
+      },
+      {
+       "t": "primero",
+       "i": 1442,
+       "f": 1448
+      },
+      {
+       "t": "tenía",
+       "i": 1448,
+       "f": 1456
+      },
+      {
+       "t": "que",
+       "i": 1456,
+       "f": 1460
+      },
+      {
+       "t": "aguantar",
+       "i": 1460,
+       "f": 1471
+      },
+      {
+       "t": "veinte",
+       "i": 1471,
+       "f": 1476
+      },
+      {
+       "t": "años",
+       "i": 1476,
+       "f": 1484
+      },
+      {
+       "t": "de",
+       "i": 1484,
+       "f": 1489
+      },
+      {
+       "t": "servicio.",
+       "i": 1489,
+       "f": 1499
+      },
+      {
+       "t": "Y",
+       "i": 1499,
+       "f": 1519
+      },
+      {
+       "t": "muchos",
+       "i": 1519,
+       "f": 1527
+      },
+      {
+       "t": "no",
+       "i": 1527,
+       "f": 1535
+      },
+      {
+       "t": "llegaban.",
+       "i": 1535,
+       "f": 1546
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "tipo": "cta",
+   "inicio": 1556,
+   "duracion": 149,
+   "lineas": [
+    {
+     "id": "cta-0",
+     "archivo": "r01-sueldo/voz/cta-0.wav",
+     "inicio": 1559,
+     "duracion": 113,
+     "texto": "¿Tú te habrías alistado? Sígueme, que en el próximo te cuento qué comían.",
+     "palabras": [
+      {
+       "t": "¿Tú",
+       "i": 1559,
+       "f": 1562
+      },
+      {
+       "t": "te",
+       "i": 1562,
+       "f": 1566
+      },
+      {
+       "t": "habrías",
+       "i": 1566,
+       "f": 1575
+      },
+      {
+       "t": "alistado?",
+       "i": 1575,
+       "f": 1591
+      },
+      {
+       "t": "Sígueme,",
+       "i": 1605,
+       "f": 1617
+      },
+      {
+       "t": "que",
+       "i": 1617,
+       "f": 1622
+      },
+      {
+       "t": "en",
+       "i": 1622,
+       "f": 1624
+      },
+      {
+       "t": "el",
+       "i": 1624,
+       "f": 1626
+      },
+      {
+       "t": "próximo",
+       "i": 1626,
+       "f": 1633
+      },
+      {
+       "t": "te",
+       "i": 1633,
+       "f": 1641
+      },
+      {
+       "t": "cuento",
+       "i": 1641,
+       "f": 1650
+      },
+      {
+       "t": "qué",
+       "i": 1650,
+       "f": 1655
+      },
+      {
+       "t": "comían.",
+       "i": 1655,
+       "f": 1665
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "total": 1705
+}

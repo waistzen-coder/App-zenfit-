@@ -1,0 +1,183 @@
+{
+  "id": "r03-guardia",
+  "titulo": "Lo que le pasaba a un soldado romano que se dormía de guardia",
+  "serie": "Roma por dentro · 3",
+  "voz": { "modelo": "es_ES-davefx-medium", "velocidad": 0.97 },
+  "fuentes": [
+    "Polibio VI, 35-37: rondas nocturnas, testigos, juicio ante los tribunos y fustuarium; el que sobrevive no puede volver a su patria ni su familia lo acoge",
+    "Polibio VI, 38: diezmado de las unidades que huyen; a los demás, cebada en vez de trigo y acampar fuera de la empalizada",
+    "Diccionario de la RAE: diezmar, del latín decimare"
+  ],
+  "escenas": [
+    {
+      "id": "gancho",
+      "tipo": "gancho",
+      "fondo": "noche",
+      "titular": ["SI TE DORMÍAS", "DE GUARDIA", "EN ROMA…"],
+      "resaltar": ["DORMÍAS"],
+      "actor": { "pose": "apoyado", "expresion": "dormido", "equipo": ["tunica", "casco", "lanza"],
+        "cambios": [ { "en": "compañeros", "pose": "sorpresa", "expresion": "asustado" } ] },
+      "lineas": [
+        { "texto": "Si un soldado romano se dormía haciendo guardia… sus propios compañeros lo mataban a palos." }
+      ]
+    },
+    {
+      "id": "polibio",
+      "tipo": "escena",
+      "fondo": "noche",
+      "actores": [
+        { "id": "nico", "x": 0.5, "pose": "apoyado", "expresion": "dormido", "equipo": ["tunica", "casco", "lanza"] }
+      ],
+      "textos": [
+        { "texto": "Polibio · historiador griego", "en": "Polibio", "x": 0.5, "y": 0.18, "estilo": "etiqueta" },
+        { "texto": "FUSTUARIUM", "en": "fustuarium", "x": 0.5, "y": 0.26, "estilo": "sello", "color": "rojo" }
+      ],
+      "lineas": [ { "texto": "Lo cuenta el historiador griego Polibio. Y tenía hasta nombre: fustuarium." } ]
+    },
+    {
+      "id": "rondas",
+      "tipo": "escena",
+      "fondo": "noche",
+      "actores": [
+        { "id": "inspector", "x": 0.32, "pose": "antorcha", "expresion": "serio", "equipo": ["tunica_azul", "casco_penacho", "antorcha"], "andar": true }
+      ],
+      "props": [
+        { "tipo": "antorcha_pared", "x": 0.85, "y": 0.5, "escala": 1.2 }
+      ],
+      "textos": [
+        { "texto": "RONDA NOCTURNA", "en": "rondas", "x": 0.5, "y": 0.22, "estilo": "grande" }
+      ],
+      "lineas": [ { "texto": "Por la noche, unos inspectores hacían rondas por los puestos de guardia." } ]
+    },
+    {
+      "id": "pillado",
+      "tipo": "escena",
+      "fondo": "noche",
+      "actores": [
+        { "id": "nico", "x": 0.7, "mirar": "izq", "pose": "apoyado", "expresion": "dormido", "equipo": ["tunica", "casco", "lanza"] },
+        { "id": "inspector", "x": 0.3, "pose": "senalar", "expresion": "enfadado", "equipo": ["tunica_azul", "casco_penacho", "antorcha"] },
+        { "id": "testigo1", "x": 0.1, "escala": 1.1, "pose": "quieto", "expresion": "sorpresa", "equipo": ["tunica_azul"], "entra": "testigos" },
+        { "id": "testigo2", "x": 0.2, "escala": 1.0, "pose": "quieto", "expresion": "sorpresa", "equipo": ["tunica_azul"], "entra": { "palabra": "testigos", "retraso": 6 } }
+      ],
+      "textos": [
+        { "texto": "¡TESTIGOS!", "en": "testigos", "x": 0.3, "y": 0.22, "estilo": "sello", "color": "rojo" }
+      ],
+      "lineas": [ { "texto": "Si encontraban a un guardia dormido, llamaban a testigos y se iban." } ]
+    },
+    {
+      "id": "juicio",
+      "tipo": "escena",
+      "fondo": "campamento",
+      "actores": [
+        { "id": "nico", "x": 0.25, "pose": "triste", "expresion": "asustado", "equipo": ["tunica"] },
+        { "id": "tribuno1", "x": 0.6, "mirar": "izq", "pose": "brazos_cruzados", "expresion": "serio", "equipo": ["tunica_blanca", "casco_centurion"] },
+        { "id": "tribuno2", "x": 0.82, "mirar": "izq", "pose": "pensar", "expresion": "serio", "equipo": ["tunica_blanca", "casco_centurion"] }
+      ],
+      "textos": [
+        { "texto": "JUICIO", "en": "juzgaba", "x": 0.5, "y": 0.22, "estilo": "sello", "color": "tinta" }
+      ],
+      "lineas": [ { "texto": "Al día siguiente se le juzgaba ante un tribunal de oficiales." } ]
+    },
+    {
+      "id": "senal",
+      "tipo": "escena",
+      "fondo": "campamento",
+      "actores": [
+        { "id": "nico", "x": 0.3, "pose": "triste", "expresion": "asustado", "equipo": ["tunica"] },
+        { "id": "tribuno1", "x": 0.62, "mirar": "izq", "pose": "tocar_palo", "expresion": "serio", "equipo": ["tunica_blanca", "casco_centurion", "vara"] }
+      ],
+      "textos": [
+        { "texto": "LA SEÑAL", "en": "señal", "x": 0.5, "y": 0.22, "estilo": "sello", "color": "rojo" }
+      ],
+      "lineas": [ { "texto": "Si era culpable, el tribuno lo tocaba con un palo… y esa era la señal." } ]
+    },
+    {
+      "id": "palos",
+      "tipo": "escena",
+      "fondo": "campamento",
+      "efecto": "pelea",
+      "actores": [],
+      "textos": [
+        { "texto": "TODO EL CAMPAMENTO", "en": "campamento", "x": 0.5, "y": 0.2, "estilo": "grande" }
+      ],
+      "lineas": [ { "texto": "Todo el campamento caía sobre él con palos y piedras." } ]
+    },
+    {
+      "id": "exilio",
+      "tipo": "escena",
+      "fondo": "papel",
+      "actores": [
+        { "id": "nico", "x": 0.35, "pose": "triste", "expresion": "triste", "equipo": ["tunica", "vendas"] }
+      ],
+      "props": [
+        { "tipo": "casa", "x": 0.75, "y": 0.5, "escala": 1.8, "en": "familia", "anim": "cerrar" }
+      ],
+      "textos": [
+        { "texto": "Sin volver a casa", "en": "tierra", "x": 0.5, "y": 0.22, "estilo": "etiqueta", "color": "rojo" }
+      ],
+      "lineas": [ { "texto": "Y si sobrevivía, tampoco se salvaba: no podía volver a su tierra, y ni su familia se atrevía a acogerlo." } ]
+    },
+    {
+      "id": "peor",
+      "tipo": "escena",
+      "fondo": "noche",
+      "actores": [
+        { "id": "nico", "x": 0.5, "pose": "sorpresa", "expresion": "asustado", "equipo": ["tunica", "casco"] }
+      ],
+      "textos": [
+        { "texto": "…AÚN PEOR", "en": "peor", "x": 0.5, "y": 0.24, "estilo": "sello", "color": "rojo" }
+      ],
+      "lineas": [ { "texto": "Pero había algo aún peor." } ]
+    },
+    {
+      "id": "diez",
+      "tipo": "escena",
+      "fondo": "campamento",
+      "efecto": "fila_diez",
+      "efecto_en": "uno",
+      "actores": [],
+      "textos": [
+        { "texto": "1 DE CADA 10", "en": "uno", "x": 0.5, "y": 0.22, "estilo": "sello", "color": "rojo" },
+        { "texto": "Echado a suertes", "en": "suertes", "x": 0.5, "y": 0.29, "estilo": "etiqueta" }
+      ],
+      "lineas": [ { "texto": "Si una unidad entera huía en batalla, la diezmaban: echaban a suertes, y uno de cada diez moría igual, a palos." } ]
+    },
+    {
+      "id": "cebada",
+      "tipo": "lista",
+      "titulo": "Y los otros nueve…",
+      "marca": "menos",
+      "items": [
+        { "icono": "cebada", "texto": "Cebada en vez de trigo", "en": "cebada" },
+        { "icono": "tienda", "texto": "Dormir fuera del campamento", "en": "dormían" }
+      ],
+      "lineas": [ { "texto": "Los demás comían cebada en vez de trigo y dormían fuera del campamento." } ]
+    },
+    {
+      "id": "diezmar",
+      "tipo": "escena",
+      "fondo": "papel",
+      "actores": [
+        { "id": "nico", "x": 0.5, "pose": "senalar_arriba", "expresion": "sorpresa", "equipo": ["tunica", "casco"] }
+      ],
+      "textos": [
+        { "texto": "DIEZMAR", "en": "diezmar", "x": 0.5, "y": 0.21, "estilo": "sello", "color": "rojo" },
+        { "texto": "del latín decimare: «sacar uno de cada diez»", "en": "diezmar", "x": 0.5, "y": 0.29, "estilo": "etiqueta", "retraso": 10 }
+      ],
+      "lineas": [ { "texto": "De ahí viene nuestra palabra «diezmar»." } ],
+      "pausa_final": 0.3
+    },
+    {
+      "id": "cta",
+      "tipo": "cta",
+      "pregunta": "¿HABRÍAS AGUANTADO DESPIERTO?",
+      "boton": "SÍGUEME",
+      "en_boton": "Sígueme",
+      "siguiente": "Más historias de Roma",
+      "en_siguiente": "Roma",
+      "actor": { "pose": "saludar", "expresion": "feliz", "equipo": ["tunica", "casco", "lanza"] },
+      "lineas": [ { "texto": "¿Tú habrías aguantado despierto? Sígueme para más historias de Roma." } ],
+      "pausa_final": 1.0
+    }
+  ]
+}

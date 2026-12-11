@@ -1,0 +1,263 @@
+"""Genera la voz en off de un reel y su línea de tiempo.
+
+Uso (desde youtube-canal/video):
+    python herramientas/voz.py r01-sueldo          # un reel
+    python herramientas/voz.py todos               # todos los de src/reels
+
+Lee   src/reels/<reel>/guion.json
+Crea  public/<reel>/voz/<escena>-<n>.wav     una pista por frase
+      src/reels/<reel>/timeline.json         fotogramas de cada escena, frase y palabra
+      out/<reel>.srt                         subtítulos (por si la plataforma los pide)
+
+Si existe grabaciones/<reel>/<escena>-<n>.wav (tu propia voz, o una de ElevenLabs),
+se usa esa grabación en vez de la voz sintética. Solo se vuelve a sintetizar
+una frase cuando cambia su texto.
+"""
+
+import hashlib
+import json
+import math
+import os
+import re
+import subprocess
+import sys
+import unicodedata
+import urllib.request
+import wave
+from pathlib import Path
+
+import numpy as np
+
+RAIZ = Path(__file__).resolve().parent.parent
+FPS = 30
+# Ritmo por defecto (fotogramas). Un guion puede cambiarlo con "ritmo".
+RITMO = {"entrada": 3, "entre_frases": 5, "salida": 3}
+VOCES_HF = "https://huggingface.co/rhasspy/piper-voices/resolve/main"
+
+
+def ruta_modelo(nombre: str) -> Path:
+    carpeta = RAIZ / "herramientas" / "modelos"
+    carpeta.mkdir(parents=True, exist_ok=True)
+    onnx = carpeta / f"{nombre}.onnx"
+    if not onnx.exists():
+        idioma, region_voz, calidad = nombre.split("-")[0], nombre.split("-")[1], nombre.split("-")[2]
+        familia = idioma.split("_")[0]
+        base = f"{VOCES_HF}/{familia}/{idioma}/{region_voz}/{calidad}/{nombre}"
+        for ext in (".onnx", ".onnx.json"):
+            print(f"  descargando {nombre}{ext}")
+            urllib.request.urlretrieve(base + ext, carpeta / f"{nombre}{ext}")
+    return onnx
+
+
+def sintetizar(voz, texto: str, velocidad: float, destino: Path):
+    from piper import SynthesisConfig
+
+    crudo = destino.with_suffix(".raw.wav")
+    with wave.open(str(crudo), "wb") as w:
+        voz.synthesize_wav(texto, w, syn_config=SynthesisConfig(length_scale=velocidad))
+    masterizar(crudo, destino)
+    crudo.unlink()
+
+
+def masterizar(origen: Path, destino: Path):
+    """Quita silencios de los extremos, da cuerpo a la voz y la deja a -16 LUFS."""
+    filtro = ",".join([
+        "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05",
+        "areverse",
+        "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.08",
+        "areverse",
+        "highpass=f=70",
+        "equalizer=f=180:t=q:w=1:g=2",
+        "equalizer=f=3500:t=q:w=1.2:g=2.5",
+        "acompressor=threshold=-20dB:ratio=3:attack=5:release=80",
+        "loudnorm=I=-16:TP=-1.5:LRA=7",
+    ])
+    subprocess.run(
+        ["ffmpeg", "-v", "error", "-y", "-i", str(origen), "-af", filtro,
+         "-ar", "48000", "-ac", "1", str(destino)],
+        check=True,
+    )
+
+
+def duracion(ruta: Path) -> float:
+    with wave.open(str(ruta)) as w:
+        return w.getnframes() / w.getframerate()
+
+
+def cargar_16k(ruta: Path) -> np.ndarray:
+    crudo = subprocess.run(
+        ["ffmpeg", "-v", "quiet", "-i", str(ruta), "-f", "f32le", "-ac", "1", "-ar", "16000", "-"],
+        capture_output=True, check=True,
+    ).stdout
+    return np.frombuffer(crudo, np.float32)
+
+
+def normalizar(p: str) -> str:
+    p = unicodedata.normalize("NFD", p.lower())
+    return re.sub(r"[^a-z0-9ñ]", "", "".join(c for c in p if unicodedata.category(c) != "Mn"))
+
+
+def tiempos_palabras(whisper, ruta: Path, texto: str, dur: float):
+    """Asigna a cada palabra del texto su inicio y fin (segundos).
+
+    Alinea el texto del guion con lo que oye Whisper: las palabras que
+    coinciden se quedan con su tiempo exacto y las demás (números escritos
+    con cifras, siglas...) se reparten entre sus vecinas por número de letras.
+    Devuelve (palabras, porcentaje de palabras con tiempo exacto).
+    """
+    from difflib import SequenceMatcher
+
+    tokens = texto.split()
+    segmentos, _ = whisper.transcribe(cargar_16k(ruta), language="es", word_timestamps=True)
+    oidas = [w for s in segmentos for w in s.words if normalizar(w.word)]
+    norm_t = [normalizar(t) for t in tokens]
+    norm_o = [normalizar(w.word) for w in oidas]
+    tiempos = [None] * len(tokens)
+    for a, b, n in SequenceMatcher(None, norm_t, norm_o, autojunk=False).get_matching_blocks():
+        for k in range(n):
+            if norm_t[a + k]:
+                tiempos[a + k] = (oidas[b + k].start, oidas[b + k].end)
+    exactas = sum(1 for t, n in zip(tiempos, norm_t) if t and n)
+    total = max(1, sum(1 for n in norm_t if n))
+    ini_hablado = oidas[0].start if oidas else 0.0
+    fin_hablado = oidas[-1].end if oidas else dur
+    # Rellena los huecos repartiendo el tramo entre la palabra anterior y la siguiente.
+    i = 0
+    while i < len(tokens):
+        if tiempos[i] is not None:
+            i += 1
+            continue
+        j = i
+        while j < len(tokens) and tiempos[j] is None:
+            j += 1
+        desde = tiempos[i - 1][1] if i > 0 else ini_hablado
+        hasta = tiempos[j][0] if j < len(tokens) else fin_hablado
+        hasta = max(hasta, desde)
+        pesos = [max(1, len(norm_t[k])) if norm_t[k] else 0 for k in range(i, j)]
+        suma, acum = max(1, sum(pesos)), 0
+        for k, p in zip(range(i, j), pesos):
+            a = desde + (hasta - desde) * acum / suma
+            acum += p
+            tiempos[k] = (a, desde + (hasta - desde) * acum / suma)
+        i = j
+    return [(t, a, b) for t, (a, b) in zip(tokens, tiempos)], round(100 * exactas / total)
+
+
+def srt_tiempo(seg: float) -> str:
+    ms = int(round(seg * 1000))
+    return f"{ms // 3600000:02}:{ms // 60000 % 60:02}:{ms // 1000 % 60:02},{ms % 1000:03}"
+
+
+def escribir_srt(timeline, destino: Path):
+    bloques = []
+    for esc in timeline["escenas"]:
+        for lin in esc["lineas"]:
+            trozo = []
+            for pal in lin["palabras"]:
+                trozo.append(pal)
+                texto = " ".join(p["t"] for p in trozo)
+                corta = pal["t"][-1:] in ".?!…:" or len(texto) > 70
+                if corta or pal is lin["palabras"][-1]:
+                    bloques.append([trozo[0]["i"] / FPS, (trozo[-1]["f"] + 4) / FPS, texto])
+                    trozo = []
+    for actual, siguiente in zip(bloques, bloques[1:]):
+        actual[1] = min(actual[1], siguiente[0])
+    with open(destino, "w", encoding="utf-8") as f:
+        for n, (a, b, t) in enumerate(bloques, 1):
+            f.write(f"{n}\n{srt_tiempo(a)} --> {srt_tiempo(b)}\n{t}\n\n")
+
+
+def procesar(reel, voz_cache, whisper):
+    from piper import PiperVoice
+
+    carpeta = RAIZ / "src" / "reels" / reel
+    guion = json.loads((carpeta / "guion.json").read_text(encoding="utf-8"))
+    ritmo = {**RITMO, **guion.get("ritmo", {})}
+    dir_voz = RAIZ / "public" / reel / "voz"
+    dir_voz.mkdir(parents=True, exist_ok=True)
+    dir_grab = RAIZ / "grabaciones" / reel
+    cache_ruta = dir_voz / "cache.json"
+    cache = json.loads(cache_ruta.read_text()) if cache_ruta.exists() else {}
+
+    modelo = guion["voz"]["modelo"]
+    velocidad = guion["voz"].get("velocidad", 1.0)
+    if modelo not in voz_cache:
+        voz_cache[modelo] = PiperVoice.load(str(ruta_modelo(modelo)))
+    voz = voz_cache[modelo]
+
+    cursor = 0
+    timeline = {"fps": FPS, "reel": reel, "escenas": []}
+    dudosas = []
+    for esc in guion["escenas"]:
+        inicio_esc = cursor
+        cursor += ritmo["entrada"]
+        lineas = []
+        for n, lin in enumerate(esc["lineas"]):
+            ident = f"{esc['id']}-{n}"
+            wav = dir_voz / f"{ident}.wav"
+            grabada = dir_grab / f"{ident}.wav"
+            dicho = lin.get("voz") or lin["texto"]
+            if grabada.exists():
+                firma = "grabacion:" + hashlib.md5(grabada.read_bytes()).hexdigest()
+                if cache.get(ident, {}).get("firma") != firma or not wav.exists():
+                    masterizar(grabada, wav)
+            else:
+                firma = hashlib.md5(f"{modelo}|{velocidad}|{dicho}".encode()).hexdigest()
+                if cache.get(ident, {}).get("firma") != firma or not wav.exists():
+                    print(f"  voz {reel}/{ident}")
+                    sintetizar(voz, dicho, velocidad, wav)
+            d = duracion(wav)
+            previo = cache.get(ident, {})
+            if previo.get("firma") == firma and previo.get("texto") == lin["texto"] and "exactas" in previo:
+                palabras, exactas = previo["palabras"], previo["exactas"]
+            else:
+                palabras, exactas = tiempos_palabras(whisper, wav, lin["texto"], d)
+                cache[ident] = {"firma": firma, "texto": lin["texto"], "palabras": palabras, "exactas": exactas}
+            if exactas < 80:
+                dudosas.append(f"{ident} ({exactas} %)")
+            frames = math.ceil(d * FPS)
+            lineas.append({
+                "id": ident,
+                "archivo": f"{reel}/voz/{ident}.wav",
+                "inicio": cursor,
+                "duracion": frames,
+                "texto": lin["texto"],
+                "palabras": [
+                    {"t": t, "i": cursor + int(a * FPS), "f": cursor + max(int(a * FPS) + 1, int(b * FPS))}
+                    for t, a, b in palabras
+                ],
+            })
+            cursor += frames + ritmo["entre_frases"]
+        cursor += -ritmo["entre_frases"] + ritmo["salida"] + round(esc.get("pausa_final", 0) * FPS)
+        timeline["escenas"].append({
+            "id": esc["id"], "tipo": esc["tipo"], "inicio": inicio_esc,
+            "duracion": cursor - inicio_esc, "lineas": lineas,
+        })
+    timeline["total"] = cursor
+
+    cache_ruta.write_text(json.dumps(cache, ensure_ascii=False))
+    (carpeta / "timeline.json").write_text(json.dumps(timeline, ensure_ascii=False, indent=1), encoding="utf-8")
+    (RAIZ / "out").mkdir(exist_ok=True)
+    escribir_srt(timeline, RAIZ / "out" / f"{reel}.srt")
+    seg = cursor / FPS
+    aviso = "  <- TikTok solo paga vídeos de más de 1 minuto" if seg < 61 else ""
+    print(f"{reel}: {len(timeline['escenas'])} escenas, {cursor} fotogramas = {seg:.1f} s{aviso}")
+    if dudosas:
+        print("  Sincronía aproximada en:", ", ".join(dudosas))
+
+
+def main():
+    if len(sys.argv) < 2:
+        sys.exit("Uso: python herramientas/voz.py <reel>|todos")
+    from faster_whisper import WhisperModel
+
+    reels = sorted(p.name for p in (RAIZ / "src" / "reels").iterdir() if (p / "guion.json").exists())
+    elegidos = reels if sys.argv[1] == "todos" else sys.argv[1:]
+    whisper = WhisperModel("small", device="cpu", compute_type="int8")
+    voces = {}
+    for reel in elegidos:
+        procesar(reel, voces, whisper)
+
+
+if __name__ == "__main__":
+    main()

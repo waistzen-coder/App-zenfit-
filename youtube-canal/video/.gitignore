@@ -1,0 +1,9 @@
+node_modules/
+out/
+# Audio generado: se vuelve a crear con herramientas/voz.py y herramientas/musica.py
+public/r*/voz/
+public/musica/
+public/sfx/
+.venv/
+herramientas/modelos/
+grabaciones/**/*.wav
