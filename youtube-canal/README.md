@@ -22,11 +22,11 @@ Todo lo necesario para producir los reels del canal desde código, sin derechos 
 ```bash
 cd youtube-canal/video
 npm install
-python3 -m venv .venv && .venv/bin/pip install -r herramientas/requirements.txt
+uv venv --python 3.12 .venv && uv pip install --python .venv/bin/python -r herramientas/requirements.txt
 .venv/bin/python herramientas/musica.py
 ```
 
-Hace falta `ffmpeg`. Los modelos de voz y de Whisper se descargan solos la primera vez. Si la descarga de Whisper falla, usa `HF_HUB_DISABLE_XET=1`.
+Hace falta `ffmpeg` y Python 3.12 (la versión con la que está probado). Los modelos de voz y de Whisper se descargan solos la primera vez.
 
 ## Hacer un reel nuevo
 

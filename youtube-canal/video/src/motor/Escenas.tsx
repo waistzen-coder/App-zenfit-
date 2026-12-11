@@ -31,7 +31,7 @@ export const Gancho: React.FC = () => {
     <AbsoluteFill>
       <Fondo tipo={def.fondo} />
       <Actor def={{ ...(def.actor as ActorDef), x: 0.5, escala: 1.35 }} />
-      <div style={{ ...capa, width: ANCHO, top: 240, display: "flex", flexDirection: "column", alignItems: "center",
+      <div style={{ ...capa, width: ANCHO, top: 275, display: "flex", flexDirection: "column", alignItems: "center",
         transform: `scale(${interpolate(f, [0, 6], [1.12, 1], clamp) * latido})` }}>
         {lineas.map((l, k) => (
           <div key={k} style={{ fontFamily: FUENTE_TITULO, fontSize: l.length > 13 ? 104 : 124, lineHeight: 1.02,

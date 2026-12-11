@@ -283,6 +283,8 @@ def procesar(reel, voz_cache, whisper):
 def main():
     if len(sys.argv) < 2:
         sys.exit("Uso: python herramientas/voz.py <reel>|todos")
+    # El almacenamiento "xet" de Hugging Face puede estar bloqueado por la red: descarga normal.
+    os.environ.setdefault("HF_HUB_DISABLE_XET", "1")
     from faster_whisper import WhisperModel
 
     reels = sorted(p.name for p in (RAIZ / "src" / "reels").iterdir() if (p / "guion.json").exists())
