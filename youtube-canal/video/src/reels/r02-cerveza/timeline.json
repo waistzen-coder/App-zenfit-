@@ -6,13 +6,13 @@
    "id": "gancho",
    "tipo": "gancho",
    "inicio": 0,
-   "duracion": 133,
+   "duracion": 139,
    "lineas": [
     {
      "id": "gancho-0",
      "archivo": "r02-cerveza/voz/gancho-0.wav",
      "inicio": 3,
-     "duracion": 127,
+     "duracion": 133,
      "texto": "Hace casi 2.000 años, un soldado romano escribió una carta pidiendo… cerveza.",
      "palabras": [
       {
@@ -23,57 +23,57 @@
       {
        "t": "casi",
        "i": 10,
-       "f": 16
+       "f": 15
       },
       {
        "t": "2.000",
-       "i": 16,
-       "f": 27
+       "i": 15,
+       "f": 25
       },
       {
        "t": "años,",
-       "i": 27,
-       "f": 38
+       "i": 25,
+       "f": 33
       },
       {
        "t": "un",
-       "i": 46,
-       "f": 52
+       "i": 33,
+       "f": 37
       },
       {
        "t": "soldado",
-       "i": 52,
-       "f": 63
+       "i": 37,
+       "f": 46
       },
       {
        "t": "romano",
-       "i": 63,
-       "f": 75
+       "i": 46,
+       "f": 55
       },
       {
        "t": "escribió",
-       "i": 75,
-       "f": 88
+       "i": 55,
+       "f": 64
       },
       {
        "t": "una",
-       "i": 88,
-       "f": 93
+       "i": 64,
+       "f": 66
       },
       {
        "t": "carta",
-       "i": 93,
-       "f": 100
+       "i": 66,
+       "f": 73
       },
       {
        "t": "pidiendo…",
-       "i": 100,
-       "f": 112
+       "i": 73,
+       "f": 87
       },
       {
        "t": "cerveza.",
-       "i": 112,
-       "f": 124
+       "i": 87,
+       "f": 105
       }
      ]
     }
@@ -82,85 +82,85 @@
   {
    "id": "tablilla",
    "tipo": "cita",
-   "inicio": 133,
-   "duracion": 145,
+   "inicio": 139,
+   "duracion": 158,
    "lineas": [
     {
      "id": "tablilla-0",
      "archivo": "r02-cerveza/voz/tablilla-0.wav",
-     "inicio": 136,
-     "duracion": 139,
+     "inicio": 142,
+     "duracion": 152,
      "texto": "Decía así: «Los compañeros no tienen cerveza. Te ruego que ordenes que nos manden.»",
      "palabras": [
       {
        "t": "Decía",
-       "i": 136,
-       "f": 146
+       "i": 142,
+       "f": 152
       },
       {
        "t": "así:",
-       "i": 146,
-       "f": 154
+       "i": 152,
+       "f": 158
       },
       {
        "t": "«Los",
-       "i": 163,
-       "f": 166
+       "i": 166,
+       "f": 170
       },
       {
        "t": "compañeros",
-       "i": 166,
-       "f": 182
+       "i": 170,
+       "f": 185
       },
       {
        "t": "no",
-       "i": 182,
-       "f": 186
+       "i": 185,
+       "f": 188
       },
       {
        "t": "tienen",
-       "i": 186,
-       "f": 193
+       "i": 188,
+       "f": 194
       },
       {
        "t": "cerveza.",
-       "i": 193,
-       "f": 207
+       "i": 194,
+       "f": 209
       },
       {
        "t": "Te",
-       "i": 220,
-       "f": 225
+       "i": 211,
+       "f": 212
       },
       {
        "t": "ruego",
-       "i": 225,
-       "f": 234
+       "i": 212,
+       "f": 219
       },
       {
        "t": "que",
-       "i": 234,
-       "f": 237
+       "i": 219,
+       "f": 223
       },
       {
        "t": "ordenes",
-       "i": 237,
-       "f": 248
+       "i": 223,
+       "f": 232
       },
       {
        "t": "que",
-       "i": 248,
-       "f": 252
+       "i": 232,
+       "f": 235
       },
       {
        "t": "nos",
-       "i": 252,
-       "f": 257
+       "i": 235,
+       "f": 238
       },
       {
        "t": "manden.»",
-       "i": 257,
-       "f": 268
+       "i": 238,
+       "f": 248
       }
      ]
     }
@@ -169,80 +169,80 @@
   {
    "id": "vindolanda",
    "tipo": "escena",
-   "inicio": 278,
-   "duracion": 136,
+   "inicio": 297,
+   "duracion": 112,
    "lineas": [
     {
      "id": "vindolanda-0",
      "archivo": "r02-cerveza/voz/vindolanda-0.wav",
-     "inicio": 281,
-     "duracion": 130,
+     "inicio": 300,
+     "duracion": 106,
      "texto": "Es real. Apareció en Vindolanda, un fuerte romano en el norte de Britania.",
      "palabras": [
       {
        "t": "Es",
-       "i": 281,
-       "f": 287
+       "i": 300,
+       "f": 305
       },
       {
        "t": "real.",
-       "i": 287,
-       "f": 297
+       "i": 305,
+       "f": 312
       },
       {
        "t": "Apareció",
-       "i": 315,
-       "f": 328
+       "i": 322,
+       "f": 334
       },
       {
        "t": "en",
-       "i": 328,
-       "f": 331
+       "i": 334,
+       "f": 336
       },
       {
        "t": "Vindolanda,",
-       "i": 331,
-       "f": 344
+       "i": 336,
+       "f": 350
       },
       {
        "t": "un",
-       "i": 353,
-       "f": 355
+       "i": 350,
+       "f": 357
       },
       {
        "t": "fuerte",
-       "i": 355,
-       "f": 361
+       "i": 357,
+       "f": 363
       },
       {
        "t": "romano",
-       "i": 361,
+       "i": 363,
        "f": 375
       },
       {
        "t": "en",
        "i": 375,
-       "f": 378
+       "f": 377
       },
       {
        "t": "el",
-       "i": 378,
-       "f": 381
+       "i": 377,
+       "f": 379
       },
       {
        "t": "norte",
-       "i": 381,
-       "f": 388
+       "i": 379,
+       "f": 384
       },
       {
        "t": "de",
-       "i": 388,
-       "f": 393
+       "i": 384,
+       "f": 388
       },
       {
        "t": "Britania.",
-       "i": 393,
-       "f": 406
+       "i": 388,
+       "f": 401
       }
      ]
     }
@@ -251,100 +251,100 @@
   {
    "id": "tablillas",
    "tipo": "escena",
-   "inicio": 414,
-   "duracion": 182,
+   "inicio": 409,
+   "duracion": 203,
    "lineas": [
     {
      "id": "tablillas-0",
      "archivo": "r02-cerveza/voz/tablillas-0.wav",
-     "inicio": 417,
-     "duracion": 176,
+     "inicio": 412,
+     "duracion": 197,
      "texto": "Allí aparecieron cientos de tablillas de madera escritas con tinta: cartas, listas… y hasta invitaciones de cumpleaños.",
      "palabras": [
       {
        "t": "Allí",
-       "i": 417,
-       "f": 424
+       "i": 412,
+       "f": 419
       },
       {
        "t": "aparecieron",
-       "i": 424,
-       "f": 436
+       "i": 419,
+       "f": 433
       },
       {
        "t": "cientos",
-       "i": 436,
-       "f": 446
+       "i": 433,
+       "f": 442
       },
       {
        "t": "de",
-       "i": 446,
-       "f": 451
+       "i": 442,
+       "f": 447
       },
       {
        "t": "tablillas",
-       "i": 451,
-       "f": 462
+       "i": 447,
+       "f": 456
       },
       {
        "t": "de",
-       "i": 462,
-       "f": 466
+       "i": 456,
+       "f": 460
       },
       {
        "t": "madera",
-       "i": 466,
-       "f": 475
+       "i": 460,
+       "f": 470
       },
       {
        "t": "escritas",
-       "i": 475,
-       "f": 490
+       "i": 470,
+       "f": 485
       },
       {
        "t": "con",
-       "i": 490,
-       "f": 493
+       "i": 485,
+       "f": 489
       },
       {
        "t": "tinta:",
-       "i": 493,
-       "f": 505
+       "i": 489,
+       "f": 500
       },
       {
        "t": "cartas,",
-       "i": 510,
-       "f": 528
+       "i": 504,
+       "f": 517
       },
       {
        "t": "listas…",
-       "i": 532,
-       "f": 543
+       "i": 520,
+       "f": 533
       },
       {
        "t": "y",
-       "i": 543,
-       "f": 545
+       "i": 533,
+       "f": 536
       },
       {
        "t": "hasta",
-       "i": 545,
-       "f": 550
+       "i": 536,
+       "f": 540
       },
       {
        "t": "invitaciones",
-       "i": 550,
-       "f": 566
+       "i": 540,
+       "f": 553
       },
       {
        "t": "de",
-       "i": 566,
-       "f": 570
+       "i": 553,
+       "f": 557
       },
       {
        "t": "cumpleaños.",
-       "i": 570,
-       "f": 585
+       "i": 557,
+       "f": 572
       }
      ]
     }
@@ -353,85 +353,85 @@
   {
    "id": "masclo",
    "tipo": "escena",
-   "inicio": 596,
-   "duracion": 120,
+   "inicio": 612,
+   "duracion": 145,
    "lineas": [
     {
      "id": "masclo-0",
      "archivo": "r02-cerveza/voz/masclo-0.wav",
-     "inicio": 599,
-     "duracion": 114,
+     "inicio": 615,
+     "duracion": 139,
      "texto": "La firmó Masclo, un oficial de caballería, y se la mandó a su comandante.",
      "palabras": [
       {
        "t": "La",
-       "i": 599,
-       "f": 602
+       "i": 615,
+       "f": 619
       },
       {
        "t": "firmó",
-       "i": 602,
-       "f": 614
+       "i": 619,
+       "f": 628
       },
       {
        "t": "Masclo,",
-       "i": 614,
-       "f": 629
+       "i": 628,
+       "f": 644
       },
       {
        "t": "un",
-       "i": 629,
-       "f": 633
-      },
-      {
-       "t": "oficial",
-       "i": 633,
-       "f": 642
-      },
-      {
-       "t": "de",
-       "i": 642,
+       "i": 644,
        "f": 647
       },
       {
-       "t": "caballería,",
+       "t": "oficial",
        "i": 647,
-       "f": 663
+       "f": 655
+      },
+      {
+       "t": "de",
+       "i": 655,
+       "f": 659
+      },
+      {
+       "t": "caballería,",
+       "i": 659,
+       "f": 675
       },
       {
        "t": "y",
-       "i": 670,
-       "f": 674
+       "i": 679,
+       "f": 681
       },
       {
        "t": "se",
-       "i": 674,
-       "f": 677
+       "i": 681,
+       "f": 684
       },
       {
        "t": "la",
-       "i": 677,
-       "f": 680
+       "i": 684,
+       "f": 686
       },
       {
        "t": "mandó",
-       "i": 680,
-       "f": 687
+       "i": 686,
+       "f": 694
       },
       {
        "t": "a",
-       "i": 687,
-       "f": 689
+       "i": 694,
+       "f": 695
       },
       {
        "t": "su",
-       "i": 689,
-       "f": 691
+       "i": 695,
+       "f": 697
       },
       {
        "t": "comandante.",
-       "i": 691,
-       "f": 708
+       "i": 697,
+       "f": 712
       }
      ]
     }
@@ -440,114 +440,114 @@
   {
    "id": "frio",
    "tipo": "escena",
-   "inicio": 716,
-   "duracion": 208,
+   "inicio": 757,
+   "duracion": 167,
    "lineas": [
     {
      "id": "frio-0",
      "archivo": "r02-cerveza/voz/frio-0.wav",
-     "inicio": 719,
-     "duracion": 202,
+     "inicio": 760,
+     "duracion": 161,
      "texto": "Allí hacía frío. En otra carta del mismo fuerte, alguien le manda a un soldado calcetines, sandalias… y dos calzoncillos.",
      "palabras": [
       {
        "t": "Allí",
-       "i": 719,
-       "f": 727
+       "i": 760,
+       "f": 767
       },
       {
        "t": "hacía",
-       "i": 727,
-       "f": 738
+       "i": 767,
+       "f": 772
       },
       {
        "t": "frío.",
-       "i": 738,
-       "f": 749
+       "i": 772,
+       "f": 783
       },
       {
        "t": "En",
-       "i": 765,
-       "f": 770
+       "i": 794,
+       "f": 796
       },
       {
        "t": "otra",
-       "i": 770,
-       "f": 774
+       "i": 796,
+       "f": 800
       },
       {
        "t": "carta",
-       "i": 774,
-       "f": 782
+       "i": 800,
+       "f": 808
       },
       {
        "t": "del",
-       "i": 782,
-       "f": 787
+       "i": 808,
+       "f": 811
       },
       {
        "t": "mismo",
-       "i": 787,
-       "f": 795
+       "i": 811,
+       "f": 814
       },
       {
        "t": "fuerte,",
-       "i": 795,
-       "f": 805
+       "i": 814,
+       "f": 825
       },
       {
        "t": "alguien",
-       "i": 813,
-       "f": 819
+       "i": 833,
+       "f": 838
       },
       {
        "t": "le",
-       "i": 819,
-       "f": 824
+       "i": 838,
+       "f": 842
       },
       {
        "t": "manda",
-       "i": 824,
-       "f": 832
+       "i": 842,
+       "f": 850
       },
       {
        "t": "a",
-       "i": 832,
-       "f": 833
+       "i": 850,
+       "f": 851
       },
       {
        "t": "un",
-       "i": 833,
-       "f": 836
+       "i": 850,
+       "f": 853
       },
       {
        "t": "soldado",
-       "i": 836,
-       "f": 845
+       "i": 853,
+       "f": 860
       },
       {
        "t": "calcetines,",
-       "i": 845,
-       "f": 861
+       "i": 860,
+       "f": 877
       },
       {
        "t": "sandalias…",
-       "i": 872,
-       "f": 889
+       "i": 880,
+       "f": 891
       },
       {
        "t": "y",
-       "i": 889,
-       "f": 892
+       "i": 891,
+       "f": 894
       },
       {
        "t": "dos",
-       "i": 892,
-       "f": 896
+       "i": 894,
+       "f": 898
       },
       {
        "t": "calzoncillos.",
-       "i": 896,
+       "i": 898,
        "f": 916
       }
      ]
@@ -558,79 +558,79 @@
    "id": "normal",
    "tipo": "escena",
    "inicio": 924,
-   "duracion": 113,
+   "duracion": 110,
    "lineas": [
     {
      "id": "normal-0",
      "archivo": "r02-cerveza/voz/normal-0.wav",
      "inicio": 927,
-     "duracion": 107,
+     "duracion": 104,
      "texto": "Pero la cerveza no era lo normal. ¿Qué comía de verdad un soldado?",
      "palabras": [
       {
        "t": "Pero",
        "i": 927,
-       "f": 932
+       "f": 931
       },
       {
        "t": "la",
-       "i": 932,
-       "f": 936
+       "i": 931,
+       "f": 934
       },
       {
        "t": "cerveza",
-       "i": 936,
-       "f": 949
+       "i": 934,
+       "f": 945
       },
       {
        "t": "no",
-       "i": 949,
-       "f": 955
+       "i": 945,
+       "f": 948
       },
       {
        "t": "era",
-       "i": 955,
-       "f": 959
+       "i": 948,
+       "f": 951
       },
       {
        "t": "lo",
-       "i": 959,
-       "f": 963
+       "i": 951,
+       "f": 952
       },
       {
        "t": "normal.",
-       "i": 963,
-       "f": 973
+       "i": 951,
+       "f": 960
       },
       {
        "t": "¿Qué",
-       "i": 987,
-       "f": 994
+       "i": 968,
+       "f": 970
       },
       {
        "t": "comía",
-       "i": 994,
-       "f": 1005
+       "i": 970,
+       "f": 978
       },
       {
        "t": "de",
-       "i": 1005,
-       "f": 1008
+       "i": 978,
+       "f": 980
       },
       {
        "t": "verdad",
-       "i": 1008,
-       "f": 1014
+       "i": 980,
+       "f": 984
       },
       {
        "t": "un",
-       "i": 1014,
-       "f": 1019
+       "i": 984,
+       "f": 989
       },
       {
        "t": "soldado?",
-       "i": 1019,
-       "f": 1028
+       "i": 989,
+       "f": 1002
       }
      ]
     }
@@ -639,80 +639,80 @@
   {
    "id": "trigo",
    "tipo": "cifra",
-   "inicio": 1037,
-   "duracion": 102,
+   "inicio": 1034,
+   "duracion": 86,
    "lineas": [
     {
      "id": "trigo-0",
      "archivo": "r02-cerveza/voz/trigo-0.wav",
-     "inicio": 1040,
-     "duracion": 96,
+     "inicio": 1037,
+     "duracion": 80,
      "texto": "La base era el trigo: cerca de un kilo por cabeza y día.",
      "palabras": [
       {
        "t": "La",
-       "i": 1040,
-       "f": 1045
+       "i": 1037,
+       "f": 1041
       },
       {
        "t": "base",
-       "i": 1045,
-       "f": 1052
+       "i": 1041,
+       "f": 1048
       },
       {
        "t": "era",
-       "i": 1052,
-       "f": 1059
+       "i": 1048,
+       "f": 1054
       },
       {
        "t": "el",
-       "i": 1059,
-       "f": 1063
+       "i": 1054,
+       "f": 1057
       },
       {
        "t": "trigo:",
-       "i": 1063,
-       "f": 1073
+       "i": 1057,
+       "f": 1066
       },
       {
        "t": "cerca",
-       "i": 1079,
-       "f": 1086
+       "i": 1071,
+       "f": 1078
       },
       {
        "t": "de",
-       "i": 1086,
-       "f": 1092
+       "i": 1078,
+       "f": 1083
       },
       {
        "t": "un",
-       "i": 1092,
-       "f": 1096
+       "i": 1083,
+       "f": 1085
       },
       {
        "t": "kilo",
-       "i": 1096,
-       "f": 1103
+       "i": 1085,
+       "f": 1090
       },
       {
        "t": "por",
-       "i": 1103,
-       "f": 1109
+       "i": 1090,
+       "f": 1095
       },
       {
        "t": "cabeza",
-       "i": 1109,
-       "f": 1119
+       "i": 1095,
+       "f": 1102
       },
       {
        "t": "y",
-       "i": 1119,
-       "f": 1126
+       "i": 1102,
+       "f": 1107
       },
       {
        "t": "día.",
-       "i": 1126,
-       "f": 1131
+       "i": 1107,
+       "f": 1112
       }
      ]
     }
@@ -721,105 +721,105 @@
   {
    "id": "molino",
    "tipo": "escena",
-   "inicio": 1139,
-   "duracion": 138,
+   "inicio": 1120,
+   "duracion": 179,
    "lineas": [
     {
      "id": "molino-0",
      "archivo": "r02-cerveza/voz/molino-0.wav",
-     "inicio": 1142,
-     "duracion": 132,
+     "inicio": 1123,
+     "duracion": 173,
      "texto": "Pero no les llegaba pan: les llegaba grano, y lo molían ellos mismos con un molino de mano.",
      "palabras": [
       {
        "t": "Pero",
-       "i": 1142,
-       "f": 1146
+       "i": 1123,
+       "f": 1127
       },
       {
        "t": "no",
-       "i": 1146,
-       "f": 1151
+       "i": 1127,
+       "f": 1132
       },
       {
        "t": "les",
-       "i": 1151,
-       "f": 1155
+       "i": 1132,
+       "f": 1135
       },
       {
        "t": "llegaba",
-       "i": 1155,
-       "f": 1163
+       "i": 1135,
+       "f": 1146
       },
       {
        "t": "pan:",
-       "i": 1163,
-       "f": 1169
+       "i": 1146,
+       "f": 1154
       },
       {
        "t": "les",
-       "i": 1179,
-       "f": 1183
+       "i": 1154,
+       "f": 1165
       },
       {
        "t": "llegaba",
-       "i": 1183,
-       "f": 1193
+       "i": 1165,
+       "f": 1175
       },
       {
        "t": "grano,",
-       "i": 1193,
-       "f": 1203
+       "i": 1175,
+       "f": 1186
       },
       {
        "t": "y",
-       "i": 1203,
-       "f": 1214
+       "i": 1186,
+       "f": 1195
       },
       {
        "t": "lo",
-       "i": 1214,
-       "f": 1217
+       "i": 1195,
+       "f": 1198
       },
       {
        "t": "molían",
-       "i": 1217,
-       "f": 1226
+       "i": 1198,
+       "f": 1208
       },
       {
        "t": "ellos",
-       "i": 1226,
-       "f": 1231
+       "i": 1208,
+       "f": 1213
       },
       {
        "t": "mismos",
-       "i": 1231,
-       "f": 1242
+       "i": 1213,
+       "f": 1223
       },
       {
        "t": "con",
-       "i": 1242,
-       "f": 1250
+       "i": 1223,
+       "f": 1230
       },
       {
        "t": "un",
-       "i": 1250,
-       "f": 1252
+       "i": 1230,
+       "f": 1232
       },
       {
        "t": "molino",
-       "i": 1252,
-       "f": 1260
+       "i": 1232,
+       "f": 1241
       },
       {
        "t": "de",
-       "i": 1260,
-       "f": 1263
+       "i": 1241,
+       "f": 1245
       },
       {
        "t": "mano.",
-       "i": 1263,
-       "f": 1269
+       "i": 1245,
+       "f": 1252
       }
      ]
     }
@@ -828,70 +828,70 @@
   {
    "id": "panes",
    "tipo": "lista",
-   "inicio": 1277,
-   "duracion": 102,
+   "inicio": 1299,
+   "duracion": 139,
    "lineas": [
     {
      "id": "panes-0",
      "archivo": "r02-cerveza/voz/panes-0.wav",
-     "inicio": 1280,
-     "duracion": 96,
+     "inicio": 1302,
+     "duracion": 133,
      "texto": "Con eso hacían pan, gachas y galletas duras para las marchas.",
      "palabras": [
       {
        "t": "Con",
-       "i": 1280,
-       "f": 1284
+       "i": 1302,
+       "f": 1306
       },
       {
        "t": "eso",
-       "i": 1284,
-       "f": 1290
+       "i": 1306,
+       "f": 1311
       },
       {
        "t": "hacían",
-       "i": 1290,
-       "f": 1299
+       "i": 1311,
+       "f": 1318
       },
       {
        "t": "pan,",
-       "i": 1299,
-       "f": 1304
-      },
-      {
-       "t": "gachas",
-       "i": 1304,
-       "f": 1321
-      },
-      {
-       "t": "y",
-       "i": 1321,
+       "i": 1318,
        "f": 1326
       },
       {
+       "t": "gachas",
+       "i": 1332,
+       "f": 1342
+      },
+      {
+       "t": "y",
+       "i": 1342,
+       "f": 1344
+      },
+      {
        "t": "galletas",
-       "i": 1326,
-       "f": 1335
+       "i": 1344,
+       "f": 1354
       },
       {
        "t": "duras",
-       "i": 1335,
-       "f": 1345
+       "i": 1354,
+       "f": 1364
       },
       {
        "t": "para",
-       "i": 1345,
-       "f": 1350
+       "i": 1364,
+       "f": 1368
       },
       {
        "t": "las",
-       "i": 1350,
-       "f": 1356
+       "i": 1368,
+       "f": 1372
       },
       {
        "t": "marchas.",
-       "i": 1356,
-       "f": 1369
+       "i": 1372,
+       "f": 1386
       }
      ]
     }
@@ -900,65 +900,65 @@
   {
    "id": "acompanar",
    "tipo": "lista",
-   "inicio": 1379,
-   "duracion": 93,
+   "inicio": 1438,
+   "duracion": 119,
    "lineas": [
     {
      "id": "acompanar-0",
      "archivo": "r02-cerveza/voz/acompanar-0.wav",
-     "inicio": 1382,
-     "duracion": 87,
+     "inicio": 1441,
+     "duracion": 113,
      "texto": "Para acompañar: legumbres, queso, tocino… y carne, si había suerte.",
      "palabras": [
       {
        "t": "Para",
-       "i": 1382,
-       "f": 1386
+       "i": 1441,
+       "f": 1446
       },
       {
        "t": "acompañar:",
-       "i": 1386,
-       "f": 1404
+       "i": 1446,
+       "f": 1466
       },
       {
        "t": "legumbres,",
-       "i": 1407,
-       "f": 1419
+       "i": 1466,
+       "f": 1483
       },
       {
        "t": "queso,",
-       "i": 1422,
-       "f": 1426
+       "i": 1487,
+       "f": 1495
       },
       {
        "t": "tocino…",
-       "i": 1428,
-       "f": 1436
+       "i": 1498,
+       "f": 1510
       },
       {
        "t": "y",
-       "i": 1436,
-       "f": 1437
+       "i": 1510,
+       "f": 1515
       },
       {
        "t": "carne,",
-       "i": 1437,
-       "f": 1443
+       "i": 1515,
+       "f": 1524
       },
       {
        "t": "si",
-       "i": 1443,
-       "f": 1448
+       "i": 1530,
+       "f": 1533
       },
       {
        "t": "había",
-       "i": 1448,
-       "f": 1451
+       "i": 1533,
+       "f": 1537
       },
       {
        "t": "suerte.",
-       "i": 1451,
-       "f": 1464
+       "i": 1537,
+       "f": 1548
       }
      ]
     }
@@ -967,70 +967,70 @@
   {
    "id": "posca",
    "tipo": "escena",
-   "inicio": 1472,
-   "duracion": 126,
+   "inicio": 1557,
+   "duracion": 142,
    "lineas": [
     {
      "id": "posca-0",
      "archivo": "r02-cerveza/voz/posca-0.wav",
-     "inicio": 1475,
-     "duracion": 120,
+     "inicio": 1560,
+     "duracion": 136,
      "texto": "¿Y para beber? Posca: agua mezclada con vino agrio o vinagre.",
      "palabras": [
       {
        "t": "¿Y",
-       "i": 1475,
-       "f": 1479
+       "i": 1560,
+       "f": 1564
       },
       {
        "t": "para",
-       "i": 1479,
-       "f": 1484
+       "i": 1564,
+       "f": 1569
       },
       {
        "t": "beber?",
-       "i": 1484,
-       "f": 1505
+       "i": 1569,
+       "f": 1577
       },
       {
        "t": "Posca:",
-       "i": 1505,
-       "f": 1520
+       "i": 1587,
+       "f": 1595
       },
       {
        "t": "agua",
-       "i": 1520,
-       "f": 1533
+       "i": 1595,
+       "f": 1602
       },
       {
        "t": "mezclada",
-       "i": 1533,
-       "f": 1548
+       "i": 1602,
+       "f": 1614
       },
       {
        "t": "con",
-       "i": 1548,
-       "f": 1555
+       "i": 1614,
+       "f": 1619
       },
       {
        "t": "vino",
-       "i": 1555,
-       "f": 1562
+       "i": 1619,
+       "f": 1624
       },
       {
        "t": "agrio",
-       "i": 1562,
-       "f": 1572
+       "i": 1624,
+       "f": 1635
       },
       {
        "t": "o",
-       "i": 1572,
-       "f": 1574
+       "i": 1635,
+       "f": 1638
       },
       {
        "t": "vinagre.",
-       "i": 1574,
-       "f": 1589
+       "i": 1638,
+       "f": 1651
       }
      ]
     }
@@ -1039,60 +1039,60 @@
   {
    "id": "barata",
    "tipo": "escena",
-   "inicio": 1598,
-   "duracion": 73,
+   "inicio": 1699,
+   "duracion": 80,
    "lineas": [
     {
      "id": "barata-0",
      "archivo": "r02-cerveza/voz/barata-0.wav",
-     "inicio": 1601,
-     "duracion": 67,
+     "inicio": 1702,
+     "duracion": 74,
      "texto": "Suena fatal, pero era barata y quitaba la sed.",
      "palabras": [
       {
        "t": "Suena",
-       "i": 1601,
-       "f": 1610
+       "i": 1702,
+       "f": 1709
       },
       {
        "t": "fatal,",
-       "i": 1610,
-       "f": 1618
+       "i": 1709,
+       "f": 1718
       },
       {
        "t": "pero",
-       "i": 1623,
-       "f": 1626
+       "i": 1726,
+       "f": 1730
       },
       {
        "t": "era",
-       "i": 1626,
-       "f": 1631
+       "i": 1730,
+       "f": 1734
       },
       {
        "t": "barata",
-       "i": 1631,
-       "f": 1641
+       "i": 1734,
+       "f": 1746
       },
       {
        "t": "y",
-       "i": 1641,
-       "f": 1645
+       "i": 1746,
+       "f": 1753
       },
       {
        "t": "quitaba",
-       "i": 1645,
-       "f": 1655
+       "i": 1753,
+       "f": 1762
       },
       {
        "t": "la",
-       "i": 1655,
-       "f": 1658
+       "i": 1762,
+       "f": 1765
       },
       {
        "t": "sed.",
-       "i": 1658,
-       "f": 1663
+       "i": 1765,
+       "f": 1771
       }
      ]
     }
@@ -1101,145 +1101,145 @@
   {
    "id": "cta",
    "tipo": "cta",
-   "inicio": 1671,
-   "duracion": 253,
+   "inicio": 1779,
+   "duracion": 234,
    "lineas": [
     {
      "id": "cta-0",
      "archivo": "r02-cerveza/voz/cta-0.wav",
-     "inicio": 1674,
-     "duracion": 217,
+     "inicio": 1782,
+     "duracion": 198,
      "texto": "La próxima vez que pidas una cerveza, acuérdate de Masclo. Mándaselo a ese amigo que siempre pide otra ronda, y sígueme para la parte tres.",
      "palabras": [
       {
        "t": "La",
-       "i": 1674,
-       "f": 1678
+       "i": 1782,
+       "f": 1786
       },
       {
        "t": "próxima",
-       "i": 1678,
-       "f": 1685
+       "i": 1786,
+       "f": 1793
       },
       {
        "t": "vez",
-       "i": 1685,
-       "f": 1693
+       "i": 1793,
+       "f": 1800
       },
       {
        "t": "que",
-       "i": 1693,
-       "f": 1698
+       "i": 1800,
+       "f": 1804
       },
       {
        "t": "pidas",
-       "i": 1698,
-       "f": 1706
+       "i": 1804,
+       "f": 1812
       },
       {
        "t": "una",
-       "i": 1706,
-       "f": 1711
+       "i": 1812,
+       "f": 1816
       },
       {
        "t": "cerveza,",
-       "i": 1711,
-       "f": 1724
+       "i": 1816,
+       "f": 1830
       },
       {
        "t": "acuérdate",
-       "i": 1724,
-       "f": 1738
+       "i": 1830,
+       "f": 1843
       },
       {
        "t": "de",
-       "i": 1738,
-       "f": 1743
+       "i": 1843,
+       "f": 1848
       },
       {
        "t": "Masclo.",
-       "i": 1743,
-       "f": 1770
+       "i": 1848,
+       "f": 1869
       },
       {
        "t": "Mándaselo",
-       "i": 1770,
-       "f": 1783
+       "i": 1873,
+       "f": 1885
       },
       {
        "t": "a",
-       "i": 1783,
-       "f": 1785
+       "i": 1885,
+       "f": 1888
       },
       {
        "t": "ese",
-       "i": 1785,
-       "f": 1789
+       "i": 1888,
+       "f": 1890
       },
       {
        "t": "amigo",
-       "i": 1789,
-       "f": 1795
+       "i": 1890,
+       "f": 1896
       },
       {
        "t": "que",
-       "i": 1795,
-       "f": 1801
+       "i": 1896,
+       "f": 1900
       },
       {
        "t": "siempre",
-       "i": 1801,
-       "f": 1807
+       "i": 1900,
+       "f": 1906
       },
       {
        "t": "pide",
-       "i": 1807,
-       "f": 1818
+       "i": 1906,
+       "f": 1914
       },
       {
        "t": "otra",
-       "i": 1818,
-       "f": 1824
+       "i": 1914,
+       "f": 1918
       },
       {
        "t": "ronda,",
-       "i": 1824,
-       "f": 1835
+       "i": 1918,
+       "f": 1929
       },
       {
        "t": "y",
-       "i": 1835,
-       "f": 1849
+       "i": 1929,
+       "f": 1940
       },
       {
        "t": "sígueme",
-       "i": 1849,
-       "f": 1859
+       "i": 1940,
+       "f": 1950
       },
       {
        "t": "para",
-       "i": 1859,
-       "f": 1864
+       "i": 1950,
+       "f": 1954
       },
       {
        "t": "la",
-       "i": 1864,
-       "f": 1868
+       "i": 1954,
+       "f": 1957
       },
       {
        "t": "parte",
-       "i": 1868,
-       "f": 1873
+       "i": 1957,
+       "f": 1963
       },
       {
        "t": "tres.",
-       "i": 1873,
-       "f": 1881
+       "i": 1963,
+       "f": 1972
       }
      ]
     }
    ]
   }
  ],
- "total": 1924
+ "total": 2013
 }
