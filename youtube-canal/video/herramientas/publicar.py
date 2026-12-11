@@ -176,7 +176,7 @@ def publicar(reel: str, perfil: str, redes: list[str], privado: bool, programar:
         f.write(json.dumps({"reel": reel, "redes": redes, "privado": privado, "programado": programar, "codigo": codigo, "respuesta": r}, ensure_ascii=False) + "\n")
     if codigo not in (200, 202) or not r.get("success"):
         sys.exit(f"Upload-Post rechazó la subida ({codigo}): {r.get('message', r)}")
-    if r.get("job_id"):
+    if programar and r.get("job_id"):
         print(f"Programado para {programar} ({ZONA}). job_id={r['job_id']}")
         return
     if r.get("results"):
