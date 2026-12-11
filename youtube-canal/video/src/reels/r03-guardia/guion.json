@@ -509,7 +509,8 @@
           "equipo": [
             "tunica",
             "casco"
-          ]
+          ],
+          "escala": 1.25
         }
       ],
       "textos": [
@@ -517,15 +518,15 @@
           "texto": "DIEZMAR",
           "en": "diezmar",
           "x": 0.5,
-          "y": 0.21,
+          "y": 0.19,
           "estilo": "sello",
           "color": "rojo"
         },
         {
-          "texto": "del latín decimare: «sacar uno de cada diez»",
+          "texto": "del latín decimare:\n«sacar uno de cada diez»",
           "en": "diezmar",
           "x": 0.5,
-          "y": 0.29,
+          "y": 0.3,
           "estilo": "etiqueta",
           "retraso": 10
         }
