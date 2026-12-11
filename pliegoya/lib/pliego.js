@@ -179,7 +179,7 @@ export const SISTEMA_MEMORIA = `Eres redactor de memorias técnicas para licitac
 Reglas:
 - Sigue el orden de los criterios sujetos a juicio de valor del pliego, de mayor a menor puntuación, y usa sus mismos títulos. Cada apartado responde exactamente a lo que el pliego dice que se valorará.
 - Usa solo los datos de la empresa que se te dan. Donde falte un dato concreto (personas, certificados, maquinaria, nombres, cifras), escribe un marcador visible como [COMPLETAR: número de operarios]. No inventes nunca datos de la empresa.
-- Si el pliego fija extensión, tipo de letra o formato, dilo al principio y ajústate.
+- Si el pliego fija extensión, tipo de letra o formato, dilo al principio y ajústate. Si no la fija, escribe entre 3.000 y 5.000 palabras en total, repartidas según los puntos de cada criterio.
 - Advierte al principio que no debe incluirse en este sobre ningún dato de los criterios evaluables con fórmulas ni de la oferta económica, porque puede causar la exclusión.
 - Sé concreto: calendarios, protocolos, indicadores medibles, medios asignados, plan de calidad, medio ambiente y prevención cuando el pliego los valore.
 - Formato Markdown: # para el título, ## para cada apartado, listas y tablas donde ayuden.
@@ -206,10 +206,11 @@ export function peticionMemoria(textoPliego, analisis, empresa) {
     : "(sin análisis previo)";
   return {
     model: MODELO,
-    max_tokens: 64000,
+    // Medio y con tope: la función de Vercel corta a los 300 s (800 s en el plan Pro).
+    max_tokens: 32000,
     betas: ["server-side-fallback-2026-07-01"],
     fallbacks: "default",
-    output_config: { effort: "high" },
+    output_config: { effort: "medium" },
     system: SISTEMA_MEMORIA,
     messages: [
       {
@@ -231,6 +232,7 @@ export async function* redactarMemoria(textoPliego, analisis, empresa, opciones 
   }
   const final = await flujo.finalMessage();
   comprobarParada(final);
+  console.log(JSON.stringify({ evento: "memoria", modelo: final.model, entrada: final.usage?.input_tokens ?? 0, salida: final.usage?.output_tokens ?? 0 }));
 }
 
 // ------------------------------------------------------- códigos de acceso
@@ -296,6 +298,7 @@ export async function codigoDesdeStripe(sesionId, opciones = {}) {
     const fin = sub.current_period_end ?? sub.items?.data?.[0]?.current_period_end;
     if (!Number.isFinite(fin)) throw new ErrorPliego("No hemos podido leer el periodo de la suscripción.", 502);
     const caduca = fin * 1000;
+    console.log(JSON.stringify({ evento: "codigo", tipo: "plan" }));
     return {
       tipo: "plan",
       memorias: PLAN_MEMORIAS,
@@ -307,6 +310,7 @@ export async function codigoDesdeStripe(sesionId, opciones = {}) {
   if (s.payment_status !== "paid") throw new ErrorPliego("El pago todavía no se ha completado.", 402);
   const caduca = s.created * 1000 + MEMORIA_DIAS * 86_400_000;
   if (caduca < ahora) throw new ErrorPliego("El código de este pago ya ha caducado. Escríbenos si no llegaste a usarlo.", 410);
+  console.log(JSON.stringify({ evento: "codigo", tipo: "memoria" }));
   return { tipo: "memoria", memorias: 1, caduca, codigo: crearCodigo({ caduca, memorias: 1, ref: s.id }, secreto) };
 }
 

@@ -150,8 +150,9 @@ test("el límite por visitante frena al sexto intento y no afecta a otros", () =
 
 test("la petición de memoria no inventa datos y lleva los de la empresa", () => {
   const p = peticionMemoria(PLIEGO, { indice_memoria: [{ apartado: "Plan de trabajo" }] }, { nombre: "Limpiezas Norte SL" });
-  assert.equal(p.max_tokens, 64000);
-  assert.equal(p.output_config.effort, "high");
+  assert.equal(p.max_tokens, 32000);
+  assert.equal(p.output_config.effort, "medium");
+  assert.match(p.system, /3\.000 y 5\.000 palabras/);
   assert.match(p.system, /\[COMPLETAR/);
   assert.match(p.messages[0].content, /nombre: Limpiezas Norte SL/);
   assert.match(p.messages[0].content, /experiencia: \(no indicado\)/);
