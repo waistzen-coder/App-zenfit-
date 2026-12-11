@@ -1,0 +1,150 @@
+# Textos para publicar cada reel
+
+Copia y pega. Sube a cada red el **MP4 original** (`video/out/<reel>.mp4`), nunca uno descargado de otra app. En YouTube y TikTok pon como portada `video/out/<reel>-portada.png` (en Instagram, elige el fotograma del titular).
+
+Orden: un reel al día, 1 → 2 → 3, hacia las 20:00 hora de España.
+
+---
+
+## Reel 1 · ¿Cuánto cobraba un soldado romano?
+
+Archivo: `video/out/r01-sueldo.mp4` · 63 s
+
+**YouTube Shorts**
+
+- Título: `¿Cuánto cobraba un soldado romano? (y lo que le quitaban) #shorts`
+- Descripción:
+
+```
+225 denarios al año… y le quitaban más de la mitad en descuentos: comida, botas, ropa y hasta la fiesta de las Saturnales. Roma por dentro · Parte 1.
+
+¿Te habrías alistado? Te leo en los comentarios.
+
+Fuentes:
+· Suetonio, Domiciano 7 (sueldo en tres pagos)
+· Mateo 20, 2 (jornal de un denario)
+· Papiro latino de Ginebra 1, año 81 (descuentos de dos legionarios)
+· Tácito, Anales I, 17 («diez ases al día»)
+· Dion Casio LV, 23 (premio de 3.000 denarios y 20 años de servicio)
+
+#historia #roma #imperioromano #curiosidades #legionario
+```
+
+**TikTok**
+
+```
+Le pagaban 225 denarios al año… y le quitaban más de la mitad 😳 ¿Te habrías alistado? #historia #roma #imperioromano #curiosidades #aprendeentiktok
+```
+
+**Instagram / Facebook**
+
+```
+¿Cuánto cobraba un soldado romano? 💰
+225 denarios al año… y le quitaban la comida, las botas, la ropa y hasta la fiesta de las Saturnales.
+
+Mándaselo a quien siempre se queja de su sueldo 😂
+
+Roma por dentro · Parte 1 (sígueme para la 2)
+Fuentes: Papiro de Ginebra 1, Tácito (Anales I, 17), Dion Casio LV, 23.
+
+#historia #roma #imperioromano #curiosidades #legionario
+```
+
+**Comentario fijado:** `Por 3.000 denarios al final… ¿te habrías alistado? 👇`
+
+---
+
+## Reel 2 · Un soldado romano pidió cerveza por carta
+
+Archivo: `video/out/r02-cerveza.mp4` · 64 s
+
+**YouTube Shorts**
+
+- Título: `Un soldado romano pidió cerveza por carta (y es real) #shorts`
+- Descripción:
+
+```
+Hace casi 2.000 años, Masclo, oficial de caballería en Vindolanda (norte de Britania), escribió a su comandante: «Los compañeros no tienen cerveza. Te ruego que ordenes que nos manden.» Y de paso: qué comía de verdad un legionario. Roma por dentro · Parte 2.
+
+Fuentes:
+· Tablilla de Vindolanda 628 (carta de Masclo)
+· Tablilla de Vindolanda 346 (calcetines, sandalias y calzoncillos)
+· Polibio VI, 39 (ración de trigo)
+
+#historia #roma #cerveza #curiosidades #vindolanda
+```
+
+**TikTok**
+
+```
+La carta más humana de la historia: «los compañeros no tienen cerveza» 🍺 (es real) #historia #roma #cerveza #curiosidades #aprendeentiktok
+```
+
+**Instagram / Facebook**
+
+```
+Un soldado romano pidió cerveza por carta… y la carta se conserva 🍺
+Se llamaba Masclo y estaba en Vindolanda, en el norte de Britania, hacia el año 100.
+
+Mándaselo a ese amigo que siempre pide otra ronda 😂
+
+Roma por dentro · Parte 2
+Fuentes: tablillas de Vindolanda 628 y 346, Polibio VI, 39.
+
+#historia #roma #cerveza #curiosidades #vindolanda
+```
+
+**Comentario fijado:** `¿Tú habrías bebido posca? 🤢 (agua con vino agrio)`
+
+---
+
+## Reel 3 · Si te dormías de guardia en Roma…
+
+Archivo: `video/out/r03-guardia.mp4` · 64 s
+
+**YouTube Shorts**
+
+- Título: `Lo que le pasaba a un soldado romano que se dormía de guardia #shorts`
+- Descripción:
+
+```
+Si un legionario se dormía de guardia, sus propios compañeros lo mataban a palos: el fustuarium. Y si una unidad huía, la diezmaban. De ahí viene la palabra «diezmar». Roma por dentro · Parte 3.
+
+Fuentes:
+· Polibio, Historias VI, 35-38 (rondas, tablillas, fustuarium y diezmado)
+· Plutarco, Craso 10 (Craso diezma a sus tropas en la guerra contra Espartaco)
+· Diccionario de la RAE: diezmar
+
+#historia #roma #imperioromano #curiosidades #legionario
+```
+
+**TikTok**
+
+```
+Si te dormías de guardia en Roma, tus compañeros te mataban a palos 😨 (y de ahí viene «diezmar») #historia #roma #imperioromano #curiosidades #aprendeentiktok
+```
+
+**Instagram / Facebook**
+
+```
+Si un soldado romano se dormía de guardia… sus propios compañeros lo mataban a palos 😨
+Y de este castigo viene nuestra palabra «diezmar».
+
+Mándaselo a quien se duerme en el trabajo 😴
+
+Roma por dentro · Parte 3
+Fuentes: Polibio VI, 35-38 y Plutarco, Craso 10.
+
+#historia #roma #imperioromano #curiosidades #legionario
+```
+
+**Comentario fijado:** `¿Tú habrías aguantado despierto toda la guardia? 👇`
+
+---
+
+## Antes de pulsar "Publicar"
+
+- [ ] YouTube: "No, no es contenido creado para niños". En "Contenido alterado o sintético", **No**: son dibujos y la voz no imita a ninguna persona real.
+- [ ] TikTok: activar la etiqueta "Contenido generado por IA". TikTok la pide para audio realista hecho con IA, y la voz es sintética: mejor ir sobre seguro.
+- [ ] Instagram: activar "Compartir también en Facebook" solo si no lo subes aparte (no lo publiques dos veces).
+- [ ] Responder a los primeros comentarios en la primera hora.

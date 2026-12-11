@@ -1,0 +1,171 @@
+# Así Vivían: estrategia del canal de reels
+
+Reels verticales de 60–65 segundos sobre **cómo vivía la gente normal en la historia**, con el foco en el dinero, la comida y el trabajo. Los protagoniza **Nico**, un muñeco de palo dibujado en código. El mismo vídeo se publica en YouTube Shorts, TikTok, Instagram Reels y Facebook Reels.
+
+Primera serie: **Roma por dentro** (3 reels terminados).
+
+---
+
+## 1. Por qué este nicho
+
+| Señal | Qué vimos |
+|---|---|
+| El formato "stickman" con historia está en auge | En inglés crecen rápido los canales de muñecos de palo que cuentan "un día en la vida de…" (romano, campesino medieval, prehistórico). Ink Explainer es el ejemplo más citado. |
+| No hay equivalente fuerte en español | No encontramos un canal en español que haga esto con este estilo. Es un hueco. |
+| El ángulo de dinero paga más | Los temas de "cuánto cobraba / cuánto costaba" rozan las finanzas, uno de los nichos con anuncios mejor pagados. |
+| Es inagotable y se presta a series | Cada época (Roma, Egipto, Edad Media, vikingos, piratas, Tercios…) da decenas de temas. Las series hacen que la gente siga la cuenta. |
+| Encaja con lo que podemos producir | Dibujos vectoriales propios, voz sintética, música propia: cero derechos de terceros y cero riesgo de Content ID. |
+
+Fuentes de la investigación (blogs y medios de terceros, no datos oficiales):
+clippie.ai/stickman-video-maker/videos-like-ink-explainer · clippie.ai/stickman-video-maker/what-life-was-like-stickman-videos · onlineaimoney.com (crecimiento del nicho stickman 2026) · scenema.ai/articles/stick-figure-animation · fluxnote.io/guides/history-facts-shorts-guide · reelforgeai.io/niche/micro-history-deep-dives · fluxnote.io/guides/highest-rpm-faceless-youtube-niches-2026 · viraland.es (RPM real por nicho y país).
+
+---
+
+## 2. Qué premian los algoritmos y cómo lo aplicamos
+
+Ninguna plataforma publica cifras exactas. Esto es el consenso de guías de terceros más lo que dicen las propias plataformas. Lo que más pesa en las cuatro es lo mismo: **que la gente no deslice en los primeros segundos y que vea el vídeo entero**.
+
+| Señal | Plataforma | Cómo lo hacen nuestros reels |
+|---|---|---|
+| No deslizar en los 1–3 primeros segundos | Todas | El titular gancho ya está en pantalla en el fotograma 0, con golpe de sonido. La primera frase dice el dato más fuerte ("le quitaban más de la mitad", "pidió cerveza por carta", "lo mataban a palos"). |
+| % visto y vídeos terminados | Todas | Un cambio de plano cada 3–5 s con zoom de entrada. Cada cosa aparece justo en la palabra que la nombra. La barra de progreso de arriba invita a acabar. |
+| Volver a verlo (bucle) | Shorts, TikTok | Muchos datos y cifras en poco tiempo. El final enlaza con la siguiente parte. |
+| **Envíos por mensaje privado** | Instagram (la señal más fuerte para llegar a desconocidos), TikTok | Cierre con botón "MÁNDASELO" y una persona concreta: "mándaselo a quien siempre se queja de su sueldo". |
+| Comentarios | Todas | Pregunta directa al final ("¿Te habrías alistado?") y comentario fijado con esa pregunta. |
+| Seguir la cuenta | Todas | Formato de serie: "Roma por dentro · 1, 2, 3", y cada reel anuncia el siguiente. |
+| Verse sin sonido | Instagram, Facebook | Subtítulos karaoke grandes, palabra a palabra, siempre en la zona segura (fuera de los botones de la app). |
+| Contenido original, no reposts | Instagram (penaliza reposts y marcas de agua de otras apps), YouTube | Todo es propio. Subir el MP4 original a cada red, **nunca** un vídeo descargado de TikTok con su marca de agua. |
+| La cuenta no importa al principio | TikTok (cada vídeo se prueba con un grupo pequeño de gente) | Un vídeo flojo no hunde la cuenta: publicar con constancia y aprender de los que funcionan. |
+
+Fuentes: blog.hootsuite.com/tiktok-algorithm · viral.app/blog/guides/tiktok-algorithm-explained · www.socialync.io/blog/youtube-shorts-algorithm-2026 · reelforgeai.io/blog/youtube-shorts-algorithm-2026-complete-guide · creatorlanehq.com/blog/instagram-algorithm-2026-what-changed · www.reeldrop.io/blog/instagram-reels-algorithm · www.dataslayer.ai/blog/instagram-algorithm-2025-complete-guide-for-marketers.
+
+### Qué mirar en las estadísticas de cada reel
+
+1. **Porcentaje que se queda tras los 3 primeros segundos** (YouTube: "siguieron viendo"; TikTok: retención al inicio). Si es bajo, el gancho falla: cambiar el titular y la primera frase.
+2. **Tiempo medio visto / % visto.** Si cae a mitad, esa escena aburre: acortarla.
+3. **Envíos y guardados.** Indican qué temas se comparten; hacer más de esos.
+4. Comparar reels entre sí, no con cifras de internet.
+
+---
+
+## 3. Cómo se gana dinero en cada red
+
+Cifras orientativas de 2026 sacadas de guías de terceros. Varían mucho por país, y los requisitos los cambian las plataformas: compruébalos en cada app antes de contar con ellos.
+
+| Red | Programa | Requisitos (comprobar en la app) | Cuánto paga |
+|---|---|---|---|
+| YouTube Shorts | Programa de Partners | 1.000 suscriptores y 10 millones de visualizaciones de Shorts en 90 días (o 4.000 horas de vídeo largo) | Muy poco: unos 0,01–0,12 $ por cada 1.000 visualizaciones |
+| TikTok | Creator Rewards | 10.000 seguidores, 100.000 visualizaciones en 30 días, mayor de edad, país admitido, **vídeos de más de 1 minuto** | Unos 0,40–1 $ por cada 1.000 visualizaciones "cualificadas" |
+| Facebook | Monetización de contenido | Por invitación o requisitos de la página | Cifras muy dispares entre fuentes |
+| Instagram | Bonificaciones | Solo por invitación | No hay reparto general de anuncios en reels |
+
+Consecuencias:
+
+- **Todos los reels duran más de 60 s**, para cobrar en TikTok.
+- Con estos pagos, las visualizaciones por sí solas dan poco. El dinero serio viene de:
+  1. **Patrocinios** cuando haya audiencia (apps de historia, libros, museos, juegos de estrategia).
+  2. **Vídeos largos en YouTube** (recopilaciones de 8–12 min uniendo una serie), que pagan muchísimo más por visualización que los Shorts. El motor ya genera las escenas; solo hay que encadenarlas.
+  3. Afiliados (libros de divulgación enlazados en la descripción).
+
+Fuentes: www.vidpal.ai/blog/tiktok-creator-rewards-rpm-how-much-per-1000-views-2026 · www.shortsync.app/resources/tiktok-creator-rewards-program-2026 · www.shortsync.app/resources/facebook-content-monetization-program-2026 · fluxnote.io/guides/youtube-shorts-vs-tiktok-rpm · www.socialync.io/blog/tiktok-vs-youtube-shorts-monetization-2026.
+
+---
+
+## 4. Cumplir las normas de YouTube
+
+En julio de 2025 YouTube renombró su norma de "contenido repetitivo" a **contenido no auténtico** (contenido producido en masa o repetitivo), y en julio de 2026 la aclaró en tres categorías. **No prohíbe** los canales sin cara ni el uso de IA. Lo que no monetiza es el contenido de plantilla que no aporta nada original.
+
+Cómo lo cumplimos:
+
+- **Guion original y con fuentes**: cada reel cita sus fuentes primarias (Tácito, Polibio, papiros, tablillas de Vindolanda) en la descripción.
+- **Variedad real**: cada reel tiene escenas distintas (cifras, listas, documentos, peleas, mapas de soldados), no la misma plantilla con otro texto.
+- **Dibujos, música y efectos propios**, hechos en código para este canal.
+- No hace falta la etiqueta de "contenido alterado o sintético": son dibujos animados evidentes, no imágenes realistas de personas o hechos.
+- **Mejora recomendada**: grabar tú la voz con el móvil. Da más originalidad y suele retener más. El sistema ya lo admite: deja tu grabación en `video/grabaciones/<reel>/<escena>-<n>.wav` y la usa en lugar de la voz sintética, con los subtítulos sincronizados igual.
+
+Fuentes: support.google.com/youtube/answer/1311392 · techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos · www.tubefilter.com/2026/07/13/youtube-inauthentic-content-monetization-policy-update.
+
+---
+
+## 5. Plan de publicación
+
+- **El mismo día en las cuatro redes**, subiendo el MP4 original a cada una.
+- **Ritmo**: un reel al día de lunes a viernes al principio (los tres primeros, en tres días seguidos para lanzar la serie). Con más constancia que volumen.
+- **Hora orientativa**: 20:00 hora de España (13:00 en México, 16:00 en Argentina). Ajustarla a las 2–3 semanas con las estadísticas de cada red, que dicen cuándo está conectada tu audiencia.
+- Textos listos para copiar en [PUBLICAR.md](PUBLICAR.md).
+
+### Calendario de los próximos 30 reels
+
+Son temas candidatos. Antes de escribir cada guion, se verifica con fuentes primarias y se descarta lo que no se pueda comprobar.
+
+**Roma por dentro (4–10)**
+4. ¿Qué pedías en un bar de Pompeya? (los termopolios)
+5. Los baños públicos: el sitio donde se hacían negocios
+6. Vivir de alquiler en Roma: pisos que se caían y se quemaban
+7. Los grafitis de Pompeya: lo que escribían en las paredes
+8. ¿Cuánto peso cargaba un legionario en marcha? ("las mulas de Mario")
+9. El médico de la legión: cómo curaban una herida
+10. Recopilación larga para YouTube: "Un año en la vida de un legionario"
+
+**Egipto por dentro**
+11. Los obreros de las pirámides cobraban en pan y cerveza
+12. La primera huelga de la historia (Deir el-Medina, Ramsés III)
+13. Bajas por enfermedad en Egipto: los registros de ausencias de los obreros
+14. ¿Cómo se maquillaban y por qué?
+15. Lo que costaba una momificación
+
+**Edad Media por dentro**
+16. ¿Cuánto cobraba un caballero?
+17. Lo que comía de verdad un campesino
+18. ¿Se bañaban en la Edad Media?
+19. Aprendiz en un gremio: años sin cobrar
+20. Un día de mercado: precios reales
+
+**Piratas por dentro**
+21. ¿Cuánto cobraba un pirata? (el reparto del botín)
+22. El "seguro" pirata: lo que te pagaban por perder un brazo
+23. Las normas escritas de un barco pirata
+
+**Vikingos por dentro**
+24. ¿Los vikingos se peinaban? (sí, y mucho)
+25. Lo que comían en un viaje por mar
+26. ¿Cuánto valía una espada vikinga? (las Ulfberht)
+
+**España por dentro**
+27. ¿Cuánto cobraba un soldado de los Tercios?
+28. El galeón de Manila: el viaje más largo
+29. ¿Qué comía un marinero de Colón?
+30. Recopilación larga: "El peor trabajo de cada época"
+
+---
+
+## 6. Cómo se suben los vídeos
+
+### Opción recomendada: Upload-Post
+
+Upload-Post (upload-post.com) es un servicio con **API oficial** que publica en YouTube, TikTok, Instagram y Facebook. Tú conectas tus cuentas en su web con el botón oficial de cada red (como cuando "inicias sesión con Google"), así que **nadie, ni yo, necesita tu contraseña**. Yo solo usaría una clave de API que se guarda cifrada en este entorno y que nunca veo.
+
+| Plan | Precio | Qué incluye |
+|---|---|---|
+| Gratis | 0 € | 10 subidas al mes, YouTube + Instagram + Facebook |
+| Basic | 24 $/mes (16 $/mes pagando el año) | Añade TikTok y más subidas |
+
+Pasos:
+
+1. **Tú**: aprobar que esta sesión pueda conectarse a upload-post.com (te sale un aviso para aceptarlo).
+2. **Tú**: crear la cuenta en upload-post.com, conectar tu canal de YouTube (y las demás redes que quieras) y generar una clave de API.
+3. **Tú**: pegar la clave en el formulario seguro que te aparecerá (no en el chat).
+4. **Yo**: escribo `video/herramientas/publicar.py`, hago una subida de prueba en privado para comprobar que todo funciona, y desde ahí publico cada reel con sus textos de [PUBLICAR.md](PUBLICAR.md).
+5. **Opcional**: una tarea programada que genere y publique reels nuevos con el calendario de arriba.
+
+Pendiente de comprobar cuando la red lo permita: la documentación exacta de la API (no se pudo leer desde esta sesión).
+
+### Alternativa sin coste: subida manual
+
+Descarga los MP4 y súbelos desde la app de cada red (1 minuto por vídeo). Copia el título, la descripción y los hashtags de [PUBLICAR.md](PUBLICAR.md), y pon como portada el PNG de cada reel.
+
+### Por qué no inicio sesión con tu cuenta
+
+- Compartir la contraseña pone en riesgo tu cuenta de Google entera.
+- Google bloquea los inicios de sesión desde servidores y pide verificación en dos pasos, lo que puede marcar la cuenta como sospechosa.
+- La API de YouTube directa, desde un proyecto sin auditar, puede dejar los vídeos bloqueados en privado hasta pasar una revisión de Google.

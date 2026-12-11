@@ -1,0 +1,50 @@
+# Así Vivían: fábrica de reels
+
+Todo lo necesario para producir los reels del canal desde código, sin derechos de terceros.
+
+- [ESTRATEGIA.md](ESTRATEGIA.md): nicho, algoritmos, monetización, normas, calendario y cómo se suben.
+- [PUBLICAR.md](PUBLICAR.md): títulos, descripciones y hashtags de cada reel, listos para copiar.
+- `video/`: el motor (Remotion + Python).
+
+## Qué hace cada pieza
+
+| Pieza | Qué hace |
+|---|---|
+| `video/src/reels/<reel>/guion.json` | El guion: escenas, frases, qué aparece en pantalla y en qué palabra. **Es lo único que se escribe a mano para un reel nuevo.** |
+| `video/herramientas/voz.py` | Voz en off (Piper, voz libre `es_ES-davefx`), tiempos de cada palabra (Whisper) y `timeline.json`. Avisa si el reel dura menos de 61 s o si una palabra de sincronía no existe en su frase. |
+| `video/herramientas/musica.py` | Música original y efectos de sonido, sintetizados (sin Content ID). |
+| `video/herramientas/revisar.mjs` | Hoja de contacto con un fotograma por escena, para revisar el reel sin renderizarlo entero. |
+| `video/herramientas/render.mjs` | Renderiza los MP4 finales y sus portadas en `video/out/`. |
+| `video/src/motor/` | Nico (el muñeco), iconos, fondos, tipos de escena, subtítulos karaoke y el montaje. |
+
+## Puesta en marcha (una vez)
+
+```bash
+cd youtube-canal/video
+npm install
+python3 -m venv .venv && .venv/bin/pip install -r herramientas/requirements.txt
+.venv/bin/python herramientas/musica.py
+```
+
+Hace falta `ffmpeg`. Los modelos de voz y de Whisper se descargan solos la primera vez. Si la descarga de Whisper falla, usa `HF_HUB_DISABLE_XET=1`.
+
+## Hacer un reel nuevo
+
+1. Copia una carpeta de `video/src/reels/` (por ejemplo `r01-sueldo`) con el nuevo nombre (`r04-taberna`) y reescribe su `guion.json`. Pon las fuentes en `"fuentes"`.
+2. Añade el reel a `video/src/reels/index.ts` (dos `import` y una entrada en `REELS`).
+3. Voz y tiempos: `.venv/bin/python herramientas/voz.py r04-taberna`. Debe durar más de 61 s y no dar "ERRORES de sincronía".
+4. Revisión: `node herramientas/revisar.mjs r04-taberna` y abre `out/pruebas/hoja-r04-taberna.png`.
+5. Render: `node herramientas/render.mjs r04-taberna` → `out/r04-taberna.mp4` y `out/r04-taberna-portada.png`.
+6. Textos de publicación en [PUBLICAR.md](PUBLICAR.md).
+
+Para ver y retocar en directo: `npm run studio`.
+
+## Tipos de escena
+
+`gancho` (titular + Nico), `escena` (actores, objetos, textos y efectos como `pelea` o `fila_diez`), `cifra` (número que sube + monedas), `lista` (filas con ✓ o −), `monedas` (monedas que se van), `barras` (comparación), `cita` (tablilla, papiro o pergamino con traducción) y `cta` (pregunta + botón MÁNDASELO).
+
+Cada elemento aparece en un momento: una palabra (`"en": "denarios"`), una palabra de otra frase (`{"palabra": "x", "linea": 1}`) o un fotograma.
+
+## Usar tu propia voz
+
+Graba cada frase con el móvil y guárdala como `video/grabaciones/<reel>/<escena>-<n>.wav` (`n` empieza en 0). `voz.py` la usará en lugar de la voz sintética y sincronizará los subtítulos con tu grabación.
