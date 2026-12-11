@@ -239,7 +239,7 @@
         {
           "texto": "¡TESTIGOS!",
           "en": "testigos",
-          "x": 0.3,
+          "x": 0.5,
           "y": 0.22,
           "estilo": "sello",
           "color": "rojo"
