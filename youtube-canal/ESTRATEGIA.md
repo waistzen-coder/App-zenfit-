@@ -90,7 +90,7 @@ Fuentes: support.google.com/youtube/answer/1311392 · techcrunch.com/2026/07/20/
 ## 5. Plan de publicación
 
 - **El mismo día en las cuatro redes**, subiendo el MP4 original a cada una.
-- **Ritmo**: un reel al día de lunes a viernes al principio (los tres primeros, en tres días seguidos para lanzar la serie). Con más constancia que volumen.
+- **Ritmo**: los tres primeros en tres días seguidos para lanzar la serie. Después, **dos reels por semana (lunes y jueves)**: es lo que cabe en el plan gratis de Upload-Post (10 subidas al mes, y cada red gasta una). Si el canal arranca, pasar a un plan de pago y subir a un reel al día.
 - **Hora orientativa**: 20:00 hora de España (13:00 en México, 16:00 en Argentina). Ajustarla a las 2–3 semanas con las estadísticas de cada red, que dicen cuándo está conectada tu audiencia.
 - Textos listos para copiar en [PUBLICAR.md](PUBLICAR.md).
 
