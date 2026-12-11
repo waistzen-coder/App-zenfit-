@@ -167,6 +167,36 @@ def escribir_srt(timeline, destino: Path):
             f.write(f"{n}\n{srt_tiempo(a)} --> {srt_tiempo(b)}\n{t}\n\n")
 
 
+CLAVES_MOMENTO = {"en", "entra", "quitar_en", "en_boton", "en_siguiente", "en_traduccion", "efecto_en"}
+
+
+def momentos(nodo, ruta=""):
+    """Recorre una escena del guion y devuelve todas las palabras de sincronía que usa."""
+    if isinstance(nodo, dict):
+        for k, v in nodo.items():
+            if k in CLAVES_MOMENTO:
+                if isinstance(v, str):
+                    yield f"{ruta}.{k}", v
+                elif isinstance(v, dict) and "palabra" in v:
+                    yield f"{ruta}.{k}", v["palabra"]
+            elif k != "lineas":
+                yield from momentos(v, f"{ruta}.{k}")
+    elif isinstance(nodo, list):
+        for i, v in enumerate(nodo):
+            yield from momentos(v, f"{ruta}[{i}]")
+
+
+def validar(guion, timeline):
+    """Comprueba que cada palabra de sincronía aparece en el texto de su escena."""
+    errores = []
+    for esc, t in zip(guion["escenas"], timeline["escenas"]):
+        dichas = [normalizar(p["t"]) for l in t["lineas"] for p in l["palabras"]]
+        for donde, palabra in momentos(esc):
+            if not any(d.startswith(normalizar(palabra)) for d in dichas):
+                errores.append(f"  escena '{esc['id']}'{donde}: la palabra '{palabra}' no está en su texto")
+    return errores
+
+
 def procesar(reel, voz_cache, whisper):
     from piper import PiperVoice
 
@@ -244,6 +274,10 @@ def procesar(reel, voz_cache, whisper):
     print(f"{reel}: {len(timeline['escenas'])} escenas, {cursor} fotogramas = {seg:.1f} s{aviso}")
     if dudosas:
         print("  Sincronía aproximada en:", ", ".join(dudosas))
+    errores = validar(guion, timeline)
+    if errores:
+        print("  ERRORES de sincronía (corrige el guion):")
+        print("\n".join(errores))
 
 
 def main():

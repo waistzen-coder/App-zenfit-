@@ -330,6 +330,56 @@
       ]
     },
     {
+      "id": "ahorro",
+      "tipo": "escena",
+      "fondo": "campamento",
+      "actores": [
+        {
+          "id": "nico",
+          "x": 0.32,
+          "pose": "triste",
+          "expresion": "preocupado",
+          "equipo": [
+            "tunica",
+            "casco"
+          ]
+        }
+      ],
+      "props": [
+        {
+          "tipo": "cofre",
+          "x": 0.72,
+          "y": 0.53,
+          "escala": 1.6,
+          "en": "caja",
+          "anim": "latir"
+        },
+        {
+          "tipo": "estandarte",
+          "x": 0.88,
+          "y": 0.45,
+          "escala": 1.4,
+          "en": "estandartes"
+        }
+      ],
+      "textos": [
+        {
+          "texto": "AHORRO FORZOSO",
+          "en": "ahorrado",
+          "x": 0.5,
+          "y": 0.22,
+          "estilo": "sello",
+          "color": "rojo"
+        }
+      ],
+      "fuentes": "P. Gen. Lat. 1 ('deposuit'); Suetonio, Domiciano 7, 3 (ahorros 'ad signa')",
+      "lineas": [
+        {
+          "texto": "Y lo poco que sobraba ni lo tocaba: se quedaba ahorrado en la caja de la legión, junto a los estandartes."
+        }
+      ]
+    },
+    {
       "id": "tacito",
       "tipo": "cita",
       "soporte": "pergamino",
@@ -350,7 +400,7 @@
       "valor": 225,
       "sufijo": "DENARIOS",
       "etiqueta": "10 ases × 360 días",
-      "en": "doscientos",
+      "en": "225",
       "monedas": 0,
       "extras": [
         {
@@ -495,10 +545,10 @@
       "id": "cta",
       "tipo": "cta",
       "pregunta": "¿TE HABRÍAS ALISTADO?",
-      "boton": "SÍGUEME",
-      "en_boton": "Sígueme",
-      "siguiente": "Próximo: ¿qué comían?",
-      "en_siguiente": "comían",
+      "boton": "MÁNDASELO",
+      "en_boton": "Mándaselo",
+      "siguiente": "Sígueme · Parte 2: ¿qué comían?",
+      "en_siguiente": "sígueme",
       "actor": {
         "pose": "saludar",
         "expresion": "feliz",
@@ -510,7 +560,7 @@
       },
       "lineas": [
         {
-          "texto": "¿Tú te habrías alistado? Sígueme, que en el próximo te cuento qué comían."
+          "texto": "¿Te habrías alistado? Mándaselo a quien siempre se queja de su sueldo, y sígueme para la parte dos."
         }
       ],
       "pausa_final": 1.0

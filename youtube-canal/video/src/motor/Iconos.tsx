@@ -1,0 +1,232 @@
+import React from "react";
+import { C } from "./tema";
+
+/** Iconos dibujados a mano, centrados en (0,0) y de unos 120 px. `f` anima los que se mueven. */
+const T = { stroke: C.tinta, strokeWidth: 7, strokeLinejoin: "round" as const, strokeLinecap: "round" as const };
+
+export const Moneda: React.FC<{ r?: number; brillo?: number }> = ({ r = 40, brillo = 0 }) => (
+  <g>
+    <circle r={r} fill={C.oro} {...T} />
+    <circle r={r * 0.72} fill="none" stroke={C.rojoOscuro} strokeWidth={4} opacity={0.5} />
+    <path d={`M ${-r * 0.22} ${-r * 0.4} Q ${r * 0.35} ${-r * 0.45} ${r * 0.18} ${0} Q ${r * 0.4} ${r * 0.1} ${r * 0.05} ${r * 0.42} L ${-r * 0.22} ${r * 0.42} Z`} fill={C.oroClaro} stroke={C.rojoOscuro} strokeWidth={3} opacity={0.9} />
+    <path d={`M ${-r * 0.55} ${-r * 0.35} Q ${-r * 0.45} ${-r * 0.6} ${-r * 0.2} ${-r * 0.65}`} stroke="#fff" strokeWidth={5} fill="none" strokeLinecap="round" opacity={0.7 + brillo * 0.3} />
+  </g>
+);
+
+const iconos: Record<string, (f: number) => React.ReactNode> = {
+  moneda: () => <Moneda r={48} />,
+  heno: () => (
+    <g {...T}>
+      <path d="M -50 40 L -30 -40 M -25 40 L -12 -50 M 0 40 L 0 -55 M 25 40 L 12 -50 M 50 40 L 30 -40" stroke={C.oro} strokeWidth={12} />
+      <path d="M -50 40 L -30 -40 M -25 40 L -12 -50 M 0 40 L 0 -55 M 25 40 L 12 -50 M 50 40 L 30 -40" stroke={C.tinta} strokeWidth={3} opacity={0.5} />
+      <rect x={-40} y={-2} width={80} height={18} rx={6} fill={C.madera} />
+    </g>
+  ),
+  pan: () => (
+    <g {...T}>
+      <path d="M -58 20 Q -60 -40 0 -44 Q 60 -40 58 20 Q 0 36 -58 20 Z" fill={C.maderaClara} />
+      <path d="M -30 -20 l 12 14 M 0 -28 l 12 14 M 30 -20 l 12 14" stroke={C.madera} strokeWidth={6} />
+    </g>
+  ),
+  bota: () => (
+    <g {...T}>
+      <path d="M -30 -50 L 10 -50 L 12 10 L 55 22 Q 62 44 40 46 L -32 46 Z" fill={C.madera} />
+      <path d="M -26 -30 L 8 -30 M -26 -12 L 8 -12 M -26 6 L 12 6" stroke={C.tinta} strokeWidth={4} />
+      <path d="M -36 46 L 46 46" strokeWidth={9} />
+    </g>
+  ),
+  tunica: () => (
+    <g {...T}>
+      <path d="M -22 -50 L 22 -50 L 58 -30 L 44 -8 L 30 -14 L 34 50 L -34 50 L -30 -14 L -44 -8 L -58 -30 Z" fill={C.rojo} />
+      <path d="M -10 -50 Q 0 -38 10 -50" fill="none" strokeWidth={5} />
+    </g>
+  ),
+  fiesta: (f) => (
+    <g {...T}>
+      <path d="M -40 -50 L 40 -50 L 30 -30 Q 52 0 30 46 L -30 46 Q -52 0 -30 -30 Z" fill={C.maderaClara} />
+      <path d="M -36 -2 Q 0 10 36 -2" fill="none" stroke={C.rojo} strokeWidth={8} />
+      <path d="M -40 -50 Q -64 -40 -52 -12 M 40 -50 Q 64 -40 52 -12" fill="none" strokeWidth={8} />
+      {[0, 1, 2, 3, 4].map((k) => (
+        <rect key={k} x={-80 + k * 40} y={-100 + ((f * 3 + k * 23) % 60)} width={12} height={20} rx={3}
+          fill={[C.rojo, C.oro, C.azul, C.verde, C.oro][k]} transform={`rotate(${(f * 6 + k * 50) % 360} ${-74 + k * 40} ${-90 + ((f * 3 + k * 23) % 60)})`} strokeWidth={3} />
+      ))}
+    </g>
+  ),
+  interrogacion: () => (
+    <text x={0} y={42} textAnchor="middle" fontSize={130} fontFamily="Luckiest Guy, Arial Black" fill={C.rojo} stroke={C.tinta} strokeWidth={6} paintOrder="stroke">?</text>
+  ),
+  saco: () => (
+    <g {...T}>
+      <path d="M -40 -40 Q -70 50 0 52 Q 70 50 40 -40 Q 0 -54 -40 -40 Z" fill="#E7D3A8" />
+      <path d="M -30 -42 Q 0 -30 30 -42 L 22 -62 Q 0 -54 -22 -62 Z" fill="#E7D3A8" />
+      <text x={0} y={20} textAnchor="middle" fontSize={24} fontWeight={900} fill={C.madera} stroke="none" fontFamily="Montserrat, Arial Black, sans-serif">TRIGO</text>
+    </g>
+  ),
+  molino: (f) => (
+    <g {...T}>
+      <ellipse cx={0} cy={30} rx={70} ry={26} fill={C.grisClaro} />
+      <rect x={-70} y={-4} width={140} height={34} fill={C.grisClaro} stroke="none" />
+      <path d="M -70 -4 L -70 30 M 70 -4 L 70 30" />
+      <ellipse cx={0} cy={-4} rx={70} ry={26} fill={C.hierro} />
+      <ellipse cx={0} cy={-4} rx={12} ry={5} fill={C.tinta} />
+      <g transform={`rotate(${f * 9} 0 -4) `}>
+        <line x1={0} y1={-4} x2={52} y2={-4} strokeWidth={0} />
+      </g>
+      {(() => {
+        const a = (f * 9 * Math.PI) / 180;
+        const px = Math.cos(a) * 50, py = -4 + Math.sin(a) * 18;
+        return <g><line x1={px} y1={py} x2={px} y2={py - 46} stroke={C.madera} strokeWidth={12} /><line x1={px} y1={py} x2={px} y2={py - 46} strokeWidth={3} opacity={0.4} /></g>;
+      })()}
+      {[0, 1, 2, 3, 4, 5].map((k) => (
+        <circle key={k} cx={-80 + ((k * 31 + f * 2) % 160)} cy={46 + (k % 2) * 6} r={4} fill="#F3EAD2" strokeWidth={2} />
+      ))}
+    </g>
+  ),
+  cuenco: () => (
+    <g {...T}>
+      <path d="M -40 -30 Q -30 -60 0 -46 Q 30 -60 40 -30" fill="none" stroke={C.gris} strokeWidth={5} />
+      <path d="M -60 -6 Q -56 50 0 50 Q 56 50 60 -6 Z" fill={C.maderaClara} />
+      <ellipse cx={0} cy={-6} rx={60} ry={14} fill="#F3E6C4" />
+    </g>
+  ),
+  galleta: () => (
+    <g {...T}>
+      <rect x={-52} y={-38} width={104} height={76} rx={14} fill={C.maderaClara} />
+      {[-26, 0, 26].map((x) => [-14, 12].map((y) => <circle key={`${x}${y}`} cx={x} cy={y} r={4} fill={C.madera} strokeWidth={0} />))}
+    </g>
+  ),
+  legumbres: () => (
+    <g {...T}>
+      <path d="M -60 0 Q -54 50 0 50 Q 54 50 60 0 Z" fill={C.maderaClara} />
+      {[[-34, -4], [-12, -10], [12, -6], [34, -2], [-22, 8], [2, 6], [24, 10]].map(([x, y], k) => (
+        <ellipse key={k} cx={x} cy={y} rx={11} ry={8} fill="#C99A5B" strokeWidth={4} />
+      ))}
+    </g>
+  ),
+  queso: () => (
+    <g {...T}>
+      <path d="M -60 30 L 60 30 L 60 -10 L -60 -40 Z" fill={C.oroClaro} />
+      <path d="M -60 -40 L 60 -10" strokeWidth={7} />
+      <circle cx={-20} cy={8} r={8} fill={C.oro} strokeWidth={4} /><circle cx={22} cy={14} r={6} fill={C.oro} strokeWidth={4} />
+    </g>
+  ),
+  tocino: () => (
+    <g {...T}>
+      <path d="M -60 -20 Q -30 -40 0 -20 Q 30 0 60 -20 L 60 20 Q 30 40 0 20 Q -30 0 -60 20 Z" fill="#E98C7D" />
+      <path d="M -60 0 Q -30 -20 0 0 Q 30 20 60 0" fill="none" stroke="#fff" strokeWidth={8} />
+    </g>
+  ),
+  carne: () => (
+    <g {...T}>
+      <path d="M -50 10 Q -60 -40 -10 -44 Q 40 -46 36 0 Q 30 40 -20 42 Q -46 40 -50 10 Z" fill="#B5553F" />
+      <path d="M 30 12 L 62 40" strokeWidth={16} stroke={C.tinta} />
+      <path d="M 30 12 L 62 40" strokeWidth={9} stroke="#fff" />
+      <circle cx={66} cy={36} r={9} fill="#fff" strokeWidth={5} /><circle cx={58} cy={46} r={9} fill="#fff" strokeWidth={5} />
+    </g>
+  ),
+  calcetin: () => (
+    <g {...T}>
+      <path d="M -20 -54 L 20 -54 L 22 14 Q 60 16 58 40 Q 56 58 30 56 L -12 54 Q -26 52 -22 30 Z" fill="#7FA8D6" />
+      <path d="M -20 -40 L 20 -40 M -20 -26 L 21 -26" stroke="#fff" strokeWidth={7} />
+    </g>
+  ),
+  sandalia: () => (
+    <g {...T}>
+      <path d="M -22 -56 Q 22 -60 24 -20 L 22 48 Q 0 62 -22 48 L -26 -20 Q -28 -50 -22 -56 Z" fill={C.maderaClara} />
+      <path d="M -26 -12 L 24 -20 M -24 12 L 24 6 M -22 34 L 22 30" stroke={C.madera} strokeWidth={8} />
+    </g>
+  ),
+  calzoncillo: () => (
+    <g {...T}>
+      <path d="M -60 -36 L 60 -36 L 56 -8 Q 30 4 26 40 L 6 40 Q 2 10 0 8 Q -2 10 -6 40 L -26 40 Q -30 4 -56 -8 Z" fill="#fff" />
+      <path d="M -60 -36 L 60 -36 L 59 -24 L -59 -24 Z" fill={C.rojo} />
+      {[-30, 10, 36].map((x, k) => <circle key={k} cx={x} cy={-4 + (k % 2) * 8} r={5} fill={C.rojo} strokeWidth={0} />)}
+    </g>
+  ),
+  cebada: () => (
+    <g {...T}>
+      {[-26, 0, 26].map((x) => (
+        <g key={x} transform={`translate(${x} 0) rotate(${x / 3})`}>
+          <line x1={0} y1={60} x2={0} y2={-20} stroke={C.verde} strokeWidth={7} />
+          {[-50, -36, -22, -8].map((y) => <ellipse key={y} cx={0} cy={y} rx={9} ry={11} fill={C.oro} strokeWidth={4} />)}
+          <line x1={0} y1={-56} x2={0} y2={-80} strokeWidth={3} />
+        </g>
+      ))}
+    </g>
+  ),
+  tienda: () => (
+    <g {...T}>
+      <path d="M -80 50 L 0 -60 L 80 50 Z" fill="#D9C29A" />
+      <path d="M 0 -60 L -22 50 L 22 50 Z" fill={C.madera} />
+      <line x1={0} y1={-60} x2={0} y2={-82} strokeWidth={6} />
+    </g>
+  ),
+  cofre: (f) => (
+    <g {...T}>
+      <rect x={-64} y={-20} width={128} height={70} rx={8} fill={C.madera} />
+      <path d={`M -64 -20 Q 0 ${-74 - Math.abs(Math.sin(f * 0.1)) * 6} 64 -20 Z`} fill={C.maderaClara} />
+      <rect x={-12} y={-24} width={24} height={30} rx={4} fill={C.oro} strokeWidth={5} />
+      <path d="M -64 18 L 64 18" stroke={C.tinta} strokeWidth={5} />
+      <g transform="translate(30 -50)"><Moneda r={16} /></g>
+    </g>
+  ),
+  estandarte: () => (
+    <g {...T}>
+      <line x1={0} y1={-90} x2={0} y2={110} stroke={C.tinta} strokeWidth={14} />
+      <line x1={0} y1={-90} x2={0} y2={110} stroke={C.madera} strokeWidth={7} />
+      <rect x={-34} y={-56} width={68} height={56} fill={C.rojo} strokeWidth={6} />
+      <text x={0} y={-18} textAnchor="middle" fontSize={22} fill={C.oroClaro} stroke="none" fontFamily="Luckiest Guy, Arial Black">SPQR</text>
+      <path d="M -26 -100 Q 0 -128 26 -100 Q 0 -110 -26 -100 Z" fill={C.oro} strokeWidth={5} />
+      <circle cx={0} cy={-100} r={10} fill={C.oro} strokeWidth={5} />
+    </g>
+  ),
+  tablilla: () => (
+    <g {...T}>
+      <rect x={-56} y={-40} width={112} height={80} rx={6} fill={C.maderaClara} />
+      {[-18, -2, 14].map((y) => <path key={y} d={`M -40 ${y} q 10 -5 20 0 t 20 0 t 20 0 t 20 0`} fill="none" stroke={C.tinta} strokeWidth={3} />)}
+    </g>
+  ),
+  tesera: () => (
+    <g {...T}>
+      <rect x={-40} y={-50} width={80} height={100} rx={8} fill={C.maderaClara} />
+      <text x={0} y={22} textAnchor="middle" fontSize={64} fill={C.rojo} stroke="none" fontFamily="Luckiest Guy, Arial Black">IV</text>
+    </g>
+  ),
+  tarta: () => (
+    <g {...T}>
+      <rect x={-56} y={-10} width={112} height={56} rx={10} fill="#F2B5C4" />
+      <path d="M -56 6 Q -42 20 -28 6 Q -14 20 0 6 Q 14 20 28 6 Q 42 20 56 6" fill="none" stroke="#fff" strokeWidth={7} />
+      <line x1={0} y1={-10} x2={0} y2={-44} stroke={C.azul} strokeWidth={9} />
+      <path d="M 0 -48 q -8 -12 0 -24 q 8 12 0 24 Z" fill={C.oro} strokeWidth={4} />
+    </g>
+  ),
+  casa: (f) => {
+    const abierta = Math.max(0, Math.min(1, 1 - (f - 12) / 5));
+    return (
+      <g {...T}>
+        <path d="M -70 -10 L 0 -70 L 70 -10 Z" fill={C.rojo} />
+        <rect x={-56} y={-10} width={112} height={90} fill={C.papelClaro} />
+        <rect x={-18} y={24} width={36} height={56} fill={C.tinta} />
+        <rect x={-18} y={24} width={36 * (1 - abierta * 0.85)} height={56} fill={C.madera} />
+        <rect x={-46} y={6} width={22} height={20} fill="#8EC5F0" strokeWidth={5} />
+      </g>
+    );
+  },
+  antorcha_pared: (f) => (
+    <g {...T}>
+      <rect x={-8} y={-10} width={16} height={70} fill={C.madera} />
+      <g transform="translate(0 -14)">
+        <circle r={80 + Math.sin(f * 0.5) * 5} fill={C.oroClaro} opacity={0.25} stroke="none" />
+        <path d={`M -18 0 Q -22 -32 ${Math.sin(f * 0.7) * 5} -58 Q 22 -32 18 0 Q 0 10 -18 0 Z`} fill={C.oro} strokeWidth={5} />
+      </g>
+    </g>
+  ),
+};
+
+export const Icono: React.FC<{ tipo: string; f?: number }> = ({ tipo, f = 0 }) => {
+  const dibujo = iconos[tipo];
+  if (!dibujo) throw new Error(`Icono desconocido: ${tipo}`);
+  return <>{dibujo(f)}</>;
+};
+
+export const ICONOS = Object.keys(iconos);
