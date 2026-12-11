@@ -3,7 +3,9 @@
   "private": true,
   "type": "module",
   "description": "Análisis de pliegos de licitaciones y borradores de memoria técnica con IA",
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": "22.x"
+  },
   "scripts": {
     "test": "node --test test/*.test.js"
   },

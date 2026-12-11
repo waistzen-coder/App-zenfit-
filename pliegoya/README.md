@@ -13,7 +13,9 @@ Web que analiza pliegos de licitaciones públicas españolas con Claude y redact
 | `public/legal.html` | Aviso legal, privacidad y condiciones: **completar los campos en rosa** |
 | `api/analizar.js`, `api/memoria.js` | Funciones de Vercel |
 | `lib/pliego.js` | Validación, llamadas a Claude, códigos de acceso, límites de uso |
-| `scripts/codigo.js` | Genera el código que se envía a quien paga |
+| `api/codigo.js` | Entrega el código tras pagar en Stripe |
+| `public/gracias.html` | Página a la que vuelve Stripe después del pago |
+| `scripts/codigo.js` | Genera un código a mano |
 | `scripts/servidor.js` | Servidor local que imita a Vercel |
 | `test/` | Pruebas sin red (`npm test`) |
 
@@ -32,22 +34,31 @@ ANTHROPIC_API_KEY=... PLIEGOYA_SECRETO=$(openssl rand -hex 24) node scripts/serv
 2. Variables de entorno:
    - `ANTHROPIC_API_KEY`: clave de la consola de Anthropic. **Pon un tope de gasto mensual en la consola** (por ejemplo 50 €) antes de abrir la web: es el freno real contra el abuso.
    - `PLIEGOYA_SECRETO`: cadena aleatoria de 32+ caracteres. Quien la tenga puede fabricar códigos.
+   - `STRIPE_SECRET_KEY` y `PLIEGOYA_STRIPE_ENLACES`: ver «Cobrar con Stripe».
    - `PLIEGOYA_ANALISIS_HORA` (opcional, 5 por defecto): análisis gratis por IP y hora.
    - `PLIEGOYA_MODEL` (opcional): modelo; por defecto `claude-opus-5-5`.
 3. El plan Hobby de Vercel no admite uso comercial: para cobrar hace falta el plan Pro.
 
-## Cobrar (versión manual del primer mes)
+## Cobrar con Stripe (automático)
 
-1. En Stripe, crea dos enlaces de pago: «Borrador de memoria técnica» 79 € + IVA y «Plan Licitador» 39 € + IVA al mes. Activa la recogida de datos fiscales y la factura.
-2. Pega las dos URL y el correo de contacto en `CONFIG` al principio del `<script>` de `public/index.html`.
-3. Con cada pago, genera el código y envíalo por correo:
+Quien paga recibe su código al momento, sin que nadie lo envíe a mano:
 
-   ```bash
-   PLIEGOYA_SECRETO=... node scripts/codigo.js --ref "pedido 1043"                 # borrador suelto: 7 días
-   PLIEGOYA_SECRETO=... node scripts/codigo.js --memorias 2 --dias 31 --ref "sub"   # plan mensual
-   ```
+1. En Stripe, crea dos **enlaces de pago**: «Borrador de memoria técnica» 79 € + IVA (pago único) y «Plan Licitador» 39 € + IVA al mes (suscripción). Activa la recogida de datos fiscales y la factura.
+2. En cada enlace, en **Después del pago**, elige redirigir a tu web: `https://pliegoya.vercel.app/gracias.html?session_id={CHECKOUT_SESSION_ID}` (cambia el dominio cuando tengas uno propio).
+3. Crea una **clave restringida** con permiso de *lectura* en Checkout Sessions y Subscriptions, y guárdala en Vercel como `STRIPE_SECRET_KEY` (tipo Sensitive).
+4. Opcional: `PLIEGOYA_STRIPE_ENLACES` con los identificadores `plink_...` de los dos enlaces, separados por comas, para que ningún otro producto de tu cuenta de Stripe dé códigos.
+5. Pega las dos URL de pago, la del portal de clientes de Stripe (para darse de baja) y el correo de contacto en `CONFIG`, al principio del `<script>` de `public/index.html`.
 
-Cuando haya ventas, el siguiente paso es automatizarlo: webhook de Stripe → código → correo.
+`/gracias.html` llama a `api/codigo.js`, que pregunta a Stripe si la sesión está pagada y devuelve un código firmado. El mismo pago da siempre el mismo código. En el plan, la misma página da el código de cada mes mientras la suscripción esté activa.
+
+Para un código a mano (cortesía, reclamación):
+
+```bash
+PLIEGOYA_SECRETO=... node scripts/codigo.js --ref "cortesía 1"                    # un borrador, 7 días
+PLIEGOYA_SECRETO=... node scripts/codigo.js --memorias 2 --dias 31 --ref "plan"    # como el plan
+```
+
+El análisis, los datos de empresa y el código se guardan en el navegador del visitante, así que al volver del pago encuentra su análisis y el código ya escrito.
 
 ## Coste por uso (estimación, compruébalo con el uso real)
 

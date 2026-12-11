@@ -7,10 +7,11 @@ import { extname, join, normalize } from "node:path";
 import { fileURLToPath } from "node:url";
 import analizar from "../api/analizar.js";
 import memoria from "../api/memoria.js";
+import codigo from "../api/codigo.js";
 
 const RAIZ = fileURLToPath(new URL("../public/", import.meta.url));
 const TIPOS = { ".html": "text/html; charset=utf-8", ".js": "text/javascript", ".css": "text/css", ".svg": "image/svg+xml", ".png": "image/png" };
-const RUTAS = { "/api/analizar": analizar, "/api/memoria": memoria };
+const RUTAS = { "/api/analizar": analizar, "/api/memoria": memoria, "/api/codigo": codigo };
 
 function adaptar(res) {
   res.status = (codigo) => ((res.statusCode = codigo), res);

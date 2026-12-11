@@ -241,12 +241,73 @@ function firmar(datos, secreto) {
   return createHmac("sha256", secreto).update(datos).digest("base64url").slice(0, 22);
 }
 
-export function crearCodigo({ dias = 30, memorias = 1, ref = "" } = {}, secreto = process.env.PLIEGOYA_SECRETO) {
+// `caduca` (milisegundos) fija la fecha exacta: así el mismo pago da siempre el mismo código.
+export function crearCodigo({ dias = 30, memorias = 1, ref = "", caduca } = {}, secreto = process.env.PLIEGOYA_SECRETO) {
   if (!secreto || secreto.length < 16) throw new Error("PLIEGOYA_SECRETO debe tener al menos 16 caracteres.");
-  const datos = Buffer.from(
-    JSON.stringify({ c: Date.now() + dias * 86_400_000, m: memorias, r: String(ref).slice(0, 40) }),
-  ).toString("base64url");
+  const c = Number.isFinite(caduca) ? caduca : Date.now() + dias * 86_400_000;
+  const datos = Buffer.from(JSON.stringify({ c, m: memorias, r: String(ref).slice(0, 40) })).toString("base64url");
   return `${datos}.${firmar(datos, secreto)}`;
+}
+
+// --------------------------------------------------- código tras pagar en Stripe
+// El enlace de pago de Stripe redirige a /gracias.html?session_id={CHECKOUT_SESSION_ID}.
+// Con ese identificador preguntamos a Stripe si está pagado y devolvemos el código.
+// Basta una clave restringida de solo lectura (Checkout Sessions y Subscriptions).
+
+export const MEMORIA_DIAS = 7;
+export const PLAN_MEMORIAS = 2;
+const SESION = /^cs_(test|live)_[A-Za-z0-9]{10,200}$/;
+
+export async function codigoDesdeStripe(sesionId, opciones = {}) {
+  const {
+    clave = process.env.STRIPE_SECRET_KEY,
+    secreto = process.env.PLIEGOYA_SECRETO,
+    enlaces = process.env.PLIEGOYA_STRIPE_ENLACES,
+    fetch: pedir = globalThis.fetch,
+    ahora = Date.now(),
+  } = opciones;
+  if (typeof sesionId !== "string" || !SESION.test(sesionId)) throw new ErrorPliego("Enlace de pago no válido.", 400);
+  if (!clave || !secreto) {
+    console.error("pliegoya: faltan STRIPE_SECRET_KEY o PLIEGOYA_SECRETO");
+    throw new ErrorPliego("Los pagos no están activados todavía.", 503);
+  }
+  const url = `https://api.stripe.com/v1/checkout/sessions/${sesionId}?expand[]=subscription`;
+  let r;
+  try {
+    r = await pedir(url, { headers: { Authorization: `Bearer ${clave}` } });
+  } catch {
+    throw new ErrorPliego("No hemos podido comprobar el pago. Recarga la página en un minuto.", 502);
+  }
+  if (r.status === 404) throw new ErrorPliego("No encontramos ese pago.", 404);
+  if (!r.ok) {
+    console.error("pliegoya: Stripe respondió", r.status);
+    throw new ErrorPliego("No hemos podido comprobar el pago. Recarga la página en un minuto.", 502);
+  }
+  const s = await r.json();
+  const permitidos = String(enlaces || "").split(",").map((x) => x.trim()).filter(Boolean);
+  if (permitidos.length && !permitidos.includes(s.payment_link)) throw new ErrorPliego("Este pago no corresponde a PliegoYa.", 403);
+  if (s.status !== "complete") throw new ErrorPliego("El pago todavía no se ha completado.", 402);
+
+  if (s.mode === "subscription") {
+    const sub = s.subscription && typeof s.subscription === "object" ? s.subscription : null;
+    if (!sub || !["active", "trialing"].includes(sub.status)) {
+      throw new ErrorPliego("La suscripción no está activa. Si es un error, escríbenos.", 402);
+    }
+    const fin = sub.current_period_end ?? sub.items?.data?.[0]?.current_period_end;
+    if (!Number.isFinite(fin)) throw new ErrorPliego("No hemos podido leer el periodo de la suscripción.", 502);
+    const caduca = fin * 1000;
+    return {
+      tipo: "plan",
+      memorias: PLAN_MEMORIAS,
+      caduca,
+      codigo: crearCodigo({ caduca, memorias: PLAN_MEMORIAS, ref: `${sub.id}:${fin}` }, secreto),
+    };
+  }
+
+  if (s.payment_status !== "paid") throw new ErrorPliego("El pago todavía no se ha completado.", 402);
+  const caduca = s.created * 1000 + MEMORIA_DIAS * 86_400_000;
+  if (caduca < ahora) throw new ErrorPliego("El código de este pago ya ha caducado. Escríbenos si no llegaste a usarlo.", 410);
+  return { tipo: "memoria", memorias: 1, caduca, codigo: crearCodigo({ caduca, memorias: 1, ref: s.id }, secreto) };
 }
 
 export function comprobarCodigo(codigo, secreto = process.env.PLIEGOYA_SECRETO, ahora = Date.now()) {

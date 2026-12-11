@@ -217,15 +217,19 @@ footer .wrap{display:flex;gap:16px 28px;flex-wrap:wrap;justify-content:space-bet
 <footer class="band">
   <div class="wrap">
     <span>PliegoYa no está vinculado a ninguna administración pública.</span>
-    <span><a href="legal.html#aviso">Aviso legal</a> · <a href="legal.html#privacidad">Privacidad</a> · <a href="legal.html#condiciones">Condiciones</a></span>
+    <span><a href="legal.html#aviso">Aviso legal</a> · <a href="legal.html#privacidad">Privacidad</a> · <a href="legal.html#condiciones">Condiciones</a><a id="portal" hidden rel="noopener"> · Gestionar suscripción</a></span>
     <span id="contacto"></span>
   </div>
 </footer>
 
 <script>
 {
-// Enlaces de pago de Stripe y correo de contacto: se rellenan antes del lanzamiento.
-const CONFIG = { pagoMemoria: "", pagoPlan: "", contacto: "" };
+// Enlaces de pago de Stripe, portal de clientes de Stripe y correo de contacto: se rellenan antes del lanzamiento.
+// En cada enlace de pago, «Después del pago» debe redirigir a /gracias.html?session_id={CHECKOUT_SESSION_ID}
+const CONFIG = { pagoMemoria: "", pagoPlan: "", portal: "", contacto: "" };
+// Lo último que hizo el visitante se guarda en su navegador para no perderlo al ir a pagar.
+const guardar = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+const leer = (k) => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } };
 
 const EJEMPLO = {
   resumen: "Limpieza de cinco edificios municipales durante dos años, prorrogable uno más, por 120.000 € sin IVA. La memoria técnica vale 30 de 100 puntos. Lo más delicado es la subrogación de cuatro personas y el plazo de 15 días para presentar.",
@@ -321,8 +325,19 @@ function pintar(a, ejemplo) {
   a.preguntas_previas.forEach((_, i) => $(`#pp${i}`).addEventListener("change", contar));
   contar();
   $("#botonMemoria").addEventListener("click", redactar);
+  if (!ejemplo) {
+    const previos = leer("pliegoya-empresa") || {};
+    CAMPOS.forEach((k) => {
+      const campo = $(`#e${k}`);
+      if (previos[k]) campo.value = previos[k];
+      campo.addEventListener("input", () => guardar("pliegoya-empresa", Object.fromEntries(CAMPOS.map((c) => [c, $(`#e${c}`).value]))));
+    });
+    const pagado = leer("pliegoya-codigo");
+    if (pagado?.codigo && pagado.caduca > Date.now()) $("#eCodigo").value = pagado.codigo;
+  }
   enlazarPagos();
 }
+const CAMPOS = ["Nombre", "Actividad", "Experiencia", "Medios", "Certificaciones", "Enfoque"];
 
 function aviso(texto, error = false) {
   const e = $("#estado");
@@ -388,6 +403,7 @@ async function analizar(ev) {
     const datos = await r.json().catch(() => ({}));
     if (!r.ok) throw new Error(datos.error || "No se pudo analizar el pliego.");
     actual = { analisis: datos.analisis, texto, ejemplo: false };
+    guardar("pliegoya-ultimo", { analisis: datos.analisis, texto, t: Date.now() });
     pintar(datos.analisis, false);
     aviso("");
     $("#resultado").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
@@ -399,7 +415,7 @@ async function analizar(ev) {
 }
 
 async function redactar() {
-  const empresa = Object.fromEntries(["Nombre", "Actividad", "Experiencia", "Medios", "Certificaciones", "Enfoque"].map((k) => [k.toLowerCase(), $(`#e${k}`).value]));
+  const empresa = Object.fromEntries(CAMPOS.map((k) => [k.toLowerCase(), $(`#e${k}`).value]));
   const codigo = $("#eCodigo").value.trim();
   const salida = $("#salida");
   if (!empresa.nombre) return alertaMemoria("Escribe el nombre de la empresa.");
@@ -467,7 +483,22 @@ zona.addEventListener("dragleave", () => zona.classList.remove("encima"));
 zona.addEventListener("drop", (e) => { e.preventDefault(); zona.classList.remove("encima"); elegir(e.dataTransfer.files); });
 $("#formulario").addEventListener("submit", analizar);
 if (CONFIG.contacto) $("#contacto").textContent = `Contacto: ${CONFIG.contacto}`;
-pintar(EJEMPLO, true);
+if (CONFIG.portal) { const a = $("#portal"); a.href = CONFIG.portal; a.hidden = false; }
+const ultimo = leer("pliegoya-ultimo");
+if (ultimo?.analisis && ultimo.texto && Date.now() - ultimo.t < 7 * 86_400_000) {
+  actual = { analisis: ultimo.analisis, texto: ultimo.texto, ejemplo: false };
+  try {
+    pintar(ultimo.analisis, false);
+    $("#texto").value = ultimo.texto;
+    aviso("Hemos recuperado tu último análisis, guardado en este navegador.");
+  } catch {
+    actual = { analisis: EJEMPLO, texto: "", ejemplo: true };
+    pintar(EJEMPLO, true);
+  }
+} else {
+  pintar(EJEMPLO, true);
+}
+if (location.hash === "#memoria") $("#memoria")?.scrollIntoView();
 }
 </script>
 </body>

@@ -1,10 +1,11 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import {
-  analizarPliego, comprobarCodigo, crearCodigo, ESQUEMA_ANALISIS, ErrorPliego,
+  analizarPliego, codigoDesdeStripe, comprobarCodigo, crearCodigo, ESQUEMA_ANALISIS, ErrorPliego,
   limitar, MAX_CARACTERES, peticionMemoria, validarTexto,
 } from "../lib/pliego.js";
 import analizar from "../api/analizar.js";
+import codigoApi from "../api/codigo.js";
 import memoria from "../api/memoria.js";
 
 // Pliego inventado para las pruebas: no es un documento real.
@@ -226,4 +227,74 @@ test("API de memoria: un código de un borrador admite 3 intentos, no más", asy
 test("el límite admite un mensaje propio", () => {
   for (let i = 0; i < 2; i++) limitar("prueba:c", { maximo: 2, mensaje: "Para." }, 5 + i);
   assert.throws(() => limitar("prueba:c", { maximo: 2, mensaje: "Para." }, 9), /^Error: Para\.$|Para\./);
+});
+
+// ------------------------------------------------------------------ Stripe
+
+const SECRETO_PAGOS = "z".repeat(32);
+const AHORA = Date.UTC(2026, 11, 11);
+const ID = "cs_test_a1B2c3D4e5F6g7H8";
+function stripeFalso(sesion, estado = 200) {
+  const llamadas = [];
+  const fetch = async (url, init) => {
+    llamadas.push({ url, init });
+    return { status: estado, ok: estado < 300, json: async () => sesion };
+  };
+  return { fetch, llamadas };
+}
+const pago = (extra = {}) => ({
+  id: ID, mode: "payment", status: "complete", payment_status: "paid",
+  created: AHORA / 1000 - 3600, payment_link: "plink_memoria", ...extra,
+});
+const opcionesPago = (f, extra = {}) => ({ clave: "rk_test_x", secreto: SECRETO_PAGOS, fetch: f.fetch, ahora: AHORA, enlaces: "", ...extra });
+
+test("Stripe: un pago completado da siempre el mismo código de un borrador", async () => {
+  const f = stripeFalso(pago());
+  const a = await codigoDesdeStripe(ID, opcionesPago(f));
+  const b = await codigoDesdeStripe(ID, opcionesPago(f));
+  assert.equal(a.tipo, "memoria");
+  assert.equal(a.codigo, b.codigo);
+  assert.equal(comprobarCodigo(a.codigo, SECRETO_PAGOS, AHORA).m, 1);
+  assert.equal(a.caduca, AHORA - 3_600_000 + 7 * 86_400_000);
+  assert.match(f.llamadas[0].url, /checkout\/sessions\/cs_test_a1B2c3D4e5F6g7H8\?expand\[\]=subscription$/);
+  assert.equal(f.llamadas[0].init.headers.Authorization, "Bearer rk_test_x");
+});
+
+test("Stripe: rechaza enlaces raros, pagos sin completar, caducados y ajenos", async () => {
+  const estado = (e) => (x) => x instanceof ErrorPliego && x.estado === e;
+  await assert.rejects(codigoDesdeStripe("cs_live_<script>", opcionesPago(stripeFalso(pago()))), estado(400));
+  await assert.rejects(codigoDesdeStripe(ID, opcionesPago(stripeFalso(pago()), { clave: "" })), estado(503));
+  await assert.rejects(codigoDesdeStripe(ID, opcionesPago(stripeFalso({}, 404))), estado(404));
+  const errorOriginal = console.error;
+  console.error = () => {};
+  await assert.rejects(codigoDesdeStripe(ID, opcionesPago(stripeFalso({}, 500))), estado(502));
+  console.error = errorOriginal;
+  await assert.rejects(codigoDesdeStripe(ID, opcionesPago(stripeFalso(pago({ status: "open", payment_status: "unpaid" })))), estado(402));
+  await assert.rejects(codigoDesdeStripe(ID, opcionesPago(stripeFalso(pago()), { ahora: AHORA + 8 * 86_400_000 })), estado(410));
+  await assert.rejects(codigoDesdeStripe(ID, opcionesPago(stripeFalso(pago()), { enlaces: "plink_otro, plink_plan" })), estado(403));
+  await codigoDesdeStripe(ID, opcionesPago(stripeFalso(pago()), { enlaces: "plink_plan,plink_memoria" }));
+});
+
+test("Stripe: una suscripción activa da 2 borradores hasta el fin del periodo", async () => {
+  const fin = AHORA / 1000 + 20 * 86_400;
+  const sub = { id: "sub_1", status: "active", items: { data: [{ current_period_end: fin }] } };
+  const r = await codigoDesdeStripe(ID, opcionesPago(stripeFalso(pago({ mode: "subscription", payment_status: "paid", subscription: sub }))));
+  assert.deepEqual([r.tipo, r.memorias, r.caduca], ["plan", 2, fin * 1000]);
+  assert.equal(comprobarCodigo(r.codigo, SECRETO_PAGOS, AHORA).m, 2);
+  const cancelada = { ...sub, status: "canceled" };
+  await assert.rejects(
+    codigoDesdeStripe(ID, opcionesPago(stripeFalso(pago({ mode: "subscription", subscription: cancelada })))),
+    (e) => e.estado === 402,
+  );
+});
+
+test("API de código: solo GET y lee session_id de la URL", async () => {
+  let r = resFalsa();
+  await codigoApi({ method: "POST", url: "/api/codigo", headers: {} }, r);
+  assert.equal(r.estado, 405);
+  r = resFalsa();
+  await codigoApi({ method: "GET", url: `/api/codigo?session_id=${ID}`, headers: { "x-forwarded-for": "5.5.5.5" } }, r, opcionesPago(stripeFalso(pago())));
+  assert.equal(r.estado, 200);
+  assert.equal(r.cuerpo.tipo, "memoria");
+  assert.equal(r.cabeceras["Cache-Control"], "no-store");
 });
