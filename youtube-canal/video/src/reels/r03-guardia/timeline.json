@@ -6,89 +6,119 @@
    "id": "gancho",
    "tipo": "gancho",
    "inicio": 0,
-   "duracion": 144,
+   "duracion": 193,
    "lineas": [
     {
      "id": "gancho-0",
      "archivo": "r03-guardia/voz/gancho-0.wav",
      "inicio": 3,
-     "duracion": 138,
-     "texto": "Si un soldado romano se dormía haciendo guardia… sus propios compañeros lo mataban a palos.",
+     "duracion": 187,
+     "texto": "Si un soldado romano se dormía haciendo guardia… sus propios compañeros lo mataban a palos. Y eso no era lo peor.",
      "palabras": [
       {
        "t": "Si",
        "i": 3,
-       "f": 7
+       "f": 9
       },
       {
        "t": "un",
-       "i": 7,
-       "f": 10
+       "i": 9,
+       "f": 13
       },
       {
        "t": "soldado",
-       "i": 10,
-       "f": 19
+       "i": 13,
+       "f": 27
       },
       {
        "t": "romano",
-       "i": 19,
-       "f": 29
+       "i": 27,
+       "f": 41
       },
       {
        "t": "se",
-       "i": 29,
-       "f": 32
+       "i": 41,
+       "f": 45
       },
       {
        "t": "dormía",
-       "i": 32,
-       "f": 40
+       "i": 45,
+       "f": 57
       },
       {
        "t": "haciendo",
-       "i": 40,
-       "f": 46
+       "i": 57,
+       "f": 64
       },
       {
        "t": "guardia…",
-       "i": 46,
-       "f": 60
-      },
-      {
-       "t": "sus",
-       "i": 68,
-       "f": 70
-      },
-      {
-       "t": "propios",
-       "i": 70,
+       "i": 64,
        "f": 79
       },
       {
+       "t": "sus",
+       "i": 90,
+       "f": 93
+      },
+      {
+       "t": "propios",
+       "i": 93,
+       "f": 105
+      },
+      {
        "t": "compañeros",
-       "i": 79,
-       "f": 94
+       "i": 105,
+       "f": 123
       },
       {
        "t": "lo",
-       "i": 94,
-       "f": 97
+       "i": 123,
+       "f": 125
       },
       {
        "t": "mataban",
-       "i": 97,
-       "f": 106
+       "i": 125,
+       "f": 135
       },
       {
        "t": "a",
-       "i": 106,
-       "f": 109
+       "i": 135,
+       "f": 138
       },
       {
        "t": "palos.",
-       "i": 109,
-       "f": 120
+       "i": 138,
+       "f": 150
+      },
+      {
+       "t": "Y",
+       "i": 156,
+       "f": 159
+      },
+      {
+       "t": "eso",
+       "i": 159,
+       "f": 165
+      },
+      {
+       "t": "no",
+       "i": 165,
+       "f": 171
+      },
+      {
+       "t": "era",
+       "i": 171,
+       "f": 175
+      },
+      {
+       "t": "lo",
+       "i": 175,
+       "f": 178
+      },
+      {
+       "t": "peor.",
+       "i": 178,
+       "f": 187
       }
      ]
     }
@@ -97,70 +127,70 @@
   {
    "id": "polibio",
    "tipo": "escena",
-   "inicio": 144,
-   "duracion": 153,
+   "inicio": 193,
+   "duracion": 125,
    "lineas": [
     {
      "id": "polibio-0",
      "archivo": "r03-guardia/voz/polibio-0.wav",
-     "inicio": 147,
-     "duracion": 147,
+     "inicio": 196,
+     "duracion": 119,
      "texto": "Lo cuenta el historiador griego Polibio. Y tenía hasta nombre: fustuarium.",
      "palabras": [
       {
        "t": "Lo",
-       "i": 147,
-       "f": 151
-      },
-      {
-       "t": "cuenta",
-       "i": 151,
-       "f": 157
-      },
-      {
-       "t": "el",
-       "i": 157,
-       "f": 161
-      },
-      {
-       "t": "historiador",
-       "i": 161,
-       "f": 171
-      },
-      {
-       "t": "griego",
-       "i": 171,
-       "f": 180
-      },
-      {
-       "t": "Polibio.",
-       "i": 180,
-       "f": 195
-      },
-      {
-       "t": "Y",
-       "i": 195,
+       "i": 196,
        "f": 201
       },
       {
-       "t": "tenía",
+       "t": "cuenta",
        "i": 201,
-       "f": 207
+       "f": 209
+      },
+      {
+       "t": "el",
+       "i": 209,
+       "f": 214
+      },
+      {
+       "t": "historiador",
+       "i": 214,
+       "f": 229
+      },
+      {
+       "t": "griego",
+       "i": 229,
+       "f": 239
+      },
+      {
+       "t": "Polibio.",
+       "i": 239,
+       "f": 254
+      },
+      {
+       "t": "Y",
+       "i": 254,
+       "f": 262
+      },
+      {
+       "t": "tenía",
+       "i": 262,
+       "f": 271
       },
       {
        "t": "hasta",
-       "i": 207,
-       "f": 212
+       "i": 271,
+       "f": 278
       },
       {
        "t": "nombre:",
-       "i": 212,
-       "f": 220
+       "i": 278,
+       "f": 287
       },
       {
        "t": "fustuarium.",
-       "i": 220,
-       "f": 241
+       "i": 287,
+       "f": 307
       }
      ]
     }
@@ -169,75 +199,75 @@
   {
    "id": "rondas",
    "tipo": "escena",
-   "inicio": 297,
-   "duracion": 102,
+   "inicio": 318,
+   "duracion": 154,
    "lineas": [
     {
      "id": "rondas-0",
      "archivo": "r03-guardia/voz/rondas-0.wav",
-     "inicio": 300,
-     "duracion": 96,
+     "inicio": 321,
+     "duracion": 148,
      "texto": "Por la noche, unos inspectores hacían rondas por los puestos de guardia.",
      "palabras": [
       {
        "t": "Por",
-       "i": 300,
-       "f": 303
+       "i": 321,
+       "f": 324
       },
       {
        "t": "la",
-       "i": 303,
-       "f": 306
-      },
-      {
-       "t": "noche,",
-       "i": 306,
-       "f": 313
-      },
-      {
-       "t": "unos",
        "i": 324,
        "f": 328
       },
       {
-       "t": "inspectores",
+       "t": "noche,",
        "i": 328,
-       "f": 343
+       "f": 336
       },
       {
-       "t": "hacían",
-       "i": 343,
+       "t": "unos",
+       "i": 346,
        "f": 351
       },
       {
-       "t": "rondas",
+       "t": "inspectores",
        "i": 351,
-       "f": 361
+       "f": 371
+      },
+      {
+       "t": "hacían",
+       "i": 371,
+       "f": 381
+      },
+      {
+       "t": "rondas",
+       "i": 381,
+       "f": 393
       },
       {
        "t": "por",
-       "i": 361,
-       "f": 364
+       "i": 393,
+       "f": 397
       },
       {
        "t": "los",
-       "i": 364,
-       "f": 367
+       "i": 397,
+       "f": 401
       },
       {
        "t": "puestos",
-       "i": 367,
-       "f": 377
+       "i": 401,
+       "f": 412
       },
       {
        "t": "de",
-       "i": 377,
-       "f": 379
+       "i": 412,
+       "f": 414
       },
       {
        "t": "guardia.",
-       "i": 379,
-       "f": 391
+       "i": 414,
+       "f": 424
       }
      ]
     }
@@ -246,100 +276,100 @@
   {
    "id": "tesera",
    "tipo": "escena",
-   "inicio": 399,
-   "duracion": 139,
+   "inicio": 472,
+   "duracion": 194,
    "lineas": [
     {
      "id": "tesera-0",
      "archivo": "r03-guardia/voz/tesera-0.wav",
-     "inicio": 402,
-     "duracion": 133,
+     "inicio": 475,
+     "duracion": 188,
      "texto": "A cada guardia le daban una tablilla con una marca, y la ronda tenía que recogerlas todas.",
      "palabras": [
       {
        "t": "A",
-       "i": 402,
-       "f": 405
+       "i": 475,
+       "f": 478
       },
       {
        "t": "cada",
-       "i": 405,
-       "f": 409
+       "i": 478,
+       "f": 484
       },
       {
        "t": "guardia",
-       "i": 409,
-       "f": 421
+       "i": 484,
+       "f": 497
       },
       {
        "t": "le",
-       "i": 421,
-       "f": 424
+       "i": 497,
+       "f": 500
       },
       {
        "t": "daban",
-       "i": 424,
-       "f": 427
+       "i": 500,
+       "f": 508
       },
       {
        "t": "una",
-       "i": 427,
-       "f": 432
+       "i": 508,
+       "f": 512
       },
       {
        "t": "tablilla",
-       "i": 432,
-       "f": 442
+       "i": 512,
+       "f": 525
       },
       {
        "t": "con",
-       "i": 442,
-       "f": 447
+       "i": 525,
+       "f": 532
       },
       {
        "t": "una",
-       "i": 447,
-       "f": 450
+       "i": 532,
+       "f": 536
       },
       {
        "t": "marca,",
-       "i": 450,
-       "f": 458
+       "i": 536,
+       "f": 546
       },
       {
        "t": "y",
-       "i": 458,
-       "f": 468
+       "i": 560,
+       "f": 563
       },
       {
        "t": "la",
-       "i": 468,
-       "f": 471
+       "i": 563,
+       "f": 566
       },
       {
        "t": "ronda",
-       "i": 471,
-       "f": 477
+       "i": 566,
+       "f": 574
       },
       {
        "t": "tenía",
-       "i": 477,
-       "f": 483
+       "i": 574,
+       "f": 583
       },
       {
        "t": "que",
-       "i": 483,
-       "f": 486
+       "i": 583,
+       "f": 588
       },
       {
        "t": "recogerlas",
-       "i": 486,
-       "f": 499
+       "i": 588,
+       "f": 602
       },
       {
        "t": "todas.",
-       "i": 499,
-       "f": 506
+       "i": 602,
+       "f": 610
       }
      ]
     }
@@ -348,75 +378,75 @@
   {
    "id": "pillado",
    "tipo": "escena",
-   "inicio": 538,
-   "duracion": 140,
+   "inicio": 666,
+   "duracion": 125,
    "lineas": [
     {
      "id": "pillado-0",
      "archivo": "r03-guardia/voz/pillado-0.wav",
-     "inicio": 541,
-     "duracion": 134,
+     "inicio": 669,
+     "duracion": 119,
      "texto": "Si encontraban a un guardia dormido, llamaban a testigos y se iban.",
      "palabras": [
       {
        "t": "Si",
-       "i": 541,
-       "f": 545
+       "i": 669,
+       "f": 675
       },
       {
        "t": "encontraban",
-       "i": 545,
-       "f": 560
+       "i": 675,
+       "f": 690
       },
       {
        "t": "a",
-       "i": 560,
-       "f": 563
+       "i": 690,
+       "f": 693
       },
       {
        "t": "un",
-       "i": 563,
-       "f": 565
+       "i": 693,
+       "f": 695
       },
       {
        "t": "guardia",
-       "i": 565,
-       "f": 573
+       "i": 695,
+       "f": 705
       },
       {
        "t": "dormido,",
-       "i": 573,
-       "f": 584
+       "i": 705,
+       "f": 720
       },
       {
        "t": "llamaban",
-       "i": 587,
-       "f": 595
+       "i": 727,
+       "f": 744
       },
       {
        "t": "a",
-       "i": 595,
-       "f": 598
+       "i": 744,
+       "f": 747
       },
       {
        "t": "testigos",
-       "i": 598,
-       "f": 610
+       "i": 747,
+       "f": 761
       },
       {
        "t": "y",
-       "i": 610,
-       "f": 614
+       "i": 761,
+       "f": 770
       },
       {
        "t": "se",
-       "i": 614,
-       "f": 617
+       "i": 770,
+       "f": 774
       },
       {
        "t": "iban.",
-       "i": 617,
-       "f": 625
+       "i": 774,
+       "f": 783
       }
      ]
     }
@@ -425,70 +455,70 @@
   {
    "id": "juicio",
    "tipo": "escena",
-   "inicio": 678,
-   "duracion": 101,
+   "inicio": 791,
+   "duracion": 158,
    "lineas": [
     {
      "id": "juicio-0",
      "archivo": "r03-guardia/voz/juicio-0.wav",
-     "inicio": 681,
-     "duracion": 95,
+     "inicio": 794,
+     "duracion": 152,
      "texto": "Al día siguiente se le juzgaba ante un tribunal de oficiales.",
      "palabras": [
       {
        "t": "Al",
-       "i": 681,
-       "f": 685
+       "i": 794,
+       "f": 799
       },
       {
        "t": "día",
-       "i": 685,
-       "f": 688
+       "i": 799,
+       "f": 804
       },
       {
        "t": "siguiente",
-       "i": 688,
-       "f": 696
+       "i": 804,
+       "f": 818
       },
       {
        "t": "se",
-       "i": 696,
-       "f": 703
+       "i": 818,
+       "f": 832
       },
       {
        "t": "le",
-       "i": 703,
-       "f": 706
+       "i": 832,
+       "f": 837
       },
       {
        "t": "juzgaba",
-       "i": 706,
-       "f": 715
+       "i": 837,
+       "f": 854
       },
       {
        "t": "ante",
-       "i": 715,
-       "f": 720
+       "i": 854,
+       "f": 862
       },
       {
        "t": "un",
-       "i": 720,
-       "f": 722
+       "i": 862,
+       "f": 865
       },
       {
        "t": "tribunal",
-       "i": 722,
-       "f": 732
+       "i": 865,
+       "f": 878
       },
       {
        "t": "de",
-       "i": 732,
-       "f": 735
+       "i": 878,
+       "f": 881
       },
       {
        "t": "oficiales.",
-       "i": 735,
-       "f": 751
+       "i": 881,
+       "f": 899
       }
      ]
     }
@@ -497,90 +527,90 @@
   {
    "id": "senal",
    "tipo": "escena",
-   "inicio": 779,
-   "duracion": 109,
+   "inicio": 949,
+   "duracion": 133,
    "lineas": [
     {
      "id": "senal-0",
      "archivo": "r03-guardia/voz/senal-0.wav",
-     "inicio": 782,
-     "duracion": 103,
+     "inicio": 952,
+     "duracion": 127,
      "texto": "Si era culpable, el tribuno lo tocaba con un palo… y esa era la señal.",
      "palabras": [
       {
        "t": "Si",
-       "i": 782,
-       "f": 786
+       "i": 952,
+       "f": 958
       },
       {
        "t": "era",
-       "i": 786,
-       "f": 790
+       "i": 958,
+       "f": 965
       },
       {
        "t": "culpable,",
-       "i": 790,
-       "f": 804
+       "i": 965,
+       "f": 983
       },
       {
        "t": "el",
-       "i": 808,
-       "f": 810
+       "i": 987,
+       "f": 991
       },
       {
        "t": "tribuno",
-       "i": 810,
-       "f": 821
+       "i": 991,
+       "f": 1003
       },
       {
        "t": "lo",
-       "i": 821,
-       "f": 824
+       "i": 1003,
+       "f": 1006
       },
       {
        "t": "tocaba",
-       "i": 824,
-       "f": 834
+       "i": 1006,
+       "f": 1016
       },
       {
        "t": "con",
-       "i": 834,
-       "f": 838
+       "i": 1016,
+       "f": 1022
       },
       {
        "t": "un",
-       "i": 838,
-       "f": 842
+       "i": 1022,
+       "f": 1025
       },
       {
        "t": "palo…",
-       "i": 842,
-       "f": 852
+       "i": 1025,
+       "f": 1037
       },
       {
        "t": "y",
-       "i": 852,
-       "f": 858
+       "i": 1045,
+       "f": 1049
       },
       {
        "t": "esa",
-       "i": 858,
-       "f": 863
+       "i": 1049,
+       "f": 1054
       },
       {
        "t": "era",
-       "i": 863,
-       "f": 866
+       "i": 1054,
+       "f": 1060
       },
       {
        "t": "la",
-       "i": 866,
-       "f": 869
+       "i": 1060,
+       "f": 1064
       },
       {
        "t": "señal.",
-       "i": 869,
-       "f": 881
+       "i": 1064,
+       "f": 1075
       }
      ]
     }
@@ -589,65 +619,65 @@
   {
    "id": "palos",
    "tipo": "escena",
-   "inicio": 888,
-   "duracion": 98,
+   "inicio": 1082,
+   "duracion": 121,
    "lineas": [
     {
      "id": "palos-0",
      "archivo": "r03-guardia/voz/palos-0.wav",
-     "inicio": 891,
-     "duracion": 92,
+     "inicio": 1085,
+     "duracion": 115,
      "texto": "Todo el campamento caía sobre él con palos y piedras.",
      "palabras": [
       {
        "t": "Todo",
-       "i": 891,
-       "f": 895
+       "i": 1085,
+       "f": 1091
       },
       {
        "t": "el",
-       "i": 895,
-       "f": 899
+       "i": 1091,
+       "f": 1097
       },
       {
        "t": "campamento",
-       "i": 899,
-       "f": 910
+       "i": 1097,
+       "f": 1114
       },
       {
        "t": "caía",
-       "i": 910,
-       "f": 919
+       "i": 1114,
+       "f": 1125
       },
       {
        "t": "sobre",
-       "i": 919,
-       "f": 925
+       "i": 1125,
+       "f": 1132
       },
       {
        "t": "él",
-       "i": 925,
-       "f": 929
+       "i": 1132,
+       "f": 1137
       },
       {
        "t": "con",
-       "i": 929,
-       "f": 933
+       "i": 1137,
+       "f": 1142
       },
       {
        "t": "palos",
-       "i": 933,
-       "f": 944
+       "i": 1142,
+       "f": 1153
       },
       {
        "t": "y",
-       "i": 944,
-       "f": 947
+       "i": 1153,
+       "f": 1156
       },
       {
        "t": "piedras.",
-       "i": 947,
-       "f": 958
+       "i": 1156,
+       "f": 1167
       }
      ]
     }
@@ -656,115 +686,115 @@
   {
    "id": "exilio",
    "tipo": "escena",
-   "inicio": 986,
-   "duracion": 154,
+   "inicio": 1203,
+   "duracion": 217,
    "lineas": [
     {
      "id": "exilio-0",
      "archivo": "r03-guardia/voz/exilio-0.wav",
-     "inicio": 989,
-     "duracion": 148,
+     "inicio": 1206,
+     "duracion": 211,
      "texto": "Y si sobrevivía, tampoco se salvaba: no podía volver a su tierra, y ni su familia se atrevía a acogerlo.",
      "palabras": [
       {
        "t": "Y",
-       "i": 989,
-       "f": 992
+       "i": 1206,
+       "f": 1210
       },
       {
        "t": "si",
-       "i": 992,
-       "f": 995
+       "i": 1210,
+       "f": 1212
       },
       {
        "t": "sobrevivía,",
-       "i": 995,
-       "f": 1012
+       "i": 1212,
+       "f": 1234
       },
       {
        "t": "tampoco",
-       "i": 1012,
-       "f": 1019
+       "i": 1241,
+       "f": 1249
       },
       {
        "t": "se",
-       "i": 1019,
-       "f": 1026
+       "i": 1249,
+       "f": 1257
       },
       {
        "t": "salvaba:",
-       "i": 1026,
-       "f": 1038
+       "i": 1257,
+       "f": 1270
       },
       {
        "t": "no",
-       "i": 1038,
-       "f": 1041
+       "i": 1279,
+       "f": 1284
       },
       {
        "t": "podía",
-       "i": 1041,
-       "f": 1047
+       "i": 1284,
+       "f": 1292
       },
       {
        "t": "volver",
-       "i": 1047,
-       "f": 1053
+       "i": 1292,
+       "f": 1297
       },
       {
        "t": "a",
-       "i": 1053,
-       "f": 1056
+       "i": 1297,
+       "f": 1302
       },
       {
        "t": "su",
-       "i": 1056,
-       "f": 1060
+       "i": 1302,
+       "f": 1305
       },
       {
        "t": "tierra,",
-       "i": 1060,
-       "f": 1066
+       "i": 1305,
+       "f": 1313
       },
       {
        "t": "y",
-       "i": 1066,
-       "f": 1071
+       "i": 1324,
+       "f": 1327
       },
       {
        "t": "ni",
-       "i": 1071,
-       "f": 1072
+       "i": 1327,
+       "f": 1328
       },
       {
        "t": "su",
-       "i": 1072,
-       "f": 1076
+       "i": 1328,
+       "f": 1332
       },
       {
        "t": "familia",
-       "i": 1076,
-       "f": 1082
+       "i": 1332,
+       "f": 1342
       },
       {
        "t": "se",
-       "i": 1082,
-       "f": 1088
+       "i": 1342,
+       "f": 1347
       },
       {
        "t": "atrevía",
-       "i": 1088,
-       "f": 1097
+       "i": 1347,
+       "f": 1357
       },
       {
        "t": "a",
-       "i": 1097,
-       "f": 1099
+       "i": 1357,
+       "f": 1360
       },
       {
        "t": "acogerlo.",
-       "i": 1099,
-       "f": 1111
+       "i": 1360,
+       "f": 1372
       }
      ]
     }
@@ -773,40 +803,40 @@
   {
    "id": "peor",
    "tipo": "escena",
-   "inicio": 1140,
-   "duracion": 41,
+   "inicio": 1420,
+   "duracion": 69,
    "lineas": [
     {
      "id": "peor-0",
      "archivo": "r03-guardia/voz/peor-0.wav",
-     "inicio": 1143,
-     "duracion": 35,
+     "inicio": 1423,
+     "duracion": 63,
      "texto": "Pero había algo aún peor.",
      "palabras": [
       {
        "t": "Pero",
-       "i": 1143,
-       "f": 1147
+       "i": 1423,
+       "f": 1428
       },
       {
        "t": "había",
-       "i": 1147,
-       "f": 1153
+       "i": 1428,
+       "f": 1435
       },
       {
        "t": "algo",
-       "i": 1153,
-       "f": 1159
+       "i": 1435,
+       "f": 1446
       },
       {
        "t": "aún",
-       "i": 1159,
-       "f": 1162
+       "i": 1446,
+       "f": 1450
       },
       {
        "t": "peor.",
-       "i": 1162,
-       "f": 1173
+       "i": 1450,
+       "f": 1463
       }
      ]
     }
@@ -815,120 +845,120 @@
   {
    "id": "diez",
    "tipo": "escena",
-   "inicio": 1181,
-   "duracion": 193,
+   "inicio": 1489,
+   "duracion": 191,
    "lineas": [
     {
      "id": "diez-0",
      "archivo": "r03-guardia/voz/diez-0.wav",
-     "inicio": 1184,
-     "duracion": 187,
+     "inicio": 1492,
+     "duracion": 185,
      "texto": "Si una unidad entera huía en batalla, la diezmaban: echaban a suertes, y uno de cada diez moría igual, a palos.",
      "palabras": [
       {
        "t": "Si",
-       "i": 1184,
-       "f": 1188
+       "i": 1492,
+       "f": 1498
       },
       {
        "t": "una",
-       "i": 1188,
-       "f": 1191
+       "i": 1498,
+       "f": 1503
       },
       {
        "t": "unidad",
-       "i": 1191,
-       "f": 1199
+       "i": 1503,
+       "f": 1512
       },
       {
        "t": "entera",
-       "i": 1199,
-       "f": 1209
+       "i": 1512,
+       "f": 1525
       },
       {
        "t": "huía",
-       "i": 1209,
-       "f": 1216
+       "i": 1525,
+       "f": 1532
       },
       {
        "t": "en",
-       "i": 1216,
-       "f": 1218
+       "i": 1532,
+       "f": 1534
       },
       {
        "t": "batalla,",
-       "i": 1218,
-       "f": 1230
+       "i": 1534,
+       "f": 1547
       },
       {
        "t": "la",
-       "i": 1237,
-       "f": 1239
+       "i": 1554,
+       "f": 1558
       },
       {
        "t": "diezmaban:",
-       "i": 1239,
-       "f": 1256
+       "i": 1558,
+       "f": 1579
       },
       {
        "t": "echaban",
-       "i": 1261,
-       "f": 1270
+       "i": 1579,
+       "f": 1589
       },
       {
        "t": "a",
-       "i": 1270,
-       "f": 1273
+       "i": 1589,
+       "f": 1592
       },
       {
        "t": "suertes,",
-       "i": 1273,
-       "f": 1286
+       "i": 1592,
+       "f": 1609
       },
       {
        "t": "y",
-       "i": 1286,
-       "f": 1295
+       "i": 1609,
+       "f": 1615
       },
       {
        "t": "uno",
-       "i": 1295,
-       "f": 1298
+       "i": 1615,
+       "f": 1620
       },
       {
        "t": "de",
-       "i": 1298,
-       "f": 1301
+       "i": 1620,
+       "f": 1624
       },
       {
        "t": "cada",
-       "i": 1301,
-       "f": 1305
+       "i": 1624,
+       "f": 1628
       },
       {
        "t": "diez",
-       "i": 1305,
-       "f": 1313
+       "i": 1628,
+       "f": 1636
       },
       {
        "t": "moría",
-       "i": 1313,
-       "f": 1322
+       "i": 1636,
+       "f": 1646
       },
       {
        "t": "igual,",
-       "i": 1322,
-       "f": 1329
+       "i": 1646,
+       "f": 1652
       },
       {
        "t": "a",
-       "i": 1335,
-       "f": 1338
+       "i": 1652,
+       "f": 1659
       },
       {
        "t": "palos.",
-       "i": 1338,
-       "f": 1349
+       "i": 1659,
+       "f": 1670
       }
      ]
     }
@@ -937,80 +967,80 @@
   {
    "id": "cebada",
    "tipo": "lista",
-   "inicio": 1374,
-   "duracion": 94,
+   "inicio": 1680,
+   "duracion": 143,
    "lineas": [
     {
      "id": "cebada-0",
      "archivo": "r03-guardia/voz/cebada-0.wav",
-     "inicio": 1377,
-     "duracion": 88,
+     "inicio": 1683,
+     "duracion": 137,
      "texto": "Los demás comían cebada en vez de trigo y dormían fuera del campamento.",
      "palabras": [
       {
        "t": "Los",
-       "i": 1377,
-       "f": 1381
+       "i": 1683,
+       "f": 1687
       },
       {
        "t": "demás",
-       "i": 1381,
-       "f": 1387
+       "i": 1687,
+       "f": 1694
       },
       {
        "t": "comían",
-       "i": 1387,
-       "f": 1398
+       "i": 1694,
+       "f": 1705
       },
       {
        "t": "cebada",
-       "i": 1398,
-       "f": 1408
+       "i": 1705,
+       "f": 1719
       },
       {
        "t": "en",
-       "i": 1408,
-       "f": 1411
+       "i": 1719,
+       "f": 1722
       },
       {
        "t": "vez",
-       "i": 1411,
-       "f": 1413
+       "i": 1722,
+       "f": 1725
       },
       {
        "t": "de",
-       "i": 1413,
-       "f": 1417
+       "i": 1725,
+       "f": 1729
       },
       {
        "t": "trigo",
-       "i": 1417,
-       "f": 1426
+       "i": 1729,
+       "f": 1740
       },
       {
        "t": "y",
-       "i": 1426,
-       "f": 1428
+       "i": 1740,
+       "f": 1749
       },
       {
        "t": "dormían",
-       "i": 1428,
-       "f": 1436
+       "i": 1749,
+       "f": 1760
       },
       {
        "t": "fuera",
-       "i": 1436,
-       "f": 1441
+       "i": 1760,
+       "f": 1766
       },
       {
        "t": "del",
-       "i": 1441,
-       "f": 1446
+       "i": 1766,
+       "f": 1773
       },
       {
        "t": "campamento.",
-       "i": 1446,
-       "f": 1459
+       "i": 1773,
+       "f": 1788
       }
      ]
     }
@@ -1019,45 +1049,45 @@
   {
    "id": "diezmar",
    "tipo": "escena",
-   "inicio": 1468,
-   "duracion": 132,
+   "inicio": 1823,
+   "duracion": 179,
    "lineas": [
     {
      "id": "diezmar-0",
      "archivo": "r03-guardia/voz/diezmar-0.wav",
-     "inicio": 1471,
-     "duracion": 117,
+     "inicio": 1826,
+     "duracion": 164,
      "texto": "De ahí viene nuestra palabra «diezmar».",
      "palabras": [
       {
        "t": "De",
-       "i": 1471,
-       "f": 1476
+       "i": 1826,
+       "f": 1831
       },
       {
        "t": "ahí",
-       "i": 1476,
-       "f": 1480
+       "i": 1831,
+       "f": 1836
       },
       {
        "t": "viene",
-       "i": 1480,
-       "f": 1486
+       "i": 1836,
+       "f": 1842
       },
       {
        "t": "nuestra",
-       "i": 1486,
-       "f": 1490
+       "i": 1842,
+       "f": 1849
       },
       {
        "t": "palabra",
-       "i": 1490,
-       "f": 1504
+       "i": 1849,
+       "f": 1862
       },
       {
        "t": "«diezmar».",
-       "i": 1510,
-       "f": 1523
+       "i": 1871,
+       "f": 1884
       }
      ]
     }
@@ -1066,100 +1096,100 @@
   {
    "id": "craso",
    "tipo": "escena",
-   "inicio": 1600,
-   "duracion": 147,
+   "inicio": 2002,
+   "duracion": 174,
    "lineas": [
     {
      "id": "craso-0",
      "archivo": "r03-guardia/voz/craso-0.wav",
-     "inicio": 1603,
-     "duracion": 141,
+     "inicio": 2005,
+     "duracion": 168,
      "texto": "El general Craso lo hizo en el año 71 antes de Cristo, en plena guerra contra Espartaco.",
      "palabras": [
       {
        "t": "El",
-       "i": 1603,
-       "f": 1607
+       "i": 2005,
+       "f": 2009
       },
       {
        "t": "general",
-       "i": 1607,
-       "f": 1615
+       "i": 2009,
+       "f": 2020
       },
       {
        "t": "Craso",
-       "i": 1615,
-       "f": 1626
+       "i": 2020,
+       "f": 2033
       },
       {
        "t": "lo",
-       "i": 1626,
-       "f": 1630
+       "i": 2033,
+       "f": 2036
       },
       {
        "t": "hizo",
-       "i": 1630,
-       "f": 1635
+       "i": 2036,
+       "f": 2041
       },
       {
        "t": "en",
-       "i": 1635,
-       "f": 1639
+       "i": 2041,
+       "f": 2045
       },
       {
        "t": "el",
-       "i": 1639,
-       "f": 1641
+       "i": 2045,
+       "f": 2047
       },
       {
        "t": "año",
-       "i": 1641,
-       "f": 1645
+       "i": 2047,
+       "f": 2051
       },
       {
        "t": "71",
-       "i": 1645,
-       "f": 1658
+       "i": 2051,
+       "f": 2064
       },
       {
        "t": "antes",
-       "i": 1658,
-       "f": 1670
+       "i": 2064,
+       "f": 2078
       },
       {
        "t": "de",
-       "i": 1670,
-       "f": 1675
+       "i": 2078,
+       "f": 2083
       },
       {
        "t": "Cristo,",
-       "i": 1675,
-       "f": 1689
+       "i": 2083,
+       "f": 2099
       },
       {
        "t": "en",
-       "i": 1689,
-       "f": 1698
+       "i": 2099,
+       "f": 2105
       },
       {
        "t": "plena",
-       "i": 1698,
-       "f": 1706
+       "i": 2105,
+       "f": 2116
       },
       {
        "t": "guerra",
-       "i": 1706,
-       "f": 1711
+       "i": 2116,
+       "f": 2120
       },
       {
        "t": "contra",
-       "i": 1711,
-       "f": 1720
+       "i": 2120,
+       "f": 2131
       },
       {
        "t": "Espartaco.",
-       "i": 1720,
-       "f": 1737
+       "i": 2131,
+       "f": 2148
       }
      ]
     }
@@ -1168,115 +1198,115 @@
   {
    "id": "cta",
    "tipo": "cta",
-   "inicio": 1747,
-   "duracion": 209,
+   "inicio": 2176,
+   "duracion": 261,
    "lineas": [
     {
      "id": "cta-0",
      "archivo": "r03-guardia/voz/cta-0.wav",
-     "inicio": 1750,
-     "duracion": 149,
+     "inicio": 2179,
+     "duracion": 201,
      "texto": "¿Tú habrías aguantado despierto? Mándaselo a quien se duerme en el trabajo, y sígueme para más historias de Roma.",
      "palabras": [
       {
        "t": "¿Tú",
-       "i": 1750,
-       "f": 1753
+       "i": 2179,
+       "f": 2183
       },
       {
        "t": "habrías",
-       "i": 1753,
-       "f": 1760
+       "i": 2183,
+       "f": 2198
       },
       {
        "t": "aguantado",
-       "i": 1760,
-       "f": 1771
+       "i": 2198,
+       "f": 2213
       },
       {
        "t": "despierto?",
-       "i": 1771,
-       "f": 1784
+       "i": 2213,
+       "f": 2230
       },
       {
        "t": "Mándaselo",
-       "i": 1790,
-       "f": 1804
+       "i": 2236,
+       "f": 2257
       },
       {
        "t": "a",
-       "i": 1804,
-       "f": 1805
+       "i": 2257,
+       "f": 2261
       },
       {
        "t": "quien",
-       "i": 1805,
-       "f": 1807
+       "i": 2261,
+       "f": 2264
       },
       {
        "t": "se",
-       "i": 1807,
-       "f": 1811
+       "i": 2264,
+       "f": 2269
       },
       {
        "t": "duerme",
-       "i": 1811,
-       "f": 1818
+       "i": 2269,
+       "f": 2278
       },
       {
        "t": "en",
-       "i": 1818,
-       "f": 1821
+       "i": 2278,
+       "f": 2281
       },
       {
        "t": "el",
-       "i": 1821,
-       "f": 1823
+       "i": 2281,
+       "f": 2283
       },
       {
        "t": "trabajo,",
-       "i": 1823,
-       "f": 1832
+       "i": 2283,
+       "f": 2293
       },
       {
        "t": "y",
-       "i": 1832,
-       "f": 1839
+       "i": 2293,
+       "f": 2306
       },
       {
        "t": "sígueme",
-       "i": 1839,
-       "f": 1848
+       "i": 2306,
+       "f": 2317
       },
       {
        "t": "para",
-       "i": 1848,
-       "f": 1853
+       "i": 2317,
+       "f": 2323
       },
       {
        "t": "más",
-       "i": 1853,
-       "f": 1856
+       "i": 2323,
+       "f": 2329
       },
       {
        "t": "historias",
-       "i": 1856,
-       "f": 1867
+       "i": 2329,
+       "f": 2342
       },
       {
        "t": "de",
-       "i": 1867,
-       "f": 1869
+       "i": 2342,
+       "f": 2344
       },
       {
        "t": "Roma.",
-       "i": 1869,
-       "f": 1874
+       "i": 2344,
+       "f": 2350
       }
      ]
     }
    ]
   }
  ],
- "total": 1956
+ "total": 2437
 }
