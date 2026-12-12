@@ -89,7 +89,7 @@ a terceros):**
 
 - Darte de alta (autónomo o sociedad) y facturar con tu NIF.
 - Crear la cuenta de Stripe y el enlace de pago.
-- Crear la clave de la API de Claude y poner un límite de gasto mensual.
+- Activar el saldo de IA en Vercel (añadir una tarjeta) y poner un tope de gasto mensual.
 - Activar el contrareembolso y publicar el tema en Shopify.
 - Aprobar cualquier gasto.
 
@@ -557,8 +557,10 @@ hay que revisar el pliego.
 **Lo que necesito de ti, por orden:**
 
 1. Decir si apruebas PliegoYa como proyecto principal.
-2. Crear una clave de la API de Claude con límite de gasto mensual (p. ej. 50 €)
-   y guardarla en Vercel como `ANTHROPIC_API_KEY`.
+2. Activar el saldo de IA en Vercel: añadir una tarjeta en AI Gateway (lo pide
+   Vercel para usar su saldo gratuito) y poner un tope de gasto mensual en
+   AI Gateway → Budgets (p. ej. 50 $). No hace falta cuenta en Anthropic: la web
+   ya llega a Claude por la pasarela de IA de Vercel.
 3. Crear la cuenta de Stripe, dos enlaces de pago (memoria 79 € y plan 39 €/mes)
    y una clave restringida de lectura (pasos en `pliegoya/README.md`).
 4. Pasar Vercel al plan Pro cuando empieces a cobrar; el dominio, más adelante.

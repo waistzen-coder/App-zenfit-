@@ -11,7 +11,7 @@ decisión en `INFORME.md`, apartado 9: **≥5 memorias o ≥3 suscripciones → 
 | Web publicada en https://pliegoya.vercel.app | Claude | Hecho |
 | Cobro automático (Stripe → código al momento) programado | Claude | Hecho, falta Stripe |
 | Firma de códigos (`PLIEGOYA_SECRETO`) en Vercel | Claude | Hecho |
-| Clave de la API de Claude con tope de gasto, en Vercel como `ANTHROPIC_API_KEY` | Tú | Pendiente |
+| Tarjeta añadida en Vercel → AI Gateway y tope de gasto en Budgets; comprobar que `/api/estado` dice `"listo":true` | Tú | Pendiente |
 | Nombre, NIF, dirección y correo en `public/legal.html` | Tú (me los das y los pongo) | Pendiente |
 | Stripe: dos enlaces de pago con redirección a `/gracias.html?session_id={CHECKOUT_SESSION_ID}` y clave restringida de lectura en Vercel como `STRIPE_SECRET_KEY` | Tú | Pendiente |
 | Vercel Pro (el plan gratuito no permite uso comercial) | Tú | Pendiente |
