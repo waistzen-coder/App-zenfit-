@@ -41,7 +41,7 @@ RITMO = {"entrada": 3, "entre_frases": 5, "salida": 3}
 VOCES_HF = "https://huggingface.co/rhasspy/piper-voices/resolve/main"
 VENV_VOZ = RAIZ / ".venv-voz"
 # Voz por defecto. Un guion puede cambiar cualquier valor en "voz".
-VOZ = {"motor": "chatterbox", "referencia": "dave", "expresividad": 0.6, "expresividad_gancho": 0.8, "cfg": 0.5, "tempo": 1.1}
+VOZ = {"motor": "chatterbox", "referencia": "dave", "expresividad": 0.6, "expresividad_gancho": 0.8, "cfg": 0.5, "tempo": 1.0}
 MIN_EXACTAS = 88  # por debajo, se repite la frase con otra semilla
 
 
