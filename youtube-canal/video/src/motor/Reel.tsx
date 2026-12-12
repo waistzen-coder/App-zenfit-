@@ -35,7 +35,7 @@ const cortes = (t: EscenaT, duracion: number): number[] => {
   }
   return res;
 };
-const ENCUADRES = [1.14, 1, 1.08, 1.03];
+const ENCUADRES = [1.11, 1, 1.06, 1.02];
 
 const DIRECCIONES = [[1, 0], [-1, 0], [0, 1], [0, -1]];
 
