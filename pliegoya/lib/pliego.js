@@ -1,10 +1,13 @@
 // Núcleo de PliegoYa: validación de la entrada, llamadas a Claude y códigos de acceso.
-// Las funciones reciben el cliente de Anthropic como parámetro para poder probarlas
-// sin red (ver test/).
+// Las funciones aceptan un cliente falso en opciones.client para probarlas sin red
+// (ver test/).
 import Anthropic from "@anthropic-ai/sdk";
 import { createHmac, timingSafeEqual } from "node:crypto";
 
 export const MODELO = process.env.PLIEGOYA_MODEL || "claude-opus-5-5";
+// El mismo modelo con el nombre que usa la pasarela de IA de Vercel.
+export const MODELO_PASARELA = process.env.PLIEGOYA_MODEL_PASARELA || "anthropic/claude-opus-5.5";
+export const PASARELA = "https://ai-gateway.vercel.sh";
 export const MIN_CARACTERES = 1500;
 export const MAX_CARACTERES = 600_000; // ~150.000 tokens: un pliego grande con anexos
 const NO_CONSTA = "No consta en el texto aportado";
@@ -119,13 +122,26 @@ Reglas:
 - El índice de la memoria sigue los criterios de juicio de valor, de mayor a menor puntuación.
 - Español claro, frases cortas. No des asesoramiento jurídico: si algo es dudoso, dilo y recomienda preguntar al órgano de contratación.`;
 
-function cliente(opciones) {
-  if (opciones?.client) return opciones.client;
-  if (!process.env.ANTHROPIC_API_KEY) {
-    console.error("pliegoya: falta ANTHROPIC_API_KEY en las variables de entorno");
-    throw new ErrorPliego("El análisis no está disponible en este momento. Vuelve a intentarlo más tarde.", 503);
-  }
-  return new Anthropic();
+// Dos caminos hasta Claude:
+// - Directo, con ANTHROPIC_API_KEY (cuenta propia en la plataforma de Anthropic).
+// - La pasarela de IA de Vercel (AI Gateway): sin cuenta en Anthropic; se paga con saldo
+//   de Vercel. En Vercel se identifica sola con el token OIDC que llega en cada petición
+//   (cabecera x-vercel-oidc-token), así que no hay ninguna clave que guardar.
+export function conexion(opciones = {}) {
+  if (opciones.client) return { client: opciones.client, pasarela: Boolean(opciones.pasarela) };
+  if (process.env.ANTHROPIC_API_KEY) return { client: new Anthropic(), pasarela: false };
+  const token = process.env.AI_GATEWAY_API_KEY || opciones.oidc || process.env.VERCEL_OIDC_TOKEN;
+  if (token) return { client: new Anthropic({ apiKey: token, baseURL: PASARELA }), pasarela: true, token };
+  console.error("pliegoya: sin acceso a Claude: ni ANTHROPIC_API_KEY ni token de la pasarela de IA de Vercel");
+  throw new ErrorPliego("El análisis no está disponible en este momento. Vuelve a intentarlo más tarde.", 503);
+}
+
+// La pasarela ya reparte entre proveedores si uno falla: allí no se envían las opciones beta.
+function enviar({ client, pasarela }, peticion, { flujo = false } = {}) {
+  if (!pasarela) return flujo ? client.beta.messages.stream(peticion) : client.beta.messages.create(peticion);
+  const { betas, fallbacks, ...resto } = peticion;
+  const cuerpo = { ...resto, model: MODELO_PASARELA };
+  return flujo ? client.messages.stream(cuerpo) : client.messages.create(cuerpo);
 }
 
 function comprobarParada(respuesta) {
@@ -139,7 +155,7 @@ function comprobarParada(respuesta) {
 
 export async function analizarPliego(textoPliego, opciones = {}) {
   const limpio = validarTexto(textoPliego);
-  const respuesta = await cliente(opciones).beta.messages.create({
+  const respuesta = await enviar(conexion(opciones), {
     model: MODELO,
     max_tokens: 16000,
     betas: ["server-side-fallback-2026-07-01"],
@@ -224,7 +240,7 @@ export function peticionMemoria(textoPliego, analisis, empresa) {
 // Devuelve un iterador de trozos de texto para enviarlos al navegador según llegan.
 export async function* redactarMemoria(textoPliego, analisis, empresa, opciones = {}) {
   const peticion = peticionMemoria(textoPliego, analisis, empresa);
-  const flujo = cliente(opciones).beta.messages.stream(peticion);
+  const flujo = enviar(conexion(opciones), peticion, { flujo: true });
   for await (const evento of flujo) {
     if (evento.type === "content_block_delta" && evento.delta?.type === "text_delta") {
       yield evento.delta.text;

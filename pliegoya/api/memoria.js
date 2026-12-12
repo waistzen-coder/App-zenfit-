@@ -1,6 +1,6 @@
 // POST /api/memoria  { texto, analisis, empresa, codigo }  →  texto Markdown en streaming
 import { comprobarCodigo, datosEmpresa, ErrorPliego, ipDe, limitar, redactarMemoria, validarTexto } from "../lib/pliego.js";
-import { responderError } from "./analizar.js";
+import { responderError, tokenOidc } from "./analizar.js";
 
 export const config = { maxDuration: 300 };
 
@@ -32,7 +32,7 @@ export default async function handler(req, res, opciones = {}) {
   res.setHeader("Cache-Control", "no-store");
   res.setHeader("X-Accel-Buffering", "no");
   try {
-    for await (const trozo of redactarMemoria(cuerpo.texto, cuerpo.analisis, cuerpo.empresa, opciones)) {
+    for await (const trozo of redactarMemoria(cuerpo.texto, cuerpo.analisis, cuerpo.empresa, { oidc: tokenOidc(req), ...opciones })) {
       res.write(trozo);
     }
   } catch (error) {

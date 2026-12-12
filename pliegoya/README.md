@@ -14,6 +14,7 @@ Web que analiza pliegos de licitaciones públicas españolas con Claude y redact
 | `api/analizar.js`, `api/memoria.js` | Funciones de Vercel |
 | `lib/pliego.js` | Validación, llamadas a Claude, códigos de acceso, límites de uso |
 | `api/codigo.js` | Entrega el código tras pagar en Stripe |
+| `api/estado.js` | Dice si la IA está lista; con `?prueba=` analiza un pliego de ejemplo |
 | `public/gracias.html` | Página a la que vuelve Stripe después del pago |
 | `scripts/codigo.js` | Genera un código a mano |
 | `scripts/servidor.js` | Servidor local que imita a Vercel |
@@ -25,19 +26,24 @@ Web que analiza pliegos de licitaciones públicas españolas con Claude y redact
 npm install
 npm test
 ANTHROPIC_API_KEY=... PLIEGOYA_SECRETO=$(openssl rand -hex 24) node scripts/servidor.js
+# o, sin cuenta en Anthropic: AI_GATEWAY_API_KEY=... en lugar de ANTHROPIC_API_KEY
 # abre http://localhost:3000
 ```
 
 ## Publicar en Vercel
 
 1. Proyecto nuevo con **Root Directory = `pliegoya`**. `vercel.json` ya indica que la web sale de `public/` y que las funciones pueden durar 300 s.
-2. Variables de entorno:
-   - `ANTHROPIC_API_KEY`: clave de la consola de Anthropic. **Pon un tope de gasto mensual en la consola** (por ejemplo 50 €) antes de abrir la web: es el freno real contra el abuso.
+2. Acceso a Claude, una de las dos formas:
+   - **Pasarela de IA de Vercel (recomendada, sin clave):** no hace falta ninguna variable. En Vercel cada petición trae un token OIDC y la pasarela cobra del saldo de IA del equipo de Vercel (AI Gateway → Credits). **Pon un tope de gasto en AI Gateway → Budgets** antes de abrir la web: es el freno real contra el abuso. Fuera de Vercel, usa `AI_GATEWAY_API_KEY`.
+   - **Directo a Anthropic:** `ANTHROPIC_API_KEY`, de la consola de Anthropic, con tope de gasto mensual en la consola. Si existe, tiene prioridad sobre la pasarela.
+   - Comprueba el estado en `/api/estado`: `{"ia":"pasarela","listo":true}` significa que todo está bien; `"motivo":"sin_saldo"` que falta saldo.
+3. Variables de entorno:
    - `PLIEGOYA_SECRETO`: cadena aleatoria de 32+ caracteres. Quien la tenga puede fabricar códigos.
    - `STRIPE_SECRET_KEY` y `PLIEGOYA_STRIPE_ENLACES`: ver «Cobrar con Stripe».
    - `PLIEGOYA_ANALISIS_HORA` (opcional, 5 por defecto): análisis gratis por IP y hora.
-   - `PLIEGOYA_MODEL` (opcional): modelo; por defecto `claude-opus-5-5`.
-3. El plan Hobby de Vercel no admite uso comercial: para cobrar hace falta el plan Pro.
+   - `PLIEGOYA_MODEL` (opcional): modelo; por defecto `claude-opus-5-5` (directo) y `PLIEGOYA_MODEL_PASARELA`, `anthropic/claude-opus-5.5` (pasarela).
+   - `PLIEGOYA_PRUEBA` (opcional, 20+ caracteres): activa `/api/estado?prueba=<valor>`, que hace un análisis real de un pliego inventado (unos céntimos).
+4. El plan Hobby de Vercel no admite uso comercial: para cobrar hace falta el plan Pro.
 
 ## Cobrar con Stripe (automático)
 
@@ -62,7 +68,7 @@ El análisis, los datos de empresa y el código se guardan en el navegador del v
 
 ## Coste por uso (estimación, compruébalo con el uso real)
 
-Con los precios de la API de noviembre de 2026 (Opus 5.5: 4 $ / 20 $ por millón de tokens de entrada / salida): un pliego de 40 páginas son unos 30.000–60.000 tokens de entrada, así que un análisis cuesta del orden de 0,20–0,50 € y una memoria (más salida, esfuerzo medio y tope de 32.000 tokens) del orden de 1 €, como mucho unos 1,50 €. `api/analizar.js` devuelve los tokens usados en `uso` para medirlo.
+Con los precios de la API de noviembre de 2026 (Opus 5.5: 4 $ / 20 $ por millón de tokens de entrada / salida; la pasarela de Vercel cobra lo mismo si no se fija región): un pliego de 40 páginas son unos 30.000–60.000 tokens de entrada, así que un análisis cuesta del orden de 0,20–0,50 € y una memoria (más salida, esfuerzo medio y tope de 32.000 tokens) del orden de 1 €, como mucho unos 1,50 €. `api/analizar.js` devuelve los tokens usados en `uso` para medirlo.
 
 ## Límites conocidos
 

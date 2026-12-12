@@ -1,11 +1,12 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import {
-  analizarPliego, codigoDesdeStripe, comprobarCodigo, crearCodigo, ESQUEMA_ANALISIS, ErrorPliego,
-  limitar, MAX_CARACTERES, peticionMemoria, validarTexto,
+  analizarPliego, codigoDesdeStripe, comprobarCodigo, conexion, crearCodigo, ESQUEMA_ANALISIS, ErrorPliego,
+  limitar, MAX_CARACTERES, MODELO_PASARELA, PASARELA, peticionMemoria, redactarMemoria, validarTexto,
 } from "../lib/pliego.js";
 import analizar from "../api/analizar.js";
 import codigoApi from "../api/codigo.js";
+import estadoApi, { PLIEGO_EJEMPLO } from "../api/estado.js";
 import memoria from "../api/memoria.js";
 
 // Pliego inventado para las pruebas: no es un documento real.
@@ -29,10 +30,7 @@ const ANALISIS = Object.fromEntries(
 
 function clienteFalso({ respuesta, trozos = [], fallaEn = null, parada = "end_turn" } = {}) {
   const llamadas = [];
-  return {
-    llamadas,
-    beta: {
-      messages: {
+  const messages = {
         create: async (p) => {
           llamadas.push(p);
           return respuesta ?? {
@@ -53,9 +51,9 @@ function clienteFalso({ respuesta, trozos = [], fallaEn = null, parada = "end_tu
             finalMessage: async () => ({ stop_reason: parada, content: [] }),
           };
         },
-      },
-    },
   };
+  // La API directa usa client.beta.messages; la pasarela de Vercel, client.messages.
+  return { llamadas, beta: { messages }, messages };
 }
 
 function resFalsa() {
@@ -298,4 +296,84 @@ test("API de código: solo GET y lee session_id de la URL", async () => {
   assert.equal(r.estado, 200);
   assert.equal(r.cuerpo.tipo, "memoria");
   assert.equal(r.cabeceras["Cache-Control"], "no-store");
+});
+
+// ------------------------------------------------- pasarela de IA de Vercel
+
+test("por la pasarela de Vercel: mismo pedido, nombre de modelo de la pasarela y sin opciones beta", async () => {
+  const c = clienteFalso();
+  await analizarPliego(PLIEGO, { client: c, pasarela: true });
+  const p = c.llamadas[0];
+  assert.equal(p.model, MODELO_PASARELA);
+  assert.equal(p.betas, undefined);
+  assert.equal(p.fallbacks, undefined);
+  assert.equal(p.output_config.format.type, "json_schema");
+  assert.equal(p.output_config.effort, "medium");
+
+  const m = clienteFalso({ trozos: ["# Memoria"] });
+  const trozos = [];
+  for await (const t of redactarMemoria(PLIEGO, ANALISIS, { nombre: "Ejemplo SL" }, { client: m, pasarela: true })) trozos.push(t);
+  assert.deepEqual(trozos, ["# Memoria"]);
+  assert.equal(m.llamadas[0].model, MODELO_PASARELA);
+  assert.equal(m.llamadas[0].betas, undefined);
+});
+
+test("sin clave de Anthropic, el token OIDC de Vercel abre la pasarela; sin nada, 503", () => {
+  const guardadas = ["ANTHROPIC_API_KEY", "AI_GATEWAY_API_KEY", "VERCEL_OIDC_TOKEN"].map((k) => [k, process.env[k]]);
+  for (const [k] of guardadas) delete process.env[k];
+  try {
+    const via = conexion({ oidc: "token-de-prueba" });
+    assert.equal(via.pasarela, true);
+    assert.equal(via.token, "token-de-prueba");
+    assert.equal(via.client.baseURL, PASARELA);
+    assert.throws(() => conexion({}), (e) => e.estado === 503);
+  } finally {
+    for (const [k, v] of guardadas) if (v !== undefined) process.env[k] = v;
+  }
+});
+
+test("un 402 de la pasarela (sin saldo) llega al visitante como servicio no disponible", async () => {
+  const r = resFalsa();
+  const sinSaldo = { messages: { create: async () => { throw Object.assign(new Error("no credits"), { status: 402 }); } } };
+  await analizar(req({ texto: PLIEGO }, "2.2.2.9"), r, { client: sinSaldo, pasarela: true });
+  assert.equal(r.estado, 503);
+  assert.match(r.cuerpo.error, /no responde ahora/);
+});
+
+test("api/estado: dice si la IA está lista sin gastar y la prueba real exige la clave", async () => {
+  const guardadas = ["ANTHROPIC_API_KEY", "AI_GATEWAY_API_KEY", "VERCEL_OIDC_TOKEN"].map((k) => [k, process.env[k]]);
+  for (const [k] of guardadas) delete process.env[k];
+  const pedir = (url, cabeceras = {}) => ({ method: "GET", url, headers: { "x-forwarded-for": "6.6.6.6", ...cabeceras } });
+  const saldo = (balance) => async (url, init) => {
+    assert.equal(url, `${PASARELA}/v1/credits`);
+    assert.equal(init.headers.Authorization, "Bearer t-oidc");
+    return { ok: true, status: 200, json: async () => ({ balance, total_used: "0" }) };
+  };
+  try {
+    let r = resFalsa();
+    await estadoApi(pedir("/api/estado"), r);
+    assert.deepEqual(r.cuerpo, { ia: "sin_configurar", listo: false });
+
+    r = resFalsa();
+    await estadoApi(pedir("/api/estado", { "x-vercel-oidc-token": "t-oidc" }), r, { fetch: saldo("4.80") });
+    assert.deepEqual(r.cuerpo, { ia: "pasarela", listo: true });
+    assert.equal(r.cabeceras["Cache-Control"], "no-store");
+
+    r = resFalsa();
+    await estadoApi(pedir("/api/estado", { "x-vercel-oidc-token": "t-oidc" }), r, { fetch: saldo("0") });
+    assert.deepEqual(r.cuerpo, { ia: "pasarela", listo: false, motivo: "sin_saldo" });
+
+    const secretoPrueba = "p".repeat(24);
+    r = resFalsa();
+    await estadoApi(pedir("/api/estado?prueba=mala"), r, { secretoPrueba, client: clienteFalso() });
+    assert.equal(r.estado, 403);
+
+    r = resFalsa();
+    await estadoApi(pedir(`/api/estado?prueba=${secretoPrueba}`), r, { secretoPrueba, client: clienteFalso(), pasarela: true });
+    assert.equal(r.cuerpo.prueba.ok, true);
+    assert.equal(r.cuerpo.prueba.modelo, MODELO_PASARELA);
+    assert.doesNotThrow(() => validarTexto(PLIEGO_EJEMPLO));
+  } finally {
+    for (const [k, v] of guardadas) if (v !== undefined) process.env[k] = v;
+  }
 });
