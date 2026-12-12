@@ -159,3 +159,37 @@ export const Actor: React.FC<{ def: ActorDef; escalaDefecto?: number }> = ({ def
     </>
   );
 };
+
+// ---------------------------------------------------------------- Reacciones
+export interface ReaccionDef { emoji: string; en: Momento; x?: number; y?: number; tam?: number; retraso?: number; dura?: number }
+
+/** Emoji de reacción (😱, 💀, 🤯…) que salta en una palabra, flota un poco y se va. Lo pone cada escena en "reacciones". */
+const Reaccion: React.FC<{ def: ReaccionDef; n: number }> = ({ def, n }) => {
+  const inicio = useMomento(def.en, def.retraso ?? 0);
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const dura = def.dura ?? 45;
+  const local = f - inicio;
+  const sonido = <Sfx src="boing" en={inicio} vol={0.22} />;
+  if (local < 0 || local > dura) return sonido;
+  const s = spring({ frame: local, fps, config: { stiffness: 260, damping: 11 } });
+  const salida = interpolate(local, [dura - 8, dura], [1, 0], clamp);
+  const lado = n % 2 ? 1 : -1;
+  return (
+    <>
+      <div style={{
+        position: "absolute", left: (def.x ?? 0.78) * ANCHO, top: (def.y ?? 0.36) * ALTO,
+        transform: `translate(-50%,-50%) translateY(${-local * 1.2}px) scale(${s * salida}) rotate(${lado * (12 - s * 12) + Math.sin(local * 0.25) * 6}deg)`,
+        fontSize: def.tam ?? 170, lineHeight: 1, fontFamily: "'Noto Color Emoji', sans-serif",
+        filter: "drop-shadow(0 10px 0 rgba(0,0,0,0.25))",
+      }}>{def.emoji}</div>
+      {sonido}
+    </>
+  );
+};
+
+export const Reacciones: React.FC = () => {
+  const { def } = useEscena();
+  const lista: ReaccionDef[] = def.reacciones ?? [];
+  return <>{lista.map((r, k) => <Reaccion key={k} def={r} n={k} />)}</>;
+};

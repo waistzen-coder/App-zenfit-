@@ -41,7 +41,21 @@
       },
       "lineas": [
         {
-          "texto": "Si un soldado romano se dormía haciendo guardia… sus propios compañeros lo mataban a palos."
+          "texto": "Si un soldado romano se dormía haciendo guardia… sus propios compañeros lo mataban a palos. Y eso no era lo peor."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "😱",
+          "en": "palos",
+          "x": 0.8,
+          "y": 0.45
+        },
+        {
+          "emoji": "👀",
+          "en": "peor",
+          "x": 0.2,
+          "y": 0.45
         }
       ]
     },
@@ -67,14 +81,14 @@
           "texto": "Polibio · historiador griego",
           "en": "Polibio",
           "x": 0.5,
-          "y": 0.18,
+          "y": 0.16,
           "estilo": "etiqueta"
         },
         {
           "texto": "FUSTUARIUM",
           "en": "fustuarium",
           "x": 0.5,
-          "y": 0.26,
+          "y": 0.3,
           "estilo": "sello",
           "color": "rojo"
         }
@@ -82,6 +96,14 @@
       "lineas": [
         {
           "texto": "Lo cuenta el historiador griego Polibio. Y tenía hasta nombre: fustuarium."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "📜",
+          "en": "Polibio",
+          "x": 0.8,
+          "y": 0.45
         }
       ]
     },
@@ -249,6 +271,14 @@
         {
           "texto": "Si encontraban a un guardia dormido, llamaban a testigos y se iban."
         }
+      ],
+      "reacciones": [
+        {
+          "emoji": "👀",
+          "en": "testigos",
+          "x": 0.15,
+          "y": 0.3
+        }
       ]
     },
     {
@@ -302,6 +332,14 @@
         {
           "texto": "Al día siguiente se le juzgaba ante un tribunal de oficiales."
         }
+      ],
+      "reacciones": [
+        {
+          "emoji": "⚖️",
+          "en": "tribunal",
+          "x": 0.43,
+          "y": 0.33
+        }
       ]
     },
     {
@@ -345,6 +383,14 @@
         {
           "texto": "Si era culpable, el tribuno lo tocaba con un palo… y esa era la señal."
         }
+      ],
+      "reacciones": [
+        {
+          "emoji": "😬",
+          "en": "señal",
+          "x": 0.85,
+          "y": 0.38
+        }
       ]
     },
     {
@@ -365,6 +411,14 @@
       "lineas": [
         {
           "texto": "Todo el campamento caía sobre él con palos y piedras."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "💀",
+          "en": "piedras",
+          "x": 0.85,
+          "y": 0.33
         }
       ]
     },
@@ -408,6 +462,14 @@
         {
           "texto": "Y si sobrevivía, tampoco se salvaba: no podía volver a su tierra, y ni su familia se atrevía a acogerlo."
         }
+      ],
+      "reacciones": [
+        {
+          "emoji": "💔",
+          "en": "familia",
+          "x": 0.75,
+          "y": 0.38
+        }
       ]
     },
     {
@@ -440,6 +502,14 @@
         {
           "texto": "Pero había algo aún peor."
         }
+      ],
+      "reacciones": [
+        {
+          "emoji": "😨",
+          "en": "peor",
+          "x": 0.8,
+          "y": 0.4
+        }
       ]
     },
     {
@@ -469,6 +539,20 @@
       "lineas": [
         {
           "texto": "Si una unidad entera huía en batalla, la diezmaban: echaban a suertes, y uno de cada diez moría igual, a palos."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "🎲",
+          "en": "suertes",
+          "x": 0.15,
+          "y": 0.29
+        },
+        {
+          "emoji": "💀",
+          "en": "moría",
+          "x": 0.85,
+          "y": 0.29
         }
       ]
     },
@@ -535,7 +619,15 @@
           "texto": "De ahí viene nuestra palabra «diezmar»."
         }
       ],
-      "pausa_final": 0.3
+      "pausa_final": 0.3,
+      "reacciones": [
+        {
+          "emoji": "🤯",
+          "en": "diezmar",
+          "x": 0.82,
+          "y": 0.42
+        }
+      ]
     },
     {
       "id": "craso",
@@ -577,6 +669,14 @@
           "texto": "El general Craso lo hizo en el año 71 antes de Cristo, en plena guerra contra Espartaco.",
           "voz": "El general Craso lo hizo en el año setenta y uno antes de Cristo, en plena guerra contra Espartaco."
         }
+      ],
+      "reacciones": [
+        {
+          "emoji": "⚔️",
+          "en": "Espartaco",
+          "x": 0.8,
+          "y": 0.42
+        }
       ]
     },
     {
@@ -600,7 +700,15 @@
           "texto": "¿Tú habrías aguantado despierto? Mándaselo a quien se duerme en el trabajo, y sígueme para más historias de Roma."
         }
       ],
-      "pausa_final": 1.8
+      "pausa_final": 1.8,
+      "reacciones": [
+        {
+          "emoji": "🤔",
+          "en": "despierto",
+          "x": 0.82,
+          "y": 0.45
+        }
+      ]
     }
   ]
 }

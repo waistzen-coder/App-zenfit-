@@ -41,7 +41,7 @@ RITMO = {"entrada": 3, "entre_frases": 5, "salida": 3}
 VOCES_HF = "https://huggingface.co/rhasspy/piper-voices/resolve/main"
 VENV_VOZ = RAIZ / ".venv-voz"
 # Voz por defecto. Un guion puede cambiar cualquier valor en "voz".
-VOZ = {"motor": "chatterbox", "referencia": "narrador", "expresividad": 0.6, "cfg": 0.5, "tempo": 1.12}
+VOZ = {"motor": "chatterbox", "referencia": "dave", "expresividad": 0.6, "expresividad_gancho": 0.8, "cfg": 0.5, "tempo": 1.1}
 MIN_EXACTAS = 88  # por debajo, se repite la frase con otra semilla
 
 
@@ -225,7 +225,7 @@ def python_voz() -> Path:
 
 
 def generar_chatterbox(items, cfg_voz, whisper):
-    """items: (ident, texto dicho, texto visible, wav). Genera, masteriza y repite las dudosas."""
+    """items: (ident, texto dicho, texto visible, wav, expresividad). Genera, masteriza y repite las dudosas."""
     ref = RAIZ / "herramientas" / "voces" / f"{cfg_voz['referencia']}.wav"
     mejores = {}
     pendientes = [(it, 1) for it in items]
@@ -234,14 +234,15 @@ def generar_chatterbox(items, cfg_voz, whisper):
             break
         pedido = {
             "referencia": str(ref), "expresividad": cfg_voz["expresividad"], "cfg": cfg_voz["cfg"],
-            "items": [{"texto": it[1], "destino": str(it[3].with_suffix(f".i{sem}.raw.wav")), "semilla": sem} for it, sem in pendientes],
+            "items": [{"texto": it[1], "destino": str(it[3].with_suffix(f".i{sem}.raw.wav")), "semilla": sem, "expresividad": it[4]}
+                      for it, sem in pendientes],
         }
         print(f"  Chatterbox: {len(pendientes)} frases (intento {intento + 1})", flush=True)
         subprocess.run([str(python_voz()), str(RAIZ / "herramientas" / "voz_chatterbox.py")],
                        input=json.dumps(pedido), text=True, check=True)
         siguientes = []
         for it, sem in pendientes:
-            ident, _dicho, visible, wav = it
+            ident, _dicho, visible, wav, _expr = it
             crudo = wav.with_suffix(f".i{sem}.raw.wav")
             candidato = wav.with_suffix(f".i{sem}.wav")
             masterizar(crudo, candidato, cfg_voz["tempo"])
@@ -287,6 +288,15 @@ def procesar(reel, voz_cache, whisper):
     else:
         firma_voz = "chatterbox|" + "|".join(str(cfg_voz[k]) for k in ("referencia", "expresividad", "cfg", "tempo"))
 
+    def expresividad(esc, lin):
+        # El gancho se dice con más energía que el resto (se puede fijar por frase con "expresividad").
+        return lin.get("expresividad") or (cfg_voz["expresividad_gancho"] if esc["tipo"] == "gancho" else cfg_voz["expresividad"])
+
+    def firma_sintetica(esc, lin, dicho):
+        if piper:
+            return hashlib.md5(f"{firma_voz}|{dicho}".encode()).hexdigest()
+        return hashlib.md5(f"{firma_voz}|{expresividad(esc, lin)}|{dicho}".encode()).hexdigest()
+
     # Primero se generan todas las frases nuevas de Chatterbox de una vez (el modelo tarda en cargar).
     if not piper:
         nuevas = []
@@ -295,9 +305,9 @@ def procesar(reel, voz_cache, whisper):
                 ident = f"{esc['id']}-{n}"
                 wav = dir_voz / f"{ident}.wav"
                 dicho = lin.get("voz") or lin["texto"]
-                firma = hashlib.md5(f"{firma_voz}|{dicho}".encode()).hexdigest()
+                firma = firma_sintetica(esc, lin, dicho)
                 if not (dir_grab / f"{ident}.wav").exists() and (cache.get(ident, {}).get("firma") != firma or not wav.exists()):
-                    nuevas.append((ident, dicho, lin["texto"], wav))
+                    nuevas.append((ident, dicho, lin["texto"], wav, expresividad(esc, lin)))
         if nuevas:
             generar_chatterbox(nuevas, cfg_voz, whisper)
             for ident, *_ in nuevas:
@@ -320,7 +330,7 @@ def procesar(reel, voz_cache, whisper):
                 if cache.get(ident, {}).get("firma") != firma or not wav.exists():
                     masterizar(grabada, wav)
             else:
-                firma = hashlib.md5(f"{firma_voz}|{dicho}".encode()).hexdigest()
+                firma = firma_sintetica(esc, lin, dicho)
                 if piper and (cache.get(ident, {}).get("firma") != firma or not wav.exists()):
                     print(f"  voz {reel}/{ident}")
                     sintetizar(voz, dicho, velocidad, wav)

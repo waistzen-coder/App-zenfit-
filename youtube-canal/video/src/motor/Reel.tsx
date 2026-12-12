@@ -2,7 +2,7 @@ import React, { useMemo } from "react";
 import { AbsoluteFill, Audio, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { ESCENAS } from "./Escenas";
 import { esOscuro } from "./Fondo";
-import { Sfx } from "./Piezas";
+import { Reacciones, Sfx } from "./Piezas";
 import { Subtitulos } from "./Subtitulos";
 import { ANCHO, C, FUENTE_TEXTO, clamp } from "./tema";
 import { Ctx, EscenaCtx, EscenaT, Guion, Timeline, resolver, useEscena } from "./tipos";
@@ -23,6 +23,19 @@ const golpes = (def: Ctx["def"], t: EscenaT): number[] => {
   if (def.tipo === "cifra") res.push(resolver(t, def.en, 24));
   return res;
 };
+
+/** Cortes de zoom (como un "jump cut"): cada ~1,3 s, en una palabra con peso, la cámara salta a otro encuadre.
+ *  Rompen la monotonía sin cambiar de escena, que es lo que más retiene en los vídeos cortos. */
+const cortes = (t: EscenaT, duracion: number): number[] => {
+  const res: number[] = [];
+  let ultimo = 0;
+  for (const l of t.lineas) for (const p of l.palabras) {
+    const fuerte = /\d/.test(p.t) || p.t.replace(/[^\p{L}]/gu, "").length >= 5;
+    if (fuerte && p.i - ultimo >= 40 && p.i <= duracion - 20) { res.push(p.i); ultimo = p.i; }
+  }
+  return res;
+};
+const ENCUADRES = [1.14, 1, 1.08, 1.03];
 
 const DIRECCIONES = [[1, 0], [-1, 0], [0, 1], [0, -1]];
 
@@ -51,27 +64,41 @@ const Plano: React.FC<{ children: React.ReactNode; duracion: number; indice: num
     }
   }
   const destello = primera ? 0 : interpolate(f, [0, 5], [0.45, 0], clamp);
+  // Encuadre por cortes: salto seco (3 fotogramas con un pequeño rebote) al encuadre siguiente.
+  const saltos = useMemo(() => cortes(t, duracion), [t, duracion]);
+  let encuadre = 1;
+  saltos.forEach((c, j) => {
+    if (f < c) return;
+    const antes = j ? ENCUADRES[(j - 1) % ENCUADRES.length] : 1;
+    const k = spring({ frame: f - c, fps, config: { stiffness: 600, damping: 26 } });
+    encuadre = antes + (ENCUADRES[j % ENCUADRES.length] - antes) * k;
+  });
   return (
     <AbsoluteFill>
       <AbsoluteFill style={{
-        transform: `translate(${dx * barrido + tx}px, ${dy * barrido + ty}px) scale(${entrada * lento}) rotate(${giro}deg)`,
-        transformOrigin: "50% 45%", filter: desenfoque > 0.5 ? `blur(${desenfoque}px)` : undefined,
+        transform: `translate(${dx * barrido + tx}px, ${dy * barrido + ty}px) scale(${entrada * lento * encuadre}) rotate(${giro}deg)`,
+        transformOrigin: "50% 40%", filter: desenfoque > 0.5 ? `blur(${desenfoque}px)` : undefined,
       }}>
         {children}
       </AbsoluteFill>
+      {saltos.map((c, j) => ENCUADRES[j % ENCUADRES.length] > (j ? ENCUADRES[(j - 1) % ENCUADRES.length] : 1) &&
+        <Sfx key={c} src="whoosh" en={c} vol={0.1} />)}
       {destello > 0.01 && <AbsoluteFill style={{ background: "#FFFDF2", opacity: destello }} />}
     </AbsoluteFill>
   );
 };
 
-const Marca: React.FC<{ serie?: string; total: number }> = ({ serie, total }) => {
+/** Barra de progreso y etiqueta de la serie. La etiqueta solo se ve durante el gancho (y en la portada):
+ *  después deja libre la parte de arriba para los textos y los cortes de zoom. */
+const Marca: React.FC<{ serie?: string; total: number; finGancho: number }> = ({ serie, total, finGancho }) => {
   const f = useCurrentFrame();
+  const visible = interpolate(f, [finGancho - 8, finGancho], [1, 0], clamp);
   return (
     <>
       <div style={{ position: "absolute", left: 0, top: 0, height: 12, width: (f / total) * ANCHO, background: C.rojo, borderRight: `4px solid ${C.tinta}` }} />
-      {serie && (
+      {serie && visible > 0 && (
         <div style={{ position: "absolute", left: ANCHO / 2, top: 190, transform: "translate(-50%,-50%)", fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: 30,
-          letterSpacing: 2, color: C.papelClaro, background: C.tinta, borderRadius: 30, padding: "8px 26px", whiteSpace: "nowrap", opacity: 0.88 }}>
+          letterSpacing: 2, color: C.papelClaro, background: C.tinta, borderRadius: 30, padding: "8px 26px", whiteSpace: "nowrap", opacity: 0.88 * visible }}>
           ASÍ VIVÍAN · {serie.toUpperCase()}
         </div>
       )}
@@ -100,7 +127,7 @@ export const Reel: React.FC<{ guion: Guion; timeline: Timeline; conAudio?: boole
         return (
           <Sequence key={e.id} from={e.inicio} durationInFrames={e.duracion} name={`${k + 1}. ${e.id}`}>
             <EscenaCtx.Provider value={{ def, t: relativa(e), oscuro: esOscuro(def.tipo === "gancho" ? (def.fondo === "noche" ? "impacto_noche" : "impacto") : def.fondo), indice: k }}>
-              <Plano duracion={e.duracion} indice={k}><Comp /></Plano>
+              <Plano duracion={e.duracion} indice={k}><Comp /><Reacciones /></Plano>
             </EscenaCtx.Provider>
             {k > 0 && conAudio && <Sfx src="whoosh" en={0} vol={0.28} />}
           </Sequence>
@@ -116,7 +143,7 @@ export const Reel: React.FC<{ guion: Guion; timeline: Timeline; conAudio?: boole
           volume={(f) => interpolate(f, [0, 8, timeline.total - 25, timeline.total], [0, 1, 1, 0], clamp) * (0.2 - 0.12 * (volumenMusica[Math.min(f, timeline.total)] ?? 0))} />
       )}
       {conSubtitulos && <Subtitulos tl={timeline} />}
-      <Marca serie={guion.serie} total={timeline.total} />
+      <Marca serie={guion.serie} total={timeline.total} finGancho={timeline.escenas[0]?.duracion ?? 90} />
     </AbsoluteFill>
   );
 };

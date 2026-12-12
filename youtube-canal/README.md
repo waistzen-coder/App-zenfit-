@@ -11,7 +11,7 @@ Todo lo necesario para producir los reels del canal desde código, sin derechos 
 | Pieza | Qué hace |
 |---|---|
 | `video/src/reels/<reel>/guion.json` | El guion: escenas, frases, qué aparece en pantalla y en qué palabra. **Es lo único que se escribe a mano para un reel nuevo.** |
-| `video/herramientas/voz.py` | Voz en off, tiempos de cada palabra (Whisper) y `timeline.json`. Por defecto usa Chatterbox Multilingual (voz expresiva, licencia MIT) con la voz de referencia `herramientas/voces/narrador.wav`; si Whisper no entiende bien una frase, la repite (hasta 3 veces). Con `"voz": {"motor": "piper"}` en el guion usa la voz antigua (Piper `es_ES-davefx`). Avisa si el reel dura menos de 61 s o si una palabra de sincronía no existe en su frase. |
+| `video/herramientas/voz.py` | Voz en off, tiempos de cada palabra (Whisper) y `timeline.json`. Por defecto usa Chatterbox Multilingual (licencia MIT) copiando la voz de un locutor real que la donó para voces sintéticas (`herramientas/voces/dave.wav`, CC0; ver `herramientas/voces/LEEME.md`). El gancho se dice con más energía (`expresividad_gancho`); si Whisper no entiende bien una frase, la repite (hasta 3 veces). Con `"voz": {"motor": "piper"}` en el guion usa la voz antigua (Piper `es_ES-davefx`). Avisa si el reel dura menos de 61 s o si una palabra de sincronía no existe en su frase. |
 | `video/herramientas/musica.py` | Música original y efectos de sonido, sintetizados (sin Content ID). |
 | `video/herramientas/revisar.mjs` | Hoja de contacto con un fotograma por escena, para revisar el reel sin renderizarlo entero. |
 | `video/herramientas/fotogramas.mjs` | Pone en fila fotogramas concretos (`node herramientas/fotogramas.mjs r02-cerveza 0 4 10`), para revisar el gancho u otro momento. |
@@ -45,6 +45,10 @@ Para ver y retocar en directo: `npm run studio`.
 ## Tipos de escena
 
 `gancho` (titular + Nico), `escena` (actores, objetos, textos y efectos como `pelea` o `fila_diez`), `cifra` (número que sube + monedas), `lista` (filas con ✓ o −), `monedas` (monedas que se van), `barras` (comparación), `cita` (tablilla, papiro o pergamino con traducción) y `cta` (pregunta + botón MÁNDASELO).
+
+Cualquier escena puede llevar `"reacciones"`: emojis que saltan en una palabra (`{"emoji": "💀", "en": "piedras", "x": 0.85, "y": 0.33}`). Pon una o dos por escena en los momentos fuertes, a los lados de los muñecos y con `x` entre 0,15 y 0,85.
+
+Cada plano tiene cortes de zoom automáticos en las palabras con peso (cada ~1,3 s), así que no hace falta pedirlos.
 
 Cada elemento aparece en un momento: una palabra (`"en": "denarios"`), una palabra de otra frase (`{"palabra": "x", "linea": 1}`) o un fotograma.
 

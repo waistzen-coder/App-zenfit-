@@ -4,7 +4,8 @@ No se ejecuta a mano: lo llama voz.py con el Python de .venv-voz, pasándole por
 la entrada estándar un JSON así:
 
     {"referencia": "herramientas/voces/narrador.wav", "expresividad": 0.6, "cfg": 0.5,
-     "items": [{"texto": "...", "destino": "/ruta/salida.wav", "semilla": 1}]}
+     "items": [{"texto": "...", "destino": "/ruta/salida.wav", "semilla": 1, "expresividad": 0.8}]}
+(la "expresividad" de cada frase es opcional y sustituye a la general).
 
 Escribe cada frase en `destino` (WAV mono a 24 kHz, sin masterizar). Las salidas
 llevan la marca de agua inaudible Perth que añade Chatterbox.
@@ -51,7 +52,7 @@ def main() -> None:
     for item in pedido["items"]:
         torch.manual_seed(int(item.get("semilla", 1)))
         texto = numeros_a_letras(item["texto"])
-        wav = modelo.generate(texto, language_id="es", exaggeration=pedido.get("expresividad", 0.6),
+        wav = modelo.generate(texto, language_id="es", exaggeration=item.get("expresividad", pedido.get("expresividad", 0.6)),
                               cfg_weight=pedido.get("cfg", 0.5), temperature=pedido.get("temperatura", 0.8))
         torchaudio.save(item["destino"], wav, modelo.sr)
         print(f"    chatterbox: {os.path.basename(item['destino'])}", flush=True)
