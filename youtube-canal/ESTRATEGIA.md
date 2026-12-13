@@ -57,7 +57,7 @@ Fuentes: blog.hootsuite.com/tiktok-algorithm · viral.app/blog/guides/tiktok-alg
 Referencia: en el estudio de vidIQ de julio de 2026 (448.000 canales nuevos), el primer Short de un canal se queda en unas 1.360 vistas a los 30 días, y el mejor de sus 10 primeros Shorts en unas 8.800. El reel 3 arranca más rápido que el 2.
 
 **Cambios desde el reel 4 (formato corto):**
-- **35–45 s y unas 110 palabras**, no 65–70 s. En Shorts lo que más pesa es cuánta gente elige verlo en vez de deslizar y qué parte del vídeo ve. Un vídeo de 65 s que se ve 20 s queda en un 30 %; uno de 38 s que se ve entero, en más del 100 % si se repite.
+- **35–45 s y entre 120 y 150 palabras** (el reel 4, con 109 palabras, dura 31 s), no 65–70 s. En Shorts lo que más pesa es cuánta gente elige verlo en vez de deslizar y qué parte del vídeo ve. Un vídeo de 65 s que se ve 20 s queda en un 30 %; uno de 38 s que se ve entero, en más del 100 % si se repite.
 - **5–7 escenas**: solo los datos más fuertes. Fuera las escenas de contexto.
 - **Sin cierre hablado** ("mándaselo… sígueme…"). La pregunta va en el comentario fijado.
 - **Final en bucle**: la última frase queda a medias y la primera la completa.
