@@ -144,7 +144,7 @@ Fuentes: Polibio VI, 35-38 y Plutarco, Craso 10.
 
 ## Reel 4 · ¿Qué pedías en un bar de Pompeya?
 
-Archivo: `video/out/r04-termopolios.mp4` · DURACION
+Archivo: `video/out/r04-termopolios.mp4` · 64 s
 
 **YouTube Shorts**
 

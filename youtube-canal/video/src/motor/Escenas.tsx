@@ -50,10 +50,10 @@ export const Gancho: React.FC = () => {
     <AbsoluteFill>
       <Fondo tipo={def.fondo === "noche" ? "impacto_noche" : "impacto"} />
       <Actor def={{ ...(def.actor as ActorDef), x: 0.5, escala: 1.45 }} />
-      <div style={{ ...capa, width: ANCHO, top: 275, display: "flex", flexDirection: "column", alignItems: "center", gap: 4,
+      <div style={{ ...capa, width: ANCHO, top: 305, display: "flex", flexDirection: "column", alignItems: "center", gap: 4,
         transform: `scale(${latido})`, filter: "drop-shadow(0 14px 0 rgba(0,0,0,0.35))" }}>
         {lineas.map((l, k) => {
-          const tam = l.length > 13 ? 108 : 128;
+          const tam = l.length > 14 ? 96 : l.length > 11 ? 108 : 128;
           return (
             <div key={k} style={{ fontFamily: FUENTE_TITULO, fontSize: tam, lineHeight: 1.04, WebkitTextStroke: `18px ${C.tinta}`, paintOrder: "stroke fill",
               transform: `rotate(${[-3, 2, -2][k % 3]}deg)`, whiteSpace: "nowrap", display: "flex", gap: "0 26px" }}>

@@ -120,7 +120,7 @@
       "prefijo": "≈ ",
       "sufijo": "BARES",
       "etiqueta": "de comida solo en Pompeya",
-      "en": "unos",
+      "en": "Pompeya",
       "icono": "anfora",
       "lineas": [
         {
@@ -253,6 +253,58 @@
       ]
     },
     {
+      "id": "perrito",
+      "tipo": "escena",
+      "fondo": "pompeya",
+      "actores": [
+        {
+          "id": "nico",
+          "x": 0.5,
+          "pose": "sorpresa",
+          "expresion": "sorpresa",
+          "equipo": [
+            "tunica"
+          ]
+        }
+      ],
+      "textos": [
+        {
+          "texto": "UN PERRITO",
+          "en": "esqueleto",
+          "x": 0.5,
+          "y": 0.19,
+          "estilo": "grande"
+        },
+        {
+          "texto": "¡DE VERDAD!",
+          "en": "verdad",
+          "x": 0.5,
+          "y": 0.305,
+          "estilo": "sello",
+          "color": "rojo"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Y en el bar apareció también el esqueleto de un perrito de verdad."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "🦴",
+          "en": "esqueleto",
+          "x": 0.2,
+          "y": 0.42
+        },
+        {
+          "emoji": "🐶",
+          "en": "perrito",
+          "x": 0.8,
+          "y": 0.42
+        }
+      ]
+    },
+    {
       "id": "tinajas",
       "tipo": "escena",
       "fondo": "pompeya",
@@ -378,6 +430,60 @@
           "en": "guiso",
           "x": 0.74,
           "y": 0.36
+        }
+      ]
+    },
+    {
+      "id": "vesubio",
+      "tipo": "escena",
+      "fondo": "pompeya",
+      "actores": [
+        {
+          "id": "nico",
+          "x": 0.3,
+          "pose": "pensar",
+          "expresion": "pensativo",
+          "equipo": [
+            "tunica"
+          ],
+          "cambios": [
+            {
+              "en": "sepultó",
+              "pose": "sorpresa",
+              "expresion": "asustado"
+            }
+          ]
+        }
+      ],
+      "textos": [
+        {
+          "texto": "AÑO 79",
+          "en": "sepultó",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "grande"
+        },
+        {
+          "texto": "el Vesubio lo sepultó todo",
+          "en": "Vesubio",
+          "retraso": 6,
+          "x": 0.5,
+          "y": 0.27,
+          "estilo": "etiqueta",
+          "color": "rojo"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "¿Y cómo se conservó todo eso? Lo sepultó el Vesubio en el año 79."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "🌋",
+          "en": "Vesubio",
+          "x": 0.78,
+          "y": 0.4
         }
       ]
     },
@@ -632,8 +738,8 @@
         {
           "emoji": "😎",
           "en": "mosaico",
-          "x": 0.15,
-          "y": 0.37
+          "x": 0.6,
+          "y": 0.35
         }
       ]
     },

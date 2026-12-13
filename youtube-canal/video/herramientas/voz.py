@@ -153,6 +153,41 @@ def tiempos_palabras(whisper, ruta: Path, texto: str, dur: float):
     return [(t, a, b) for t, (a, b) in zip(tokens, tiempos)], round(100 * exactas / total)
 
 
+def recortar_cola(whisper, ruta: Path, texto: str, margen: float = 0.35) -> float:
+    """Corta lo que suena después de la última palabra del guion y devuelve los segundos quitados.
+
+    Chatterbox a veces sigue sonando al acabar la frase: respiraciones, murmullo
+    o incluso palabras inventadas. Whisper dice dónde acaba de verdad la frase.
+    Si las últimas palabras del guion no coinciden (números escritos con cifras),
+    se conservan tantas palabras oídas como palabras del guion falten.
+    """
+    from difflib import SequenceMatcher
+
+    segmentos, _ = whisper.transcribe(cargar_16k(ruta), language="es", word_timestamps=True)
+    oidas = [w for s in segmentos for w in s.words if normalizar(w.word)]
+    norm_t = [n for n in (normalizar(t) for t in texto.split()) if n]
+    norm_o = [normalizar(w.word) for w in oidas]
+    ultima_t = ultima_o = -1
+    for a, b, n in SequenceMatcher(None, norm_t, norm_o, autojunk=False).get_matching_blocks():
+        if n:
+            ultima_t, ultima_o = a + n - 1, b + n - 1
+    if ultima_o < 0:
+        return 0.0
+    faltan = len(norm_t) - 1 - ultima_t
+    fin = oidas[min(len(oidas) - 1, ultima_o + faltan)].end + margen
+    total = duracion(ruta)
+    if total - fin < 0.25:
+        return 0.0
+    tmp = ruta.with_suffix(".cola.wav")
+    subprocess.run(
+        ["ffmpeg", "-v", "error", "-y", "-i", str(ruta), "-t", f"{fin:.3f}",
+         "-af", f"afade=t=out:st={max(0.0, fin - 0.12):.3f}:d=0.12", "-ar", "48000", "-ac", "1", str(tmp)],
+        check=True,
+    )
+    tmp.replace(ruta)
+    return total - fin
+
+
 def srt_tiempo(seg: float) -> str:
     ms = int(round(seg * 1000))
     return f"{ms // 3600000:02}:{ms // 60000 % 60:02}:{ms // 1000 % 60:02},{ms % 1000:03}"
@@ -247,6 +282,9 @@ def generar_chatterbox(items, cfg_voz, whisper):
             candidato = wav.with_suffix(f".i{sem}.wav")
             masterizar(crudo, candidato, cfg_voz["tempo"])
             crudo.unlink()
+            quitado = recortar_cola(whisper, candidato, visible)
+            if quitado:
+                print(f"    {ident}: quito {quitado:.1f} s de cola tras la última palabra", flush=True)
             _, exactas = tiempos_palabras(whisper, candidato, visible, duracion(candidato))
             previo = mejores.get(ident)
             if previo is None or exactas > previo[0]:
