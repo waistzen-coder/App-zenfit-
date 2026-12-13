@@ -108,6 +108,31 @@ export const Fondo: React.FC<{ tipo?: string; rayos?: string }> = ({ tipo = "pap
             <ellipse cx={540} cy={SUELO - 250} rx={560} ry={560} fill="url(#luz)" />
           </g>
         )}
+        {tipo === "pompeya" && (
+          <g strokeLinejoin="round">
+            <g opacity={0.42}>
+              {Array.from({ length: 7 }).map((_, k) => {
+                const t = ((f * 0.6 + k * 40) % 280) / 280;
+                return <circle key={k} cx={560 + Math.sin(k * 1.7 + f * 0.02) * 30 + t * 90} cy={SUELO - 640 - t * 420} r={40 + t * 90}
+                  fill="#8E8579" opacity={0.85 - t * 0.7} />;
+              })}
+              <path d={`M 60 ${SUELO - 190} Q 330 ${SUELO - 420} 470 ${SUELO - 630} L 520 ${SUELO - 610} L 560 ${SUELO - 645} L 640 ${SUELO - 625} Q 790 ${SUELO - 420} 1040 ${SUELO - 190} Z`}
+                fill="#A9927A" stroke={C.tinta} strokeWidth={5} />
+              <path d={`M 470 ${SUELO - 630} L 520 ${SUELO - 610} L 560 ${SUELO - 645} L 640 ${SUELO - 625} L 600 ${SUELO - 570} L 520 ${SUELO - 575} Z`} fill="#7D6A58" />
+            </g>
+            <g opacity={0.5} stroke={C.tinta} strokeWidth={5}>
+              {[[-20, 230, "#E9D2AC"], [190, 300, "#D98F6C"], [420, 250, "#EBD9B8"], [640, 320, "#E0A774"], [870, 240, "#E9D2AC"]].map(([x, h, color]) => (
+                <g key={x as number}>
+                  <rect x={x as number} y={SUELO - (h as number)} width={230} height={h as number} fill={color as string} />
+                  <rect x={(x as number) - 8} y={SUELO - (h as number) - 22} width={246} height={26} fill="#B5533A" />
+                  <rect x={(x as number) + 80} y={SUELO - 130} width={70} height={130} fill="#5B3A26" />
+                  <rect x={(x as number) + 28} y={SUELO - (h as number) + 40} width={36} height={44} fill="#5B3A26" />
+                  <rect x={(x as number) + 166} y={SUELO - (h as number) + 40} width={36} height={44} fill="#5B3A26" />
+                </g>
+              ))}
+            </g>
+          </g>
+        )}
         {tipo === "campamento" && (
           <g opacity={0.33} fill="#D9C7A4" stroke={C.tinta} strokeWidth={5} strokeLinejoin="round">
             {Array.from({ length: 30 }).map((_, k) => <Estaca key={k} x={k * 38} y={SUELO - 70} h={70 + (k % 3) * 6} />)}

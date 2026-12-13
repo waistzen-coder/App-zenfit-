@@ -212,6 +212,63 @@ const iconos: Record<string, (f: number) => React.ReactNode> = {
       </g>
     );
   },
+  mostrador: (f) => (
+    <g {...T}>
+      {/* frente pintado de ocre, con un panel rojo (pato) y otro crema (gallo), como el de la Regio V */}
+      <rect x={-150} y={-22} width={300} height={122} rx={6} fill="#E8B44A" />
+      <rect x={-132} y={-6} width={122} height={92} rx={4} fill="#C8442E" strokeWidth={5} />
+      <rect x={10} y={-6} width={122} height={92} rx={4} fill="#F3E1B8" strokeWidth={5} />
+      <g transform="translate(-68 44)" strokeWidth={4}>
+        <path d="M -12 -4 Q -18 -22 -24 -26" fill="none" strokeWidth={9} stroke="#3E7A54" />
+        <ellipse cx={8} cy={4} rx={30} ry={15} fill="#B98A5A" />
+        <path d="M 30 0 L 44 -8 L 40 8 Z" fill="#5A4636" />
+        <circle cx={-26} cy={-27} r={11} fill="#3E7A54" />
+        <path d="M -36 -28 L -50 -24 L -36 -21 Z" fill={C.oro} />
+        <path d="M -18 -10 q 6 2 10 -2" fill="none" stroke="#fff" strokeWidth={4} />
+      </g>
+      <g transform="translate(72 46)" strokeWidth={4}>
+        <path d="M -16 -6 Q -40 -34 -30 -2 Q -42 -20 -34 10 Z" fill="#2E2A26" />
+        <ellipse cx={0} cy={4} rx={22} ry={18} fill="#D9762F" />
+        <circle cx={18} cy={-16} r={9} fill="#D9762F" />
+        <path d="M 12 -24 q 3 -10 7 -3 q 3 -9 7 1 Z" fill={C.rojo} />
+        <path d="M 26 -16 L 34 -13 L 26 -10 Z" fill={C.oro} />
+        <path d="M -4 20 L -6 34 M 6 20 L 8 34" fill="none" />
+      </g>
+      {/* encimera de mármol vista desde arriba, con las bocas de las tinajas llenas de guiso */}
+      <path d="M -166 -22 L 166 -22 L 144 -70 L -144 -70 Z" fill="#EFE7DA" />
+      {[-92, 0, 92].map((x, k) => (
+        <g key={x}>
+          <ellipse cx={x} cy={-45} rx={31} ry={11} fill="#C8673E" strokeWidth={5} />
+          <ellipse cx={x} cy={-45} rx={22} ry={6} fill={["#8A5A2B", "#B5651D", "#6B7F3A"][k]} strokeWidth={3} />
+          {[0, 1].map((j) => {
+            const fase = ((f * 0.04 + j * 0.5 + k * 0.3) % 1);
+            return (
+              <path key={j} d={`M ${x - 6 + j * 12} ${-56 - fase * 40} q 8 -8 0 -16 q -8 -8 0 -16`} fill="none" stroke="#fff" strokeWidth={4}
+                opacity={0.7 * Math.sin(fase * Math.PI)} />
+            );
+          })}
+        </g>
+      ))}
+      {/* cucharón metido en la tinaja del centro */}
+      <path d="M 6 -48 L 34 -96" fill="none" stroke={C.madera} strokeWidth={7} />
+      {/* pan y jarrita encima del mostrador */}
+      <g transform="translate(-136 -74)" strokeWidth={5}>
+        <circle r={20} fill="#D9A55A" />
+        <path d="M -14 -6 L 14 -6 M -14 6 L 14 6 M 0 -18 L 0 18" fill="none" strokeWidth={3} />
+      </g>
+      <g transform="translate(140 -90)" strokeWidth={5}>
+        <path d="M -8 -26 L 8 -26 L 10 -16 Q 26 -2 18 18 L -18 18 Q -26 -2 -10 -16 Z" fill="#C8673E" />
+        <path d="M 12 -16 Q 30 -12 20 4" fill="none" strokeWidth={5} />
+      </g>
+    </g>
+  ),
+  anfora: () => (
+    <g {...T}>
+      <path d="M -14 -70 L 14 -70 L 16 -48 Q 52 -30 46 20 Q 40 60 0 92 Q -40 60 -46 20 Q -52 -30 -16 -48 Z" fill="#C8673E" />
+      <path d="M -16 -56 Q -44 -58 -38 -26 M 16 -56 Q 44 -58 38 -26" fill="none" strokeWidth={8} />
+      <path d="M -34 0 Q 0 14 34 0" fill="none" stroke="#F3E1B8" strokeWidth={6} opacity={0.8} />
+    </g>
+  ),
   antorcha_pared: (f) => (
     <g {...T}>
       <rect x={-8} y={-10} width={16} height={70} fill={C.madera} />

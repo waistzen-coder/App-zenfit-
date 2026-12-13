@@ -341,6 +341,18 @@ const Soporte: React.FC<{ tipo: string; x: number; y: number; w: number; h: numb
       </g>
     );
   }
+  if (tipo === "pared") {
+    return (
+      <g>
+        <rect x={x - 30} y={y} width={w + 60} height={h} fill="#EAD3A8" stroke={C.tinta} strokeWidth={9} />
+        <rect x={x - 30} y={y + h - 70} width={w + 60} height={70} fill="#B8452F" stroke={C.tinta} strokeWidth={9} />
+        {[[0.02, 0.03, 0.1, 0.12], [0.9, 0.02, 0.97, 0.1], [0.03, 0.74, 0.1, 0.84], [0.9, 0.72, 0.97, 0.83]].map(([a, b, c, d], k) => (
+          <path key={k} d={`M ${x + a * w} ${y + b * h} L ${x + ((a + c) / 2) * w + 12} ${y + ((b + d) / 2) * h} L ${x + c * w} ${y + d * h}`}
+            fill="none" stroke="#9C7F57" strokeWidth={4} opacity={0.7} />
+        ))}
+      </g>
+    );
+  }
   if (tipo === "papiro") {
     const borde = Array.from({ length: 24 }).map((_, k) => `L ${x + w + (semilla(`b${k}`) - 0.5) * 14} ${y + (k / 23) * h}`).join(" ");
     const borde2 = Array.from({ length: 24 }).map((_, k) => `L ${x + (semilla(`c${k}`) - 0.5) * 14} ${y + h - (k / 23) * h}`).join(" ");
@@ -365,11 +377,34 @@ const Soporte: React.FC<{ tipo: string; x: number; y: number; w: number; h: numb
   );
 };
 
-const Renglon: React.FC<{ r: { texto: string; en: string; retraso?: number }; y: number }> = ({ r, y }) => {
+type RenglonDef = { texto: string; en: string; retraso?: number; monedas?: number };
+
+const Renglon: React.FC<{ r: RenglonDef; y: number; pintado?: boolean }> = ({ r, y, pintado }) => {
   const inicio = useMomento(r.en, r.retraso ?? 0);
   const f = useCurrentFrame();
+  const s = useAparicion(inicio, 240, 12);
   if (f < inicio) return null;
   const letras = Math.floor(interpolate(f - inicio, [0, 10], [0, r.texto.length], clamp));
+  if (pintado) {
+    // Letrero pintado a brocha en la pared (los precios de los bares de Pompeya), con las monedas que cuesta
+    const n = r.monedas ?? 0;
+    return (
+      <>
+        <div style={{ position: "absolute", left: 0, width: ANCHO, top: y, display: "flex", alignItems: "center", justifyContent: "center", gap: 26,
+          transform: `scale(${s})` }}>
+          {n > 0 && (
+            <svg width={n * 62 + 10} height={80} style={{ flexShrink: 0 }}>
+              {Array.from({ length: n }).map((_, k) => (
+                <g key={k} transform={`translate(${36 + k * 62} 40)`}><Moneda r={30} /></g>
+              ))}
+            </svg>
+          )}
+          <div style={{ fontFamily: FUENTE_TITULO, fontSize: 70, color: "#A8321E", whiteSpace: "nowrap", lineHeight: 1 }}>{r.texto}</div>
+        </div>
+        <Sfx src="moneda" en={inicio} vol={0.35} />
+      </>
+    );
+  }
   return (
     <>
       <div style={{ position: "absolute", left: 150, top: y, fontFamily: "Georgia, 'Times New Roman', serif", fontStyle: "italic", fontWeight: 700, fontSize: 46, color: "#4A2E12" }}>
@@ -405,7 +440,8 @@ export const Cita: React.FC = () => {
             {def.original.slice(0, letrasOrig)}
           </div>
         )}
-        {renglones.map((r: { texto: string; en: string; retraso?: number }, k: number) => <Renglon key={k} r={r} y={y + 150 + k * 92} />)}
+        {renglones.map((r: RenglonDef, k: number) =>
+          def.soporte === "pared" ? <Renglon key={k} r={r} y={y + 190 + k * 170} pintado /> : <Renglon key={k} r={r} y={y + 150 + k * 92} />)}
         {def.traduccion && f >= enTrad && (
           <div style={{ position: "absolute", left: x + 50, top: y + 400, width: w - 100, textAlign: "center", transform: `scale(${ts})`,
             fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: 56, lineHeight: 1.18, color: C.tinta,
@@ -413,8 +449,8 @@ export const Cita: React.FC = () => {
             {def.traduccion}
           </div>
         )}
-        <div style={{ position: "absolute", left: ANCHO / 2, top: y + h - 70, transform: "translateX(-50%)", fontFamily: FUENTE_TEXTO, fontWeight: 700, fontSize: 34,
-          color: "#6B5A45", whiteSpace: "nowrap" }}>— {def.fuente}</div>
+        <div style={{ position: "absolute", left: ANCHO / 2, top: y + h - (def.soporte === "pared" ? 54 : 70), transform: "translateX(-50%)", fontFamily: FUENTE_TEXTO, fontWeight: 700,
+          fontSize: 34, color: def.soporte === "pared" ? C.papelClaro : "#6B5A45", whiteSpace: "nowrap" }}>— {def.fuente}</div>
       </div>
       {def.extra && (
         <Texto def={{ texto: def.extra.texto, en: def.extra.en, x: 0.5, y: 0.6, estilo: "etiqueta", color: "rojo" }} />

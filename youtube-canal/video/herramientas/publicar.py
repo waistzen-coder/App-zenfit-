@@ -2,7 +2,7 @@
 
 Uso (desde youtube-canal/video):
     python herramientas/publicar.py comprobar
-        Comprueba la clave, el plan, las subidas que quedan y las cuentas conectadas.
+        Comprueba la clave, el plan, las subidas que quedan, las cuentas conectadas y lo que ya está programado.
 
     python herramientas/publicar.py r01-sueldo --perfil asivivian --redes youtube,instagram,facebook
         Publica ya en esas redes (tiktok exige plan de pago en Upload-Post).
@@ -100,6 +100,11 @@ def comprobar() -> None:
             aviso = " (hay que reconectarla)" if isinstance(c, dict) and c.get("reauth_required") else ""
             partes.append(f"{red} {nombre}".strip() + aviso)
         print(f"Perfil «{p.get('username')}»: {', '.join(partes) or 'ninguna red conectada'}")
+        codigo, prog = pedir("GET", "/uploadposts/schedule?" + urllib.parse.urlencode({"profile_username": p.get("username")}))
+        if codigo == 200:
+            for job in sorted(prog.get("scheduled_posts") or [], key=lambda j: j.get("scheduled_date") or ""):
+                cuando = (job.get("original_scheduled_str") or job.get("scheduled_date") or "?").replace("T", " ")[:16]
+                print(f"  Programado {cuando} (Madrid): {job.get('source_filename')} en {', '.join(job.get('platforms') or [])} · job {job.get('job_id')}")
 
 
 def portada_jpg(reel: str) -> Path:
