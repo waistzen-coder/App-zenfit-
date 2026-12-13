@@ -142,6 +142,50 @@ Fuentes: Polibio VI, 35-38 y Plutarco, Craso 10.
 
 ---
 
+## Reel 4 · ¿Qué pedías en un bar de Pompeya?
+
+Archivo: `video/out/r04-termopolios.mp4` · DURACION
+
+**YouTube Shorts**
+
+- Título: `¿Qué pedías en un bar de Pompeya hace 2.000 años? #shorts`
+- Descripción:
+
+```
+En Pompeya ya había comida rápida: los termopolios, mostradores abiertos a la calle con tinajas de comida caliente. En 2020 apareció uno casi intacto, con el mostrador pintado y restos de pato, cerdo, cabra, pescado y caracoles. Y en una pared, la lista de precios del vino. Roma por dentro · Parte 4.
+
+Fuentes:
+· Parque Arqueológico de Pompeya: termopolio de la Regio V (excavación de 2020, M. Osanna)
+· CIL IV 1679: grafito de Hedone con los precios del vino
+· Casa de Aulo Umbricio Escauro (Pompeya): mosaico con jarras de garum
+
+#historia #roma #pompeya #imperioromano #curiosidades
+```
+
+**TikTok**
+
+```
+En Pompeya ya había comida rápida hace 2.000 años 🍲 y sabemos lo que servían (caracoles incluidos 🐌) #historia #roma #pompeya #curiosidades #aprendeentiktok
+```
+
+**Instagram / Facebook**
+
+```
+En Pompeya ya había comida rápida hace casi 2.000 años 🍲
+Pato, cerdo, cabra, pescado… y caracoles 🐌. Y el vino, ¡con habas machacadas!
+
+Mándaselo a quien siempre quiere cenar fuera 🍷
+
+Roma por dentro · Parte 4
+Fuentes: termopolio de la Regio V (Pompeya, 2020), CIL IV 1679 y la casa de Umbricio Escauro.
+
+#historia #roma #pompeya #imperioromano #curiosidades
+```
+
+**Comentario fijado:** `¿Tú qué habrías pedido: pato, caracoles o el vino con habas? 👇`
+
+---
+
 ## Antes de pulsar "Publicar"
 
 - [ ] YouTube: "No, no es contenido creado para niños". En "Contenido alterado o sintético", **No**: son dibujos y la voz no imita a ninguna persona real.

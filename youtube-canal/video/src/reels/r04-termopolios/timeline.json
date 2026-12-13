@@ -1,0 +1,1201 @@
+{
+ "fps": 30,
+ "reel": "r04-termopolios",
+ "escenas": [
+  {
+   "id": "gancho",
+   "tipo": "gancho",
+   "inicio": 0,
+   "duracion": 221,
+   "lineas": [
+    {
+     "id": "gancho-0",
+     "archivo": "r04-termopolios/voz/gancho-0.wav",
+     "inicio": 3,
+     "duracion": 212,
+     "texto": "Hace casi dos mil años, en Pompeya ya había comida rápida. Y sabemos lo que servían… porque encontraron restos de comida dentro de las tinajas.",
+     "palabras": [
+      {
+       "t": "Hace",
+       "i": 3,
+       "f": 9
+      },
+      {
+       "t": "casi",
+       "i": 10,
+       "f": 16
+      },
+      {
+       "t": "dos",
+       "i": 17,
+       "f": 21
+      },
+      {
+       "t": "mil",
+       "i": 22,
+       "f": 26
+      },
+      {
+       "t": "años,",
+       "i": 27,
+       "f": 35
+      },
+      {
+       "t": "en",
+       "i": 36,
+       "f": 40
+      },
+      {
+       "t": "Pompeya",
+       "i": 41,
+       "f": 52
+      },
+      {
+       "t": "ya",
+       "i": 53,
+       "f": 57
+      },
+      {
+       "t": "había",
+       "i": 58,
+       "f": 66
+      },
+      {
+       "t": "comida",
+       "i": 67,
+       "f": 76
+      },
+      {
+       "t": "rápida.",
+       "i": 77,
+       "f": 88
+      },
+      {
+       "t": "Y",
+       "i": 89,
+       "f": 93
+      },
+      {
+       "t": "sabemos",
+       "i": 94,
+       "f": 105
+      },
+      {
+       "t": "lo",
+       "i": 106,
+       "f": 110
+      },
+      {
+       "t": "que",
+       "i": 111,
+       "f": 115
+      },
+      {
+       "t": "servían…",
+       "i": 116,
+       "f": 128
+      },
+      {
+       "t": "porque",
+       "i": 129,
+       "f": 138
+      },
+      {
+       "t": "encontraron",
+       "i": 139,
+       "f": 156
+      },
+      {
+       "t": "restos",
+       "i": 157,
+       "f": 166
+      },
+      {
+       "t": "de",
+       "i": 167,
+       "f": 171
+      },
+      {
+       "t": "comida",
+       "i": 172,
+       "f": 181
+      },
+      {
+       "t": "dentro",
+       "i": 182,
+       "f": 191
+      },
+      {
+       "t": "de",
+       "i": 192,
+       "f": 196
+      },
+      {
+       "t": "las",
+       "i": 197,
+       "f": 201
+      },
+      {
+       "t": "tinajas.",
+       "i": 202,
+       "f": 214
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "termopolio",
+   "tipo": "escena",
+   "inicio": 221,
+   "duracion": 180,
+   "lineas": [
+    {
+     "id": "termopolio-0",
+     "archivo": "r04-termopolios/voz/termopolio-0.wav",
+     "inicio": 224,
+     "duracion": 171,
+     "texto": "Hoy los llamamos termopolios: un mostrador abierto a la calle, con tinajas empotradas para servir comida caliente.",
+     "palabras": [
+      {
+       "t": "Hoy",
+       "i": 224,
+       "f": 228
+      },
+      {
+       "t": "los",
+       "i": 229,
+       "f": 233
+      },
+      {
+       "t": "llamamos",
+       "i": 234,
+       "f": 246
+      },
+      {
+       "t": "termopolios:",
+       "i": 247,
+       "f": 266
+      },
+      {
+       "t": "un",
+       "i": 267,
+       "f": 271
+      },
+      {
+       "t": "mostrador",
+       "i": 272,
+       "f": 286
+      },
+      {
+       "t": "abierto",
+       "i": 287,
+       "f": 298
+      },
+      {
+       "t": "a",
+       "i": 299,
+       "f": 303
+      },
+      {
+       "t": "la",
+       "i": 304,
+       "f": 308
+      },
+      {
+       "t": "calle,",
+       "i": 309,
+       "f": 318
+      },
+      {
+       "t": "con",
+       "i": 319,
+       "f": 323
+      },
+      {
+       "t": "tinajas",
+       "i": 324,
+       "f": 335
+      },
+      {
+       "t": "empotradas",
+       "i": 336,
+       "f": 352
+      },
+      {
+       "t": "para",
+       "i": 353,
+       "f": 359
+      },
+      {
+       "t": "servir",
+       "i": 360,
+       "f": 369
+      },
+      {
+       "t": "comida",
+       "i": 370,
+       "f": 379
+      },
+      {
+       "t": "caliente.",
+       "i": 380,
+       "f": 394
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ochenta",
+   "tipo": "cifra",
+   "inicio": 401,
+   "duracion": 80,
+   "lineas": [
+    {
+     "id": "ochenta-0",
+     "archivo": "r04-termopolios/voz/ochenta-0.wav",
+     "inicio": 404,
+     "duracion": 71,
+     "texto": "Solo en Pompeya se han encontrado unos ochenta.",
+     "palabras": [
+      {
+       "t": "Solo",
+       "i": 404,
+       "f": 410
+      },
+      {
+       "t": "en",
+       "i": 411,
+       "f": 415
+      },
+      {
+       "t": "Pompeya",
+       "i": 416,
+       "f": 427
+      },
+      {
+       "t": "se",
+       "i": 428,
+       "f": 432
+      },
+      {
+       "t": "han",
+       "i": 433,
+       "f": 437
+      },
+      {
+       "t": "encontrado",
+       "i": 438,
+       "f": 454
+      },
+      {
+       "t": "unos",
+       "i": 455,
+       "f": 461
+      },
+      {
+       "t": "ochenta.",
+       "i": 462,
+       "f": 474
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cocina",
+   "tipo": "escena",
+   "inicio": 481,
+   "duracion": 117,
+   "lineas": [
+    {
+     "id": "cocina-0",
+     "archivo": "r04-termopolios/voz/cocina-0.wav",
+     "inicio": 484,
+     "duracion": 108,
+     "texto": "Mucha gente vivía en pisos sin cocina, así que comer fuera era lo normal.",
+     "palabras": [
+      {
+       "t": "Mucha",
+       "i": 484,
+       "f": 492
+      },
+      {
+       "t": "gente",
+       "i": 493,
+       "f": 501
+      },
+      {
+       "t": "vivía",
+       "i": 502,
+       "f": 510
+      },
+      {
+       "t": "en",
+       "i": 511,
+       "f": 515
+      },
+      {
+       "t": "pisos",
+       "i": 516,
+       "f": 524
+      },
+      {
+       "t": "sin",
+       "i": 525,
+       "f": 529
+      },
+      {
+       "t": "cocina,",
+       "i": 530,
+       "f": 541
+      },
+      {
+       "t": "así",
+       "i": 542,
+       "f": 546
+      },
+      {
+       "t": "que",
+       "i": 547,
+       "f": 551
+      },
+      {
+       "t": "comer",
+       "i": 552,
+       "f": 560
+      },
+      {
+       "t": "fuera",
+       "i": 561,
+       "f": 569
+      },
+      {
+       "t": "era",
+       "i": 570,
+       "f": 574
+      },
+      {
+       "t": "lo",
+       "i": 575,
+       "f": 579
+      },
+      {
+       "t": "normal.",
+       "i": 580,
+       "f": 591
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pintado",
+   "tipo": "escena",
+   "inicio": 598,
+   "duracion": 194,
+   "lineas": [
+    {
+     "id": "pintado-0",
+     "archivo": "r04-termopolios/voz/pintado-0.wav",
+     "inicio": 601,
+     "duracion": 185,
+     "texto": "En dos mil veinte sacaron a la luz uno casi intacto, con el mostrador pintado: patos, un gallo… y hasta un perro con correa.",
+     "palabras": [
+      {
+       "t": "En",
+       "i": 601,
+       "f": 605
+      },
+      {
+       "t": "dos",
+       "i": 606,
+       "f": 610
+      },
+      {
+       "t": "mil",
+       "i": 611,
+       "f": 615
+      },
+      {
+       "t": "veinte",
+       "i": 616,
+       "f": 625
+      },
+      {
+       "t": "sacaron",
+       "i": 626,
+       "f": 637
+      },
+      {
+       "t": "a",
+       "i": 638,
+       "f": 642
+      },
+      {
+       "t": "la",
+       "i": 643,
+       "f": 647
+      },
+      {
+       "t": "luz",
+       "i": 648,
+       "f": 652
+      },
+      {
+       "t": "uno",
+       "i": 653,
+       "f": 657
+      },
+      {
+       "t": "casi",
+       "i": 658,
+       "f": 664
+      },
+      {
+       "t": "intacto,",
+       "i": 665,
+       "f": 677
+      },
+      {
+       "t": "con",
+       "i": 678,
+       "f": 682
+      },
+      {
+       "t": "el",
+       "i": 683,
+       "f": 687
+      },
+      {
+       "t": "mostrador",
+       "i": 688,
+       "f": 702
+      },
+      {
+       "t": "pintado:",
+       "i": 703,
+       "f": 715
+      },
+      {
+       "t": "patos,",
+       "i": 716,
+       "f": 725
+      },
+      {
+       "t": "un",
+       "i": 726,
+       "f": 730
+      },
+      {
+       "t": "gallo…",
+       "i": 731,
+       "f": 740
+      },
+      {
+       "t": "y",
+       "i": 741,
+       "f": 745
+      },
+      {
+       "t": "hasta",
+       "i": 746,
+       "f": 754
+      },
+      {
+       "t": "un",
+       "i": 755,
+       "f": 759
+      },
+      {
+       "t": "perro",
+       "i": 760,
+       "f": 768
+      },
+      {
+       "t": "con",
+       "i": 769,
+       "f": 773
+      },
+      {
+       "t": "correa.",
+       "i": 774,
+       "f": 785
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tinajas",
+   "tipo": "escena",
+   "inicio": 792,
+   "duracion": 138,
+   "lineas": [
+    {
+     "id": "tinajas-0",
+     "archivo": "r04-termopolios/voz/tinajas-0.wav",
+     "inicio": 795,
+     "duracion": 129,
+     "texto": "Y dentro de las tinajas quedaban restos de pato, cerdo, cabra, pescado… ¡y caracoles!",
+     "palabras": [
+      {
+       "t": "Y",
+       "i": 795,
+       "f": 799
+      },
+      {
+       "t": "dentro",
+       "i": 800,
+       "f": 809
+      },
+      {
+       "t": "de",
+       "i": 810,
+       "f": 814
+      },
+      {
+       "t": "las",
+       "i": 815,
+       "f": 819
+      },
+      {
+       "t": "tinajas",
+       "i": 820,
+       "f": 831
+      },
+      {
+       "t": "quedaban",
+       "i": 832,
+       "f": 844
+      },
+      {
+       "t": "restos",
+       "i": 845,
+       "f": 854
+      },
+      {
+       "t": "de",
+       "i": 855,
+       "f": 859
+      },
+      {
+       "t": "pato,",
+       "i": 860,
+       "f": 868
+      },
+      {
+       "t": "cerdo,",
+       "i": 869,
+       "f": 878
+      },
+      {
+       "t": "cabra,",
+       "i": 879,
+       "f": 888
+      },
+      {
+       "t": "pescado…",
+       "i": 889,
+       "f": 901
+      },
+      {
+       "t": "¡y",
+       "i": 902,
+       "f": 906
+      },
+      {
+       "t": "caracoles!",
+       "i": 907,
+       "f": 923
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "guiso",
+   "tipo": "escena",
+   "inicio": 930,
+   "duracion": 73,
+   "lineas": [
+    {
+     "id": "guiso-0",
+     "archivo": "r04-termopolios/voz/guiso-0.wav",
+     "inicio": 933,
+     "duracion": 64,
+     "texto": "A veces, todo mezclado en el mismo guiso.",
+     "palabras": [
+      {
+       "t": "A",
+       "i": 933,
+       "f": 937
+      },
+      {
+       "t": "veces,",
+       "i": 938,
+       "f": 947
+      },
+      {
+       "t": "todo",
+       "i": 948,
+       "f": 954
+      },
+      {
+       "t": "mezclado",
+       "i": 955,
+       "f": 967
+      },
+      {
+       "t": "en",
+       "i": 968,
+       "f": 972
+      },
+      {
+       "t": "el",
+       "i": 973,
+       "f": 977
+      },
+      {
+       "t": "mismo",
+       "i": 978,
+       "f": 986
+      },
+      {
+       "t": "guiso.",
+       "i": 987,
+       "f": 996
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "habas",
+   "tipo": "escena",
+   "inicio": 1003,
+   "duracion": 126,
+   "lineas": [
+    {
+     "id": "habas-0",
+     "archivo": "r04-termopolios/voz/habas-0.wav",
+     "inicio": 1006,
+     "duracion": 117,
+     "texto": "Y al vino le echaban habas machacadas, para cambiarle el sabor y el color.",
+     "palabras": [
+      {
+       "t": "Y",
+       "i": 1006,
+       "f": 1010
+      },
+      {
+       "t": "al",
+       "i": 1011,
+       "f": 1015
+      },
+      {
+       "t": "vino",
+       "i": 1016,
+       "f": 1022
+      },
+      {
+       "t": "le",
+       "i": 1023,
+       "f": 1027
+      },
+      {
+       "t": "echaban",
+       "i": 1028,
+       "f": 1039
+      },
+      {
+       "t": "habas",
+       "i": 1040,
+       "f": 1048
+      },
+      {
+       "t": "machacadas,",
+       "i": 1049,
+       "f": 1066
+      },
+      {
+       "t": "para",
+       "i": 1067,
+       "f": 1073
+      },
+      {
+       "t": "cambiarle",
+       "i": 1074,
+       "f": 1088
+      },
+      {
+       "t": "el",
+       "i": 1089,
+       "f": 1093
+      },
+      {
+       "t": "sabor",
+       "i": 1094,
+       "f": 1102
+      },
+      {
+       "t": "y",
+       "i": 1103,
+       "f": 1107
+      },
+      {
+       "t": "el",
+       "i": 1108,
+       "f": 1112
+      },
+      {
+       "t": "color.",
+       "i": 1113,
+       "f": 1122
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hedone",
+   "tipo": "cita",
+   "inicio": 1129,
+   "duracion": 211,
+   "lineas": [
+    {
+     "id": "hedone-0",
+     "archivo": "r04-termopolios/voz/hedone-0.wav",
+     "inicio": 1132,
+     "duracion": 202,
+     "texto": "En una pared, una tal Hedone anunciaba sus precios: por un as, vino; por dos, vino mejor; y por cuatro… Falerno, el vino más famoso de Roma.",
+     "palabras": [
+      {
+       "t": "En",
+       "i": 1132,
+       "f": 1136
+      },
+      {
+       "t": "una",
+       "i": 1137,
+       "f": 1141
+      },
+      {
+       "t": "pared,",
+       "i": 1142,
+       "f": 1151
+      },
+      {
+       "t": "una",
+       "i": 1152,
+       "f": 1156
+      },
+      {
+       "t": "tal",
+       "i": 1157,
+       "f": 1161
+      },
+      {
+       "t": "Hedone",
+       "i": 1162,
+       "f": 1171
+      },
+      {
+       "t": "anunciaba",
+       "i": 1172,
+       "f": 1186
+      },
+      {
+       "t": "sus",
+       "i": 1187,
+       "f": 1191
+      },
+      {
+       "t": "precios:",
+       "i": 1192,
+       "f": 1204
+      },
+      {
+       "t": "por",
+       "i": 1205,
+       "f": 1209
+      },
+      {
+       "t": "un",
+       "i": 1210,
+       "f": 1214
+      },
+      {
+       "t": "as,",
+       "i": 1215,
+       "f": 1219
+      },
+      {
+       "t": "vino;",
+       "i": 1220,
+       "f": 1228
+      },
+      {
+       "t": "por",
+       "i": 1229,
+       "f": 1233
+      },
+      {
+       "t": "dos,",
+       "i": 1234,
+       "f": 1240
+      },
+      {
+       "t": "vino",
+       "i": 1241,
+       "f": 1247
+      },
+      {
+       "t": "mejor;",
+       "i": 1248,
+       "f": 1257
+      },
+      {
+       "t": "y",
+       "i": 1258,
+       "f": 1262
+      },
+      {
+       "t": "por",
+       "i": 1263,
+       "f": 1267
+      },
+      {
+       "t": "cuatro…",
+       "i": 1268,
+       "f": 1279
+      },
+      {
+       "t": "Falerno,",
+       "i": 1280,
+       "f": 1292
+      },
+      {
+       "t": "el",
+       "i": 1293,
+       "f": 1297
+      },
+      {
+       "t": "vino",
+       "i": 1298,
+       "f": 1304
+      },
+      {
+       "t": "más",
+       "i": 1305,
+       "f": 1309
+      },
+      {
+       "t": "famoso",
+       "i": 1310,
+       "f": 1319
+      },
+      {
+       "t": "de",
+       "i": 1320,
+       "f": 1324
+      },
+      {
+       "t": "Roma.",
+       "i": 1325,
+       "f": 1333
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "garum",
+   "tipo": "escena",
+   "inicio": 1340,
+   "duracion": 109,
+   "lineas": [
+    {
+     "id": "garum-0",
+     "archivo": "r04-termopolios/voz/garum-0.wav",
+     "inicio": 1343,
+     "duracion": 100,
+     "texto": "Y casi todo se aliñaba con garum, una salsa de pescado fermentado.",
+     "palabras": [
+      {
+       "t": "Y",
+       "i": 1343,
+       "f": 1347
+      },
+      {
+       "t": "casi",
+       "i": 1348,
+       "f": 1354
+      },
+      {
+       "t": "todo",
+       "i": 1355,
+       "f": 1361
+      },
+      {
+       "t": "se",
+       "i": 1362,
+       "f": 1366
+      },
+      {
+       "t": "aliñaba",
+       "i": 1367,
+       "f": 1378
+      },
+      {
+       "t": "con",
+       "i": 1379,
+       "f": 1383
+      },
+      {
+       "t": "garum,",
+       "i": 1384,
+       "f": 1393
+      },
+      {
+       "t": "una",
+       "i": 1394,
+       "f": 1398
+      },
+      {
+       "t": "salsa",
+       "i": 1399,
+       "f": 1407
+      },
+      {
+       "t": "de",
+       "i": 1408,
+       "f": 1412
+      },
+      {
+       "t": "pescado",
+       "i": 1413,
+       "f": 1424
+      },
+      {
+       "t": "fermentado.",
+       "i": 1425,
+       "f": 1442
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "escauro",
+   "tipo": "escena",
+   "inicio": 1449,
+   "duracion": 136,
+   "lineas": [
+    {
+     "id": "escauro-0",
+     "archivo": "r04-termopolios/voz/escauro-0.wav",
+     "inicio": 1452,
+     "duracion": 127,
+     "texto": "El rey del garum de Pompeya, Escauro, hasta puso sus jarras en el mosaico de su casa.",
+     "palabras": [
+      {
+       "t": "El",
+       "i": 1452,
+       "f": 1456
+      },
+      {
+       "t": "rey",
+       "i": 1457,
+       "f": 1461
+      },
+      {
+       "t": "del",
+       "i": 1462,
+       "f": 1466
+      },
+      {
+       "t": "garum",
+       "i": 1467,
+       "f": 1475
+      },
+      {
+       "t": "de",
+       "i": 1476,
+       "f": 1480
+      },
+      {
+       "t": "Pompeya,",
+       "i": 1481,
+       "f": 1493
+      },
+      {
+       "t": "Escauro,",
+       "i": 1494,
+       "f": 1506
+      },
+      {
+       "t": "hasta",
+       "i": 1507,
+       "f": 1515
+      },
+      {
+       "t": "puso",
+       "i": 1516,
+       "f": 1522
+      },
+      {
+       "t": "sus",
+       "i": 1523,
+       "f": 1527
+      },
+      {
+       "t": "jarras",
+       "i": 1528,
+       "f": 1537
+      },
+      {
+       "t": "en",
+       "i": 1538,
+       "f": 1542
+      },
+      {
+       "t": "el",
+       "i": 1543,
+       "f": 1547
+      },
+      {
+       "t": "mosaico",
+       "i": 1548,
+       "f": 1559
+      },
+      {
+       "t": "de",
+       "i": 1560,
+       "f": 1564
+      },
+      {
+       "t": "su",
+       "i": 1565,
+       "f": 1569
+      },
+      {
+       "t": "casa.",
+       "i": 1570,
+       "f": 1578
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "tipo": "cta",
+   "inicio": 1585,
+   "duracion": 219,
+   "lineas": [
+    {
+     "id": "cta-0",
+     "archivo": "r04-termopolios/voz/cta-0.wav",
+     "inicio": 1588,
+     "duracion": 162,
+     "texto": "¿Tú qué habrías pedido? Mándaselo a quien siempre quiere cenar fuera, y sígueme para más historias de Roma.",
+     "palabras": [
+      {
+       "t": "¿Tú",
+       "i": 1588,
+       "f": 1592
+      },
+      {
+       "t": "qué",
+       "i": 1593,
+       "f": 1597
+      },
+      {
+       "t": "habrías",
+       "i": 1598,
+       "f": 1609
+      },
+      {
+       "t": "pedido?",
+       "i": 1610,
+       "f": 1621
+      },
+      {
+       "t": "Mándaselo",
+       "i": 1622,
+       "f": 1636
+      },
+      {
+       "t": "a",
+       "i": 1637,
+       "f": 1641
+      },
+      {
+       "t": "quien",
+       "i": 1642,
+       "f": 1650
+      },
+      {
+       "t": "siempre",
+       "i": 1651,
+       "f": 1662
+      },
+      {
+       "t": "quiere",
+       "i": 1663,
+       "f": 1672
+      },
+      {
+       "t": "cenar",
+       "i": 1673,
+       "f": 1681
+      },
+      {
+       "t": "fuera,",
+       "i": 1682,
+       "f": 1691
+      },
+      {
+       "t": "y",
+       "i": 1692,
+       "f": 1696
+      },
+      {
+       "t": "sígueme",
+       "i": 1697,
+       "f": 1708
+      },
+      {
+       "t": "para",
+       "i": 1709,
+       "f": 1715
+      },
+      {
+       "t": "más",
+       "i": 1716,
+       "f": 1720
+      },
+      {
+       "t": "historias",
+       "i": 1721,
+       "f": 1735
+      },
+      {
+       "t": "de",
+       "i": 1736,
+       "f": 1740
+      },
+      {
+       "t": "Roma.",
+       "i": 1741,
+       "f": 1749
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "total": 1804
+}

@@ -100,7 +100,7 @@ Fuentes: support.google.com/youtube/answer/1311392 · techcrunch.com/2026/07/20/
 Son temas candidatos. Antes de escribir cada guion, se verifica con fuentes primarias y se descarta lo que no se pueda comprobar.
 
 **Roma por dentro (4–10)**
-4. ¿Qué pedías en un bar de Pompeya? (los termopolios)
+4. ¿Qué pedías en un bar de Pompeya? (los termopolios) · hecho: r04-termopolios, sale el lun 14-12 a las 20:00
 5. Los baños públicos: el sitio donde se hacían negocios
 6. Vivir de alquiler en Roma: pisos que se caían y se quemaban
 7. Los grafitis de Pompeya: lo que escribían en las paredes
