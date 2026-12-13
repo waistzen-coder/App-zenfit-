@@ -140,7 +140,7 @@ export const Reel: React.FC<{ guion: Guion; timeline: Timeline; conAudio?: boole
       ))}
       {conAudio && (
         <Audio src={staticFile("musica/fondo.wav")} loop
-          volume={(f) => interpolate(f, [0, 8, timeline.total - 25, timeline.total], [0, 1, 1, 0], clamp) * (0.2 - 0.12 * (volumenMusica[Math.min(f, timeline.total)] ?? 0))} />
+          volume={(f) => interpolate(f, guion.bucle ? [0, 2, timeline.total - 3, timeline.total] : [0, 8, timeline.total - 25, timeline.total], [0, 1, 1, 0], clamp) * (0.2 - 0.12 * (volumenMusica[Math.min(f, timeline.total)] ?? 0))} />
       )}
       {conSubtitulos && <Subtitulos tl={timeline} />}
       <Marca serie={guion.serie} total={timeline.total} finGancho={timeline.escenas[0]?.duracion ?? 90} />

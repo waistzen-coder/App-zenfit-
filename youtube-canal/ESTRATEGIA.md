@@ -29,9 +29,9 @@ Ninguna plataforma publica cifras exactas. Esto es el consenso de guías de terc
 |---|---|---|
 | No deslizar en los 1–3 primeros segundos | Todas | Fondo rojo (o azul noche) con rayos que giran y la primera línea del titular ya en pantalla en el fotograma 0, con temblor y golpe de sonido. El resto del titular cae palabra a palabra en menos de medio segundo. La primera frase dice el dato más fuerte ("le quitaban más de la mitad", "pidió cerveza por carta", "lo mataban a palos"). |
 | % visto y vídeos terminados | Todas | Un cambio de plano cada 3–5 s con barrido y desenfoque de entrada, y cada escena con un color distinto. Dentro de cada plano, cortes de zoom cada ~1,3 s en las palabras con peso, y emojis de reacción (😱 💀 🤯) en los momentos fuertes. El gancho deja un bucle abierto ("y eso no era lo peor"). Los sellos estallan con una estrella de cómic y sacuden la imagen. Cada cosa aparece justo en la palabra que la nombra. Voz expresiva (no robótica). La barra de progreso de arriba invita a acabar. |
-| Volver a verlo (bucle) | Shorts, TikTok | Muchos datos y cifras en poco tiempo. El final enlaza con la siguiente parte. |
-| **Envíos por mensaje privado** | Instagram (la señal más fuerte para llegar a desconocidos), TikTok | Cierre con botón "MÁNDASELO" y una persona concreta: "mándaselo a quien siempre se queja de su sueldo". |
-| Comentarios | Todas | Pregunta directa al final ("¿Te habrías alistado?") y comentario fijado con esa pregunta. |
+| Volver a verlo (bucle) | Shorts, TikTok | Desde el reel 4, la última frase se corta a medias y enlaza con la primera ("…y con ella," → "un bar de comida rápida de hace dos mil años…"), así el vídeo se vuelve a ver sin que se note el salto. |
+| **Envíos por mensaje privado** | Instagram (la señal más fuerte para llegar a desconocidos), TikTok | Lo pide el texto de la publicación ("mándaselo a quien…"), no la voz: un cierre hablado de 6 s hacía que la gente se fuera antes del final. |
+| Comentarios | Todas | Pregunta en el comentario fijado y en la descripción ("¿Tú qué habrías pedido? 👇"). |
 | Seguir la cuenta | Todas | Formato de serie: "Roma por dentro · 1, 2, 3", y cada reel anuncia el siguiente. |
 | Verse sin sonido | Instagram, Facebook | Subtítulos karaoke grandes, palabra a palabra, siempre en la zona segura (fuera de los botones de la app). |
 | Contenido original, no reposts | Instagram (penaliza reposts y marcas de agua de otras apps), YouTube | Todo es propio. Subir el MP4 original a cada red, **nunca** un vídeo descargado de TikTok con su marca de agua. |
@@ -45,6 +45,26 @@ Fuentes: blog.hootsuite.com/tiktok-algorithm · viral.app/blog/guides/tiktok-alg
 2. **Tiempo medio visto / % visto.** Si cae a mitad, esa escena aburre: acortarla.
 3. **Envíos y guardados.** Indican qué temas se comparten; hacer más de esos.
 4. Comparar reels entre sí, no con cifras de internet.
+
+### Lo que dicen los primeros datos (13 de diciembre de 2026)
+
+| Reel | Duración | Vistas | Me gusta |
+|---|---|---|---|
+| 1 · Sueldo | 63 s | 49 en 3 días | 3 |
+| 2 · Cerveza | 67 s | 847 en 26 h | 25 (3,0 %) |
+| 3 · Guardia (gancho nuevo, zooms, emojis) | 69 s | 393 en 2 h | 20 (5,1 %) |
+
+Referencia: en el estudio de vidIQ de julio de 2026 (448.000 canales nuevos), el primer Short de un canal se queda en unas 1.360 vistas a los 30 días, y el mejor de sus 10 primeros Shorts en unas 8.800. El reel 3 arranca más rápido que el 2.
+
+**Cambios desde el reel 4 (formato corto):**
+- **35–45 s y unas 110 palabras**, no 65–70 s. En Shorts lo que más pesa es cuánta gente elige verlo en vez de deslizar y qué parte del vídeo ve. Un vídeo de 65 s que se ve 20 s queda en un 30 %; uno de 38 s que se ve entero, en más del 100 % si se repite.
+- **5–7 escenas**: solo los datos más fuertes. Fuera las escenas de contexto.
+- **Sin cierre hablado** ("mándaselo… sígueme…"). La pregunta va en el comentario fijado.
+- **Final en bucle**: la última frase queda a medias y la primera la completa.
+- **Gancho de una sola frase** que se entienda sin contexto y dure menos de 5 s.
+- **Mirar las estadísticas antes de cada reel nuevo**: `python3 herramientas/publicar.py estadisticas --perfil Asivivian`. Si un reel supera al resto, hacer más de su tema (la cerveza funcionó mejor que el sueldo).
+
+Fuentes: vidiq.com/research/youtube-first-10-videos-study · vidiq.com/blog/post/youtube-shorts-algorithm · support.google.com/youtube (métricas "Mostrado en el feed" y "Cuántos eligieron verlo") · adobe.com/express/learn/blog/youtube-shorts-length-study.
 
 ---
 
@@ -100,7 +120,7 @@ Fuentes: support.google.com/youtube/answer/1311392 · techcrunch.com/2026/07/20/
 Son temas candidatos. Antes de escribir cada guion, se verifica con fuentes primarias y se descarta lo que no se pueda comprobar.
 
 **Roma por dentro (4–10)**
-4. ¿Qué pedías en un bar de Pompeya? (los termopolios) · hecho: r04-termopolios, sale el lun 14-12 a las 20:00
+4. ¿Qué pedías en un bar de Pompeya? (los termopolios) · hecho: r04-termopolios (formato corto, 31 s), sale el lun 14-12 a las 20:00
 5. Los baños públicos: el sitio donde se hacían negocios
 6. Vivir de alquiler en Roma: pisos que se caían y se quemaban
 7. Los grafitis de Pompeya: lo que escribían en las paredes

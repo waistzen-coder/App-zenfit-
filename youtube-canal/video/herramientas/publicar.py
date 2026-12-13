@@ -4,6 +4,9 @@ Uso (desde youtube-canal/video):
     python herramientas/publicar.py comprobar
         Comprueba la clave, el plan, las subidas que quedan, las cuentas conectadas y lo que ya está programado.
 
+    python herramientas/publicar.py estadisticas --perfil Asivivian
+        Vistas, me gusta, comentarios y duración media vista de cada vídeo de YouTube.
+
     python herramientas/publicar.py r01-sueldo --perfil asivivian --redes youtube,instagram,facebook
         Publica ya en esas redes (tiktok exige plan de pago en Upload-Post).
 
@@ -105,6 +108,31 @@ def comprobar() -> None:
             for job in sorted(prog.get("scheduled_posts") or [], key=lambda j: j.get("scheduled_date") or ""):
                 cuando = (job.get("original_scheduled_str") or job.get("scheduled_date") or "?").replace("T", " ")[:16]
                 print(f"  Programado {cuando} (Madrid): {job.get('source_filename')} en {', '.join(job.get('platforms') or [])} · job {job.get('job_id')}")
+
+
+def estadisticas(perfil: str) -> None:
+    """Vistas, me gusta, comentarios y duración media vista de cada vídeo publicado en YouTube."""
+    codigo, hist = pedir("GET", "/uploadposts/history?" + urllib.parse.urlencode({"profile_username": perfil, "platform": "youtube"}))
+    if codigo != 200:
+        sys.exit(f"No pude leer el historial ({codigo}): {hist.get('message', hist)}")
+    entradas = hist.get("history") or []
+    vistos = set()
+    print(f"{'vídeo':22} {'publicado':16} {'vistas':>7} {'me gusta':>9} {'coment.':>8} {'% gusta':>8} {'vista media':>12}")
+    for h in sorted(entradas, key=lambda h: h.get("upload_timestamp") or ""):
+        vid = h.get("platform_post_id")
+        if not vid or vid in vistos:
+            continue
+        vistos.add(vid)
+        codigo, d = pedir("GET", "/uploadposts/post-analytics?" + urllib.parse.urlencode({"platform_post_id": vid, "platform": "youtube", "user": perfil}))
+        m = ((d.get("platforms") or {}).get("youtube") or {}).get("post_metrics") or {}
+        reel = (h.get("request_id") or vid).rsplit("-", 1)[0]
+        vistas = m.get("views") or 0
+        gusta = m.get("likes") or 0
+        media = m.get("average_view_duration_seconds") or m.get("average_view_duration")
+        pct = f"{100 * gusta / vistas:.1f} %" if vistas else "-"
+        print(f"{reel:22} {(h.get('upload_timestamp') or '')[:16].replace('T', ' '):16} {vistas:>7} {gusta:>9} {m.get('comments') or 0:>8} {pct:>8} {(f'{media:.0f} s' if media else '-'):>12}")
+        for aviso in m.get("warnings") or []:
+            print(f"    aviso: {aviso}")
 
 
 def portada_jpg(reel: str) -> Path:
@@ -226,6 +254,9 @@ def main() -> None:
     a = ap.parse_args()
     if a.reel == "comprobar":
         comprobar()
+        return
+    if a.reel == "estadisticas":
+        estadisticas(a.perfil or "Asivivian")
         return
     if not a.perfil:
         sys.exit("Falta --perfil (el nombre del perfil que creaste en Upload-Post).")

@@ -38,7 +38,8 @@ export interface EscenaDef {
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   [k: string]: any;
 }
-export interface Guion { id: string; titulo: string; serie?: string; escenas: EscenaDef[] }
+/** bucle: el final enlaza con el principio (la música no se apaga al acabar). */
+export interface Guion { id: string; titulo: string; serie?: string; bucle?: boolean; escenas: EscenaDef[] }
 
 // ---- Contexto de la escena que se está dibujando ----
 export interface Ctx { def: EscenaDef; t: EscenaT; oscuro: boolean; indice: number }

@@ -2,13 +2,13 @@
   "id": "r04-termopolios",
   "titulo": "¿Qué pedías en un bar de Pompeya? Los termopolios",
   "serie": "Roma por dentro · 4",
+  "bucle": true,
   "voz": {
     "motor": "chatterbox"
   },
   "fuentes": [
     "Parque Arqueológico de Pompeya (M. Osanna, 2020): termopolio de la Regio V excavado entero, mostrador pintado con nereida, patos, gallo y perro con correa; restos de pato, cerdo, cabra, pescado y caracoles en las tinajas, a veces juntos; habas machacadas para cambiar sabor y color del vino; unos 80 termopolios en Pompeya",
-    "CIL IV 1679 (bar de Hedone): por un as se bebe; por dos, mejor; por cuatro, Falerno",
-    "Casa de Aulo Umbricio Escauro, Pompeya: mosaico del atrio con jarras de garum con su nombre"
+    "CIL IV 1679 (bar de Hedone): por un as se bebe; por dos, mejor; por cuatro, Falerno"
   ],
   "escenas": [
     {
@@ -17,8 +17,8 @@
       "fondo": "fuerte",
       "titular": [
         "COMIDA RÁPIDA",
-        "HACE 2.000",
-        "AÑOS"
+        "DE HACE",
+        "2.000 AÑOS"
       ],
       "resaltar": [
         "RÁPIDA"
@@ -31,7 +31,7 @@
         ],
         "cambios": [
           {
-            "en": "restos",
+            "en": "todavía",
             "pose": "sorpresa",
             "expresion": "sorpresa"
           }
@@ -39,7 +39,7 @@
       },
       "lineas": [
         {
-          "texto": "Hace casi dos mil años, en Pompeya ya había comida rápida. Y sabemos lo que servían… porque encontraron restos de comida dentro de las tinajas."
+          "texto": "Un bar de comida rápida… de hace dos mil años, ¡con la comida todavía dentro!"
         }
       ],
       "reacciones": [
@@ -50,144 +50,10 @@
           "y": 0.45
         },
         {
-          "emoji": "👀",
-          "en": "tinajas",
+          "emoji": "😱",
+          "en": "dentro",
           "x": 0.2,
           "y": 0.45
-        }
-      ]
-    },
-    {
-      "id": "termopolio",
-      "tipo": "escena",
-      "fondo": "pompeya",
-      "actores": [
-        {
-          "id": "tabernero",
-          "x": 0.2,
-          "pose": "senalar",
-          "expresion": "feliz",
-          "equipo": [
-            "tunica_marron"
-          ]
-        }
-      ],
-      "props": [
-        {
-          "tipo": "mostrador",
-          "x": 0.64,
-          "y": 0.52,
-          "escala": 2.0,
-          "en": "mostrador"
-        }
-      ],
-      "textos": [
-        {
-          "texto": "TERMOPOLIO",
-          "en": "termopolios",
-          "x": 0.5,
-          "y": 0.2,
-          "estilo": "sello",
-          "color": "rojo"
-        },
-        {
-          "texto": "del griego: «donde se vende caliente»",
-          "en": "caliente",
-          "x": 0.5,
-          "y": 0.27,
-          "estilo": "etiqueta"
-        }
-      ],
-      "lineas": [
-        {
-          "texto": "Hoy los llamamos termopolios: un mostrador abierto a la calle, con tinajas empotradas para servir comida caliente."
-        }
-      ],
-      "reacciones": [
-        {
-          "emoji": "🔥",
-          "en": "caliente",
-          "x": 0.85,
-          "y": 0.4
-        }
-      ]
-    },
-    {
-      "id": "ochenta",
-      "tipo": "cifra",
-      "fondo": "papel",
-      "valor": 80,
-      "prefijo": "≈ ",
-      "sufijo": "BARES",
-      "etiqueta": "de comida solo en Pompeya",
-      "en": "Pompeya",
-      "icono": "anfora",
-      "lineas": [
-        {
-          "texto": "Solo en Pompeya se han encontrado unos ochenta."
-        }
-      ],
-      "reacciones": [
-        {
-          "emoji": "😮",
-          "en": "encontrado",
-          "x": 0.82,
-          "y": 0.62
-        }
-      ]
-    },
-    {
-      "id": "cocina",
-      "tipo": "escena",
-      "fondo": "pompeya",
-      "actores": [
-        {
-          "id": "nico",
-          "x": 0.32,
-          "pose": "encoger",
-          "expresion": "pensativo",
-          "equipo": [
-            "tunica"
-          ],
-          "cambios": [
-            {
-              "en": "fuera",
-              "pose": "celebrar",
-              "expresion": "muy_feliz"
-            }
-          ]
-        }
-      ],
-      "props": [
-        {
-          "tipo": "casa",
-          "x": 0.76,
-          "y": 0.5,
-          "escala": 1.8,
-          "en": "pisos"
-        }
-      ],
-      "textos": [
-        {
-          "texto": "SIN COCINA",
-          "en": "cocina",
-          "x": 0.5,
-          "y": 0.22,
-          "estilo": "sello",
-          "color": "rojo"
-        }
-      ],
-      "lineas": [
-        {
-          "texto": "Mucha gente vivía en pisos sin cocina, así que comer fuera era lo normal."
-        }
-      ],
-      "reacciones": [
-        {
-          "emoji": "🍽️",
-          "en": "fuera",
-          "x": 0.56,
-          "y": 0.4
         }
       ]
     },
@@ -200,8 +66,8 @@
         {
           "tipo": "mostrador",
           "x": 0.5,
-          "y": 0.5,
-          "escala": 2.6,
+          "y": 0.47,
+          "escala": 2.3,
           "en": {
             "frame": 0
           }
@@ -209,26 +75,26 @@
       ],
       "textos": [
         {
-          "texto": "AÑO 2020",
+          "texto": "TERMOPOLIO",
           "en": {
             "frame": 0
           },
           "x": 0.5,
           "y": 0.2,
-          "estilo": "grande"
+          "estilo": "sello",
+          "color": "rojo"
         },
         {
-          "texto": "Uno casi intacto",
-          "en": "intacto",
+          "texto": "Pompeya · año 2020",
+          "en": "Pompeya",
           "x": 0.5,
-          "y": 0.27,
-          "estilo": "etiqueta",
-          "color": "rojo"
+          "y": 0.28,
+          "estilo": "etiqueta"
         }
       ],
       "lineas": [
         {
-          "texto": "En dos mil veinte sacaron a la luz uno casi intacto, con el mostrador pintado: patos, un gallo… y hasta un perro con correa."
+          "texto": "Apareció en Pompeya en dos mil veinte, con el mostrador pintado: patos, un gallo… y hasta un perro con correa."
         }
       ],
       "reacciones": [
@@ -249,58 +115,6 @@
           "en": "perro",
           "x": 0.8,
           "y": 0.36
-        }
-      ]
-    },
-    {
-      "id": "perrito",
-      "tipo": "escena",
-      "fondo": "pompeya",
-      "actores": [
-        {
-          "id": "nico",
-          "x": 0.5,
-          "pose": "sorpresa",
-          "expresion": "sorpresa",
-          "equipo": [
-            "tunica"
-          ]
-        }
-      ],
-      "textos": [
-        {
-          "texto": "UN PERRITO",
-          "en": "esqueleto",
-          "x": 0.5,
-          "y": 0.19,
-          "estilo": "grande"
-        },
-        {
-          "texto": "¡DE VERDAD!",
-          "en": "verdad",
-          "x": 0.5,
-          "y": 0.305,
-          "estilo": "sello",
-          "color": "rojo"
-        }
-      ],
-      "lineas": [
-        {
-          "texto": "Y en el bar apareció también el esqueleto de un perrito de verdad."
-        }
-      ],
-      "reacciones": [
-        {
-          "emoji": "🦴",
-          "en": "esqueleto",
-          "x": 0.2,
-          "y": 0.42
-        },
-        {
-          "emoji": "🐶",
-          "en": "perrito",
-          "x": 0.8,
-          "y": 0.42
         }
       ]
     },
@@ -434,60 +248,6 @@
       ]
     },
     {
-      "id": "vesubio",
-      "tipo": "escena",
-      "fondo": "pompeya",
-      "actores": [
-        {
-          "id": "nico",
-          "x": 0.3,
-          "pose": "pensar",
-          "expresion": "pensativo",
-          "equipo": [
-            "tunica"
-          ],
-          "cambios": [
-            {
-              "en": "sepultó",
-              "pose": "sorpresa",
-              "expresion": "asustado"
-            }
-          ]
-        }
-      ],
-      "textos": [
-        {
-          "texto": "AÑO 79",
-          "en": "sepultó",
-          "x": 0.5,
-          "y": 0.2,
-          "estilo": "grande"
-        },
-        {
-          "texto": "el Vesubio lo sepultó todo",
-          "en": "Vesubio",
-          "retraso": 6,
-          "x": 0.5,
-          "y": 0.27,
-          "estilo": "etiqueta",
-          "color": "rojo"
-        }
-      ],
-      "lineas": [
-        {
-          "texto": "¿Y cómo se conservó todo eso? Lo sepultó el Vesubio en el año 79."
-        }
-      ],
-      "reacciones": [
-        {
-          "emoji": "🌋",
-          "en": "Vesubio",
-          "x": 0.78,
-          "y": 0.4
-        }
-      ]
-    },
-    {
       "id": "habas",
       "tipo": "escena",
       "fondo": "papel",
@@ -606,9 +366,9 @@
       ]
     },
     {
-      "id": "garum",
+      "id": "final",
       "tipo": "escena",
-      "fondo": "papel",
+      "fondo": "pompeya",
       "actores": [
         {
           "id": "nico",
@@ -620,109 +380,24 @@
           ],
           "cambios": [
             {
-              "en": "fermentado",
-              "expresion": "asco"
+              "en": "Vesubio",
+              "pose": "sorpresa",
+              "expresion": "asustado"
             }
           ]
         }
       ],
-      "props": [
-        {
-          "tipo": "anfora",
-          "x": 0.74,
-          "y": 0.5,
-          "escala": 2.0,
-          "en": "garum",
-          "anim": "latir"
-        }
-      ],
       "textos": [
         {
-          "texto": "GARUM",
-          "en": "garum",
-          "x": 0.5,
-          "y": 0.2,
-          "estilo": "sello",
-          "color": "rojo"
-        },
-        {
-          "texto": "salsa de pescado fermentado",
-          "en": "salsa",
-          "x": 0.5,
-          "y": 0.27,
-          "estilo": "etiqueta"
-        }
-      ],
-      "lineas": [
-        {
-          "texto": "Y casi todo se aliñaba con garum, una salsa de pescado fermentado."
-        }
-      ],
-      "reacciones": [
-        {
-          "emoji": "🐟",
-          "en": "pescado",
-          "x": 0.85,
-          "y": 0.36
-        },
-        {
-          "emoji": "🤢",
-          "en": "fermentado",
-          "x": 0.5,
-          "y": 0.38
-        }
-      ]
-    },
-    {
-      "id": "escauro",
-      "tipo": "escena",
-      "fondo": "pompeya",
-      "actores": [
-        {
-          "id": "escauro",
-          "x": 0.32,
-          "pose": "brazos_cruzados",
-          "expresion": "orgulloso",
-          "equipo": [
-            "tunica_blanca"
-          ],
-          "cambios": [
-            {
-              "en": "mosaico",
-              "pose": "senalar"
-            }
-          ]
-        }
-      ],
-      "props": [
-        {
-          "tipo": "anfora",
-          "x": 0.74,
-          "y": 0.5,
-          "escala": 1.6,
-          "en": "jarras"
-        },
-        {
-          "tipo": "anfora",
-          "x": 0.88,
-          "y": 0.53,
-          "escala": 1.2,
-          "en": "jarras",
-          "retraso": 6
-        }
-      ],
-      "textos": [
-        {
-          "texto": "ESCAURO",
-          "en": "Escauro",
+          "texto": "AÑO 79",
+          "en": "Vesubio",
           "x": 0.5,
           "y": 0.2,
           "estilo": "grande"
         },
         {
-          "texto": "el rey del garum de Pompeya",
-          "en": "Escauro",
-          "retraso": 8,
+          "texto": "el Vesubio lo sepultó todo",
+          "en": "sepultó",
           "x": 0.5,
           "y": 0.27,
           "estilo": "etiqueta",
@@ -731,45 +406,15 @@
       ],
       "lineas": [
         {
-          "texto": "El rey del garum de Pompeya, Escauro, hasta puso sus jarras en el mosaico de su casa."
+          "texto": "¿Y cómo se conservó? El Vesubio sepultó Pompeya… y con ella,"
         }
       ],
       "reacciones": [
         {
-          "emoji": "😎",
-          "en": "mosaico",
-          "x": 0.6,
-          "y": 0.35
-        }
-      ]
-    },
-    {
-      "id": "cta",
-      "tipo": "cta",
-      "pregunta": "¿QUÉ HABRÍAS PEDIDO?",
-      "boton": "MÁNDASELO",
-      "en_boton": "Mándaselo",
-      "siguiente": "Sígueme para más historias de Roma",
-      "en_siguiente": "sígueme",
-      "actor": {
-        "pose": "saludar",
-        "expresion": "feliz",
-        "equipo": [
-          "tunica"
-        ]
-      },
-      "pausa_final": 1.8,
-      "lineas": [
-        {
-          "texto": "¿Tú qué habrías pedido? Mándaselo a quien siempre quiere cenar fuera, y sígueme para más historias de Roma."
-        }
-      ],
-      "reacciones": [
-        {
-          "emoji": "🤔",
-          "en": "pedido",
-          "x": 0.82,
-          "y": 0.45
+          "emoji": "🌋",
+          "en": "Vesubio",
+          "x": 0.78,
+          "y": 0.4
         }
       ]
     }

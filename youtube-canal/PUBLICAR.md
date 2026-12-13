@@ -144,7 +144,7 @@ Fuentes: Polibio VI, 35-38 y Plutarco, Craso 10.
 
 ## Reel 4 · ¿Qué pedías en un bar de Pompeya?
 
-Archivo: `video/out/r04-termopolios.mp4` · 64 s
+Archivo: `video/out/r04-termopolios.mp4` · 31 s (formato corto, final en bucle)
 
 **YouTube Shorts**
 
@@ -152,12 +152,13 @@ Archivo: `video/out/r04-termopolios.mp4` · 64 s
 - Descripción:
 
 ```
-En Pompeya ya había comida rápida: los termopolios, mostradores abiertos a la calle con tinajas de comida caliente. En 2020 apareció uno casi intacto, con el mostrador pintado y restos de pato, cerdo, cabra, pescado y caracoles. Y en una pared, la lista de precios del vino. Roma por dentro · Parte 4.
+Un bar de comida rápida de hace casi 2.000 años, con la comida todavía dentro: el termopolio de la Regio V de Pompeya, excavado entero en 2020. Mostrador pintado, restos de pato, cerdo, cabra, pescado y caracoles, vino con habas machacadas… y los precios del vino escritos en una pared. Roma por dentro · Parte 4.
+
+¿Tú qué habrías pedido? 👇 Mándaselo a quien siempre quiere cenar fuera.
 
 Fuentes:
 · Parque Arqueológico de Pompeya: termopolio de la Regio V (excavación de 2020, M. Osanna)
 · CIL IV 1679: grafito de Hedone con los precios del vino
-· Casa de Aulo Umbricio Escauro (Pompeya): mosaico con jarras de garum
 
 #historia #roma #pompeya #imperioromano #curiosidades
 ```
@@ -177,7 +178,7 @@ Pato, cerdo, cabra, pescado… y caracoles 🐌. Y el vino, ¡con habas machacad
 Mándaselo a quien siempre quiere cenar fuera 🍷
 
 Roma por dentro · Parte 4
-Fuentes: termopolio de la Regio V (Pompeya, 2020), CIL IV 1679 y la casa de Umbricio Escauro.
+Fuentes: termopolio de la Regio V (Pompeya, 2020) y CIL IV 1679.
 
 #historia #roma #pompeya #imperioromano #curiosidades
 ```

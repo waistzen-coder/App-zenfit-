@@ -406,7 +406,7 @@ def procesar(reel, voz_cache, whisper):
     (RAIZ / "out").mkdir(exist_ok=True)
     escribir_srt(timeline, RAIZ / "out" / f"{reel}.srt")
     seg = cursor / FPS
-    aviso = "  <- TikTok solo paga vídeos de más de 1 minuto" if seg < 61 else ""
+    aviso = "  <- formato corto: apunta a 35-45 s (quita escenas)" if seg > 50 else ""
     print(f"{reel}: {len(timeline['escenas'])} escenas, {cursor} fotogramas = {seg:.1f} s{aviso}")
     if dudosas:
         print("  Sincronía aproximada en:", ", ".join(dudosas))
