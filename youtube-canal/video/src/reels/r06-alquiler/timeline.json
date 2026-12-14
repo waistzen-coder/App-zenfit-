@@ -1,0 +1,776 @@
+{
+ "fps": 30,
+ "reel": "r06-alquiler",
+ "escenas": [
+  {
+   "id": "gancho",
+   "tipo": "gancho",
+   "inicio": 0,
+   "duracion": 136,
+   "lineas": [
+    {
+     "id": "gancho-0",
+     "archivo": "r06-alquiler/voz/gancho-0.wav",
+     "inicio": 3,
+     "duracion": 130,
+     "texto": "En la antigua Roma, los edificios se derrumbaban tanto… ¡que hasta los ratones se mudaban!",
+     "palabras": [
+      {
+       "t": "En",
+       "i": 3,
+       "f": 7
+      },
+      {
+       "t": "la",
+       "i": 7,
+       "f": 10
+      },
+      {
+       "t": "antigua",
+       "i": 10,
+       "f": 20
+      },
+      {
+       "t": "Roma,",
+       "i": 20,
+       "f": 27
+      },
+      {
+       "t": "los",
+       "i": 27,
+       "f": 33
+      },
+      {
+       "t": "edificios",
+       "i": 33,
+       "f": 48
+      },
+      {
+       "t": "se",
+       "i": 48,
+       "f": 52
+      },
+      {
+       "t": "derrumbaban",
+       "i": 52,
+       "f": 64
+      },
+      {
+       "t": "tanto…",
+       "i": 64,
+       "f": 73
+      },
+      {
+       "t": "¡que",
+       "i": 73,
+       "f": 88
+      },
+      {
+       "t": "hasta",
+       "i": 88,
+       "f": 92
+      },
+      {
+       "t": "los",
+       "i": 92,
+       "f": 96
+      },
+      {
+       "t": "ratones",
+       "i": 96,
+       "f": 108
+      },
+      {
+       "t": "se",
+       "i": 108,
+       "f": 111
+      },
+      {
+       "t": "mudaban!",
+       "i": 111,
+       "f": 122
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cicero",
+   "tipo": "cita",
+   "inicio": 136,
+   "duracion": 177,
+   "lineas": [
+    {
+     "id": "cicero-0",
+     "archivo": "r06-alquiler/voz/cicero-0.wav",
+     "inicio": 139,
+     "duracion": 171,
+     "texto": "Lo cuenta Cicerón, que alquilaba tiendas: «se me han caído dos, las demás están llenas de grietas… se han ido los inquilinos, ¡y hasta los ratones!».",
+     "palabras": [
+      {
+       "t": "Lo",
+       "i": 139,
+       "f": 142
+      },
+      {
+       "t": "cuenta",
+       "i": 142,
+       "f": 151
+      },
+      {
+       "t": "Cicerón,",
+       "i": 151,
+       "f": 162
+      },
+      {
+       "t": "que",
+       "i": 162,
+       "f": 164
+      },
+      {
+       "t": "alquilaba",
+       "i": 164,
+       "f": 173
+      },
+      {
+       "t": "tiendas:",
+       "i": 173,
+       "f": 187
+      },
+      {
+       "t": "«se",
+       "i": 190,
+       "f": 193
+      },
+      {
+       "t": "me",
+       "i": 193,
+       "f": 196
+      },
+      {
+       "t": "han",
+       "i": 196,
+       "f": 197
+      },
+      {
+       "t": "caído",
+       "i": 197,
+       "f": 205
+      },
+      {
+       "t": "dos,",
+       "i": 205,
+       "f": 211
+      },
+      {
+       "t": "las",
+       "i": 218,
+       "f": 223
+      },
+      {
+       "t": "demás",
+       "i": 223,
+       "f": 228
+      },
+      {
+       "t": "están",
+       "i": 228,
+       "f": 235
+      },
+      {
+       "t": "llenas",
+       "i": 235,
+       "f": 242
+      },
+      {
+       "t": "de",
+       "i": 242,
+       "f": 244
+      },
+      {
+       "t": "grietas…",
+       "i": 244,
+       "f": 254
+      },
+      {
+       "t": "se",
+       "i": 257,
+       "f": 258
+      },
+      {
+       "t": "han",
+       "i": 258,
+       "f": 259
+      },
+      {
+       "t": "ido",
+       "i": 259,
+       "f": 261
+      },
+      {
+       "t": "los",
+       "i": 261,
+       "f": 265
+      },
+      {
+       "t": "inquilinos,",
+       "i": 265,
+       "f": 278
+      },
+      {
+       "t": "¡y",
+       "i": 278,
+       "f": 281
+      },
+      {
+       "t": "hasta",
+       "i": 281,
+       "f": 284
+      },
+      {
+       "t": "los",
+       "i": 284,
+       "f": 288
+      },
+      {
+       "t": "ratones!».",
+       "i": 288,
+       "f": 298
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "casero",
+   "tipo": "escena",
+   "inicio": 313,
+   "duracion": 165,
+   "lineas": [
+    {
+     "id": "casero-0",
+     "archivo": "r06-alquiler/voz/casero-0.wav",
+     "inicio": 316,
+     "duracion": 159,
+     "texto": "¿Y le preocupó? Nada: dijo que ni siquiera era una molestia… y que, al reconstruirlas, hasta ganaría dinero.",
+     "palabras": [
+      {
+       "t": "¿Y",
+       "i": 316,
+       "f": 319
+      },
+      {
+       "t": "le",
+       "i": 319,
+       "f": 322
+      },
+      {
+       "t": "preocupó?",
+       "i": 322,
+       "f": 337
+      },
+      {
+       "t": "Nada:",
+       "i": 343,
+       "f": 350
+      },
+      {
+       "t": "dijo",
+       "i": 357,
+       "f": 362
+      },
+      {
+       "t": "que",
+       "i": 362,
+       "f": 367
+      },
+      {
+       "t": "ni",
+       "i": 367,
+       "f": 370
+      },
+      {
+       "t": "siquiera",
+       "i": 370,
+       "f": 379
+      },
+      {
+       "t": "era",
+       "i": 379,
+       "f": 383
+      },
+      {
+       "t": "una",
+       "i": 383,
+       "f": 386
+      },
+      {
+       "t": "molestia…",
+       "i": 386,
+       "f": 400
+      },
+      {
+       "t": "y",
+       "i": 400,
+       "f": 404
+      },
+      {
+       "t": "que,",
+       "i": 404,
+       "f": 407
+      },
+      {
+       "t": "al",
+       "i": 407,
+       "f": 418
+      },
+      {
+       "t": "reconstruirlas,",
+       "i": 418,
+       "f": 443
+      },
+      {
+       "t": "hasta",
+       "i": 443,
+       "f": 451
+      },
+      {
+       "t": "ganaría",
+       "i": 451,
+       "f": 462
+      },
+      {
+       "t": "dinero.",
+       "i": 465,
+       "f": 470
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "altura",
+   "tipo": "cifra",
+   "inicio": 478,
+   "duracion": 124,
+   "lineas": [
+    {
+     "id": "altura-0",
+     "archivo": "r06-alquiler/voz/altura-0.wav",
+     "inicio": 481,
+     "duracion": 118,
+     "texto": "Los bloques de pisos crecían tanto que el emperador Augusto los limitó a unos veinte metros.",
+     "palabras": [
+      {
+       "t": "Los",
+       "i": 481,
+       "f": 485
+      },
+      {
+       "t": "bloques",
+       "i": 485,
+       "f": 495
+      },
+      {
+       "t": "de",
+       "i": 495,
+       "f": 499
+      },
+      {
+       "t": "pisos",
+       "i": 499,
+       "f": 506
+      },
+      {
+       "t": "crecían",
+       "i": 506,
+       "f": 518
+      },
+      {
+       "t": "tanto",
+       "i": 518,
+       "f": 525
+      },
+      {
+       "t": "que",
+       "i": 525,
+       "f": 530
+      },
+      {
+       "t": "el",
+       "i": 530,
+       "f": 532
+      },
+      {
+       "t": "emperador",
+       "i": 532,
+       "f": 542
+      },
+      {
+       "t": "Augusto",
+       "i": 542,
+       "f": 554
+      },
+      {
+       "t": "los",
+       "i": 554,
+       "f": 557
+      },
+      {
+       "t": "limitó",
+       "i": 557,
+       "f": 568
+      },
+      {
+       "t": "a",
+       "i": 568,
+       "f": 569
+      },
+      {
+       "t": "unos",
+       "i": 568,
+       "f": 571
+      },
+      {
+       "t": "veinte",
+       "i": 571,
+       "f": 579
+      },
+      {
+       "t": "metros.",
+       "i": 579,
+       "f": 587
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fuego",
+   "tipo": "escena",
+   "inicio": 602,
+   "duracion": 201,
+   "lineas": [
+    {
+     "id": "fuego-0",
+     "archivo": "r06-alquiler/voz/fuego-0.wav",
+     "inicio": 605,
+     "duracion": 195,
+     "texto": "Y en un incendio, lo peor era vivir arriba del todo, bajo las tejas, donde vivían los más pobres… porque eran los últimos en enterarse.",
+     "palabras": [
+      {
+       "t": "Y",
+       "i": 605,
+       "f": 608
+      },
+      {
+       "t": "en",
+       "i": 608,
+       "f": 612
+      },
+      {
+       "t": "un",
+       "i": 612,
+       "f": 614
+      },
+      {
+       "t": "incendio,",
+       "i": 614,
+       "f": 630
+      },
+      {
+       "t": "lo",
+       "i": 635,
+       "f": 638
+      },
+      {
+       "t": "peor",
+       "i": 638,
+       "f": 647
+      },
+      {
+       "t": "era",
+       "i": 647,
+       "f": 650
+      },
+      {
+       "t": "vivir",
+       "i": 650,
+       "f": 656
+      },
+      {
+       "t": "arriba",
+       "i": 656,
+       "f": 663
+      },
+      {
+       "t": "del",
+       "i": 663,
+       "f": 669
+      },
+      {
+       "t": "todo,",
+       "i": 669,
+       "f": 675
+      },
+      {
+       "t": "bajo",
+       "i": 681,
+       "f": 684
+      },
+      {
+       "t": "las",
+       "i": 684,
+       "f": 690
+      },
+      {
+       "t": "tejas,",
+       "i": 690,
+       "f": 704
+      },
+      {
+       "t": "donde",
+       "i": 708,
+       "f": 711
+      },
+      {
+       "t": "vivían",
+       "i": 711,
+       "f": 722
+      },
+      {
+       "t": "los",
+       "i": 722,
+       "f": 726
+      },
+      {
+       "t": "más",
+       "i": 726,
+       "f": 731
+      },
+      {
+       "t": "pobres…",
+       "i": 731,
+       "f": 741
+      },
+      {
+       "t": "porque",
+       "i": 745,
+       "f": 751
+      },
+      {
+       "t": "eran",
+       "i": 751,
+       "f": 757
+      },
+      {
+       "t": "los",
+       "i": 757,
+       "f": 761
+      },
+      {
+       "t": "últimos",
+       "i": 761,
+       "f": 768
+      },
+      {
+       "t": "en",
+       "i": 768,
+       "f": 775
+      },
+      {
+       "t": "enterarse.",
+       "i": 775,
+       "f": 788
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "craso",
+   "tipo": "escena",
+   "inicio": 803,
+   "duracion": 154,
+   "lineas": [
+    {
+     "id": "craso-0",
+     "archivo": "r06-alquiler/voz/craso-0.wav",
+     "inicio": 806,
+     "duracion": 148,
+     "texto": "Mientras tanto, el millonario Craso se plantaba en los incendios para comprar las casas en llamas… a precio de saldo.",
+     "palabras": [
+      {
+       "t": "Mientras",
+       "i": 806,
+       "f": 813
+      },
+      {
+       "t": "tanto,",
+       "i": 813,
+       "f": 824
+      },
+      {
+       "t": "el",
+       "i": 828,
+       "f": 831
+      },
+      {
+       "t": "millonario",
+       "i": 831,
+       "f": 842
+      },
+      {
+       "t": "Craso",
+       "i": 842,
+       "f": 850
+      },
+      {
+       "t": "se",
+       "i": 850,
+       "f": 852
+      },
+      {
+       "t": "plantaba",
+       "i": 852,
+       "f": 864
+      },
+      {
+       "t": "en",
+       "i": 864,
+       "f": 866
+      },
+      {
+       "t": "los",
+       "i": 866,
+       "f": 869
+      },
+      {
+       "t": "incendios",
+       "i": 869,
+       "f": 881
+      },
+      {
+       "t": "para",
+       "i": 881,
+       "f": 885
+      },
+      {
+       "t": "comprar",
+       "i": 885,
+       "f": 893
+      },
+      {
+       "t": "las",
+       "i": 893,
+       "f": 897
+      },
+      {
+       "t": "casas",
+       "i": 897,
+       "f": 906
+      },
+      {
+       "t": "en",
+       "i": 906,
+       "f": 909
+      },
+      {
+       "t": "llamas…",
+       "i": 909,
+       "f": 920
+      },
+      {
+       "t": "a",
+       "i": 920,
+       "f": 923
+      },
+      {
+       "t": "precio",
+       "i": 923,
+       "f": 929
+      },
+      {
+       "t": "de",
+       "i": 929,
+       "f": 935
+      },
+      {
+       "t": "saldo.",
+       "i": 935,
+       "f": 943
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "final",
+   "tipo": "escena",
+   "inicio": 957,
+   "duracion": 87,
+   "lineas": [
+    {
+     "id": "final-0",
+     "archivo": "r06-alquiler/voz/final-0.wav",
+     "inicio": 960,
+     "duracion": 81,
+     "texto": "Vivir de alquiler en Roma era jugarse la vida. Porque…",
+     "palabras": [
+      {
+       "t": "Vivir",
+       "i": 960,
+       "f": 969
+      },
+      {
+       "t": "de",
+       "i": 969,
+       "f": 972
+      },
+      {
+       "t": "alquiler",
+       "i": 972,
+       "f": 981
+      },
+      {
+       "t": "en",
+       "i": 981,
+       "f": 985
+      },
+      {
+       "t": "Roma",
+       "i": 985,
+       "f": 992
+      },
+      {
+       "t": "era",
+       "i": 992,
+       "f": 1003
+      },
+      {
+       "t": "jugarse",
+       "i": 1003,
+       "f": 1015
+      },
+      {
+       "t": "la",
+       "i": 1015,
+       "f": 1018
+      },
+      {
+       "t": "vida.",
+       "i": 1018,
+       "f": 1024
+      },
+      {
+       "t": "Porque…",
+       "i": 1024,
+       "f": 1039
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "total": 1044
+}

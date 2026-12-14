@@ -133,6 +133,41 @@ export const Fondo: React.FC<{ tipo?: string; rayos?: string }> = ({ tipo = "pap
             </g>
           </g>
         )}
+        {tipo === "insulas" && (
+          <g strokeLinejoin="round" stroke={C.tinta} strokeWidth={5}>
+            {/* bloques de pisos (ínsulas): tiendas abajo, ventanas pequeñas arriba */}
+            <g opacity={0.5}>
+              {([[-30, 250, 640, "#E2B37A"], [215, 230, 760, "#EBD9B8"], [440, 250, 700, "#C9774F"], [685, 230, 800, "#E2B37A"], [910, 220, 620, "#EBD9B8"]] as const).map(([x, w, h, color], k) => {
+                const pisos = Math.floor((h - 150) / 120);
+                return (
+                  <g key={k}>
+                    <rect x={x} y={SUELO - h} width={w} height={h} fill={color} />
+                    <rect x={x - 10} y={SUELO - h - 24} width={w + 20} height={28} fill="#B5533A" />
+                    {[0, 1].map((t) => (
+                      <path key={t} d={`M ${x + 22 + t * (w / 2)} ${SUELO} L ${x + 22 + t * (w / 2)} ${SUELO - 100} Q ${x + w / 4 + t * (w / 2)} ${SUELO - 140} ${x + w / 2 - 22 + t * (w / 2)} ${SUELO - 100} L ${x + w / 2 - 22 + t * (w / 2)} ${SUELO} Z`} fill="#5B3A26" />
+                    ))}
+                    {Array.from({ length: pisos }).map((_, p) => [0, 1, 2].map((v) => (
+                      <rect key={`${p}-${v}`} x={x + 30 + v * ((w - 90) / 2)} y={SUELO - 230 - p * 120} width={30} height={46} fill="#5B3A26" />
+                    )))}
+                  </g>
+                );
+              })}
+              {/* balcón de madera y ropa tendida */}
+              <rect x={440} y={SUELO - 365} width={250} height={16} fill={C.madera} />
+              {[460, 510, 560, 610, 660].map((x) => <line key={x} x1={x} y1={SUELO - 349} x2={x} y2={SUELO - 300} strokeWidth={4} />)}
+              <path d={`M 215 ${SUELO - 520} Q 330 ${SUELO - 480} 440 ${SUELO - 520}`} fill="none" strokeWidth={3} />
+              {[250, 300, 350, 395].map((x, k) => (
+                <rect key={x} x={x} y={SUELO - 510 + Math.abs(k - 1.5) * -6} width={30} height={40 + (k % 2) * 14} fill={[C.rojo, C.azul, "#F3E6CF", C.oro][k]} strokeWidth={3}
+                  transform={`rotate(${Math.sin(f * 0.08 + k) * 5} ${x + 15} ${SUELO - 510})`} />
+              ))}
+              {/* grietas y puntales de madera */}
+              <path d={`M 760 ${SUELO - 760} l 18 46 l -14 30 l 22 52 l -12 40`} fill="none" strokeWidth={4} />
+              <path d={`M 60 ${SUELO - 590} l -12 38 l 16 26 l -10 44`} fill="none" strokeWidth={4} />
+              <path d={`M 1000 ${SUELO} L 935 ${SUELO - 300}`} stroke={C.madera} strokeWidth={14} />
+              <path d={`M 1050 ${SUELO} L 960 ${SUELO - 420}`} stroke={C.madera} strokeWidth={14} />
+            </g>
+          </g>
+        )}
         {tipo === "termas" && (
           <g strokeLinejoin="round">
             {/* muro con arcos y columnas */}

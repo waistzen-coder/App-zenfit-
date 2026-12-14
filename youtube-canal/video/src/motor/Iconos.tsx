@@ -269,6 +269,40 @@ const iconos: Record<string, (f: number) => React.ReactNode> = {
       <path d="M -34 0 Q 0 14 34 0" fill="none" stroke="#F3E1B8" strokeWidth={6} opacity={0.8} />
     </g>
   ),
+  raton: (f) => (
+    <g {...T}>
+      <path d={`M 54 14 Q 90 ${10 + Math.sin(f * 0.4) * 16} 112 ${-8 + Math.sin(f * 0.4 + 1) * 12}`} fill="none" strokeWidth={6} />
+      <path d="M -66 18 Q -70 -34 -8 -40 Q 50 -40 60 16 Z" fill="#A7A7B0" />
+      <circle cx={-46} cy={-38} r={20} fill="#A7A7B0" />
+      <circle cx={-46} cy={-38} r={9} fill="#F2B6B6" strokeWidth={0} />
+      <circle cx={-56} cy={-6} r={5} fill={C.tinta} strokeWidth={0} />
+      <circle cx={-72} cy={10} r={7} fill="#F2B6B6" strokeWidth={4} />
+      <path d="M -76 4 l -22 -6 M -76 12 l -24 4" fill="none" strokeWidth={3} />
+      <path d={`M -40 18 l ${-6 + Math.sin(f * 0.9) * 8} 14 M 30 18 l ${6 - Math.sin(f * 0.9) * 8} 14`} fill="none" strokeWidth={6} />
+    </g>
+  ),
+  llamas: (f) => {
+    const l = (k: number) => Math.sin(f * 0.55 + k * 1.7) * 8;
+    return (
+      <g {...T}>
+        <circle r={92 + Math.sin(f * 0.4) * 6} fill={C.oroClaro} opacity={0.3} stroke="none" />
+        <path d={`M -62 60 Q -84 4 ${-50 + l(1)} -40 Q -40 -6 -24 -10 Q -20 -60 ${2 + l(2)} -96 Q 22 -50 30 -22 Q 44 -40 ${54 + l(3)} -58 Q 84 0 62 60 Z`} fill="#E8572A" />
+        <path d={`M -36 60 Q -48 16 ${-24 + l(4)} -14 Q -10 6 0 0 Q 4 -36 ${14 + l(5)} -52 Q 30 -14 34 6 Q 50 -4 ${46 + l(6)} -20 Q 58 24 40 60 Z`} fill={C.oro} strokeWidth={5} />
+        <path d={`M -14 60 Q -20 36 ${-6 + l(7)} 18 Q 6 30 ${14 + l(8)} 10 Q 24 40 16 60 Z`} fill="#FFF1B8" strokeWidth={4} />
+      </g>
+    );
+  },
+  insula: () => (
+    <g {...T}>
+      <rect x={-58} y={-86} width={116} height={152} fill="#E2B37A" />
+      <rect x={-66} y={-98} width={132} height={16} fill="#B5533A" />
+      {[0, 1, 2, 3].map((p) => [0, 1, 2].map((v) => (
+        <rect key={`${p}-${v}`} x={-44 + v * 34} y={-70 + p * 28} width={16} height={18} fill="#5B3A26" strokeWidth={4} />
+      )))}
+      <path d="M -40 66 L -40 50 Q -26 38 -12 50 L -12 66 M 12 66 L 12 50 Q 26 38 40 50 L 40 66" fill="#5B3A26" strokeWidth={4} />
+      <path d="M 30 -84 l 8 22 l -8 14 l 10 24" fill="none" strokeWidth={4} />
+    </g>
+  ),
   pesa: () => (
     <g {...T}>
       <rect x={-70} y={-9} width={140} height={18} rx={6} fill="#8A8F99" />

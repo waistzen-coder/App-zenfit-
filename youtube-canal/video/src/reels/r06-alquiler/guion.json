@@ -1,0 +1,346 @@
+{
+  "id": "r06-alquiler",
+  "titulo": "En Roma los edificios se caían tanto que hasta los ratones se mudaban",
+  "serie": "Roma por dentro · 6",
+  "bucle": true,
+  "voz": {
+    "motor": "chatterbox"
+  },
+  "fuentes": [
+    "Cicerón, Cartas a Ático 14, 9, 1: se le han caído dos tiendas (tabernae) y las demás tienen grietas; se han ido no solo los inquilinos, sino hasta los ratones (non solum homines sed etiam mures migraverunt). Lo que otros llaman desgracia, él no lo llama ni molestia; con el plan de reconstrucción de Vestorio, la pérdida acabará siendo rentable",
+    "Estrabón 5, 3, 7: en Roma hay derrumbes e incendios continuos; Augusto limitó la altura de los edificios nuevos a 70 pies (unos 20,7 m)",
+    "Juvenal, Sátira 3, 193-202: Roma se sostiene sobre puntales finos; en un incendio, el último en arder es el que vive bajo las tejas, arriba del todo, y no se entera",
+    "Plutarco, Craso 2, 4: Craso compraba casas en llamas y las de al lado, que sus dueños vendían por casi nada por miedo, y tenía más de 500 esclavos arquitectos y albañiles"
+  ],
+  "escenas": [
+    {
+      "id": "gancho",
+      "tipo": "gancho",
+      "fondo": "fuerte",
+      "titular": [
+        "HASTA LOS",
+        "RATONES",
+        "SE MUDABAN"
+      ],
+      "resaltar": [
+        "RATONES"
+      ],
+      "actor": {
+        "pose": "sorpresa",
+        "expresion": "asustado",
+        "equipo": [
+          "tunica_marron"
+        ],
+        "cambios": [
+          {
+            "en": "ratones",
+            "pose": "encoger",
+            "expresion": "sorpresa"
+          }
+        ]
+      },
+      "lineas": [
+        {
+          "texto": "En la antigua Roma, los edificios se derrumbaban tanto… ¡que hasta los ratones se mudaban!"
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "🏚️",
+          "en": "derrumbaban",
+          "x": 0.2,
+          "y": 0.45
+        },
+        {
+          "emoji": "🐭",
+          "en": "ratones",
+          "x": 0.8,
+          "y": 0.45
+        }
+      ]
+    },
+    {
+      "id": "cicero",
+      "tipo": "cita",
+      "soporte": "papiro",
+      "titulo": "Carta de Cicerón a su amigo Ático",
+      "renglones": [
+        {
+          "texto": "«Se me han caído dos tiendas»",
+          "en": "caído"
+        },
+        {
+          "texto": "«Las demás, llenas de grietas»",
+          "en": "grietas"
+        },
+        {
+          "texto": "«Se han ido los inquilinos…",
+          "en": "inquilinos"
+        },
+        {
+          "texto": "¡y hasta los ratones!»",
+          "en": "ratones"
+        }
+      ],
+      "fuente": "Cicerón, Cartas a Ático 14, 9",
+      "lineas": [
+        {
+          "texto": "Lo cuenta Cicerón, que alquilaba tiendas: «se me han caído dos, las demás están llenas de grietas… se han ido los inquilinos, ¡y hasta los ratones!»."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "🐭",
+          "en": "ratones",
+          "x": 0.82,
+          "y": 0.62
+        }
+      ]
+    },
+    {
+      "id": "casero",
+      "tipo": "escena",
+      "fondo": "insulas",
+      "actores": [
+        {
+          "id": "ciceron",
+          "x": 0.32,
+          "pose": "brazos_cruzados",
+          "expresion": "serio",
+          "equipo": [
+            "tunica_blanca",
+            "capa"
+          ],
+          "cambios": [
+            {
+              "en": "molestia",
+              "expresion": "orgulloso"
+            },
+            {
+              "en": "dinero",
+              "pose": "bolsa",
+              "expresion": "muy_feliz"
+            }
+          ]
+        }
+      ],
+      "textos": [
+        {
+          "texto": "¡NI UNA MOLESTIA!",
+          "en": "molestia",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "sello",
+          "color": "rojo"
+        },
+        {
+          "texto": "reconstruyendo, hasta ganaría más",
+          "en": "reconstruirlas",
+          "x": 0.5,
+          "y": 0.29,
+          "estilo": "etiqueta"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "¿Y le preocupó? Nada: dijo que ni siquiera era una molestia… y que, al reconstruirlas, hasta ganaría dinero."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "🤑",
+          "en": "dinero",
+          "x": 0.76,
+          "y": 0.42
+        }
+      ]
+    },
+    {
+      "id": "altura",
+      "tipo": "cifra",
+      "fondo": "insulas",
+      "valor": 20,
+      "sufijo": "METROS",
+      "etiqueta": "de altura, como mucho",
+      "en": "crecían",
+      "icono": "insula",
+      "lineas": [
+        {
+          "texto": "Los bloques de pisos crecían tanto que el emperador Augusto los limitó a unos veinte metros."
+        }
+      ]
+    },
+    {
+      "id": "fuego",
+      "tipo": "escena",
+      "fondo": "insulas",
+      "actores": [
+        {
+          "id": "pobre",
+          "x": 0.3,
+          "pose": "cansado",
+          "expresion": "dormido",
+          "equipo": [
+            "tunica_marron"
+          ],
+          "cambios": [
+            {
+              "en": "enterarse",
+              "pose": "sorpresa",
+              "expresion": "asustado"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "tipo": "llamas",
+          "x": 0.74,
+          "y": 0.52,
+          "escala": 2.0,
+          "en": "incendio"
+        }
+      ],
+      "textos": [
+        {
+          "texto": "¡FUEGO!",
+          "en": "incendio",
+          "x": 0.5,
+          "y": 0.19,
+          "estilo": "sello",
+          "color": "rojo"
+        },
+        {
+          "texto": "arriba del todo vivían los más pobres",
+          "en": "pobres",
+          "x": 0.5,
+          "y": 0.28,
+          "estilo": "etiqueta"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Y en un incendio, lo peor era vivir arriba del todo, bajo las tejas, donde vivían los más pobres… porque eran los últimos en enterarse."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "😱",
+          "en": "enterarse",
+          "x": 0.14,
+          "y": 0.3
+        }
+      ]
+    },
+    {
+      "id": "craso",
+      "tipo": "escena",
+      "fondo": "insulas",
+      "actores": [
+        {
+          "id": "craso",
+          "x": 0.28,
+          "pose": "bolsa",
+          "expresion": "muy_feliz",
+          "equipo": [
+            "tunica_blanca",
+            "bolsa"
+          ]
+        }
+      ],
+      "props": [
+        {
+          "tipo": "casa",
+          "x": 0.72,
+          "y": 0.5,
+          "escala": 1.9,
+          "en": "casas"
+        },
+        {
+          "tipo": "llamas",
+          "x": 0.72,
+          "y": 0.4,
+          "escala": 1.4,
+          "en": "llamas"
+        }
+      ],
+      "textos": [
+        {
+          "texto": "CRASO",
+          "en": "Craso",
+          "x": 0.5,
+          "y": 0.19,
+          "estilo": "grande"
+        },
+        {
+          "texto": "el hombre más rico de Roma",
+          "en": "millonario",
+          "x": 0.5,
+          "y": 0.26,
+          "estilo": "etiqueta"
+        },
+        {
+          "texto": "¡DE SALDO!",
+          "en": "saldo",
+          "x": 0.5,
+          "y": 0.105,
+          "estilo": "sello",
+          "color": "rojo"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Mientras tanto, el millonario Craso se plantaba en los incendios para comprar las casas en llamas… a precio de saldo."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "🤑",
+          "en": "saldo",
+          "x": 0.5,
+          "y": 0.47
+        }
+      ]
+    },
+    {
+      "id": "final",
+      "tipo": "escena",
+      "fondo": "noche",
+      "actores": [
+        {
+          "id": "nico",
+          "x": 0.32,
+          "pose": "pensar",
+          "expresion": "preocupado",
+          "equipo": [
+            "tunica_marron"
+          ]
+        }
+      ],
+      "textos": [
+        {
+          "texto": "¿ALQUILAR\nEN ROMA?",
+          "en": {
+            "frame": 0
+          },
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "grande"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Vivir de alquiler en Roma era jugarse la vida. Porque…"
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "🏚️",
+          "en": "vida",
+          "x": 0.76,
+          "y": 0.42
+        }
+      ]
+    }
+  ]
+}

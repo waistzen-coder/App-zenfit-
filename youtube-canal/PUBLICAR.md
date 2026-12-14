@@ -231,6 +231,53 @@ Fuente: Séneca, Cartas a Lucilio, 56.
 
 ---
 
+## Reel 6 · Hasta los ratones se mudaban (vivir de alquiler en Roma)
+
+Archivo: `video/out/r06-alquiler.mp4` · formato corto, final en bucle · **se sube a mano** (ficha: `video/out/r06-alquiler-subir.txt`)
+
+**YouTube Shorts**
+
+- Título: `En Roma los edificios se caían tanto que hasta los ratones se mudaban #shorts`
+- Descripción:
+
+```
+Vivir de alquiler en la antigua Roma era jugarse la vida. Cicerón, que alquilaba tiendas, escribió que se le habían caído dos, que las demás tenían grietas y que se habían ido los inquilinos… y hasta los ratones (y que a él no le parecía ni una molestia). Augusto tuvo que limitar la altura de los bloques de pisos, en los incendios los más pobres vivían arriba del todo, y Craso, el hombre más rico de Roma, compraba las casas en llamas a precio de saldo. Roma por dentro · Parte 6.
+
+¿Tú vivirías de alquiler en Roma? 👇 Mándaselo a quien se queja de su casero.
+
+Fuentes:
+· Cicerón, Cartas a Ático 14, 9
+· Estrabón, Geografía 5, 3, 7
+· Juvenal, Sátira 3
+· Plutarco, Vida de Craso 2
+
+#historia #roma #imperioromano #curiosidades #alquiler
+```
+
+**TikTok**
+
+```
+En la antigua Roma los edificios se caían tanto que hasta los ratones se mudaban 🐭🏚️ #historia #roma #curiosidades #alquiler #aprendeentiktok
+```
+
+**Instagram / Facebook**
+
+```
+En la antigua Roma los edificios se caían tanto que hasta los ratones se mudaban 🐭
+Grietas, incendios… y Craso comprando casas en llamas a precio de saldo 🔥
+
+Mándaselo a quien se queja de su casero 🏚️
+
+Roma por dentro · Parte 6
+Fuentes: Cicerón (Ático 14, 9), Estrabón 5, 3, 7, Juvenal (Sátira 3) y Plutarco (Craso 2).
+
+#historia #roma #imperioromano #curiosidades #alquiler
+```
+
+**Comentario fijado:** `¿Qué es peor: el edificio con grietas, el incendio o el casero como Cicerón? 👇`
+
+---
+
 ## Antes de pulsar "Publicar"
 
 - [ ] YouTube: "No, no es contenido creado para niños". En "Contenido alterado o sintético", **No**: son dibujos y la voz no imita a ninguna persona real.
