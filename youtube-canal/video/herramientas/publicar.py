@@ -264,11 +264,24 @@ No inicies sesión, no cambies contraseñas ni ajustes del canal, y no abras otr
 4. Público: «No, no es contenido creado para niños».
 5. «Mostrar más»: en «Contenido alterado o sintético» marca No (son dibujos y la voz no imita a nadie real).
    Etiquetas: {", ".join(datos.get("tags", []))}
-6. Elementos del vídeo y Comprobaciones: sigue sin cambiar nada.
+6. Elementos del vídeo: en «Vídeo relacionado» elige el Short del canal con más visualizaciones
+   (así quien termina este pasa a otro tuyo). Comprobaciones: sigue sin cambiar nada.
 7. Visibilidad: {cuando}.
 8. Antes de pulsar el último botón (Programar o Publicar), enséñame un resumen y espera a que te diga que sí.
 9. Cuando esté subido, deja este comentario y fíjalo (en YouTube Studio > Comentarios, o en el vídeo cuando ya sea público):
 {datos.get("comentario", "")}
+
+--- Para que lo empuje el algoritmo (esto lo haces tú) ---
+· La primera hora después de publicarse, contesta a cada comentario, mejor con una pregunta:
+  cada respuesta cuenta como otro comentario y el vídeo se enseña a más gente.
+· No lo borres ni lo vuelvas a subir si arranca lento: muchos Shorts despegan a los 2-3 días.
+· Súbelo también a TikTok y a Instagram Reels el mismo día (mismo archivo, son tres oportunidades):
+
+TikTok:
+{datos.get("tiktok", "")}
+
+Instagram Reels:
+{datos.get("instagram", "")}
 """
     salida = RAIZ / "out" / f"{reel}-subir.txt"
     salida.parent.mkdir(parents=True, exist_ok=True)

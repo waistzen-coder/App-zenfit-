@@ -472,6 +472,53 @@ Fuentes: Suetonio, Vespasiano 23; Marcial 6, 93; Catulo 39.
 
 ---
 
+## Reel 11 · Juzgaron a una cerda por asesinato
+
+Archivo: `video/out/r11-juicios.mp4` · formato corto, final en bucle · se sube a mano (ficha en `video/out/r11-juicios-subir.txt`)
+
+**YouTube Shorts**
+
+- Título: `Juzgaron a una cerda por asesinato… y la ahorcaron #shorts`
+- Descripción:
+
+```
+En Falaise (Normandía), en 1386, una cerda mató a un niño pequeño. La llevaron a juicio como a una persona y la ahorcaron. Aún se conserva el recibo del verdugo: diez sueldos por la ejecución… y diez dineros más por unos guantes nuevos. Y no fue el único juicio a animales: hacia 1520, en Autun, juzgaron a las ratas por comerse la cebada, y cuentan que su abogado dijo que no podían ir al juicio por miedo a los gatos. Edad Media por dentro · Parte 1.
+
+¿Qué animal llevarías tú a juicio? 👇 Mándaselo a quien tiene un gato que se merece una condena.
+
+Fuentes:
+· Recibo del verdugo de Falaise, 9 de enero de 1387 (1386 en el calendario de la época)
+· A. Dubois, «L'exécution de la truie de Falaise en 1387»
+· E. P. Evans, The Criminal Prosecution and Capital Punishment of Animals (1906), sobre las ratas de Autun
+
+#historia #edadmedia #curiosidades #historiaabsurda #animales
+```
+
+**TikTok**
+
+```
+En la Edad Media juzgaron a una cerda por asesinato… y la ahorcaron 🐷⚖️ Y las ratas tuvieron abogado 🐀 #historia #edadmedia #curiosidades #historiaabsurda #aprendeentiktok
+```
+
+**Instagram / Facebook**
+
+```
+Juicios a animales en la Edad Media ⚖️
+🐷 Falaise, 1386: una cerda juzgada y ahorcada. El verdugo cobró hasta los guantes nuevos 🧤
+🐀 Autun, hacia 1520: las ratas, acusadas de comerse la cebada. Su abogado dijo que no podían ir al juicio… por miedo a los gatos 😹
+
+Mándaselo a quien tiene un gato que se merece una condena 😅
+
+Edad Media por dentro · Parte 1
+Fuentes: recibo del verdugo de Falaise (1387); E. P. Evans (1906).
+
+#historia #edadmedia #curiosidades #historiaabsurda #animales
+```
+
+**Comentario fijado:** `Si hoy se pudiera llevar a juicio a un animal, ¿a cuál llevarías tú? 👇`
+
+---
+
 ## Antes de pulsar "Publicar"
 
 - [ ] YouTube: "No, no es contenido creado para niños". En "Contenido alterado o sintético", **No**: son dibujos y la voz no imita a ninguna persona real.

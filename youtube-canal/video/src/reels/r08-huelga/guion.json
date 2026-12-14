@@ -39,13 +39,13 @@
       },
       "lineas": [
         {
-          "texto": "Hace más de tres mil años, unos obreros se plantaron al grito de: «¡tenemos hambre!»"
+          "texto": "«¡Tenemos hambre!», gritaron unos obreros hace más de tres mil años. Fue la primera huelga de la historia."
         }
       ],
       "reacciones": [
         {
           "emoji": "✊",
-          "en": "plantaron",
+          "en": "huelga",
           "x": 0.2,
           "y": 0.45
         },

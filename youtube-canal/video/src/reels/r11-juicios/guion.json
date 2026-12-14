@@ -1,0 +1,139 @@
+{
+  "id": "r11-juicios",
+  "titulo": "Juzgaron a una cerda por asesinato",
+  "serie": "Edad Media por dentro · 1",
+  "bucle": true,
+  "voz": {
+    "motor": "chatterbox"
+  },
+  "fuentes": [
+    "Recibo del verdugo de Falaise (Normandía), 9 de enero de 1387 (1386 en el cómputo de la época): diez sueldos tornesos por arrastrar y ahorcar a una cerda que había matado a un niño, y diez dineros por unos guantes nuevos. Lo de que la vistieron con ropa es un añadido posterior sin base documental (A. Dubois, «L'exécution de la truie de Falaise en 1387»; P. Friedland)",
+    "Juicio a las ratas de Autun (Borgoña), hacia 1508-1522, por comerse la cebada: según el relato tradicional, su abogado Barthélemy de Chasseneuz alegó que no podían acudir al juicio por miedo a los gatos del camino. Es un relato antiguo pero sin acta conservada; por eso se cuenta con «cuentan»"
+  ],
+  "escenas": [
+    {
+      "id": "gancho",
+      "tipo": "gancho",
+      "fondo": "fuerte",
+      "titular": ["JUZGARON", "A UNA CERDA", "POR ASESINATO"],
+      "resaltar": ["CERDA"],
+      "actor": {
+        "pose": "sorpresa",
+        "expresion": "sorpresa",
+        "equipo": ["tunica_marron"],
+        "cambios": [{ "en": "ahorcaron", "pose": "encoger", "expresion": "preocupado" }]
+      },
+      "lineas": [
+        { "texto": "Juzgaron a una cerda por asesinato… y la ahorcaron. Pasó en la Edad Media." }
+      ],
+      "reacciones": [
+        { "emoji": "🐷", "en": "cerda", "x": 0.2, "y": 0.45 },
+        { "emoji": "😱", "en": "ahorcaron", "x": 0.8, "y": 0.45 }
+      ]
+    },
+    {
+      "id": "juicio",
+      "tipo": "escena",
+      "fondo": "fuerte",
+      "actores": [
+        { "id": "juez", "x": 0.27, "pose": "senalar", "expresion": "serio", "equipo": ["capa", "barba_gris", "vara"] }
+      ],
+      "props": [
+        { "tipo": "cerdo", "x": 0.7, "y": 0.57, "escala": 1.6, "en": "cerda", "anim": "temblar" }
+      ],
+      "textos": [
+        { "texto": "Falaise (Normandía) · 1386", "en": "Francia", "x": 0.5, "y": 0.285, "estilo": "etiqueta" },
+        { "texto": "¡A JUICIO!", "en": "juicio", "x": 0.5, "y": 0.2, "estilo": "sello", "color": "rojo" }
+      ],
+      "lineas": [
+        { "texto": "Fue en Francia: una cerda mató a un niño pequeño… y la llevaron a juicio, como a una persona." }
+      ],
+      "reacciones": [
+        { "emoji": "⚖️", "en": "persona", "x": 0.5, "y": 0.4 }
+      ]
+    },
+    {
+      "id": "recibo",
+      "tipo": "cita",
+      "soporte": "papiro",
+      "titulo": "El recibo del verdugo · se conserva",
+      "renglones": [
+        { "texto": "«Por arrastrar y ahorcar a una cerda…»", "en": "ahorcarla" },
+        { "texto": "«…diez sueldos»", "en": "sueldos" },
+        { "texto": "«Por unos guantes nuevos…»", "en": "guantes" },
+        { "texto": "«…diez dineros»", "en": "dineros" }
+      ],
+      "fuente": "Recibo del verdugo, Falaise, 9 de enero de 1387",
+      "lineas": [
+        { "texto": "Y aún se conserva el recibo del verdugo: diez sueldos por ahorcarla… y diez dineros por unos guantes nuevos." }
+      ],
+      "reacciones": [
+        { "emoji": "🧤", "en": "guantes", "x": 0.82, "y": 0.62 }
+      ]
+    },
+    {
+      "id": "ratas",
+      "tipo": "escena",
+      "fondo": "papel",
+      "props": [
+        { "tipo": "raton", "x": 0.22, "y": 0.6, "escala": 1.1, "en": "ratas" },
+        { "tipo": "raton", "x": 0.5, "y": 0.62, "escala": 1.2, "en": "ratas" },
+        { "tipo": "raton", "x": 0.78, "y": 0.6, "escala": 1.1, "en": "ratas" },
+        { "tipo": "cebada", "x": 0.5, "y": 0.42, "escala": 1.4, "en": "cebada", "anim": "flotar" }
+      ],
+      "textos": [
+        { "texto": "Autun (Borgoña) · hacia 1520", "en": "juicio", "x": 0.5, "y": 0.285, "estilo": "etiqueta" },
+        { "texto": "¡ACUSADAS!", "en": "ratas", "x": 0.5, "y": 0.2, "estilo": "sello", "color": "rojo" }
+      ],
+      "lineas": [
+        { "texto": "Y no fue el único juicio: en otro pueblo juzgaron a las ratas… por comerse la cebada." }
+      ],
+      "reacciones": [
+        { "emoji": "🐀", "en": "cebada", "x": 0.84, "y": 0.4 }
+      ]
+    },
+    {
+      "id": "abogado",
+      "tipo": "escena",
+      "fondo": "fuerte",
+      "actores": [
+        { "id": "abogado", "x": 0.28, "pose": "senalar", "expresion": "orgulloso", "equipo": ["capa", "tablilla"],
+          "cambios": [{ "en": "gatos", "pose": "encoger", "expresion": "sorpresa" }] }
+      ],
+      "props": [
+        { "tipo": "gato", "x": 0.72, "y": 0.55, "escala": 1.6, "en": "gatos", "anim": "latir" }
+      ],
+      "textos": [
+        { "texto": "su abogado: Barthélemy de Chasseneuz", "en": "abogado", "x": 0.5, "y": 0.285, "estilo": "etiqueta" },
+        { "texto": "¡LOS GATOS!", "en": "gatos", "x": 0.5, "y": 0.2, "estilo": "sello", "color": "rojo" }
+      ],
+      "lineas": [
+        { "texto": "Y las ratas tuvieron abogado. Cuentan que dijo que sus clientes no podían venir al juicio… por miedo a los gatos del camino." }
+      ],
+      "reacciones": [
+        { "emoji": "😹", "en": "camino", "x": 0.5, "y": 0.4 }
+      ]
+    },
+    {
+      "id": "final",
+      "tipo": "escena",
+      "fondo": "noche",
+      "actores": [
+        { "id": "nico", "x": 0.3, "pose": "encoger", "expresion": "pensativo", "equipo": ["tunica_marron"] }
+      ],
+      "props": [
+        { "tipo": "cerdo", "x": 0.72, "y": 0.57, "escala": 1.5, "en": "cerda" }
+      ],
+      "textos": [
+        { "texto": "¡LIBRES!", "en": "condenaran", "x": 0.5, "y": 0.2, "estilo": "sello", "color": "rojo" },
+        { "texto": "la cerda no tuvo tanta suerte", "en": "cerda", "x": 0.5, "y": 0.28, "estilo": "etiqueta" }
+      ],
+      "lineas": [
+        { "texto": "No consta que a las ratas las condenaran. Peor le fue a la cerda, cuando…" }
+      ],
+      "reacciones": [
+        { "emoji": "🐷", "en": "cerda", "x": 0.86, "y": 0.4 }
+      ]
+    }
+  ]
+}

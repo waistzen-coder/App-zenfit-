@@ -36,6 +36,11 @@ Ninguna plataforma publica cifras exactas. Esto es el consenso de guías de terc
 | Verse sin sonido | Instagram, Facebook | Subtítulos karaoke grandes, palabra a palabra, siempre en la zona segura (fuera de los botones de la app). |
 | Contenido original, no reposts | Instagram (penaliza reposts y marcas de agua de otras apps), YouTube | Todo es propio. Subir el MP4 original a cada red, **nunca** un vídeo descargado de TikTok con su marca de agua. |
 | La cuenta no importa al principio | TikTok (cada vídeo se prueba con un grupo pequeño de gente) | Un vídeo flojo no hunde la cuenta: publicar con constancia y aprender de los que funcionan. |
+| Publicar a diario | Todas | Cada Short se prueba primero con un grupo pequeño: más vídeos son más oportunidades de que uno despegue. Del 14 al 21 de diciembre sale uno cada día. |
+| La primera hora | YouTube, TikTok, Instagram | Contestar a cada comentario en la primera hora, mejor con una pregunta: cada respuesta suma conversación y el vídeo se enseña a más gente. |
+| Vídeo relacionado | YouTube | En cada Short, enlazar como «vídeo relacionado» el que más visitas tiene, para que quien termina uno vea otro del canal. |
+| No borrar ni resubir | Todas | Muchos Shorts despegan a los 2–3 días. Resubir el mismo vídeo cuenta como contenido repetido. |
+| Temas que se comparten | Todas | Los datos del canal dicen que funcionan las historias de gente corriente con giro, raras o un poco asquerosas (la carta pidiendo cerveza, el castigo por dormirse), no las cifras. Los reels 8–11 van en esa línea: huelga, excusas, impuesto a la orina, juicio a una cerda. |
 
 Fuentes: blog.hootsuite.com/tiktok-algorithm · viral.app/blog/guides/tiktok-algorithm-explained · www.socialync.io/blog/youtube-shorts-algorithm-2026 · reelforgeai.io/blog/youtube-shorts-algorithm-2026-complete-guide · creatorlanehq.com/blog/instagram-algorithm-2026-what-changed · www.reeldrop.io/blog/instagram-reels-algorithm · www.dataslayer.ai/blog/instagram-algorithm-2025-complete-guide-for-marketers.
 
@@ -147,6 +152,7 @@ Son temas candidatos. Antes de escribir cada guion, se verifica con fuentes prim
 15. Lo que costaba una momificación
 
 **Edad Media por dentro**
+15b. Juicios a animales: la cerda ahorcada de Falaise y las ratas con abogado · hecho: r11-juicios (formato corto, Edad Media por dentro · 1), lo sube el usuario a mano el dom 20-12 a las 20:00
 16. ¿Cuánto cobraba un caballero?
 17. Lo que comía de verdad un campesino
 18. ¿Se bañaban en la Edad Media?

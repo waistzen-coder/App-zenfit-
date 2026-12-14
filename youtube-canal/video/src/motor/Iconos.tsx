@@ -379,6 +379,38 @@ const iconos: Record<string, (f: number) => React.ReactNode> = {
       <circle cx={12} cy={-72} r={5} fill={C.tinta} strokeWidth={0} />
     </g>
   ),
+  cerdo: (f) => {
+    const cola = Math.sin(f * 0.5) * 8;
+    return (
+      <g {...T}>
+        <path d={`M 70 -10 q 22 ${-10 + cola} 14 -26 q -10 -6 -6 8`} fill="none" strokeWidth={6} />
+        {[-44, -18, 26, 50].map((x, k) => <rect key={x} x={x - 9} y={22} width={18} height={44 + (k % 2) * 2} rx={6} fill="#F2A7B5" />)}
+        <ellipse cx={8} cy={0} rx={78} ry={48} fill="#F7B8C4" />
+        <path d="M -54 -40 L -44 -72 L -26 -44 Z" fill="#F2A7B5" />
+        <ellipse cx={-76} cy={6} rx={20} ry={24} fill="#F2A7B5" />
+        <circle cx={-82} cy={0} r={4} fill={C.tinta} strokeWidth={0} />
+        <circle cx={-72} cy={12} r={4} fill={C.tinta} strokeWidth={0} />
+        <circle cx={-48} cy={-16} r={6} fill={C.tinta} strokeWidth={0} />
+        <path d="M -30 34 Q -10 42 10 34" fill="none" strokeWidth={4} opacity={0.4} />
+      </g>
+    );
+  },
+  gato: (f) => {
+    const cola = Math.sin(f * 0.3) * 10;
+    return (
+      <g {...T}>
+        <path d={`M 40 50 Q 96 40 ${84 + cola} -10 Q ${80 + cola} -40 ${98 + cola} -52`} fill="none" stroke="#4A4A55" strokeWidth={16} />
+        <path d="M -46 64 Q -60 0 -30 -20 L 34 -20 Q 60 10 48 64 Z" fill="#4A4A55" />
+        <circle cx={0} cy={-42} r={44} fill="#4A4A55" />
+        <path d="M -40 -62 L -38 -104 L -12 -80 Z M 40 -62 L 38 -104 L 12 -80 Z" fill="#4A4A55" />
+        <path d="M -24 -50 L -8 -44 L -24 -38 Z M 24 -50 L 8 -44 L 24 -38 Z" fill="#F7D774" strokeWidth={3} />
+        <path d="M -6 -26 L 6 -26 L 0 -20 Z" fill="#F2A7B5" strokeWidth={3} />
+        <path d="M -12 -14 Q -6 -6 0 -14 Q 6 -6 12 -14" fill="none" strokeWidth={4} stroke="#fff" />
+        <path d="M -8 -12 l 3 8 l 3 -8 M 2 -12 l 3 8 l 3 -8" fill="#fff" strokeWidth={2} />
+        <path d="M -20 -24 L -66 -32 M -20 -20 L -64 -14 M 20 -24 L 66 -32 M 20 -20 L 64 -14" fill="none" strokeWidth={3} stroke="#fff" />
+      </g>
+    );
+  },
   antorcha_pared: (f) => (
     <g {...T}>
       <rect x={-8} y={-10} width={16} height={70} fill={C.madera} />
