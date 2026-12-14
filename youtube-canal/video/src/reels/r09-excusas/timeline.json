@@ -185,14 +185,14 @@
    "id": "lista",
    "tipo": "lista",
    "inicio": 230,
-   "duracion": 150,
+   "duracion": 143,
    "lineas": [
     {
      "id": "lista-0",
      "archivo": "r09-excusas/voz/lista-0.wav",
      "inicio": 233,
-     "duracion": 144,
-     "texto": "Y las excusas son buenísimas: le picó un escorpión, tenía mal un ojo, estaba embalsamando a su hermano…",
+     "duracion": 137,
+     "texto": "Y las excusas son buenísimas: le picó un escorpión, le dolía un ojo, estaba embalsamando a su hermano…",
      "palabras": [
       {
        "t": "Y",
@@ -232,57 +232,57 @@
       {
        "t": "un",
        "i": 279,
-       "f": 282
+       "f": 281
       },
       {
        "t": "escorpión,",
-       "i": 282,
+       "i": 281,
        "f": 294
       },
       {
-       "t": "tenía",
-       "i": 298,
-       "f": 303
+       "t": "le",
+       "i": 296,
+       "f": 298
       },
       {
-       "t": "mal",
-       "i": 303,
-       "f": 309
+       "t": "dolía",
+       "i": 298,
+       "f": 306
       },
       {
        "t": "un",
-       "i": 309,
-       "f": 312
+       "i": 306,
+       "f": 308
       },
       {
        "t": "ojo,",
-       "i": 312,
-       "f": 320
+       "i": 308,
+       "f": 315
       },
       {
        "t": "estaba",
-       "i": 327,
-       "f": 333
+       "i": 322,
+       "f": 327
       },
       {
        "t": "embalsamando",
-       "i": 333,
-       "f": 348
+       "i": 327,
+       "f": 344
       },
       {
        "t": "a",
-       "i": 348,
-       "f": 350
+       "i": 344,
+       "f": 346
       },
       {
        "t": "su",
-       "i": 350,
-       "f": 352
+       "i": 346,
+       "f": 348
       },
       {
        "t": "hermano…",
-       "i": 352,
-       "f": 365
+       "i": 348,
+       "f": 359
       }
      ]
     }
@@ -291,100 +291,100 @@
   {
    "id": "regla",
    "tipo": "escena",
-   "inicio": 380,
+   "inicio": 373,
    "duracion": 130,
    "lineas": [
     {
      "id": "regla-0",
      "archivo": "r09-excusas/voz/regla-0.wav",
-     "inicio": 383,
+     "inicio": 376,
      "duracion": 124,
      "texto": "…o que su mujer o su hija «sangraban»: probablemente, tenían la regla. Y lo apuntaban tal cual.",
      "palabras": [
       {
        "t": "…o",
-       "i": 383,
-       "f": 386
+       "i": 376,
+       "f": 379
       },
       {
        "t": "que",
-       "i": 386,
-       "f": 389
+       "i": 379,
+       "f": 382
       },
       {
        "t": "su",
-       "i": 389,
-       "f": 392
+       "i": 382,
+       "f": 385
       },
       {
        "t": "mujer",
-       "i": 392,
-       "f": 399
+       "i": 385,
+       "f": 392
       },
       {
        "t": "o",
-       "i": 399,
-       "f": 403
+       "i": 392,
+       "f": 396
       },
       {
        "t": "su",
-       "i": 403,
-       "f": 406
+       "i": 396,
+       "f": 399
       },
       {
        "t": "hija",
-       "i": 406,
-       "f": 413
+       "i": 399,
+       "f": 406
       },
       {
        "t": "«sangraban»:",
-       "i": 413,
-       "f": 425
+       "i": 406,
+       "f": 418
       },
       {
        "t": "probablemente,",
-       "i": 425,
-       "f": 443
+       "i": 418,
+       "f": 436
       },
       {
        "t": "tenían",
-       "i": 443,
-       "f": 453
+       "i": 436,
+       "f": 446
       },
       {
        "t": "la",
-       "i": 453,
-       "f": 457
+       "i": 446,
+       "f": 450
       },
       {
        "t": "regla.",
-       "i": 457,
-       "f": 467
+       "i": 450,
+       "f": 460
       },
       {
        "t": "Y",
-       "i": 467,
-       "f": 474
+       "i": 460,
+       "f": 467
       },
       {
        "t": "lo",
-       "i": 474,
-       "f": 477
+       "i": 467,
+       "f": 470
       },
       {
        "t": "apuntaban",
-       "i": 477,
-       "f": 486
+       "i": 470,
+       "f": 479
       },
       {
        "t": "tal",
-       "i": 486,
-       "f": 491
+       "i": 479,
+       "f": 484
       },
       {
        "t": "cual.",
-       "i": 491,
-       "f": 495
+       "i": 484,
+       "f": 488
       }
      ]
     }
@@ -393,80 +393,80 @@
   {
    "id": "malo",
    "tipo": "escena",
-   "inicio": 510,
+   "inicio": 503,
    "duracion": 88,
    "lineas": [
     {
      "id": "malo-0",
      "archivo": "r09-excusas/voz/malo-0.wav",
-     "inicio": 513,
+     "inicio": 506,
      "duracion": 82,
      "texto": "Pero la excusa que más se repite es la de siempre: «estaba malo».",
      "palabras": [
       {
        "t": "Pero",
-       "i": 513,
-       "f": 518
+       "i": 506,
+       "f": 511
       },
       {
        "t": "la",
-       "i": 518,
-       "f": 522
+       "i": 511,
+       "f": 515
       },
       {
        "t": "excusa",
-       "i": 522,
-       "f": 531
+       "i": 515,
+       "f": 524
       },
       {
        "t": "que",
-       "i": 531,
-       "f": 533
+       "i": 524,
+       "f": 526
       },
       {
        "t": "más",
-       "i": 533,
-       "f": 537
+       "i": 526,
+       "f": 530
       },
       {
        "t": "se",
-       "i": 537,
-       "f": 540
+       "i": 530,
+       "f": 533
       },
       {
        "t": "repite",
-       "i": 540,
-       "f": 550
+       "i": 533,
+       "f": 543
       },
       {
        "t": "es",
-       "i": 550,
-       "f": 553
+       "i": 543,
+       "f": 546
       },
       {
        "t": "la",
-       "i": 553,
-       "f": 556
+       "i": 546,
+       "f": 549
       },
       {
        "t": "de",
-       "i": 556,
-       "f": 559
+       "i": 549,
+       "f": 552
       },
       {
        "t": "siempre:",
-       "i": 559,
-       "f": 568
+       "i": 552,
+       "f": 561
       },
       {
        "t": "«estaba",
-       "i": 575,
-       "f": 582
+       "i": 568,
+       "f": 575
       },
       {
        "t": "malo».",
-       "i": 582,
-       "f": 594
+       "i": 575,
+       "f": 587
       }
      ]
     }
@@ -475,90 +475,90 @@
   {
    "id": "final",
    "tipo": "escena",
-   "inicio": 598,
+   "inicio": 591,
    "duracion": 113,
    "lineas": [
     {
      "id": "final-0",
      "archivo": "r09-excusas/voz/final-0.wav",
-     "inicio": 601,
+     "inicio": 594,
      "duracion": 107,
      "texto": "O sea, que las excusas para no ir a trabajar ya existían. Como cuando",
      "palabras": [
       {
        "t": "O",
-       "i": 601,
-       "f": 605
+       "i": 594,
+       "f": 598
       },
       {
        "t": "sea,",
-       "i": 605,
-       "f": 611
+       "i": 598,
+       "f": 604
       },
       {
        "t": "que",
-       "i": 616,
-       "f": 622
+       "i": 609,
+       "f": 615
       },
       {
        "t": "las",
-       "i": 622,
-       "f": 625
+       "i": 615,
+       "f": 618
       },
       {
        "t": "excusas",
-       "i": 625,
-       "f": 638
+       "i": 618,
+       "f": 631
       },
       {
        "t": "para",
-       "i": 638,
-       "f": 644
+       "i": 631,
+       "f": 637
       },
       {
        "t": "no",
-       "i": 644,
-       "f": 648
+       "i": 637,
+       "f": 641
       },
       {
        "t": "ir",
-       "i": 648,
-       "f": 650
+       "i": 641,
+       "f": 643
       },
       {
        "t": "a",
-       "i": 650,
-       "f": 651
+       "i": 643,
+       "f": 644
       },
       {
        "t": "trabajar",
-       "i": 651,
-       "f": 660
+       "i": 644,
+       "f": 653
       },
       {
        "t": "ya",
-       "i": 660,
-       "f": 665
+       "i": 653,
+       "f": 658
       },
       {
        "t": "existían.",
-       "i": 665,
-       "f": 680
+       "i": 658,
+       "f": 673
       },
       {
        "t": "Como",
-       "i": 680,
-       "f": 689
+       "i": 673,
+       "f": 682
       },
       {
        "t": "cuando",
-       "i": 689,
-       "f": 697
+       "i": 682,
+       "f": 690
       }
      ]
     }
    ]
   }
  ],
- "total": 711
+ "total": 704
 }
