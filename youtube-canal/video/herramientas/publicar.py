@@ -16,6 +16,10 @@ Uso (desde youtube-canal/video):
     python herramientas/publicar.py r02-cerveza --perfil asivivian --redes youtube,instagram --programar "2026-12-13 20:00"
         Programa la publicación (hora de Madrid).
 
+    python herramientas/publicar.py ficha r05-banos --programar "2026-12-17 20:00"
+        Sin Upload-Post: escribe out/<reel>-subir.txt, con los textos listos para subirlo a mano en
+        YouTube Studio o para pegárselo a Claude en tu ordenador (ver SUBIR-DESDE-TU-ORDENADOR.md).
+
 Textos: src/reels/<reel>/publicar.json. Vídeo y portada: out/<reel>.mp4 y out/<reel>-portada.png.
 Resultado de cada publicación: out/publicaciones.jsonl.
 
@@ -244,9 +248,38 @@ def seguir(peticion: str) -> None:
     print("Sigue en proceso; mira el estado más tarde en app.upload-post.com.")
 
 
+def ficha(reel: str, programar: str | None) -> None:
+    """Textos para subir el reel sin Upload-Post: a mano en YouTube Studio o con Claude en el ordenador del usuario."""
+    datos = json.loads((RAIZ / "src/reels" / reel / "publicar.json").read_text())
+    cuando = f"Programar para el {programar} (hora de Madrid)" if programar else "Publicar ya (Pública)"
+    texto = f"""Sube a mi canal de YouTube el vídeo {reel}.mp4, que está en mi carpeta Descargas.
+Usa YouTube Studio (studio.youtube.com) en mi navegador, donde ya tengo la sesión iniciada.
+No inicies sesión, no cambies contraseñas ni ajustes del canal, y no abras otras webs.
+
+1. Crear > Subir vídeos > elige {reel}.mp4.
+2. Título (cópialo tal cual):
+{datos["titulo"]}
+3. Descripción (cópiala tal cual):
+{datos["descripcion"]}
+4. Público: «No, no es contenido creado para niños».
+5. «Mostrar más»: en «Contenido alterado o sintético» marca No (son dibujos y la voz no imita a nadie real).
+   Etiquetas: {", ".join(datos.get("tags", []))}
+6. Elementos del vídeo y Comprobaciones: sigue sin cambiar nada.
+7. Visibilidad: {cuando}.
+8. Antes de pulsar el último botón (Programar o Publicar), enséñame un resumen y espera a que te diga que sí.
+9. Cuando esté subido, deja este comentario y fíjalo (en YouTube Studio > Comentarios, o en el vídeo cuando ya sea público):
+{datos.get("comentario", "")}
+"""
+    salida = RAIZ / "out" / f"{reel}-subir.txt"
+    salida.parent.mkdir(parents=True, exist_ok=True)
+    salida.write_text(texto)
+    print(f"Ficha lista: {salida}")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("reel", help="comprobar, o el reel a publicar (p. ej. r01-sueldo)")
+    ap.add_argument("reel", help="comprobar, estadisticas, ficha, o el reel a publicar (p. ej. r01-sueldo)")
+    ap.add_argument("nombre", nargs="?", help="con ficha: el reel (p. ej. r05-banos)")
     ap.add_argument("--perfil", help="nombre del perfil en Upload-Post")
     ap.add_argument("--redes", default="youtube,instagram,facebook", help="lista separada por comas")
     ap.add_argument("--privado", action="store_true", help="prueba: YouTube privado y TikTok solo para ti")
@@ -254,6 +287,11 @@ def main() -> None:
     a = ap.parse_args()
     if a.reel == "comprobar":
         comprobar()
+        return
+    if a.reel == "ficha":
+        if not a.nombre:
+            sys.exit('Uso: publicar.py ficha <reel> [--programar "AAAA-MM-DD HH:MM"]')
+        ficha(a.nombre, a.programar)
         return
     if a.reel == "estadisticas":
         estadisticas(a.perfil or "Asivivian")

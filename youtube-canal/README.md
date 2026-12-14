@@ -12,6 +12,7 @@ Todo lo necesario para producir los reels del canal desde código, sin derechos 
 |---|---|
 | `video/src/reels/<reel>/guion.json` | El guion: escenas, frases, qué aparece en pantalla y en qué palabra. **Es lo único que se escribe a mano para un reel nuevo.** |
 | `PROMPT-CHATGPT.md` | Prompt para que ChatGPT escriba guiones y textos de publicación con las mismas reglas y en el formato del motor. |
+| `SUBIR-DESDE-TU-ORDENADOR.md` | Cómo subir vídeos sin el límite de Upload-Post: a mano en YouTube Studio o con Claude en tu ordenador, usando la ficha de `publicar.py ficha`. |
 | `video/herramientas/voz.py` | Voz en off, tiempos de cada palabra (Whisper) y `timeline.json`. Por defecto usa Chatterbox Multilingual (licencia MIT) copiando la voz de un locutor real que la donó para voces sintéticas (`herramientas/voces/dave.wav`, CC0; ver `herramientas/voces/LEEME.md`). El gancho se dice con más energía (`expresividad_gancho`); si Whisper no entiende bien una frase, la repite (hasta 3 veces). También corta lo que suene después de la última palabra (respiraciones o palabras inventadas que Chatterbox añade a veces al final). Con `"voz": {"motor": "piper"}` en el guion usa la voz antigua (Piper `es_ES-davefx`). Avisa si el reel pasa de 50 s o si una palabra de sincronía no existe en su frase. |
 | `video/herramientas/musica.py` | Música original y efectos de sonido, sintetizados (sin Content ID). |
 | `video/herramientas/revisar.mjs` | Hoja de contacto con un fotograma por escena, para revisar el reel sin renderizarlo entero. |
