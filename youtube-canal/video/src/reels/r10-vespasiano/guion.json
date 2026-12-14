@@ -159,8 +159,8 @@
         {
           "emoji": "💦",
           "en": "llenaban",
-          "x": 0.72,
-          "y": 0.34
+          "x": 0.8,
+          "y": 0.4
         }
       ]
     },
@@ -171,7 +171,7 @@
       "actores": [
         {
           "id": "vespasiano",
-          "x": 0.32,
+          "x": 0.24,
           "pose": "bolsa",
           "expresion": "muy_feliz",
           "equipo": [
@@ -199,8 +199,8 @@
         {
           "texto": "¡IMPUESTO!",
           "en": "impuesto",
-          "x": 0.5,
-          "y": 0.33,
+          "x": 0.6,
+          "y": 0.37,
           "estilo": "sello",
           "color": "rojo"
         }
@@ -214,8 +214,8 @@
         {
           "emoji": "🤑",
           "en": "negocio",
-          "x": 0.78,
-          "y": 0.44
+          "x": 0.8,
+          "y": 0.5
         }
       ]
     },

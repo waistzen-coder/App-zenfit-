@@ -1,0 +1,656 @@
+{
+ "fps": 30,
+ "reel": "r10-vespasiano",
+ "escenas": [
+  {
+   "id": "gancho",
+   "tipo": "gancho",
+   "inicio": 0,
+   "duracion": 84,
+   "lineas": [
+    {
+     "id": "gancho-0",
+     "archivo": "r10-vespasiano/voz/gancho-0.wav",
+     "inicio": 3,
+     "duracion": 78,
+     "texto": "Un emperador romano puso un impuesto… sobre la orina.",
+     "palabras": [
+      {
+       "t": "Un",
+       "i": 3,
+       "f": 7
+      },
+      {
+       "t": "emperador",
+       "i": 7,
+       "f": 18
+      },
+      {
+       "t": "romano",
+       "i": 18,
+       "f": 29
+      },
+      {
+       "t": "puso",
+       "i": 29,
+       "f": 37
+      },
+      {
+       "t": "un",
+       "i": 37,
+       "f": 39
+      },
+      {
+       "t": "impuesto…",
+       "i": 39,
+       "f": 51
+      },
+      {
+       "t": "sobre",
+       "i": 51,
+       "f": 58
+      },
+      {
+       "t": "la",
+       "i": 58,
+       "f": 63
+      },
+      {
+       "t": "orina.",
+       "i": 63,
+       "f": 70
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lavanderia",
+   "tipo": "escena",
+   "inicio": 84,
+   "duracion": 132,
+   "lineas": [
+    {
+     "id": "lavanderia-0",
+     "archivo": "r10-vespasiano/voz/lavanderia-0.wav",
+     "inicio": 87,
+     "duracion": 126,
+     "texto": "¿Por qué? Porque la orina valía dinero: en las lavanderías la usaban para quitarle la grasa a la ropa.",
+     "palabras": [
+      {
+       "t": "¿Por",
+       "i": 87,
+       "f": 91
+      },
+      {
+       "t": "qué?",
+       "i": 91,
+       "f": 96
+      },
+      {
+       "t": "Porque",
+       "i": 100,
+       "f": 105
+      },
+      {
+       "t": "la",
+       "i": 105,
+       "f": 109
+      },
+      {
+       "t": "orina",
+       "i": 109,
+       "f": 115
+      },
+      {
+       "t": "valía",
+       "i": 115,
+       "f": 123
+      },
+      {
+       "t": "dinero:",
+       "i": 123,
+       "f": 132
+      },
+      {
+       "t": "en",
+       "i": 141,
+       "f": 144
+      },
+      {
+       "t": "las",
+       "i": 144,
+       "f": 147
+      },
+      {
+       "t": "lavanderías",
+       "i": 147,
+       "f": 162
+      },
+      {
+       "t": "la",
+       "i": 162,
+       "f": 165
+      },
+      {
+       "t": "usaban",
+       "i": 165,
+       "f": 174
+      },
+      {
+       "t": "para",
+       "i": 174,
+       "f": 177
+      },
+      {
+       "t": "quitarle",
+       "i": 177,
+       "f": 188
+      },
+      {
+       "t": "la",
+       "i": 188,
+       "f": 191
+      },
+      {
+       "t": "grasa",
+       "i": 191,
+       "f": 198
+      },
+      {
+       "t": "a",
+       "i": 198,
+       "f": 201
+      },
+      {
+       "t": "la",
+       "i": 201,
+       "f": 202
+      },
+      {
+       "t": "ropa.",
+       "i": 201,
+       "f": 208
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vasijas",
+   "tipo": "escena",
+   "inicio": 216,
+   "duracion": 94,
+   "lineas": [
+    {
+     "id": "vasijas-0",
+     "archivo": "r10-vespasiano/voz/vasijas-0.wav",
+     "inicio": 219,
+     "duracion": 88,
+     "texto": "Ponían vasijas en las calles… y los que pasaban las llenaban.",
+     "palabras": [
+      {
+       "t": "Ponían",
+       "i": 219,
+       "f": 227
+      },
+      {
+       "t": "vasijas",
+       "i": 227,
+       "f": 240
+      },
+      {
+       "t": "en",
+       "i": 240,
+       "f": 243
+      },
+      {
+       "t": "las",
+       "i": 243,
+       "f": 246
+      },
+      {
+       "t": "calles…",
+       "i": 246,
+       "f": 259
+      },
+      {
+       "t": "y",
+       "i": 259,
+       "f": 265
+      },
+      {
+       "t": "los",
+       "i": 265,
+       "f": 268
+      },
+      {
+       "t": "que",
+       "i": 268,
+       "f": 272
+      },
+      {
+       "t": "pasaban",
+       "i": 272,
+       "f": 283
+      },
+      {
+       "t": "las",
+       "i": 283,
+       "f": 286
+      },
+      {
+       "t": "llenaban.",
+       "i": 286,
+       "f": 296
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vespasiano",
+   "tipo": "escena",
+   "inicio": 310,
+   "duracion": 82,
+   "lineas": [
+    {
+     "id": "vespasiano-0",
+     "archivo": "r10-vespasiano/voz/vespasiano-0.wav",
+     "inicio": 313,
+     "duracion": 76,
+     "texto": "Y el emperador Vespasiano vio negocio: le puso un impuesto.",
+     "palabras": [
+      {
+       "t": "Y",
+       "i": 313,
+       "f": 316
+      },
+      {
+       "t": "el",
+       "i": 316,
+       "f": 318
+      },
+      {
+       "t": "emperador",
+       "i": 318,
+       "f": 327
+      },
+      {
+       "t": "Vespasiano",
+       "i": 327,
+       "f": 341
+      },
+      {
+       "t": "vio",
+       "i": 341,
+       "f": 345
+      },
+      {
+       "t": "negocio:",
+       "i": 345,
+       "f": 355
+      },
+      {
+       "t": "le",
+       "i": 355,
+       "f": 359
+      },
+      {
+       "t": "puso",
+       "i": 359,
+       "f": 365
+      },
+      {
+       "t": "un",
+       "i": 365,
+       "f": 368
+      },
+      {
+       "t": "impuesto.",
+       "i": 368,
+       "f": 377
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tito",
+   "tipo": "escena",
+   "inicio": 392,
+   "duracion": 171,
+   "lineas": [
+    {
+     "id": "tito-0",
+     "archivo": "r10-vespasiano/voz/tito-0.wav",
+     "inicio": 395,
+     "duracion": 165,
+     "texto": "Su hijo Tito se lo reprochó. Y él le puso una moneda bajo la nariz: «¿Huele?». «No». «Pues viene de la orina».",
+     "palabras": [
+      {
+       "t": "Su",
+       "i": 395,
+       "f": 400
+      },
+      {
+       "t": "hijo",
+       "i": 400,
+       "f": 406
+      },
+      {
+       "t": "Tito",
+       "i": 406,
+       "f": 413
+      },
+      {
+       "t": "se",
+       "i": 413,
+       "f": 417
+      },
+      {
+       "t": "lo",
+       "i": 417,
+       "f": 419
+      },
+      {
+       "t": "reprochó.",
+       "i": 419,
+       "f": 433
+      },
+      {
+       "t": "Y",
+       "i": 446,
+       "f": 447
+      },
+      {
+       "t": "él",
+       "i": 447,
+       "f": 450
+      },
+      {
+       "t": "le",
+       "i": 450,
+       "f": 452
+      },
+      {
+       "t": "puso",
+       "i": 452,
+       "f": 458
+      },
+      {
+       "t": "una",
+       "i": 458,
+       "f": 462
+      },
+      {
+       "t": "moneda",
+       "i": 462,
+       "f": 470
+      },
+      {
+       "t": "bajo",
+       "i": 470,
+       "f": 474
+      },
+      {
+       "t": "la",
+       "i": 474,
+       "f": 479
+      },
+      {
+       "t": "nariz:",
+       "i": 479,
+       "f": 488
+      },
+      {
+       "t": "«¿Huele?».",
+       "i": 490,
+       "f": 498
+      },
+      {
+       "t": "«No».",
+       "i": 509,
+       "f": 513
+      },
+      {
+       "t": "«Pues",
+       "i": 528,
+       "f": 529
+      },
+      {
+       "t": "viene",
+       "i": 529,
+       "f": 535
+      },
+      {
+       "t": "de",
+       "i": 535,
+       "f": 539
+      },
+      {
+       "t": "la",
+       "i": 539,
+       "f": 542
+      },
+      {
+       "t": "orina».",
+       "i": 542,
+       "f": 548
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "catulo",
+   "tipo": "escena",
+   "inicio": 563,
+   "duracion": 139,
+   "lineas": [
+    {
+     "id": "catulo-0",
+     "archivo": "r10-vespasiano/voz/catulo-0.wav",
+     "inicio": 566,
+     "duracion": 133,
+     "texto": "Y no solo para lavar ropa: el poeta Catulo se burlaba de uno que se limpiaba los dientes… con orina.",
+     "palabras": [
+      {
+       "t": "Y",
+       "i": 566,
+       "f": 569
+      },
+      {
+       "t": "no",
+       "i": 569,
+       "f": 572
+      },
+      {
+       "t": "solo",
+       "i": 572,
+       "f": 579
+      },
+      {
+       "t": "para",
+       "i": 579,
+       "f": 585
+      },
+      {
+       "t": "lavar",
+       "i": 585,
+       "f": 593
+      },
+      {
+       "t": "ropa:",
+       "i": 593,
+       "f": 600
+      },
+      {
+       "t": "el",
+       "i": 601,
+       "f": 603
+      },
+      {
+       "t": "poeta",
+       "i": 603,
+       "f": 610
+      },
+      {
+       "t": "Catulo",
+       "i": 610,
+       "f": 620
+      },
+      {
+       "t": "se",
+       "i": 620,
+       "f": 626
+      },
+      {
+       "t": "burlaba",
+       "i": 626,
+       "f": 635
+      },
+      {
+       "t": "de",
+       "i": 635,
+       "f": 639
+      },
+      {
+       "t": "uno",
+       "i": 639,
+       "f": 644
+      },
+      {
+       "t": "que",
+       "i": 644,
+       "f": 648
+      },
+      {
+       "t": "se",
+       "i": 648,
+       "f": 650
+      },
+      {
+       "t": "limpiaba",
+       "i": 650,
+       "f": 660
+      },
+      {
+       "t": "los",
+       "i": 660,
+       "f": 664
+      },
+      {
+       "t": "dientes…",
+       "i": 664,
+       "f": 673
+      },
+      {
+       "t": "con",
+       "i": 673,
+       "f": 679
+      },
+      {
+       "t": "orina.",
+       "i": 679,
+       "f": 687
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "final",
+   "tipo": "escena",
+   "inicio": 702,
+   "duracion": 156,
+   "lineas": [
+    {
+     "id": "final-0",
+     "archivo": "r10-vespasiano/voz/final-0.wav",
+     "inicio": 705,
+     "duracion": 150,
+     "texto": "Por eso, en Italia, a los urinarios públicos todavía los llaman «vespasianos». Y todo porque…",
+     "palabras": [
+      {
+       "t": "Por",
+       "i": 705,
+       "f": 709
+      },
+      {
+       "t": "eso,",
+       "i": 709,
+       "f": 716
+      },
+      {
+       "t": "en",
+       "i": 721,
+       "f": 724
+      },
+      {
+       "t": "Italia,",
+       "i": 724,
+       "f": 733
+      },
+      {
+       "t": "a",
+       "i": 744,
+       "f": 749
+      },
+      {
+       "t": "los",
+       "i": 749,
+       "f": 752
+      },
+      {
+       "t": "urinarios",
+       "i": 752,
+       "f": 763
+      },
+      {
+       "t": "públicos",
+       "i": 763,
+       "f": 776
+      },
+      {
+       "t": "todavía",
+       "i": 776,
+       "f": 783
+      },
+      {
+       "t": "los",
+       "i": 783,
+       "f": 789
+      },
+      {
+       "t": "llaman",
+       "i": 789,
+       "f": 796
+      },
+      {
+       "t": "«vespasianos».",
+       "i": 796,
+       "f": 820
+      },
+      {
+       "t": "Y",
+       "i": 820,
+       "f": 825
+      },
+      {
+       "t": "todo",
+       "i": 825,
+       "f": 829
+      },
+      {
+       "t": "porque…",
+       "i": 829,
+       "f": 846
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "total": 858
+}

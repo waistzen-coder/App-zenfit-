@@ -17,6 +17,8 @@ import g8 from "./r08-huelga/guion.json";
 import t8 from "./r08-huelga/timeline.json";
 import g9 from "./r09-excusas/guion.json";
 import t9 from "./r09-excusas/timeline.json";
+import g10 from "./r10-vespasiano/guion.json";
+import t10 from "./r10-vespasiano/timeline.json";
 
 /** Para añadir un reel: crea su carpeta con guion.json, ejecuta voz.py y añádelo aquí. */
 export const REELS: { guion: Guion; timeline: Timeline }[] = [
@@ -29,4 +31,5 @@ export const REELS: { guion: Guion; timeline: Timeline }[] = [
   { guion: g7 as Guion, timeline: t7 as Timeline },
   { guion: g8 as Guion, timeline: t8 as Timeline },
   { guion: g9 as Guion, timeline: t9 as Timeline },
+  { guion: g10 as Guion, timeline: t10 as Timeline },
 ];
