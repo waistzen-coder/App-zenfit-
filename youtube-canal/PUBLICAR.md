@@ -328,6 +328,150 @@ Fuentes: CIL IV 4957, 1842, 3948, 581, 576 y 1904.
 
 ---
 
+## Reel 8 · La primera huelga de la historia
+
+Archivo: `video/out/r08-huelga.mp4` · formato corto, final en bucle · se sube a mano (ficha en `video/out/r08-huelga-subir.txt`)
+
+**YouTube Shorts**
+
+- Título: `La primera huelga de la historia fue hace más de 3.000 años #shorts`
+- Descripción:
+
+```
+Hacia el 1157 a. C., en el año 29 de Ramsés III, los obreros que excavaban y decoraban las tumbas del Valle de los Reyes dejaron de recibir su paga (trigo y cebada). Así que cruzaron los puestos de control gritando «¡tenemos hambre!» y se sentaron detrás de un templo. Es la primera huelga documentada de la historia… y cobraron. Egipto por dentro · Parte 1.
+
+¿Tú te habrías plantado? 👇 Mándaselo a ese compañero que siempre se queja del sueldo.
+
+Fuentes:
+· Papiro de la huelga, Museo Egipcio de Turín (Cat. 1880)
+· Diario de la tumba del año 29 de Ramsés III (Deir el-Medina)
+
+#historia #egipto #antiguoegipto #faraones #curiosidades
+```
+
+**TikTok**
+
+```
+Hace más de 3.000 años unos obreros egipcios se plantaron al grito de «¡tenemos hambre!» ✊ La primera huelga de la historia 🏺 #historia #egipto #antiguoegipto #curiosidades #aprendeentiktok
+```
+
+**Instagram / Facebook**
+
+```
+La primera huelga documentada de la historia ✊
+Egipto, hacia 1157 a. C. Los obreros de las tumbas del faraón llevaban semanas sin cobrar.
+«Tenemos hambre y sed. No hay ropa, no hay aceite, no hay pescado. ¡Escribid al faraón!» 🐟
+
+Mándaselo a ese compañero que siempre se queja del sueldo 😅
+
+Egipto por dentro · Parte 1
+Fuente: Papiro de la huelga (Museo Egipcio de Turín, 1880).
+
+#historia #egipto #antiguoegipto #faraones #curiosidades
+```
+
+**Comentario fijado:** `Pedían trigo, ropa, aceite y pescado. Si hoy te plantaras, ¿qué pedirías tú? 👇`
+
+---
+
+## Reel 9 · Excusas para faltar al trabajo en Egipto
+
+Archivo: `video/out/r09-excusas.mp4` · formato corto, final en bucle · se sube a mano (ficha en `video/out/r09-excusas-subir.txt`)
+
+**YouTube Shorts**
+
+- Título: `Faltó al trabajo porque estaba haciendo cerveza (hace 3.000 años) #shorts`
+- Descripción:
+
+```
+Hacia el 1250 a. C., un escriba de Deir el-Medina apuntó en una piedra quién faltaba al trabajo en la tumba del faraón… y por qué. Las excusas: hacer cerveza, una picadura de escorpión, un ojo enfermo, embalsamar a un hermano, que su mujer o su hija «sangraban» (probablemente, la regla)… y la más repetida: «estaba malo». Egipto por dentro · Parte 2.
+
+¿Cuál es la peor excusa que has puesto tú? 👇 Mándaselo a quien siempre tiene una.
+
+Fuente:
+· Ostracon EA 5634, Museo Británico (año 40 de Ramsés II)
+
+#historia #egipto #antiguoegipto #cerveza #curiosidades
+```
+
+**TikTok**
+
+```
+Hace más de 3.000 años un obrero egipcio faltó al trabajo porque… estaba haciendo cerveza 🍺 Y quedó apuntado 📜 #historia #egipto #antiguoegipto #curiosidades #aprendeentiktok
+```
+
+**Instagram / Facebook**
+
+```
+Excusas para faltar al trabajo… hace más de 3.000 años 📜
+🍺 «Estaba haciendo cerveza»
+🦂 «Le picó un escorpión»
+👁️ «Tenía mal un ojo»
+⚱️ «Estaba embalsamando a su hermano»
+🤒 Y la de siempre: «estaba malo»
+
+Mándaselo a quien siempre tiene una excusa 😅
+
+Egipto por dentro · Parte 2
+Fuente: ostracon EA 5634, Museo Británico.
+
+#historia #egipto #antiguoegipto #cerveza #curiosidades
+```
+
+**Comentario fijado:** `¿Cuál es la mejor: la cerveza, el escorpión o la del hermano embalsamado? 👇`
+
+---
+
+## Reel 10 · El impuesto sobre la orina
+
+Archivo: `video/out/r10-vespasiano.mp4` · formato corto, final en bucle · se sube a mano (ficha en `video/out/r10-vespasiano-subir.txt`)
+
+**YouTube Shorts**
+
+- Título: `Un emperador romano puso un impuesto sobre la orina #shorts`
+- Descripción:
+
+```
+En Roma la orina valía dinero: las lavanderías la usaban para quitar la grasa de la ropa, y en las calles había vasijas para que la gente las llenara. El emperador Vespasiano le puso un impuesto. Cuando su hijo Tito se lo reprochó, le acercó una moneda a la nariz: «¿Huele?». «No». «Pues viene de la orina». Por eso en Italia a los urinarios públicos aún los llaman «vespasianos». Roma por dentro · Parte 8.
+
+¿Lo sabías? 👇 Mándaselo a quien se queja de todos los impuestos.
+
+Fuentes:
+· Suetonio, Vida de Vespasiano 23, 3
+· Dion Casio, Historia romana 65 (66), 14, 5
+· Marcial 6, 93
+· Macrobio, Saturnales 3, 16, 15
+· Catulo, poema 39
+
+#historia #roma #imperioromano #vespasiano #curiosidades
+```
+
+**TikTok**
+
+```
+Un emperador romano puso un impuesto… sobre la orina 🚽 Y cuando su hijo se quejó, le hizo oler una moneda 🪙 #historia #roma #imperioromano #curiosidades #aprendeentiktok
+```
+
+**Instagram / Facebook**
+
+```
+Un emperador romano puso un impuesto sobre la orina 🚽
+Las lavanderías la usaban para limpiar la ropa, así que valía dinero.
+Su hijo Tito se quejó y Vespasiano le puso una moneda en la nariz:
+«¿Huele?» «No.» «Pues viene de la orina» 🪙
+
+Mándaselo a quien se queja de todos los impuestos 😅
+
+Roma por dentro · Parte 8
+Fuentes: Suetonio, Vespasiano 23; Marcial 6, 93; Catulo 39.
+
+#historia #roma #imperioromano #vespasiano #curiosidades
+```
+
+**Comentario fijado:** `«Pecunia non olet»: el dinero no huele. ¿Qué impuesto de hoy te parece igual de absurdo? 👇`
+
+---
+
 ## Antes de pulsar "Publicar"
 
 - [ ] YouTube: "No, no es contenido creado para niños". En "Contenido alterado o sintético", **No**: son dibujos y la voz no imita a ninguna persona real.

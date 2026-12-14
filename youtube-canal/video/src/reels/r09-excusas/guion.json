@@ -1,0 +1,259 @@
+{
+  "id": "r09-excusas",
+  "titulo": "Faltó al trabajo porque estaba haciendo cerveza",
+  "serie": "Egipto por dentro · 2",
+  "bucle": true,
+  "voz": {
+    "motor": "chatterbox"
+  },
+  "fuentes": [
+    "Ostracon de caliza EA 5634 del Museo Británico (Deir el-Medina, año 40 de Ramsés II, hacia 1250 a. C.): registro de faltas de unos 40 obreros de la tumba real, con el motivo en tinta roja",
+    "Motivos que aparecen: hacer cerveza, picadura de escorpión, mal del ojo, embalsamar a su hermano, «su mujer/su hija sangraba» (se suele interpretar como la regla), fiestas propias y, sobre todo, enfermedad"
+  ],
+  "escenas": [
+    {
+      "id": "gancho",
+      "tipo": "gancho",
+      "fondo": "noche",
+      "titular": [
+        "FALTÓ AL",
+        "TRABAJO POR",
+        "HACER CERVEZA"
+      ],
+      "resaltar": [
+        "CERVEZA"
+      ],
+      "actor": {
+        "pose": "beber",
+        "expresion": "muy_feliz",
+        "equipo": [
+          "tunica_blanca",
+          "jarra"
+        ]
+      },
+      "lineas": [
+        {
+          "texto": "Un obrero faltó al trabajo porque… estaba haciendo cerveza. Hace más de tres mil años."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "🍺",
+          "en": "cerveza",
+          "x": 0.8,
+          "y": 0.45
+        },
+        {
+          "emoji": "😂",
+          "en": "faltó",
+          "x": 0.2,
+          "y": 0.45
+        }
+      ]
+    },
+    {
+      "id": "registro",
+      "tipo": "escena",
+      "fondo": "egipto",
+      "props": [
+        {
+          "tipo": "ostracon",
+          "x": 0.5,
+          "y": 0.47,
+          "escala": 2.4,
+          "en": {
+            "frame": 0
+          }
+        }
+      ],
+      "textos": [
+        {
+          "texto": "LISTA DE FALTAS",
+          "en": "escriba",
+          "x": 0.5,
+          "y": 0.19,
+          "estilo": "grande"
+        },
+        {
+          "texto": "año 40 de Ramsés II · Museo Británico",
+          "en": "apuntaba",
+          "x": 0.5,
+          "y": 0.26,
+          "estilo": "etiqueta"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Lo sabemos porque un escriba apuntaba en una piedra quién faltaba… y por qué."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "✍️",
+          "en": "faltaba",
+          "x": 0.82,
+          "y": 0.36
+        }
+      ]
+    },
+    {
+      "id": "lista",
+      "tipo": "lista",
+      "titulo": "Motivo de la falta",
+      "marca": "check",
+      "items": [
+        {
+          "icono": "escorpion",
+          "texto": "Le picó un escorpión",
+          "en": "escorpión"
+        },
+        {
+          "icono": "ojo",
+          "texto": "Mal del ojo",
+          "en": "ojo"
+        },
+        {
+          "icono": "momia",
+          "texto": "Embalsamar a su hermano",
+          "en": "embalsamando"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Y las excusas son buenísimas: le picó un escorpión, tenía mal un ojo, estaba embalsamando a su hermano…"
+        }
+      ]
+    },
+    {
+      "id": "regla",
+      "tipo": "escena",
+      "fondo": "egipto",
+      "actores": [
+        {
+          "id": "obrero2",
+          "x": 0.3,
+          "pose": "encoger",
+          "expresion": "preocupado",
+          "equipo": [
+            "tunica_blanca"
+          ]
+        }
+      ],
+      "textos": [
+        {
+          "texto": "«SU MUJER\nSANGRABA»",
+          "en": "sangraban",
+          "x": 0.5,
+          "y": 0.18,
+          "estilo": "grande"
+        },
+        {
+          "texto": "probablemente, la regla",
+          "en": "regla",
+          "x": 0.5,
+          "y": 0.285,
+          "estilo": "etiqueta"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "…o que su mujer o su hija «sangraban»: probablemente, tenían la regla. Y lo apuntaban tal cual."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "📝",
+          "en": "apuntaban",
+          "x": 0.76,
+          "y": 0.4
+        }
+      ]
+    },
+    {
+      "id": "malo",
+      "tipo": "escena",
+      "fondo": "egipto",
+      "actores": [
+        {
+          "id": "enfermo",
+          "x": 0.32,
+          "pose": "cansado",
+          "expresion": "cansado",
+          "equipo": [
+            "tunica_blanca"
+          ]
+        }
+      ],
+      "textos": [
+        {
+          "texto": "«ESTABA MALO»",
+          "en": "malo",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "sello",
+          "color": "rojo"
+        },
+        {
+          "texto": "la excusa que más se repite",
+          "en": "repite",
+          "x": 0.5,
+          "y": 0.285,
+          "estilo": "etiqueta"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Pero la excusa que más se repite es la de siempre: «estaba malo»."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "🤒",
+          "en": "malo",
+          "x": 0.76,
+          "y": 0.4
+        }
+      ]
+    },
+    {
+      "id": "final",
+      "tipo": "escena",
+      "fondo": "noche",
+      "actores": [
+        {
+          "id": "nico",
+          "x": 0.32,
+          "pose": "pensar",
+          "expresion": "pensativo",
+          "equipo": [
+            "tunica_blanca"
+          ]
+        }
+      ],
+      "textos": [
+        {
+          "texto": "NADA NUEVO…",
+          "en": {
+            "frame": 0
+          },
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "grande"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "O sea, que las excusas para no ir a trabajar ya existían. Como cuando"
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "🤷",
+          "en": "existían",
+          "x": 0.76,
+          "y": 0.4
+        }
+      ]
+    }
+  ]
+}

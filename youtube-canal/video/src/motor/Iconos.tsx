@@ -329,6 +329,56 @@ const iconos: Record<string, (f: number) => React.ReactNode> = {
       <path d="M -36 -34 Q -24 -46 -8 -48" fill="none" stroke="#FFF3D6" strokeWidth={7} opacity={0.8} />
     </g>
   ),
+  ostracon: () => (
+    <g {...T}>
+      <path d="M -70 -46 L -20 -66 L 52 -58 L 80 -14 L 66 50 L 10 66 L -58 52 L -80 4 Z" fill="#E9D3AE" />
+      {[-38, -16, 6, 28].map((y, k) => (
+        <path key={y} d={`M ${-56 + (k % 2) * 6} ${y} q 10 -6 18 0 t 18 0 m 10 0 l 14 0 m 8 -4 q 6 8 14 0 t 12 0`} fill="none" stroke={C.rojoOscuro} strokeWidth={4} />
+      ))}
+      <path d="M 52 -58 L 30 -40 L 40 -6" fill="none" strokeWidth={4} opacity={0.5} />
+    </g>
+  ),
+  escorpion: (f) => {
+    const cola = Math.sin(f * 0.35) * 6;
+    return (
+      <g {...T}>
+        <path d={`M 34 6 Q 74 0 74 -40 Q 72 -70 ${40 + cola} -74`} fill="none" stroke={C.madera} strokeWidth={14} />
+        <path d={`M ${40 + cola} -74 l -18 -2 l 12 16 Z`} fill={C.tinta} strokeWidth={4} />
+        {[-1, 1].map((s) => (
+          <g key={s}>
+            {[-18, 0, 18].map((x) => <path key={x} d={`M ${x} 10 l ${-8 + x / 4} ${s * 30} l -8 ${s * 6}`} fill="none" strokeWidth={5} />)}
+          </g>
+        ))}
+        <ellipse cx={0} cy={8} rx={44} ry={20} fill={C.maderaClara} />
+        <path d="M -40 0 Q -70 -16 -82 -34 M -40 16 Q -70 30 -84 44" fill="none" strokeWidth={7} />
+        <path d="M -82 -34 l -16 -10 l 6 -12 M -82 -34 l 2 -18 M -84 44 l -16 8 l 6 12 M -84 44 l 2 18" fill="none" strokeWidth={6} />
+        <circle cx={-34} cy={2} r={4} fill={C.tinta} strokeWidth={0} />
+      </g>
+    );
+  },
+  ojo: (f) => {
+    const parpado = Math.abs(Math.sin(f * 0.12)) > 0.97 ? 0.2 : 1;
+    return (
+      <g {...T}>
+        <path d="M -78 0 Q 0 -66 78 0 Q 0 66 -78 0 Z" fill="#FFFFFF" />
+        <ellipse cx={0} cy={0} rx={30} ry={30 * parpado} fill="#C8463A" />
+        <ellipse cx={0} cy={0} rx={13} ry={13 * parpado} fill={C.tinta} strokeWidth={0} />
+        <path d="M -60 -12 l 14 10 M -30 -28 l 8 14 M 30 -28 l -8 14 M 60 -12 l -14 10" fill="none" stroke={C.rojo} strokeWidth={4} />
+        <path d="M -78 0 Q 0 -66 78 0" fill="none" strokeWidth={9} />
+      </g>
+    );
+  },
+  momia: () => (
+    <g {...T}>
+      <path d="M -26 -88 Q 0 -104 26 -88 Q 40 -60 34 -30 Q 46 20 34 70 Q 0 90 -34 70 Q -46 20 -34 -30 Q -40 -60 -26 -88 Z" fill="#EFE3C8" />
+      {[-62, -40, -16, 8, 32, 54].map((y, k) => (
+        <path key={y} d={`M -38 ${y + (k % 2) * 6} L 38 ${y - 8 + (k % 2) * 4}`} fill="none" strokeWidth={4} opacity={0.6} />
+      ))}
+      <rect x={-20} y={-80} width={40} height={10} fill={C.tinta} strokeWidth={0} opacity={0.15} />
+      <circle cx={-10} cy={-72} r={5} fill={C.tinta} strokeWidth={0} />
+      <circle cx={12} cy={-72} r={5} fill={C.tinta} strokeWidth={0} />
+    </g>
+  ),
   antorcha_pared: (f) => (
     <g {...T}>
       <rect x={-8} y={-10} width={16} height={70} fill={C.madera} />

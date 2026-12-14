@@ -137,11 +137,12 @@ Son temas candidatos. Antes de escribir cada guion, se verifica con fuentes prim
 8. ¿Cuánto peso cargaba un legionario en marcha? ("las mulas de Mario")
 9. El médico de la legión: cómo curaban una herida
 10. Recopilación larga para YouTube: "Un año en la vida de un legionario"
+10b. Extra: el impuesto sobre la orina de Vespasiano · hecho: r10-vespasiano (formato corto), lo sube el usuario a mano el sáb 19-12 a las 20:00
 
 **Egipto por dentro**
 11. Los obreros de las pirámides cobraban en pan y cerveza
-12. La primera huelga de la historia (Deir el-Medina, Ramsés III)
-13. Bajas por enfermedad en Egipto: los registros de ausencias de los obreros
+12. La primera huelga de la historia (Deir el-Medina, Ramsés III) · hecho: r08-huelga (formato corto), lo sube el usuario a mano el mié 16-12 a las 20:00
+13. Bajas por enfermedad en Egipto: los registros de ausencias de los obreros · hecho: r09-excusas (formato corto), lo sube el usuario a mano el vie 18-12 a las 20:00
 14. ¿Cómo se maquillaban y por qué?
 15. Lo que costaba una momificación
 

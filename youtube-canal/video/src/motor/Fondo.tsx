@@ -133,6 +133,53 @@ export const Fondo: React.FC<{ tipo?: string; rayos?: string }> = ({ tipo = "pap
             </g>
           </g>
         )}
+        {tipo === "egipto" && (
+          <g strokeLinejoin="round" stroke={C.tinta} strokeWidth={5}>
+            <g opacity={0.5}>
+              {/* sol */}
+              <circle cx={860} cy={SUELO - 780} r={78} fill="#FFC53D" />
+              <circle cx={860} cy={SUELO - 780} r={108 + Math.sin(f * 0.1) * 6} fill="none" stroke="#FFC53D" strokeWidth={6} opacity={0.6} />
+              {/* acantilados de Tebas con el pico en forma de pirámide (el Qurn) */}
+              <path d={`M -10 ${SUELO - 330} L 110 ${SUELO - 420} L 250 ${SUELO - 450} L 330 ${SUELO - 560} L 420 ${SUELO - 740} L 520 ${SUELO - 560} L 640 ${SUELO - 470} L 800 ${SUELO - 430} L 940 ${SUELO - 380} L 1090 ${SUELO - 350} L 1090 ${SUELO} L -10 ${SUELO} Z`} fill="#D9A66B" />
+              <path d={`M 420 ${SUELO - 740} L 470 ${SUELO - 560} L 440 ${SUELO - 470}`} fill="none" strokeWidth={4} />
+              {[[-10, 330, 1090, 300], [-10, 250, 1090, 230]].map(([x1, y1, x2, y2], k) => (
+                <path key={k} d={`M ${x1} ${SUELO - y1} Q 540 ${SUELO - y1 - 40} ${x2} ${SUELO - y2}`} fill="none" strokeWidth={3} opacity={0.7} />
+              ))}
+              {/* casas de adobe del poblado */}
+              {([[-20, 200, 170], [170, 170, 210], [330, 220, 150]] as const).map(([x, w, h], k) => (
+                <g key={k}>
+                  <rect x={x} y={SUELO - h} width={w} height={h} fill="#E6C08A" />
+                  <rect x={x + w * 0.38} y={SUELO - 92} width={w * 0.24} height={92} fill="#6B4A2E" />
+                  <rect x={x + 24} y={SUELO - h + 30} width={26} height={22} fill="#6B4A2E" />
+                  <path d={`M ${x + w - 40} ${SUELO - h} l 0 -26 l 30 0 l 0 26`} fill="#E6C08A" />
+                </g>
+              ))}
+              {/* pilono de un templo */}
+              <path d={`M 640 ${SUELO} L 660 ${SUELO - 360} L 790 ${SUELO - 360} L 800 ${SUELO} Z`} fill="#EFD9AE" />
+              <path d={`M 880 ${SUELO} L 890 ${SUELO - 360} L 1020 ${SUELO - 360} L 1040 ${SUELO} Z`} fill="#EFD9AE" />
+              <rect x={800} y={SUELO - 250} width={80} height={250} fill="#EFD9AE" />
+              <rect x={818} y={SUELO - 190} width={44} height={190} fill="#6B4A2E" />
+              <rect x={650} y={SUELO - 384} width={150} height={26} fill="#EFD9AE" />
+              <rect x={880} y={SUELO - 384} width={150} height={26} fill="#EFD9AE" />
+              {[700, 740, 930, 970].map((x) => <path key={x} d={`M ${x} ${SUELO - 300} l 0 60 M ${x - 12} ${SUELO - 280} l 24 0`} fill="none" strokeWidth={4} />)}
+            </g>
+            {/* palmeras */}
+            <g opacity={0.55}>
+              {([[560, 330, -6], [1010, 300, 5]] as const).map(([x, h, inc], k) => (
+                <g key={k}>
+                  <path d={`M ${x} ${SUELO} Q ${x + inc * 3} ${SUELO - h / 2} ${x + inc * 5} ${SUELO - h}`} fill="none" stroke={C.madera} strokeWidth={18} />
+                  {[-150, -110, -70, -30, 10].map((a, j) => {
+                    const ang = ((a + Math.sin(f * 0.06 + j + k) * 4) * Math.PI) / 180;
+                    const cx = x + inc * 5;
+                    const cy = SUELO - h;
+                    return <path key={j} d={`M ${cx} ${cy} Q ${cx + Math.cos(ang) * 70} ${cy + Math.sin(ang) * 70 - 30} ${cx + Math.cos(ang) * 130} ${cy + Math.sin(ang) * 130 + 30}`}
+                      fill="none" stroke={C.verde} strokeWidth={16} strokeLinecap="round" />;
+                  })}
+                </g>
+              ))}
+            </g>
+          </g>
+        )}
         {tipo === "insulas" && (
           <g strokeLinejoin="round" stroke={C.tinta} strokeWidth={5}>
             {/* bloques de pisos (ínsulas): tiendas abajo, ventanas pequeñas arriba */}

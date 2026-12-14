@@ -1,0 +1,393 @@
+{
+  "id": "r10-vespasiano",
+  "titulo": "Un emperador romano puso un impuesto sobre la orina",
+  "serie": "Roma por dentro · 8",
+  "bucle": true,
+  "voz": {
+    "motor": "chatterbox"
+  },
+  "fuentes": [
+    "Suetonio, Vespasiano 23, 3: Tito le reprocha el impuesto sobre la orina; Vespasiano le acerca a la nariz el dinero del primer pago y le pregunta si huele; Tito dice que no; «y sin embargo, viene de la orina» (atqui e lotio est). También Dion Casio 65 (66), 14, 5",
+    "Marcial 6, 93: la vasija vieja de un batanero (lavandero) como ejemplo de mal olor; los bataneros usaban orina para limpiar la ropa",
+    "Macrobio, Saturnales 3, 16, 15: no hay ánfora en el callejón que no llenen",
+    "Catulo, poema 39: se burla de Egnacio, que se limpia los dientes con orina",
+    "En italiano, «vespasiano» es un urinario público"
+  ],
+  "escenas": [
+    {
+      "id": "gancho",
+      "tipo": "gancho",
+      "fondo": "fuerte",
+      "titular": [
+        "UN IMPUESTO",
+        "SOBRE",
+        "LA ORINA"
+      ],
+      "resaltar": [
+        "ORINA"
+      ],
+      "actor": {
+        "pose": "bolsa",
+        "expresion": "muy_feliz",
+        "equipo": [
+          "tunica_blanca",
+          "capa",
+          "bolsa"
+        ]
+      },
+      "lineas": [
+        {
+          "texto": "Un emperador romano puso un impuesto… sobre la orina."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "💰",
+          "en": "impuesto",
+          "x": 0.2,
+          "y": 0.45
+        },
+        {
+          "emoji": "🤢",
+          "en": "orina",
+          "x": 0.8,
+          "y": 0.45
+        }
+      ]
+    },
+    {
+      "id": "lavanderia",
+      "tipo": "escena",
+      "fondo": "pompeya",
+      "actores": [
+        {
+          "id": "lavandero",
+          "x": 0.3,
+          "pose": "moler",
+          "expresion": "concentrado",
+          "equipo": [
+            "tunica_marron"
+          ]
+        }
+      ],
+      "props": [
+        {
+          "tipo": "anfora",
+          "x": 0.74,
+          "y": 0.5,
+          "escala": 1.8,
+          "en": "valía"
+        }
+      ],
+      "textos": [
+        {
+          "texto": "LAVANDERÍA ROMANA",
+          "en": "lavanderías",
+          "x": 0.5,
+          "y": 0.19,
+          "estilo": "grande"
+        },
+        {
+          "texto": "el amoníaco de la orina quita la grasa",
+          "en": "grasa",
+          "x": 0.5,
+          "y": 0.26,
+          "estilo": "etiqueta"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "¿Por qué? Porque la orina valía dinero: en las lavanderías la usaban para quitarle la grasa a la ropa."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "👕",
+          "en": "ropa",
+          "x": 0.16,
+          "y": 0.32
+        }
+      ]
+    },
+    {
+      "id": "vasijas",
+      "tipo": "escena",
+      "fondo": "pompeya",
+      "actores": [
+        {
+          "id": "vecino",
+          "x": 0.3,
+          "pose": "encoger",
+          "expresion": "orgulloso",
+          "equipo": [
+            "tunica_azul"
+          ]
+        }
+      ],
+      "props": [
+        {
+          "tipo": "anfora",
+          "x": 0.72,
+          "y": 0.5,
+          "escala": 2.0,
+          "en": "vasijas"
+        }
+      ],
+      "textos": [
+        {
+          "texto": "¡A RELLENAR!",
+          "en": "llenaban",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "sello",
+          "color": "rojo"
+        },
+        {
+          "texto": "Macrobio, Saturnales 3, 16",
+          "en": "calles",
+          "x": 0.5,
+          "y": 0.28,
+          "estilo": "etiqueta"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Ponían vasijas en las calles… y los que pasaban las llenaban."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "💦",
+          "en": "llenaban",
+          "x": 0.72,
+          "y": 0.34
+        }
+      ]
+    },
+    {
+      "id": "vespasiano",
+      "tipo": "escena",
+      "fondo": "papel",
+      "actores": [
+        {
+          "id": "vespasiano",
+          "x": 0.32,
+          "pose": "bolsa",
+          "expresion": "muy_feliz",
+          "equipo": [
+            "tunica_blanca",
+            "capa",
+            "bolsa"
+          ]
+        }
+      ],
+      "textos": [
+        {
+          "texto": "VESPASIANO",
+          "en": "Vespasiano",
+          "x": 0.5,
+          "y": 0.19,
+          "estilo": "grande"
+        },
+        {
+          "texto": "emperador del 69 al 79",
+          "en": "negocio",
+          "x": 0.5,
+          "y": 0.26,
+          "estilo": "etiqueta"
+        },
+        {
+          "texto": "¡IMPUESTO!",
+          "en": "impuesto",
+          "x": 0.5,
+          "y": 0.33,
+          "estilo": "sello",
+          "color": "rojo"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Y el emperador Vespasiano vio negocio: le puso un impuesto."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "🤑",
+          "en": "negocio",
+          "x": 0.78,
+          "y": 0.44
+        }
+      ]
+    },
+    {
+      "id": "tito",
+      "tipo": "escena",
+      "fondo": "papel",
+      "actores": [
+        {
+          "id": "vespasiano",
+          "x": 0.28,
+          "pose": "senalar",
+          "expresion": "muy_feliz",
+          "equipo": [
+            "tunica_blanca",
+            "capa"
+          ]
+        },
+        {
+          "id": "tito",
+          "x": 0.74,
+          "mirar": "izq",
+          "pose": "brazos_cruzados",
+          "expresion": "enfadado",
+          "equipo": [
+            "tunica_blanca"
+          ],
+          "cambios": [
+            {
+              "en": "viene",
+              "pose": "sorpresa",
+              "expresion": "sorpresa"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "tipo": "moneda",
+          "x": 0.52,
+          "y": 0.42,
+          "escala": 1.2,
+          "en": "moneda",
+          "anim": "flotar"
+        }
+      ],
+      "textos": [
+        {
+          "texto": "«¿HUELE?»",
+          "en": "Huele",
+          "x": 0.5,
+          "y": 0.19,
+          "estilo": "grande"
+        },
+        {
+          "texto": "«PUES VIENE\nDE LA ORINA»",
+          "en": "viene",
+          "x": 0.5,
+          "y": 0.29,
+          "estilo": "sello",
+          "color": "rojo"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Su hijo Tito se lo reprochó. Y él le puso una moneda bajo la nariz: «¿Huele?». «No». «Pues viene de la orina»."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "👃",
+          "en": "nariz",
+          "x": 0.86,
+          "y": 0.32
+        }
+      ]
+    },
+    {
+      "id": "catulo",
+      "tipo": "escena",
+      "fondo": "pompeya",
+      "actores": [
+        {
+          "id": "egnacio",
+          "x": 0.3,
+          "pose": "quieto",
+          "expresion": "muy_feliz",
+          "equipo": [
+            "tunica_azul"
+          ]
+        }
+      ],
+      "textos": [
+        {
+          "texto": "¿Y LOS DIENTES?",
+          "en": "dientes",
+          "x": 0.5,
+          "y": 0.19,
+          "estilo": "grande"
+        },
+        {
+          "texto": "Catulo, poema 39",
+          "en": "Catulo",
+          "x": 0.5,
+          "y": 0.26,
+          "estilo": "etiqueta"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Y no solo para lavar ropa: el poeta Catulo se burlaba de uno que se limpiaba los dientes… con orina."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "🦷",
+          "en": "dientes",
+          "x": 0.74,
+          "y": 0.4
+        },
+        {
+          "emoji": "🤮",
+          "en": "orina",
+          "x": 0.74,
+          "y": 0.4
+        }
+      ]
+    },
+    {
+      "id": "final",
+      "tipo": "escena",
+      "fondo": "noche",
+      "actores": [
+        {
+          "id": "nico",
+          "x": 0.32,
+          "pose": "pensar",
+          "expresion": "pensativo",
+          "equipo": [
+            "tunica"
+          ]
+        }
+      ],
+      "textos": [
+        {
+          "texto": "«VESPASIANO»",
+          "en": "llaman",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "grande"
+        },
+        {
+          "texto": "urinario público, en italiano",
+          "en": "urinarios",
+          "x": 0.5,
+          "y": 0.27,
+          "estilo": "etiqueta"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Por eso, en Italia, a los urinarios públicos todavía los llaman «vespasianos». Y todo porque…"
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "🚻",
+          "en": "vespasianos",
+          "x": 0.76,
+          "y": 0.4
+        }
+      ]
+    }
+  ]
+}
