@@ -1,0 +1,726 @@
+{
+ "fps": 30,
+ "reel": "r05-banos",
+ "escenas": [
+  {
+   "id": "gancho",
+   "tipo": "gancho",
+   "inicio": 0,
+   "duracion": 84,
+   "lineas": [
+    {
+     "id": "gancho-0",
+     "archivo": "r05-banos/voz/gancho-0.wav",
+     "inicio": 3,
+     "duracion": 78,
+     "texto": "Vivir encima de unos baños romanos era una pesadilla.",
+     "palabras": [
+      {
+       "t": "Vivir",
+       "i": 3,
+       "f": 12
+      },
+      {
+       "t": "encima",
+       "i": 12,
+       "f": 21
+      },
+      {
+       "t": "de",
+       "i": 21,
+       "f": 25
+      },
+      {
+       "t": "unos",
+       "i": 25,
+       "f": 28
+      },
+      {
+       "t": "baños",
+       "i": 28,
+       "f": 36
+      },
+      {
+       "t": "romanos",
+       "i": 36,
+       "f": 48
+      },
+      {
+       "t": "era",
+       "i": 48,
+       "f": 52
+      },
+      {
+       "t": "una",
+       "i": 52,
+       "f": 55
+      },
+      {
+       "t": "pesadilla.",
+       "i": 55,
+       "f": 69
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "seneca",
+   "tipo": "escena",
+   "inicio": 84,
+   "duracion": 140,
+   "lineas": [
+    {
+     "id": "seneca-0",
+     "archivo": "r05-banos/voz/seneca-0.wav",
+     "inicio": 87,
+     "duracion": 134,
+     "texto": "Lo sabemos porque el filósofo Séneca vivía justo encima de unos… y se quejó en una carta a un amigo.",
+     "palabras": [
+      {
+       "t": "Lo",
+       "i": 87,
+       "f": 90
+      },
+      {
+       "t": "sabemos",
+       "i": 90,
+       "f": 99
+      },
+      {
+       "t": "porque",
+       "i": 99,
+       "f": 107
+      },
+      {
+       "t": "el",
+       "i": 107,
+       "f": 111
+      },
+      {
+       "t": "filósofo",
+       "i": 111,
+       "f": 123
+      },
+      {
+       "t": "Séneca",
+       "i": 123,
+       "f": 133
+      },
+      {
+       "t": "vivía",
+       "i": 133,
+       "f": 142
+      },
+      {
+       "t": "justo",
+       "i": 142,
+       "f": 148
+      },
+      {
+       "t": "encima",
+       "i": 148,
+       "f": 159
+      },
+      {
+       "t": "de",
+       "i": 159,
+       "f": 163
+      },
+      {
+       "t": "unos…",
+       "i": 163,
+       "f": 169
+      },
+      {
+       "t": "y",
+       "i": 169,
+       "f": 181
+      },
+      {
+       "t": "se",
+       "i": 181,
+       "f": 184
+      },
+      {
+       "t": "quejó",
+       "i": 184,
+       "f": 192
+      },
+      {
+       "t": "en",
+       "i": 192,
+       "f": 194
+      },
+      {
+       "t": "una",
+       "i": 194,
+       "f": 198
+      },
+      {
+       "t": "carta",
+       "i": 198,
+       "f": 204
+      },
+      {
+       "t": "a",
+       "i": 204,
+       "f": 208
+      },
+      {
+       "t": "un",
+       "i": 208,
+       "f": 209
+      },
+      {
+       "t": "amigo.",
+       "i": 209,
+       "f": 215
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pesas",
+   "tipo": "escena",
+   "inicio": 224,
+   "duracion": 173,
+   "lineas": [
+    {
+     "id": "pesas-0",
+     "archivo": "r05-banos/voz/pesas-0.wav",
+     "inicio": 227,
+     "duracion": 167,
+     "texto": "Oía a los que levantaban pesas, resoplando y gimiendo… y al masajista, dando palmadas en la espalda.",
+     "palabras": [
+      {
+       "t": "Oía",
+       "i": 227,
+       "f": 237
+      },
+      {
+       "t": "a",
+       "i": 237,
+       "f": 241
+      },
+      {
+       "t": "los",
+       "i": 241,
+       "f": 244
+      },
+      {
+       "t": "que",
+       "i": 244,
+       "f": 246
+      },
+      {
+       "t": "levantaban",
+       "i": 246,
+       "f": 258
+      },
+      {
+       "t": "pesas,",
+       "i": 258,
+       "f": 271
+      },
+      {
+       "t": "resoplando",
+       "i": 275,
+       "f": 288
+      },
+      {
+       "t": "y",
+       "i": 288,
+       "f": 293
+      },
+      {
+       "t": "gimiendo…",
+       "i": 293,
+       "f": 306
+      },
+      {
+       "t": "y",
+       "i": 315,
+       "f": 318
+      },
+      {
+       "t": "al",
+       "i": 318,
+       "f": 320
+      },
+      {
+       "t": "masajista,",
+       "i": 320,
+       "f": 339
+      },
+      {
+       "t": "dando",
+       "i": 339,
+       "f": 351
+      },
+      {
+       "t": "palmadas",
+       "i": 351,
+       "f": 361
+      },
+      {
+       "t": "en",
+       "i": 361,
+       "f": 368
+      },
+      {
+       "t": "la",
+       "i": 368,
+       "f": 369
+      },
+      {
+       "t": "espalda.",
+       "i": 369,
+       "f": 383
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pelota",
+   "tipo": "escena",
+   "inicio": 397,
+   "duracion": 120,
+   "lineas": [
+    {
+     "id": "pelota-0",
+     "archivo": "r05-banos/voz/pelota-0.wav",
+     "inicio": 400,
+     "duracion": 114,
+     "texto": "Y si aparecía el de la pelota, contando los tantos en voz alta… se acabó.",
+     "palabras": [
+      {
+       "t": "Y",
+       "i": 400,
+       "f": 403
+      },
+      {
+       "t": "si",
+       "i": 403,
+       "f": 405
+      },
+      {
+       "t": "aparecía",
+       "i": 405,
+       "f": 418
+      },
+      {
+       "t": "el",
+       "i": 418,
+       "f": 421
+      },
+      {
+       "t": "de",
+       "i": 421,
+       "f": 423
+      },
+      {
+       "t": "la",
+       "i": 423,
+       "f": 426
+      },
+      {
+       "t": "pelota,",
+       "i": 426,
+       "f": 436
+      },
+      {
+       "t": "contando",
+       "i": 436,
+       "f": 454
+      },
+      {
+       "t": "los",
+       "i": 454,
+       "f": 458
+      },
+      {
+       "t": "tantos",
+       "i": 458,
+       "f": 470
+      },
+      {
+       "t": "en",
+       "i": 470,
+       "f": 472
+      },
+      {
+       "t": "voz",
+       "i": 472,
+       "f": 476
+      },
+      {
+       "t": "alta…",
+       "i": 476,
+       "f": 484
+      },
+      {
+       "t": "se",
+       "i": 484,
+       "f": 492
+      },
+      {
+       "t": "acabó.",
+       "i": 492,
+       "f": 502
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "depilador",
+   "tipo": "escena",
+   "inicio": 517,
+   "duracion": 167,
+   "lineas": [
+    {
+     "id": "depilador-0",
+     "archivo": "r05-banos/voz/depilador-0.wav",
+     "inicio": 520,
+     "duracion": 161,
+     "texto": "Pero lo peor era el depilador: gritaba sin parar para buscar clientes… y solo se callaba cuando hacía gritar a otro.",
+     "palabras": [
+      {
+       "t": "Pero",
+       "i": 520,
+       "f": 525
+      },
+      {
+       "t": "lo",
+       "i": 525,
+       "f": 530
+      },
+      {
+       "t": "peor",
+       "i": 530,
+       "f": 540
+      },
+      {
+       "t": "era",
+       "i": 540,
+       "f": 544
+      },
+      {
+       "t": "el",
+       "i": 544,
+       "f": 547
+      },
+      {
+       "t": "depilador:",
+       "i": 547,
+       "f": 560
+      },
+      {
+       "t": "gritaba",
+       "i": 566,
+       "f": 577
+      },
+      {
+       "t": "sin",
+       "i": 577,
+       "f": 581
+      },
+      {
+       "t": "parar",
+       "i": 581,
+       "f": 587
+      },
+      {
+       "t": "para",
+       "i": 587,
+       "f": 594
+      },
+      {
+       "t": "buscar",
+       "i": 594,
+       "f": 600
+      },
+      {
+       "t": "clientes…",
+       "i": 600,
+       "f": 617
+      },
+      {
+       "t": "y",
+       "i": 620,
+       "f": 624
+      },
+      {
+       "t": "solo",
+       "i": 624,
+       "f": 629
+      },
+      {
+       "t": "se",
+       "i": 629,
+       "f": 634
+      },
+      {
+       "t": "callaba",
+       "i": 634,
+       "f": 643
+      },
+      {
+       "t": "cuando",
+       "i": 643,
+       "f": 648
+      },
+      {
+       "t": "hacía",
+       "i": 648,
+       "f": 655
+      },
+      {
+       "t": "gritar",
+       "i": 655,
+       "f": 662
+      },
+      {
+       "t": "a",
+       "i": 662,
+       "f": 665
+      },
+      {
+       "t": "otro.",
+       "i": 665,
+       "f": 670
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ademas",
+   "tipo": "escena",
+   "inicio": 684,
+   "duracion": 165,
+   "lineas": [
+    {
+     "id": "ademas-0",
+     "archivo": "r05-banos/voz/ademas-0.wav",
+     "inicio": 687,
+     "duracion": 159,
+     "texto": "Y además, el que cantaba en el baño, los que se tiraban de golpe a la piscina… y los que vendían salchichas y pasteles a gritos.",
+     "palabras": [
+      {
+       "t": "Y",
+       "i": 687,
+       "f": 690
+      },
+      {
+       "t": "además,",
+       "i": 690,
+       "f": 697
+      },
+      {
+       "t": "el",
+       "i": 706,
+       "f": 710
+      },
+      {
+       "t": "que",
+       "i": 710,
+       "f": 712
+      },
+      {
+       "t": "cantaba",
+       "i": 712,
+       "f": 721
+      },
+      {
+       "t": "en",
+       "i": 721,
+       "f": 724
+      },
+      {
+       "t": "el",
+       "i": 724,
+       "f": 726
+      },
+      {
+       "t": "baño,",
+       "i": 726,
+       "f": 734
+      },
+      {
+       "t": "los",
+       "i": 734,
+       "f": 740
+      },
+      {
+       "t": "que",
+       "i": 740,
+       "f": 744
+      },
+      {
+       "t": "se",
+       "i": 744,
+       "f": 747
+      },
+      {
+       "t": "tiraban",
+       "i": 747,
+       "f": 755
+      },
+      {
+       "t": "de",
+       "i": 755,
+       "f": 758
+      },
+      {
+       "t": "golpe",
+       "i": 758,
+       "f": 762
+      },
+      {
+       "t": "a",
+       "i": 762,
+       "f": 766
+      },
+      {
+       "t": "la",
+       "i": 766,
+       "f": 767
+      },
+      {
+       "t": "piscina…",
+       "i": 767,
+       "f": 780
+      },
+      {
+       "t": "y",
+       "i": 780,
+       "f": 788
+      },
+      {
+       "t": "los",
+       "i": 788,
+       "f": 790
+      },
+      {
+       "t": "que",
+       "i": 790,
+       "f": 793
+      },
+      {
+       "t": "vendían",
+       "i": 793,
+       "f": 802
+      },
+      {
+       "t": "salchichas",
+       "i": 802,
+       "f": 816
+      },
+      {
+       "t": "y",
+       "i": 816,
+       "f": 818
+      },
+      {
+       "t": "pasteles",
+       "i": 818,
+       "f": 827
+      },
+      {
+       "t": "a",
+       "i": 827,
+       "f": 831
+      },
+      {
+       "t": "gritos.",
+       "i": 831,
+       "f": 838
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "final",
+   "tipo": "escena",
+   "inicio": 849,
+   "duracion": 102,
+   "lineas": [
+    {
+     "id": "final-0",
+     "archivo": "r05-banos/voz/final-0.wav",
+     "inicio": 852,
+     "duracion": 96,
+     "texto": "Al final, el propio Séneca lo admitió: «me voy de aquí». Porque…",
+     "palabras": [
+      {
+       "t": "Al",
+       "i": 852,
+       "f": 856
+      },
+      {
+       "t": "final,",
+       "i": 856,
+       "f": 864
+      },
+      {
+       "t": "el",
+       "i": 872,
+       "f": 874
+      },
+      {
+       "t": "propio",
+       "i": 874,
+       "f": 880
+      },
+      {
+       "t": "Séneca",
+       "i": 880,
+       "f": 889
+      },
+      {
+       "t": "lo",
+       "i": 889,
+       "f": 895
+      },
+      {
+       "t": "admitió:",
+       "i": 895,
+       "f": 906
+      },
+      {
+       "t": "«me",
+       "i": 914,
+       "f": 917
+      },
+      {
+       "t": "voy",
+       "i": 917,
+       "f": 921
+      },
+      {
+       "t": "de",
+       "i": 921,
+       "f": 924
+      },
+      {
+       "t": "aquí».",
+       "i": 924,
+       "f": 929
+      },
+      {
+       "t": "Porque…",
+       "i": 933,
+       "f": 946
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "total": 951
+}

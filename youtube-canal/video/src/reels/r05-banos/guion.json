@@ -1,0 +1,425 @@
+{
+  "id": "r05-banos",
+  "titulo": "Vivir encima de unos baños romanos era una pesadilla",
+  "serie": "Roma por dentro · 5",
+  "bucle": true,
+  "voz": {
+    "motor": "chatterbox"
+  },
+  "fuentes": [
+    "Séneca, Cartas a Lucilio 56, 1-2: vive justo encima de unos baños; resoplidos de los que levantan pesas, palmadas del masajista (suenan distinto si la mano va plana o hueca), el jugador de pelota que cuenta los tantos («se acabó»), el que canta en el baño, los que saltan a la piscina salpicando, el depilador que grita para hacerse notar y solo calla cuando hace gritar a otro, y los vendedores de pasteles y salchichas con su cantinela",
+    "Séneca, Cartas a Lucilio 56, 15: «me iré de este lugar» (itaque ego ex hoc loco migrabo)"
+  ],
+  "escenas": [
+    {
+      "id": "gancho",
+      "tipo": "gancho",
+      "fondo": "noche",
+      "titular": [
+        "VIVIR ENCIMA",
+        "DE UNOS BAÑOS",
+        "ROMANOS"
+      ],
+      "resaltar": [
+        "BAÑOS"
+      ],
+      "actor": {
+        "pose": "escribir",
+        "expresion": "cansado",
+        "equipo": [
+          "tunica_blanca",
+          "barba_gris",
+          "tablilla"
+        ],
+        "cambios": [
+          {
+            "en": "pesadilla",
+            "pose": "encoger",
+            "expresion": "enfadado"
+          }
+        ]
+      },
+      "lineas": [
+        {
+          "texto": "Vivir encima de unos baños romanos era una pesadilla."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "🛁",
+          "en": "baños",
+          "x": 0.2,
+          "y": 0.45
+        },
+        {
+          "emoji": "😩",
+          "en": "pesadilla",
+          "x": 0.8,
+          "y": 0.45
+        }
+      ]
+    },
+    {
+      "id": "seneca",
+      "tipo": "escena",
+      "fondo": "papel",
+      "actores": [
+        {
+          "id": "seneca",
+          "x": 0.5,
+          "pose": "escribir",
+          "expresion": "cansado",
+          "equipo": [
+            "tunica_blanca",
+            "barba_gris",
+            "tablilla"
+          ]
+        }
+      ],
+      "textos": [
+        {
+          "texto": "SÉNECA",
+          "en": "Séneca",
+          "x": 0.5,
+          "y": 0.19,
+          "estilo": "grande"
+        },
+        {
+          "texto": "filósofo · Cartas a Lucilio, 56",
+          "en": "Séneca",
+          "retraso": 8,
+          "x": 0.5,
+          "y": 0.27,
+          "estilo": "etiqueta"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Lo sabemos porque el filósofo Séneca vivía justo encima de unos… y se quejó en una carta a un amigo."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "📜",
+          "en": "carta",
+          "x": 0.8,
+          "y": 0.4
+        }
+      ]
+    },
+    {
+      "id": "pesas",
+      "tipo": "escena",
+      "fondo": "termas",
+      "actores": [
+        {
+          "id": "forzudo",
+          "x": 0.26,
+          "pose": "musculos",
+          "expresion": "concentrado",
+          "equipo": [
+            "tunica_marron"
+          ]
+        },
+        {
+          "id": "masajista",
+          "x": 0.74,
+          "mirar": "izq",
+          "pose": "saludar",
+          "expresion": "feliz",
+          "equipo": [
+            "tunica_azul"
+          ],
+          "entra": "masajista"
+        }
+      ],
+      "textos": [
+        {
+          "texto": "¡UFFF!",
+          "en": "resoplando",
+          "x": 0.28,
+          "y": 0.17,
+          "estilo": "sello",
+          "color": "tinta"
+        },
+        {
+          "texto": "¡PLAF!",
+          "en": "palmadas",
+          "x": 0.72,
+          "y": 0.3,
+          "estilo": "sello",
+          "color": "rojo"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Oía a los que levantaban pesas, resoplando y gimiendo… y al masajista, dando palmadas en la espalda."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "😤",
+          "en": "gimiendo",
+          "x": 0.5,
+          "y": 0.38
+        },
+        {
+          "emoji": "👋",
+          "en": "espalda",
+          "x": 0.5,
+          "y": 0.42
+        }
+      ],
+      "props": [
+        {
+          "tipo": "pesa",
+          "x": 0.26,
+          "y": 0.31,
+          "escala": 1.3,
+          "en": "pesas",
+          "anim": "flotar"
+        }
+      ]
+    },
+    {
+      "id": "pelota",
+      "tipo": "escena",
+      "fondo": "termas",
+      "actores": [
+        {
+          "id": "jugador",
+          "x": 0.32,
+          "pose": "celebrar",
+          "expresion": "muy_feliz",
+          "equipo": [
+            "tunica"
+          ]
+        }
+      ],
+      "props": [
+        {
+          "tipo": "pelota",
+          "x": 0.72,
+          "y": 0.42,
+          "escala": 1.6,
+          "en": "pelota",
+          "anim": "flotar"
+        }
+      ],
+      "textos": [
+        {
+          "texto": "¡UNO, DOS, TRES…!",
+          "en": "contando",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "grande"
+        },
+        {
+          "texto": "SE ACABÓ",
+          "en": "acabó",
+          "x": 0.5,
+          "y": 0.29,
+          "estilo": "sello",
+          "color": "rojo"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Y si aparecía el de la pelota, contando los tantos en voz alta… se acabó."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "😩",
+          "en": "acabó",
+          "x": 0.82,
+          "y": 0.6
+        }
+      ]
+    },
+    {
+      "id": "depilador",
+      "tipo": "escena",
+      "fondo": "termas",
+      "actores": [
+        {
+          "id": "depilador",
+          "x": 0.28,
+          "pose": "senalar",
+          "expresion": "muy_feliz",
+          "equipo": [
+            "tunica_azul"
+          ]
+        },
+        {
+          "id": "cliente",
+          "x": 0.72,
+          "mirar": "izq",
+          "pose": "quieto",
+          "expresion": "serio",
+          "equipo": [
+            "tunica"
+          ],
+          "cambios": [
+            {
+              "en": "gritar",
+              "pose": "sorpresa",
+              "expresion": "asustado"
+            }
+          ]
+        }
+      ],
+      "textos": [
+        {
+          "texto": "DEPILADOR",
+          "en": "depilador",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "sello",
+          "color": "rojo"
+        },
+        {
+          "texto": "¡AAAY!",
+          "en": "gritar",
+          "x": 0.72,
+          "y": 0.29,
+          "estilo": "grande"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Pero lo peor era el depilador: gritaba sin parar para buscar clientes… y solo se callaba cuando hacía gritar a otro."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "📢",
+          "en": "clientes",
+          "x": 0.5,
+          "y": 0.38
+        },
+        {
+          "emoji": "🤣",
+          "en": "otro",
+          "x": 0.5,
+          "y": 0.4
+        }
+      ]
+    },
+    {
+      "id": "ademas",
+      "tipo": "escena",
+      "fondo": "termas",
+      "actores": [
+        {
+          "id": "seneca",
+          "x": 0.5,
+          "pose": "encoger",
+          "expresion": "enfadado",
+          "equipo": [
+            "tunica_blanca",
+            "barba_gris"
+          ]
+        }
+      ],
+      "textos": [
+        {
+          "texto": "Y ADEMÁS…",
+          "en": {
+            "frame": 0
+          },
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "grande"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Y además, el que cantaba en el baño, los que se tiraban de golpe a la piscina… y los que vendían salchichas y pasteles a gritos."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "🎤",
+          "en": "cantaba",
+          "x": 0.15,
+          "y": 0.33,
+          "tam": 130,
+          "dura": 150
+        },
+        {
+          "emoji": "💦",
+          "en": "piscina",
+          "x": 0.38,
+          "y": 0.33,
+          "tam": 130,
+          "dura": 115
+        },
+        {
+          "emoji": "🌭",
+          "en": "salchichas",
+          "x": 0.62,
+          "y": 0.33,
+          "tam": 130,
+          "dura": 70
+        },
+        {
+          "emoji": "🥧",
+          "en": "pasteles",
+          "x": 0.85,
+          "y": 0.33,
+          "tam": 130,
+          "dura": 55
+        }
+      ]
+    },
+    {
+      "id": "final",
+      "tipo": "escena",
+      "fondo": "noche",
+      "actores": [
+        {
+          "id": "seneca",
+          "x": 0.32,
+          "pose": "bolsa",
+          "expresion": "cansado",
+          "equipo": [
+            "tunica_blanca",
+            "barba_gris",
+            "bolsa"
+          ]
+        }
+      ],
+      "textos": [
+        {
+          "texto": "«ME VOY\nDE AQUÍ»",
+          "en": "aquí",
+          "x": 0.5,
+          "y": 0.22,
+          "estilo": "sello",
+          "color": "rojo"
+        },
+        {
+          "texto": "Séneca, Cartas a Lucilio 56, 15",
+          "en": "admitió",
+          "x": 0.5,
+          "y": 0.33,
+          "estilo": "etiqueta"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Al final, el propio Séneca lo admitió: «me voy de aquí». Porque…"
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "📦",
+          "en": "aquí",
+          "x": 0.78,
+          "y": 0.42
+        }
+      ]
+    }
+  ]
+}

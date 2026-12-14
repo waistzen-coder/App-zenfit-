@@ -187,6 +187,50 @@ Fuentes: termopolio de la Regio V (Pompeya, 2020) y CIL IV 1679.
 
 ---
 
+## Reel 5 · Vivir encima de unos baños romanos
+
+Archivo: `video/out/r05-banos.mp4` · formato corto, final en bucle
+
+**YouTube Shorts**
+
+- Título: `Vivir encima de unos baños romanos era una pesadilla #shorts`
+- Descripción:
+
+```
+Séneca vivía justo encima de unas termas y se lo contó a su amigo Lucilio en una carta: los que levantaban pesas resoplando, el masajista dando palmadas, el que jugaba a la pelota contando los tantos, el depilador gritando para buscar clientes, el que cantaba en el baño, los que se tiraban a la piscina… y los vendedores de salchichas y pasteles. Al final lo admite: «me voy a mudar». Roma por dentro · Parte 5.
+
+¿Qué ruido te volvería loco a ti? 👇 Mándaselo a quien tenga un vecino ruidoso.
+
+Fuente:
+· Séneca, Cartas a Lucilio, 56 (1-2 y 15)
+
+#historia #roma #termas #imperioromano #curiosidades
+```
+
+**TikTok**
+
+```
+Séneca vivía encima de unos baños romanos… y lo que oía cada día era una pesadilla 😩 #historia #roma #seneca #curiosidades #aprendeentiktok
+```
+
+**Instagram / Facebook**
+
+```
+Séneca vivía encima de unos baños romanos 😩
+Pesas, masajes, pelota, el depilador gritando… y vendedores de salchichas a voces.
+
+Mándaselo a quien tenga un vecino ruidoso 🔊
+
+Roma por dentro · Parte 5
+Fuente: Séneca, Cartas a Lucilio, 56.
+
+#historia #roma #termas #imperioromano #curiosidades
+```
+
+**Comentario fijado:** `¿Qué ruido te volvería loco a ti: el depilador, el de la pelota o el que canta en el baño? 👇`
+
+---
+
 ## Antes de pulsar "Publicar"
 
 - [ ] YouTube: "No, no es contenido creado para niños". En "Contenido alterado o sintético", **No**: son dibujos y la voz no imita a ninguna persona real.

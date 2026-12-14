@@ -7,6 +7,8 @@ import g3 from "./r03-guardia/guion.json";
 import t3 from "./r03-guardia/timeline.json";
 import g4 from "./r04-termopolios/guion.json";
 import t4 from "./r04-termopolios/timeline.json";
+import g5 from "./r05-banos/guion.json";
+import t5 from "./r05-banos/timeline.json";
 
 /** Para añadir un reel: crea su carpeta con guion.json, ejecuta voz.py y añádelo aquí. */
 export const REELS: { guion: Guion; timeline: Timeline }[] = [
@@ -14,4 +16,5 @@ export const REELS: { guion: Guion; timeline: Timeline }[] = [
   { guion: g2 as Guion, timeline: t2 as Timeline },
   { guion: g3 as Guion, timeline: t3 as Timeline },
   { guion: g4 as Guion, timeline: t4 as Timeline },
+  { guion: g5 as Guion, timeline: t5 as Timeline },
 ];

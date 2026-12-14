@@ -133,6 +133,54 @@ export const Fondo: React.FC<{ tipo?: string; rayos?: string }> = ({ tipo = "pap
             </g>
           </g>
         )}
+        {tipo === "termas" && (
+          <g strokeLinejoin="round">
+            {/* muro con arcos y columnas */}
+            <g opacity={0.5} stroke={C.tinta} strokeWidth={5}>
+              <rect x={-10} y={SUELO - 640} width={1100} height={540} fill="#E9C9A0" />
+              {[0, 1, 2, 3].map((k) => {
+                const x = 20 + k * 280;
+                return (
+                  <g key={k}>
+                    <path d={`M ${x + 50} ${SUELO - 110} L ${x + 50} ${SUELO - 420} A 90 90 0 0 1 ${x + 230} ${SUELO - 420} L ${x + 230} ${SUELO - 110} Z`} fill="#B85A3C" />
+                    <path d={`M ${x + 78} ${SUELO - 110} L ${x + 78} ${SUELO - 410} A 62 62 0 0 1 ${x + 202} ${SUELO - 410} L ${x + 202} ${SUELO - 110} Z`} fill="#7FB6C9" opacity={0.8} />
+                  </g>
+                );
+              })}
+              {[0, 1, 2, 3, 4].map((k) => {
+                const x = 20 + k * 280 - 25;
+                return (
+                  <g key={k} fill="#F3E6CF">
+                    <rect x={x} y={SUELO - 600} width={50} height={490} />
+                    <rect x={x - 12} y={SUELO - 620} width={74} height={26} />
+                    <rect x={x - 12} y={SUELO - 136} width={74} height={26} />
+                    <line x1={x + 17} y1={SUELO - 590} x2={x + 17} y2={SUELO - 140} strokeWidth={3} />
+                    <line x1={x + 33} y1={SUELO - 590} x2={x + 33} y2={SUELO - 140} strokeWidth={3} />
+                  </g>
+                );
+              })}
+              <rect x={-10} y={SUELO - 680} width={1100} height={44} fill="#F3E6CF" />
+            </g>
+            {/* piscina al fondo, con ondas */}
+            <g>
+              <rect x={-10} y={SUELO - 112} width={1100} height={26} fill="#F3E6CF" stroke={C.tinta} strokeWidth={5} opacity={0.7} />
+              <rect x={-10} y={SUELO - 86} width={1100} height={90} fill="#4FA3C7" opacity={0.75} />
+              {Array.from({ length: 9 }).map((_, k) => {
+                const x = ((k * 140 + f * 1.4) % 1220) - 70;
+                const y = SUELO - 64 + (k % 3) * 22;
+                return <path key={k} d={`M ${x} ${y} q 20 -10 40 0 t 40 0`} fill="none" stroke="#DDF2FC" strokeWidth={5} strokeLinecap="round" opacity={0.85} />;
+              })}
+            </g>
+            {/* vapor */}
+            <g opacity={0.5}>
+              {Array.from({ length: 8 }).map((_, k) => {
+                const t = ((f * 0.7 + k * 37) % 220) / 220;
+                const x = 70 + k * 135 + Math.sin(f * 0.04 + k) * 26;
+                return <circle key={k} cx={x} cy={SUELO - 90 - t * 520} r={30 + t * 60} fill="#FFFFFF" opacity={0.9 - t * 0.9} />;
+              })}
+            </g>
+          </g>
+        )}
         {tipo === "campamento" && (
           <g opacity={0.33} fill="#D9C7A4" stroke={C.tinta} strokeWidth={5} strokeLinejoin="round">
             {Array.from({ length: 30 }).map((_, k) => <Estaca key={k} x={k * 38} y={SUELO - 70} h={70 + (k % 3) * 6} />)}

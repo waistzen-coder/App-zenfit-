@@ -269,6 +269,24 @@ const iconos: Record<string, (f: number) => React.ReactNode> = {
       <path d="M -34 0 Q 0 14 34 0" fill="none" stroke="#F3E1B8" strokeWidth={6} opacity={0.8} />
     </g>
   ),
+  pesa: () => (
+    <g {...T}>
+      <rect x={-70} y={-9} width={140} height={18} rx={6} fill="#8A8F99" />
+      <rect x={-92} y={-44} width={34} height={88} rx={12} fill="#5E6470" />
+      <rect x={58} y={-44} width={34} height={88} rx={12} fill="#5E6470" />
+      <rect x={-112} y={-30} width={24} height={60} rx={9} fill="#5E6470" />
+      <rect x={88} y={-30} width={24} height={60} rx={9} fill="#5E6470" />
+      <path d="M -84 -32 L -84 6 M 66 -32 L 66 6" fill="none" stroke="#C9CDD6" strokeWidth={6} opacity={0.8} />
+    </g>
+  ),
+  pelota: (f) => (
+    <g {...T} transform={`rotate(${(f * 3) % 360})`}>
+      <circle r={58} fill="#E9A15C" />
+      <path d="M -58 0 Q 0 -26 58 0 M 0 -58 Q -26 0 0 58" fill="none" strokeWidth={5} />
+      <path d="M -40 -22 l 8 8 M -20 -14 l 6 10 M 18 -14 l -4 10 M 38 -22 l -8 8 M -16 -40 l 10 4 M -14 22 l 10 -4 M -16 44 l 10 -4" fill="none" strokeWidth={4} />
+      <path d="M -36 -34 Q -24 -46 -8 -48" fill="none" stroke="#FFF3D6" strokeWidth={7} opacity={0.8} />
+    </g>
+  ),
   antorcha_pared: (f) => (
     <g {...T}>
       <rect x={-8} y={-10} width={16} height={70} fill={C.madera} />
