@@ -3,6 +3,7 @@ import { Composition } from "remotion";
 import { Reel } from "./motor/Reel";
 import { ALTO, ANCHO, FPS } from "./motor/tema";
 import { REELS } from "./reels";
+import { LADO_PERFIL, Perfil } from "./Perfil";
 
 // Portada: el reel sin voz ni subtítulos. render.mjs saca el fotograma 30, con el titular ya completo.
 const Portada: React.FC<React.ComponentProps<typeof Reel>> = (p) => <Reel {...p} conAudio={false} conSubtitulos={false} />;
@@ -17,5 +18,7 @@ export const Root: React.FC = () => (
           defaultProps={{ guion, timeline }} />
       </React.Fragment>
     ))}
+    <Composition id="Perfil" component={Perfil} durationInFrames={1} fps={FPS} width={LADO_PERFIL} height={LADO_PERFIL} defaultProps={{ conTexto: true }} />
+    <Composition id="Perfil-sin-texto" component={Perfil} durationInFrames={1} fps={FPS} width={LADO_PERFIL} height={LADO_PERFIL} defaultProps={{ conTexto: false }} />
   </>
 );
