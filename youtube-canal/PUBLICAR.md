@@ -278,6 +278,56 @@ Fuentes: Cicerón (Ático 14, 9), Estrabón 5, 3, 7, Juvenal (Sátira 3) y Pluta
 
 ---
 
+## Reel 7 · Las pintadas de Pompeya
+
+Archivo: `video/out/r07-grafitis.mp4` · formato corto, final en bucle
+
+**YouTube Shorts**
+
+- Título: `«Nos hemos meado en la cama»: lo que escribían en las paredes de Pompeya #shorts`
+- Descripción:
+
+```
+Las paredes de Pompeya están llenas de pintadas de hace casi 2.000 años, y algunas son buenísimas: un huésped que confiesa que se meó en la cama porque no había orinal, el primer «yo estuve aquí» con fecha (78 a. C.), un tabernero acusado de vender agua y beberse el vino, carteles electorales que piden el voto «de parte de los borrachos y los ladronzuelos»… y una pintada que se queja de las pintadas. Roma por dentro · Parte 7.
+
+¿Cuál es tu favorita? 👇 Mándaselo a quien siempre escribe en las paredes.
+
+Fuentes (Corpus Inscriptionum Latinarum, vol. IV):
+· CIL IV 4957 (posada)
+· CIL IV 1842 (Dípilo, basílica)
+· CIL IV 3948 (tabernero)
+· CIL IV 581 y 576 (Vatia)
+· CIL IV 1904 (la pared)
+
+#historia #roma #pompeya #imperioromano #curiosidades
+```
+
+**TikTok**
+
+```
+Hace 2.000 años alguien escribió en una posada de Pompeya: «nos hemos meado en la cama» 😳 y explicó por qué 🏺 #historia #roma #pompeya #curiosidades #aprendeentiktok
+```
+
+**Instagram / Facebook**
+
+```
+Pintadas de Pompeya de hace casi 2.000 años 🧱
+«Nos hemos meado en la cama… no había orinal» 😳
+«Dípilo estuvo aquí» (78 a. C.)
+«Votad a Vatia: os lo piden los borrachos» 🍺
+
+Mándaselo a quien siempre escribe en las paredes ✍️
+
+Roma por dentro · Parte 7
+Fuentes: CIL IV 4957, 1842, 3948, 581, 576 y 1904.
+
+#historia #roma #pompeya #imperioromano #curiosidades
+```
+
+**Comentario fijado:** `¿Cuál es tu favorita: la de la cama, la del tabernero o la de los borrachos votando a Vatia? 👇`
+
+---
+
 ## Antes de pulsar "Publicar"
 
 - [ ] YouTube: "No, no es contenido creado para niños". En "Contenido alterado o sintético", **No**: son dibujos y la voz no imita a ninguna persona real.

@@ -1,0 +1,689 @@
+{
+ "fps": 30,
+ "reel": "r07-grafitis",
+ "escenas": [
+  {
+   "id": "gancho",
+   "tipo": "gancho",
+   "inicio": 0,
+   "duracion": 127,
+   "lineas": [
+    {
+     "id": "gancho-0",
+     "archivo": "r07-grafitis/voz/gancho-0.wav",
+     "inicio": 3,
+     "duracion": 121,
+     "texto": "«¡Nos hemos meado en la cama!». Lo escribió alguien en una posada… hace dos mil años.",
+     "palabras": [
+      {
+       "t": "«¡Nos",
+       "i": 3,
+       "f": 8
+      },
+      {
+       "t": "hemos",
+       "i": 8,
+       "f": 13
+      },
+      {
+       "t": "meado",
+       "i": 13,
+       "f": 24
+      },
+      {
+       "t": "en",
+       "i": 24,
+       "f": 26
+      },
+      {
+       "t": "la",
+       "i": 26,
+       "f": 29
+      },
+      {
+       "t": "cama!».",
+       "i": 29,
+       "f": 34
+      },
+      {
+       "t": "Lo",
+       "i": 48,
+       "f": 52
+      },
+      {
+       "t": "escribió",
+       "i": 52,
+       "f": 63
+      },
+      {
+       "t": "alguien",
+       "i": 63,
+       "f": 69
+      },
+      {
+       "t": "en",
+       "i": 69,
+       "f": 73
+      },
+      {
+       "t": "una",
+       "i": 73,
+       "f": 77
+      },
+      {
+       "t": "posada…",
+       "i": 77,
+       "f": 89
+      },
+      {
+       "t": "hace",
+       "i": 89,
+       "f": 98
+      },
+      {
+       "t": "dos",
+       "i": 98,
+       "f": 102
+      },
+      {
+       "t": "mil",
+       "i": 102,
+       "f": 106
+      },
+      {
+       "t": "años.",
+       "i": 106,
+       "f": 113
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "posada",
+   "tipo": "escena",
+   "inicio": 127,
+   "duracion": 120,
+   "lineas": [
+    {
+     "id": "posada-0",
+     "archivo": "r07-grafitis/voz/posada-0.wav",
+     "inicio": 130,
+     "duracion": 114,
+     "texto": "Y seguía: «Lo confieso, posadero, hicimos mal. ¿Que por qué? No había orinal».",
+     "palabras": [
+      {
+       "t": "Y",
+       "i": 130,
+       "f": 133
+      },
+      {
+       "t": "seguía:",
+       "i": 133,
+       "f": 144
+      },
+      {
+       "t": "«Lo",
+       "i": 144,
+       "f": 152
+      },
+      {
+       "t": "confieso,",
+       "i": 152,
+       "f": 165
+      },
+      {
+       "t": "posadero,",
+       "i": 165,
+       "f": 179
+      },
+      {
+       "t": "hicimos",
+       "i": 181,
+       "f": 187
+      },
+      {
+       "t": "mal.",
+       "i": 187,
+       "f": 196
+      },
+      {
+       "t": "¿Que",
+       "i": 200,
+       "f": 202
+      },
+      {
+       "t": "por",
+       "i": 206,
+       "f": 207
+      },
+      {
+       "t": "qué?",
+       "i": 206,
+       "f": 211
+      },
+      {
+       "t": "No",
+       "i": 218,
+       "f": 220
+      },
+      {
+       "t": "había",
+       "i": 220,
+       "f": 224
+      },
+      {
+       "t": "orinal».",
+       "i": 224,
+       "f": 232
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dipilo",
+   "tipo": "escena",
+   "inicio": 247,
+   "duracion": 171,
+   "lineas": [
+    {
+     "id": "dipilo-0",
+     "archivo": "r07-grafitis/voz/dipilo-0.wav",
+     "inicio": 250,
+     "duracion": 165,
+     "texto": "Lo de «yo estuve aquí» también existía: «Gayo Pumidio Dípilo estuvo aquí», con fecha… del año setenta y ocho antes de Cristo.",
+     "palabras": [
+      {
+       "t": "Lo",
+       "i": 250,
+       "f": 255
+      },
+      {
+       "t": "de",
+       "i": 255,
+       "f": 259
+      },
+      {
+       "t": "«yo",
+       "i": 263,
+       "f": 266
+      },
+      {
+       "t": "estuve",
+       "i": 266,
+       "f": 272
+      },
+      {
+       "t": "aquí»",
+       "i": 272,
+       "f": 280
+      },
+      {
+       "t": "también",
+       "i": 287,
+       "f": 293
+      },
+      {
+       "t": "existía:",
+       "i": 293,
+       "f": 309
+      },
+      {
+       "t": "«Gayo",
+       "i": 309,
+       "f": 324
+      },
+      {
+       "t": "Pumidio",
+       "i": 324,
+       "f": 334
+      },
+      {
+       "t": "Dípilo",
+       "i": 334,
+       "f": 341
+      },
+      {
+       "t": "estuvo",
+       "i": 341,
+       "f": 350
+      },
+      {
+       "t": "aquí»,",
+       "i": 350,
+       "f": 356
+      },
+      {
+       "t": "con",
+       "i": 356,
+       "f": 361
+      },
+      {
+       "t": "fecha…",
+       "i": 361,
+       "f": 370
+      },
+      {
+       "t": "del",
+       "i": 370,
+       "f": 374
+      },
+      {
+       "t": "año",
+       "i": 374,
+       "f": 377
+      },
+      {
+       "t": "setenta",
+       "i": 377,
+       "f": 385
+      },
+      {
+       "t": "y",
+       "i": 385,
+       "f": 386
+      },
+      {
+       "t": "ocho",
+       "i": 386,
+       "f": 391
+      },
+      {
+       "t": "antes",
+       "i": 391,
+       "f": 396
+      },
+      {
+       "t": "de",
+       "i": 396,
+       "f": 398
+      },
+      {
+       "t": "Cristo.",
+       "i": 398,
+       "f": 405
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tabernero",
+   "tipo": "escena",
+   "inicio": 418,
+   "duracion": 153,
+   "lineas": [
+    {
+     "id": "tabernero-0",
+     "archivo": "r07-grafitis/voz/tabernero-0.wav",
+     "inicio": 421,
+     "duracion": 147,
+     "texto": "A un tabernero le dejaron esto: «Ojalá te engañen así, tabernero: tú vendes agua… y bebes vino puro».",
+     "palabras": [
+      {
+       "t": "A",
+       "i": 421,
+       "f": 423
+      },
+      {
+       "t": "un",
+       "i": 423,
+       "f": 427
+      },
+      {
+       "t": "tabernero",
+       "i": 427,
+       "f": 439
+      },
+      {
+       "t": "le",
+       "i": 439,
+       "f": 443
+      },
+      {
+       "t": "dejaron",
+       "i": 443,
+       "f": 452
+      },
+      {
+       "t": "esto:",
+       "i": 452,
+       "f": 461
+      },
+      {
+       "t": "«Ojalá",
+       "i": 471,
+       "f": 481
+      },
+      {
+       "t": "te",
+       "i": 481,
+       "f": 483
+      },
+      {
+       "t": "engañen",
+       "i": 483,
+       "f": 491
+      },
+      {
+       "t": "así,",
+       "i": 491,
+       "f": 499
+      },
+      {
+       "t": "tabernero:",
+       "i": 499,
+       "f": 515
+      },
+      {
+       "t": "tú",
+       "i": 518,
+       "f": 520
+      },
+      {
+       "t": "vendes",
+       "i": 520,
+       "f": 526
+      },
+      {
+       "t": "agua…",
+       "i": 526,
+       "f": 536
+      },
+      {
+       "t": "y",
+       "i": 536,
+       "f": 542
+      },
+      {
+       "t": "bebes",
+       "i": 542,
+       "f": 550
+      },
+      {
+       "t": "vino",
+       "i": 550,
+       "f": 555
+      },
+      {
+       "t": "puro».",
+       "i": 555,
+       "f": 564
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vatia",
+   "tipo": "cita",
+   "inicio": 571,
+   "duracion": 212,
+   "lineas": [
+    {
+     "id": "vatia-0",
+     "archivo": "r07-grafitis/voz/vatia-0.wav",
+     "inicio": 574,
+     "duracion": 206,
+     "texto": "Y en las elecciones salían carteles así: «Votad a Vatia: os lo piden todos los borrachos»… y «os lo piden los ladronzuelos». Seguramente, cosa de sus rivales.",
+     "palabras": [
+      {
+       "t": "Y",
+       "i": 574,
+       "f": 577
+      },
+      {
+       "t": "en",
+       "i": 577,
+       "f": 578
+      },
+      {
+       "t": "las",
+       "i": 578,
+       "f": 581
+      },
+      {
+       "t": "elecciones",
+       "i": 581,
+       "f": 593
+      },
+      {
+       "t": "salían",
+       "i": 593,
+       "f": 603
+      },
+      {
+       "t": "carteles",
+       "i": 603,
+       "f": 614
+      },
+      {
+       "t": "así:",
+       "i": 614,
+       "f": 622
+      },
+      {
+       "t": "«Votad",
+       "i": 622,
+       "f": 636
+      },
+      {
+       "t": "a",
+       "i": 636,
+       "f": 639
+      },
+      {
+       "t": "Vatia:",
+       "i": 639,
+       "f": 653
+      },
+      {
+       "t": "os",
+       "i": 653,
+       "f": 656
+      },
+      {
+       "t": "lo",
+       "i": 656,
+       "f": 659
+      },
+      {
+       "t": "piden",
+       "i": 659,
+       "f": 667
+      },
+      {
+       "t": "todos",
+       "i": 667,
+       "f": 673
+      },
+      {
+       "t": "los",
+       "i": 673,
+       "f": 677
+      },
+      {
+       "t": "borrachos»…",
+       "i": 677,
+       "f": 691
+      },
+      {
+       "t": "y",
+       "i": 691,
+       "f": 697
+      },
+      {
+       "t": "«os",
+       "i": 697,
+       "f": 700
+      },
+      {
+       "t": "lo",
+       "i": 700,
+       "f": 703
+      },
+      {
+       "t": "piden",
+       "i": 703,
+       "f": 709
+      },
+      {
+       "t": "los",
+       "i": 709,
+       "f": 713
+      },
+      {
+       "t": "ladronzuelos».",
+       "i": 713,
+       "f": 739
+      },
+      {
+       "t": "Seguramente,",
+       "i": 739,
+       "f": 749
+      },
+      {
+       "t": "cosa",
+       "i": 752,
+       "f": 755
+      },
+      {
+       "t": "de",
+       "i": 755,
+       "f": 760
+      },
+      {
+       "t": "sus",
+       "i": 760,
+       "f": 764
+      },
+      {
+       "t": "rivales.",
+       "i": 764,
+       "f": 776
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "final",
+   "tipo": "cita",
+   "inicio": 783,
+   "duracion": 157,
+   "lineas": [
+    {
+     "id": "final-0",
+     "archivo": "r07-grafitis/voz/final-0.wav",
+     "inicio": 786,
+     "duracion": 151,
+     "texto": "Había tantas que una se quejaba: «Me asombra, pared, que no te hayas caído con tanta tontería encima». Por ejemplo:",
+     "palabras": [
+      {
+       "t": "Había",
+       "i": 786,
+       "f": 793
+      },
+      {
+       "t": "tantas",
+       "i": 793,
+       "f": 804
+      },
+      {
+       "t": "que",
+       "i": 804,
+       "f": 806
+      },
+      {
+       "t": "una",
+       "i": 806,
+       "f": 810
+      },
+      {
+       "t": "se",
+       "i": 810,
+       "f": 814
+      },
+      {
+       "t": "quejaba:",
+       "i": 814,
+       "f": 824
+      },
+      {
+       "t": "«Me",
+       "i": 829,
+       "f": 833
+      },
+      {
+       "t": "asombra,",
+       "i": 833,
+       "f": 845
+      },
+      {
+       "t": "pared,",
+       "i": 845,
+       "f": 853
+      },
+      {
+       "t": "que",
+       "i": 853,
+       "f": 862
+      },
+      {
+       "t": "no",
+       "i": 862,
+       "f": 865
+      },
+      {
+       "t": "te",
+       "i": 865,
+       "f": 869
+      },
+      {
+       "t": "hayas",
+       "i": 869,
+       "f": 874
+      },
+      {
+       "t": "caído",
+       "i": 874,
+       "f": 882
+      },
+      {
+       "t": "con",
+       "i": 882,
+       "f": 886
+      },
+      {
+       "t": "tanta",
+       "i": 886,
+       "f": 891
+      },
+      {
+       "t": "tontería",
+       "i": 891,
+       "f": 904
+      },
+      {
+       "t": "encima».",
+       "i": 904,
+       "f": 913
+      },
+      {
+       "t": "Por",
+       "i": 919,
+       "f": 922
+      },
+      {
+       "t": "ejemplo:",
+       "i": 922,
+       "f": 929
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "total": 940
+}

@@ -399,9 +399,9 @@ const Renglon: React.FC<{ r: RenglonDef; y: number; pintado?: boolean }> = ({ r,
               ))}
             </svg>
           )}
-          <div style={{ fontFamily: FUENTE_TITULO, fontSize: 70, color: "#A8321E", whiteSpace: "nowrap", lineHeight: 1 }}>{r.texto}</div>
+          <div style={{ fontFamily: FUENTE_TITULO, fontSize: Math.min(70, Math.floor((n > 0 ? 1050 : 1350) / Math.max(1, r.texto.length))), color: "#A8321E", whiteSpace: "nowrap", lineHeight: 1 }}>{r.texto}</div>
         </div>
-        <Sfx src="moneda" en={inicio} vol={0.35} />
+        <Sfx src={n > 0 ? "moneda" : "pop"} en={inicio} vol={0.35} />
       </>
     );
   }

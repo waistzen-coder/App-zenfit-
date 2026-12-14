@@ -1,0 +1,321 @@
+{
+  "id": "r07-grafitis",
+  "titulo": "Las pintadas de Pompeya: «nos hemos meado en la cama»",
+  "serie": "Roma por dentro · 7",
+  "bucle": true,
+  "voz": {
+    "motor": "chatterbox"
+  },
+  "fuentes": [
+    "CIL IV 4957 (posada de Pompeya): «Miximus in lecto. Fateor, peccavimus, hospes. Si dices: quare? Nulla matella fuit» (nos meamos en la cama; lo confieso, posadero, hicimos mal; si preguntas por qué: no había orinal)",
+    "CIL IV 1842 (basílica de Pompeya): «C. Pumidius Dipilus heic fuit a. d. V nonas Octobreis M. Lepid. Q. Catul. cos.» (Gayo Pumidio Dípilo estuvo aquí el 3 de octubre, siendo cónsules Lépido y Cátulo: año 78 a. C.)",
+    "CIL IV 3948: «Talia te fallant utinam mendacia, copo: tu vendis aquam et bibis ipse merum» (ojalá te engañen así, tabernero: tú vendes agua y bebes vino puro)",
+    "CIL IV 581 y 576: carteles electorales «Vatiam aed(ilem) rogant seribibi universi» (piden a Vatia de edil todos los que beben hasta tarde) y «Vatiam aed(ilem) furunculi rog(ant)» (lo piden los ladronzuelos); se suelen leer como burlas de sus rivales",
+    "CIL IV 1904 (también 2461 y 2487): «Admiror, o paries, te non cecidisse ruinis, qui tot scriptorum taedia sustineas» (me asombra, pared, que no te hayas caído, con las tonterías de tantos que te escriben)"
+  ],
+  "escenas": [
+    {
+      "id": "gancho",
+      "tipo": "gancho",
+      "fondo": "noche",
+      "titular": [
+        "«NOS HEMOS",
+        "MEADO",
+        "EN LA CAMA»"
+      ],
+      "resaltar": [
+        "MEADO"
+      ],
+      "actor": {
+        "pose": "escribir",
+        "expresion": "concentrado",
+        "equipo": [
+          "tunica_azul"
+        ],
+        "cambios": [
+          {
+            "en": "posada",
+            "pose": "encoger",
+            "expresion": "preocupado"
+          }
+        ]
+      },
+      "lineas": [
+        {
+          "texto": "«¡Nos hemos meado en la cama!». Lo escribió alguien en una posada… hace dos mil años."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "🛏️",
+          "en": "cama",
+          "x": 0.2,
+          "y": 0.45
+        },
+        {
+          "emoji": "😳",
+          "en": "escribió",
+          "x": 0.8,
+          "y": 0.45
+        }
+      ]
+    },
+    {
+      "id": "posada",
+      "tipo": "escena",
+      "fondo": "pompeya",
+      "actores": [
+        {
+          "id": "viajero",
+          "x": 0.3,
+          "pose": "encoger",
+          "expresion": "preocupado",
+          "equipo": [
+            "tunica_azul"
+          ]
+        },
+        {
+          "id": "posadero",
+          "x": 0.74,
+          "mirar": "izq",
+          "pose": "brazos_cruzados",
+          "expresion": "enfadado",
+          "equipo": [
+            "tunica_marron"
+          ]
+        }
+      ],
+      "props": [
+        {
+          "tipo": "orinal",
+          "x": 0.52,
+          "y": 0.42,
+          "escala": 1.4,
+          "en": "orinal",
+          "anim": "flotar"
+        }
+      ],
+      "textos": [
+        {
+          "texto": "«LO CONFIESO…»",
+          "en": "confieso",
+          "x": 0.5,
+          "y": 0.19,
+          "estilo": "grande"
+        },
+        {
+          "texto": "¡SIN ORINAL!",
+          "en": "orinal",
+          "x": 0.5,
+          "y": 0.28,
+          "estilo": "sello",
+          "color": "rojo"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Y seguía: «Lo confieso, posadero, hicimos mal. ¿Que por qué? No había orinal»."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "😅",
+          "en": "mal",
+          "x": 0.18,
+          "y": 0.3
+        }
+      ]
+    },
+    {
+      "id": "dipilo",
+      "tipo": "escena",
+      "fondo": "pompeya",
+      "actores": [
+        {
+          "id": "dipilo",
+          "x": 0.2,
+          "pose": "escribir",
+          "expresion": "orgulloso",
+          "equipo": [
+            "tunica_blanca",
+            "tablilla"
+          ]
+        }
+      ],
+      "textos": [
+        {
+          "texto": "«DÍPILO\nESTUVO AQUÍ»",
+          "en": "Pumidio",
+          "x": 0.5,
+          "y": 0.17,
+          "estilo": "grande"
+        },
+        {
+          "texto": "basílica de Pompeya · año 78 a. C.",
+          "en": "fecha",
+          "x": 0.5,
+          "y": 0.275,
+          "estilo": "etiqueta"
+        },
+        {
+          "texto": "¡2.100 AÑOS!",
+          "en": "Cristo",
+          "x": 0.6,
+          "y": 0.35,
+          "estilo": "sello",
+          "color": "rojo"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Lo de «yo estuve aquí» también existía: «Gayo Pumidio Dípilo estuvo aquí», con fecha… del año setenta y ocho antes de Cristo."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "✍️",
+          "en": "existía",
+          "x": 0.8,
+          "y": 0.5
+        }
+      ]
+    },
+    {
+      "id": "tabernero",
+      "tipo": "escena",
+      "fondo": "pompeya",
+      "actores": [
+        {
+          "id": "tabernero",
+          "x": 0.3,
+          "pose": "beber",
+          "expresion": "muy_feliz",
+          "equipo": [
+            "tunica_marron",
+            "jarra"
+          ]
+        },
+        {
+          "id": "cliente",
+          "x": 0.74,
+          "mirar": "izq",
+          "pose": "senalar",
+          "expresion": "enfadado",
+          "equipo": [
+            "tunica"
+          ]
+        }
+      ],
+      "textos": [
+        {
+          "texto": "¡TÚ VENDES AGUA…",
+          "en": "agua",
+          "x": 0.5,
+          "y": 0.19,
+          "estilo": "grande"
+        },
+        {
+          "texto": "¡VINO PURO!",
+          "en": "puro",
+          "x": 0.5,
+          "y": 0.3,
+          "estilo": "sello",
+          "color": "rojo"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "A un tabernero le dejaron esto: «Ojalá te engañen así, tabernero: tú vendes agua… y bebes vino puro»."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "💧",
+          "en": "agua",
+          "x": 0.16,
+          "y": 0.3
+        },
+        {
+          "emoji": "🍷",
+          "en": "puro",
+          "x": 0.52,
+          "y": 0.42
+        }
+      ]
+    },
+    {
+      "id": "vatia",
+      "tipo": "cita",
+      "soporte": "pared",
+      "titulo": "Carteles electorales en Pompeya",
+      "renglones": [
+        {
+          "texto": "¡VOTAD A VATIA!",
+          "en": "Vatia"
+        },
+        {
+          "texto": "os lo piden los borrachos",
+          "en": "borrachos"
+        },
+        {
+          "texto": "…y los ladronzuelos",
+          "en": "ladronzuelos"
+        }
+      ],
+      "fuente": "CIL IV 581 y 576",
+      "lineas": [
+        {
+          "texto": "Y en las elecciones salían carteles así: «Votad a Vatia: os lo piden todos los borrachos»… y «os lo piden los ladronzuelos». Seguramente, cosa de sus rivales."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "🍺",
+          "en": "borrachos",
+          "x": 0.82,
+          "y": 0.62
+        },
+        {
+          "emoji": "😂",
+          "en": "rivales",
+          "x": 0.18,
+          "y": 0.62
+        }
+      ]
+    },
+    {
+      "id": "final",
+      "tipo": "cita",
+      "soporte": "pared",
+      "titulo": "Otra pintada de Pompeya",
+      "renglones": [
+        {
+          "texto": "«Me asombra, pared,",
+          "en": "asombra"
+        },
+        {
+          "texto": "que no te hayas caído",
+          "en": "caído"
+        },
+        {
+          "texto": "con tanta tontería»",
+          "en": "tontería"
+        }
+      ],
+      "fuente": "CIL IV 1904",
+      "lineas": [
+        {
+          "texto": "Había tantas que una se quejaba: «Me asombra, pared, que no te hayas caído con tanta tontería encima». Por ejemplo:"
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "🧱",
+          "en": "pared",
+          "x": 0.82,
+          "y": 0.62
+        }
+      ]
+    }
+  ]
+}

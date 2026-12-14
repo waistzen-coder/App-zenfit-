@@ -269,6 +269,14 @@ const iconos: Record<string, (f: number) => React.ReactNode> = {
       <path d="M -34 0 Q 0 14 34 0" fill="none" stroke="#F3E1B8" strokeWidth={6} opacity={0.8} />
     </g>
   ),
+  orinal: () => (
+    <g {...T}>
+      <path d="M 52 -20 Q 96 -18 92 18 Q 88 46 50 36" fill="none" strokeWidth={10} />
+      <path d="M -66 -38 L 66 -38 Q 70 -24 58 -18 Q 66 40 40 58 L -40 58 Q -66 40 -58 -18 Q -70 -24 -66 -38 Z" fill="#C8673E" />
+      <ellipse cx={0} cy={-38} rx={66} ry={12} fill="#8A3F22" />
+      <path d="M -40 6 Q 0 20 40 6" fill="none" stroke="#F3E1B8" strokeWidth={6} opacity={0.8} />
+    </g>
+  ),
   raton: (f) => (
     <g {...T}>
       <path d={`M 54 14 Q 90 ${10 + Math.sin(f * 0.4) * 16} 112 ${-8 + Math.sin(f * 0.4 + 1) * 12}`} fill="none" strokeWidth={6} />

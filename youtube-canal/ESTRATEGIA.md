@@ -56,6 +56,16 @@ Fuentes: blog.hootsuite.com/tiktok-algorithm · viral.app/blog/guides/tiktok-alg
 
 Referencia: en el estudio de vidIQ de julio de 2026 (448.000 canales nuevos), el primer Short de un canal se queda en unas 1.360 vistas a los 30 días, y el mejor de sus 10 primeros Shorts en unas 8.800. El reel 3 arranca más rápido que el 2.
 
+**Actualización del 14 de diciembre (10:50):**
+
+| Reel | Publicado | Vistas | Me gusta | Vista media |
+|---|---|---|---|---|
+| 1 · Sueldo | 11-12 | 52 | 3 (5,8 %) | sin dato (cupo de YouTube Analytics agotado) |
+| 2 · Cerveza | 12-12 | 908 | 28 (3,1 %) | sin dato |
+| 3 · Guardia | 13-12 | 1.058 | 36 (3,4 %) | sin dato |
+
+**Conclusión:** el 2 y el 3 se paran en torno a 900–1.100 vistas: YouTube les da un día de prueba y no los empuja más. El 3 llegó ahí en 12 h en vez de 26 h, así que el gancho nuevo funciona. Las historias de personas con un giro (la carta pidiendo cerveza, el castigo por dormirse) ganan con mucha diferencia a las cifras (el sueldo). Para pasar del techo de las 1.000 hay que conseguir que más gente vea el vídeo entero: formato corto y bucle desde el reel 4.
+
 **Cambios desde el reel 4 (formato corto):**
 - **35–45 s y entre 120 y 150 palabras** (el reel 4, con 109 palabras, dura 31 s), no 65–70 s. En Shorts lo que más pesa es cuánta gente elige verlo en vez de deslizar y qué parte del vídeo ve. Un vídeo de 65 s que se ve 20 s queda en un 30 %; uno de 38 s que se ve entero, en más del 100 % si se repite.
 - **5–7 escenas**: solo los datos más fuertes. Fuera las escenas de contexto.
@@ -123,7 +133,7 @@ Son temas candidatos. Antes de escribir cada guion, se verifica con fuentes prim
 4. ¿Qué pedías en un bar de Pompeya? (los termopolios) · hecho: r04-termopolios (formato corto, 31 s), sale el lun 14-12 a las 20:00
 5. Los baños públicos: vivir encima de unas termas (Séneca, carta 56) · hecho: r05-banos (formato corto), sale el jue 17-12 a las 20:00
 6. Vivir de alquiler en Roma: pisos que se caían y se quemaban · hecho: r06-alquiler (formato corto), lo sube el usuario a mano (YouTube Studio) el mar 15-12 a las 20:00
-7. Los grafitis de Pompeya: lo que escribían en las paredes
+7. Los grafitis de Pompeya: lo que escribían en las paredes · hecho: r07-grafitis (formato corto), sale el lun 21-12 a las 20:00
 8. ¿Cuánto peso cargaba un legionario en marcha? ("las mulas de Mario")
 9. El médico de la legión: cómo curaban una herida
 10. Recopilación larga para YouTube: "Un año en la vida de un legionario"
