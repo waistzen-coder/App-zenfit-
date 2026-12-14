@@ -15,20 +15,46 @@
       "id": "gancho",
       "tipo": "gancho",
       "fondo": "fuerte",
-      "titular": ["JUZGARON", "A UNA CERDA", "POR ASESINATO"],
-      "resaltar": ["CERDA"],
+      "titular": [
+        "JUZGARON",
+        "A UNA CERDA",
+        "POR ASESINATO"
+      ],
+      "resaltar": [
+        "CERDA"
+      ],
       "actor": {
         "pose": "sorpresa",
         "expresion": "sorpresa",
-        "equipo": ["tunica_marron"],
-        "cambios": [{ "en": "ahorcaron", "pose": "encoger", "expresion": "preocupado" }]
+        "equipo": [
+          "tunica_marron"
+        ],
+        "cambios": [
+          {
+            "en": "ahorcaron",
+            "pose": "encoger",
+            "expresion": "preocupado"
+          }
+        ]
       },
       "lineas": [
-        { "texto": "Juzgaron a una cerda por asesinato… y la ahorcaron. Pasó en la Edad Media." }
+        {
+          "texto": "¡Llevaron a juicio a una cerda por asesinato… y la ahorcaron! Pasó en la Edad Media."
+        }
       ],
       "reacciones": [
-        { "emoji": "🐷", "en": "cerda", "x": 0.2, "y": 0.45 },
-        { "emoji": "😱", "en": "ahorcaron", "x": 0.8, "y": 0.45 }
+        {
+          "emoji": "🐷",
+          "en": "cerda",
+          "x": 0.2,
+          "y": 0.45
+        },
+        {
+          "emoji": "😱",
+          "en": "ahorcaron",
+          "x": 0.8,
+          "y": 0.45
+        }
       ]
     },
     {
@@ -36,20 +62,57 @@
       "tipo": "escena",
       "fondo": "fuerte",
       "actores": [
-        { "id": "juez", "x": 0.27, "pose": "senalar", "expresion": "serio", "equipo": ["capa", "barba_gris", "vara"] }
+        {
+          "id": "juez",
+          "x": 0.27,
+          "pose": "senalar",
+          "expresion": "serio",
+          "equipo": [
+            "capa",
+            "barba_gris",
+            "vara"
+          ]
+        }
       ],
       "props": [
-        { "tipo": "cerdo", "x": 0.7, "y": 0.57, "escala": 1.6, "en": "cerda", "anim": "temblar" }
+        {
+          "tipo": "cerdo",
+          "x": 0.7,
+          "y": 0.57,
+          "escala": 1.6,
+          "en": "animal",
+          "anim": "temblar"
+        }
       ],
       "textos": [
-        { "texto": "Falaise (Normandía) · 1386", "en": "Francia", "x": 0.5, "y": 0.285, "estilo": "etiqueta" },
-        { "texto": "¡A JUICIO!", "en": "juicio", "x": 0.5, "y": 0.2, "estilo": "sello", "color": "rojo" }
+        {
+          "texto": "Falaise (Normandía) · 1386",
+          "en": "Francia",
+          "x": 0.5,
+          "y": 0.285,
+          "estilo": "etiqueta"
+        },
+        {
+          "texto": "¡A JUICIO!",
+          "en": "juzgaron",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "sello",
+          "color": "rojo"
+        }
       ],
       "lineas": [
-        { "texto": "Fue en Francia: una cerda mató a un niño pequeño… y la llevaron a juicio, como a una persona." }
+        {
+          "texto": "Fue en Francia: el animal había matado a un niño pequeño… y lo juzgaron como a una persona."
+        }
       ],
       "reacciones": [
-        { "emoji": "⚖️", "en": "persona", "x": 0.5, "y": 0.4 }
+        {
+          "emoji": "⚖️",
+          "en": "persona",
+          "x": 0.5,
+          "y": 0.4
+        }
       ]
     },
     {
@@ -58,17 +121,36 @@
       "soporte": "papiro",
       "titulo": "El recibo del verdugo · se conserva",
       "renglones": [
-        { "texto": "«Por arrastrar y ahorcar a una cerda…»", "en": "ahorcarla" },
-        { "texto": "«…diez sueldos»", "en": "sueldos" },
-        { "texto": "«Por unos guantes nuevos…»", "en": "guantes" },
-        { "texto": "«…diez dineros»", "en": "dineros" }
+        {
+          "texto": "«Por arrastrar y ahorcar a una cerda…»",
+          "en": "ahorcarla"
+        },
+        {
+          "texto": "«…diez sueldos»",
+          "en": "sueldos"
+        },
+        {
+          "texto": "«Por unos guantes nuevos…»",
+          "en": "guantes"
+        },
+        {
+          "texto": "«…diez dineros»",
+          "en": "dineros"
+        }
       ],
       "fuente": "Recibo del verdugo, Falaise, 9 de enero de 1387",
       "lineas": [
-        { "texto": "Y aún se conserva el recibo del verdugo: diez sueldos por ahorcarla… y diez dineros por unos guantes nuevos." }
+        {
+          "texto": "Y aún se conserva el recibo del verdugo: diez sueldos por ahorcarla… y diez dineros por unos guantes nuevos."
+        }
       ],
       "reacciones": [
-        { "emoji": "🧤", "en": "guantes", "x": 0.82, "y": 0.62 }
+        {
+          "emoji": "🧤",
+          "en": "guantes",
+          "x": 0.82,
+          "y": 0.62
+        }
       ]
     },
     {
@@ -76,20 +158,65 @@
       "tipo": "escena",
       "fondo": "papel",
       "props": [
-        { "tipo": "raton", "x": 0.22, "y": 0.6, "escala": 1.1, "en": "ratas" },
-        { "tipo": "raton", "x": 0.5, "y": 0.62, "escala": 1.2, "en": "ratas" },
-        { "tipo": "raton", "x": 0.78, "y": 0.6, "escala": 1.1, "en": "ratas" },
-        { "tipo": "cebada", "x": 0.5, "y": 0.42, "escala": 1.4, "en": "cebada", "anim": "flotar" }
+        {
+          "tipo": "raton",
+          "x": 0.22,
+          "y": 0.6,
+          "escala": 1.1,
+          "en": "ratas"
+        },
+        {
+          "tipo": "raton",
+          "x": 0.5,
+          "y": 0.62,
+          "escala": 1.2,
+          "en": "ratas"
+        },
+        {
+          "tipo": "raton",
+          "x": 0.78,
+          "y": 0.6,
+          "escala": 1.1,
+          "en": "ratas"
+        },
+        {
+          "tipo": "cebada",
+          "x": 0.5,
+          "y": 0.42,
+          "escala": 1.4,
+          "en": "cebada",
+          "anim": "flotar"
+        }
       ],
       "textos": [
-        { "texto": "Autun (Borgoña) · hacia 1520", "en": "juicio", "x": 0.5, "y": 0.285, "estilo": "etiqueta" },
-        { "texto": "¡ACUSADAS!", "en": "ratas", "x": 0.5, "y": 0.2, "estilo": "sello", "color": "rojo" }
+        {
+          "texto": "Autun (Borgoña) · hacia 1520",
+          "en": "juicio",
+          "x": 0.5,
+          "y": 0.285,
+          "estilo": "etiqueta"
+        },
+        {
+          "texto": "¡ACUSADAS!",
+          "en": "ratas",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "sello",
+          "color": "rojo"
+        }
       ],
       "lineas": [
-        { "texto": "Y no fue el único juicio: en otro pueblo juzgaron a las ratas… por comerse la cebada." }
+        {
+          "texto": "Y no fue el único juicio: en otro pueblo juzgaron a las ratas… por comerse la cebada."
+        }
       ],
       "reacciones": [
-        { "emoji": "🐀", "en": "cebada", "x": 0.84, "y": 0.4 }
+        {
+          "emoji": "🐀",
+          "en": "cebada",
+          "x": 0.84,
+          "y": 0.4
+        }
       ]
     },
     {
@@ -97,21 +224,63 @@
       "tipo": "escena",
       "fondo": "fuerte",
       "actores": [
-        { "id": "abogado", "x": 0.28, "pose": "senalar", "expresion": "orgulloso", "equipo": ["capa", "tablilla"],
-          "cambios": [{ "en": "gatos", "pose": "encoger", "expresion": "sorpresa" }] }
+        {
+          "id": "abogado",
+          "x": 0.28,
+          "pose": "senalar",
+          "expresion": "orgulloso",
+          "equipo": [
+            "capa",
+            "tablilla"
+          ],
+          "cambios": [
+            {
+              "en": "gatos",
+              "pose": "encoger",
+              "expresion": "sorpresa"
+            }
+          ]
+        }
       ],
       "props": [
-        { "tipo": "gato", "x": 0.72, "y": 0.55, "escala": 1.6, "en": "gatos", "anim": "latir" }
+        {
+          "tipo": "gato",
+          "x": 0.72,
+          "y": 0.55,
+          "escala": 1.6,
+          "en": "gatos",
+          "anim": "latir"
+        }
       ],
       "textos": [
-        { "texto": "su abogado: Barthélemy de Chasseneuz", "en": "abogado", "x": 0.5, "y": 0.285, "estilo": "etiqueta" },
-        { "texto": "¡LOS GATOS!", "en": "gatos", "x": 0.5, "y": 0.2, "estilo": "sello", "color": "rojo" }
+        {
+          "texto": "su abogado: Barthélemy de Chasseneuz",
+          "en": "abogado",
+          "x": 0.5,
+          "y": 0.285,
+          "estilo": "etiqueta"
+        },
+        {
+          "texto": "¡LOS GATOS!",
+          "en": "gatos",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "sello",
+          "color": "rojo"
+        }
       ],
       "lineas": [
-        { "texto": "Y las ratas tuvieron abogado. Cuentan que dijo que sus clientes no podían venir al juicio… por miedo a los gatos del camino." }
+        {
+          "texto": "Y las ratas tuvieron abogado. Cuentan que dijo que sus clientes no podían venir al juicio… por miedo a los gatos del camino."
+        }
       ],
       "reacciones": [
-        { "emoji": "😹", "en": "camino", "x": 0.5, "y": 0.4 }
+        {
+          "emoji": "😹",
+          "en": "camino",
+          "x": 0.5,
+          "y": 0.4
+        }
       ]
     },
     {
@@ -119,20 +288,54 @@
       "tipo": "escena",
       "fondo": "noche",
       "actores": [
-        { "id": "nico", "x": 0.3, "pose": "encoger", "expresion": "pensativo", "equipo": ["tunica_marron"] }
+        {
+          "id": "nico",
+          "x": 0.3,
+          "pose": "encoger",
+          "expresion": "pensativo",
+          "equipo": [
+            "tunica_marron"
+          ]
+        }
       ],
       "props": [
-        { "tipo": "cerdo", "x": 0.72, "y": 0.57, "escala": 1.5, "en": "cerda" }
+        {
+          "tipo": "cerdo",
+          "x": 0.72,
+          "y": 0.57,
+          "escala": 1.5,
+          "en": "cerda"
+        }
       ],
       "textos": [
-        { "texto": "¡LIBRES!", "en": "condenaran", "x": 0.5, "y": 0.2, "estilo": "sello", "color": "rojo" },
-        { "texto": "la cerda no tuvo tanta suerte", "en": "cerda", "x": 0.5, "y": 0.28, "estilo": "etiqueta" }
+        {
+          "texto": "¡LIBRES!",
+          "en": "condenaran",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "sello",
+          "color": "rojo"
+        },
+        {
+          "texto": "la cerda no tuvo tanta suerte",
+          "en": "cerda",
+          "x": 0.5,
+          "y": 0.28,
+          "estilo": "etiqueta"
+        }
       ],
       "lineas": [
-        { "texto": "No consta que a las ratas las condenaran. Peor le fue a la cerda, cuando…" }
+        {
+          "texto": "No consta que a las ratas las condenaran. Peor le fue a la cerda, cuando…"
+        }
       ],
       "reacciones": [
-        { "emoji": "🐷", "en": "cerda", "x": 0.86, "y": 0.4 }
+        {
+          "emoji": "🐷",
+          "en": "cerda",
+          "x": 0.86,
+          "y": 0.4
+        }
       ]
     }
   ]
