@@ -6,84 +6,94 @@
    "id": "gancho",
    "tipo": "gancho",
    "inicio": 0,
-   "duracion": 102,
+   "duracion": 107,
    "lineas": [
     {
      "id": "gancho-0",
      "archivo": "r11-juicios/voz/gancho-0.wav",
      "inicio": 3,
-     "duracion": 96,
-     "texto": "Juzgaron a una cerda por asesinato… y la ahorcaron. Pasó en la Edad Media.",
+     "duracion": 101,
+     "texto": "¡Llevaron a juicio a una cerda por asesinato… y la ahorcaron! Pasó en la Edad Media.",
      "palabras": [
       {
-       "t": "Juzgaron",
+       "t": "¡Llevaron",
        "i": 3,
-       "f": 15
+       "f": 10
       },
       {
        "t": "a",
-       "i": 15,
-       "f": 17
+       "i": 10,
+       "f": 13
+      },
+      {
+       "t": "juicio",
+       "i": 13,
+       "f": 20
+      },
+      {
+       "t": "a",
+       "i": 20,
+       "f": 22
       },
       {
        "t": "una",
-       "i": 17,
-       "f": 19
+       "i": 22,
+       "f": 25
       },
       {
        "t": "cerda",
-       "i": 19,
-       "f": 28
+       "i": 25,
+       "f": 33
       },
       {
        "t": "por",
-       "i": 28,
-       "f": 32
+       "i": 33,
+       "f": 37
       },
       {
        "t": "asesinato…",
-       "i": 32,
-       "f": 46
-      },
-      {
-       "t": "y",
-       "i": 46,
-       "f": 50
-      },
-      {
-       "t": "la",
-       "i": 50,
+       "i": 37,
        "f": 52
       },
       {
-       "t": "ahorcaron.",
+       "t": "y",
        "i": 52,
-       "f": 67
-      },
-      {
-       "t": "Pasó",
-       "i": 67,
-       "f": 74
-      },
-      {
-       "t": "en",
-       "i": 74,
-       "f": 75
+       "f": 57
       },
       {
        "t": "la",
-       "i": 75,
-       "f": 78
+       "i": 57,
+       "f": 60
+      },
+      {
+       "t": "ahorcaron!",
+       "i": 60,
+       "f": 76
+      },
+      {
+       "t": "Pasó",
+       "i": 76,
+       "f": 85
+      },
+      {
+       "t": "en",
+       "i": 85,
+       "f": 87
+      },
+      {
+       "t": "la",
+       "i": 87,
+       "f": 89
       },
       {
        "t": "Edad",
-       "i": 78,
-       "f": 82
+       "i": 89,
+       "f": 94
       },
       {
        "t": "Media.",
-       "i": 82,
-       "f": 88
+       "i": 94,
+       "f": 97
       }
      ]
     }
@@ -92,110 +102,105 @@
   {
    "id": "juicio",
    "tipo": "escena",
-   "inicio": 102,
-   "duracion": 132,
+   "inicio": 107,
+   "duracion": 125,
    "lineas": [
     {
      "id": "juicio-0",
      "archivo": "r11-juicios/voz/juicio-0.wav",
-     "inicio": 105,
-     "duracion": 126,
-     "texto": "Fue en Francia: una cerda mató a un niño pequeño… y la llevaron a juicio, como a una persona.",
+     "inicio": 110,
+     "duracion": 119,
+     "texto": "Fue en Francia: el animal había matado a un niño pequeño… y lo juzgaron como a una persona.",
      "palabras": [
       {
        "t": "Fue",
-       "i": 105,
-       "f": 108
+       "i": 110,
+       "f": 114
       },
       {
        "t": "en",
-       "i": 108,
-       "f": 112
+       "i": 114,
+       "f": 117
       },
       {
        "t": "Francia:",
-       "i": 112,
-       "f": 126
+       "i": 117,
+       "f": 130
       },
       {
-       "t": "una",
-       "i": 129,
-       "f": 133
+       "t": "el",
+       "i": 132,
+       "f": 134
       },
       {
-       "t": "cerda",
-       "i": 133,
-       "f": 144
+       "t": "animal",
+       "i": 134,
+       "f": 139
       },
       {
-       "t": "mató",
-       "i": 144,
-       "f": 151
+       "t": "había",
+       "i": 139,
+       "f": 145
+      },
+      {
+       "t": "matado",
+       "i": 145,
+       "f": 156
       },
       {
        "t": "a",
-       "i": 151,
-       "f": 152
-      },
-      {
-       "t": "un",
-       "i": 152,
-       "f": 154
-      },
-      {
-       "t": "niño",
-       "i": 154,
+       "i": 156,
        "f": 158
       },
       {
-       "t": "pequeño…",
+       "t": "un",
        "i": 158,
-       "f": 167
+       "f": 161
+      },
+      {
+       "t": "niño",
+       "i": 161,
+       "f": 165
+      },
+      {
+       "t": "pequeño…",
+       "i": 165,
+       "f": 176
       },
       {
        "t": "y",
-       "i": 167,
-       "f": 175
+       "i": 176,
+       "f": 188
       },
       {
-       "t": "la",
-       "i": 175,
-       "f": 178
+       "t": "lo",
+       "i": 188,
+       "f": 191
       },
       {
-       "t": "llevaron",
-       "i": 178,
-       "f": 186
-      },
-      {
-       "t": "a",
-       "i": 186,
-       "f": 187
-      },
-      {
-       "t": "juicio,",
-       "i": 187,
-       "f": 198
+       "t": "juzgaron",
+       "i": 191,
+       "f": 201
       },
       {
        "t": "como",
-       "i": 198,
+       "i": 201,
        "f": 205
       },
       {
        "t": "a",
        "i": 205,
-       "f": 208
+       "f": 207
       },
       {
        "t": "una",
-       "i": 208,
-       "f": 211
+       "i": 207,
+       "f": 210
       },
       {
        "t": "persona.",
-       "i": 211,
-       "f": 219
+       "i": 210,
+       "f": 216
       }
      ]
     }
@@ -204,110 +209,110 @@
   {
    "id": "recibo",
    "tipo": "cita",
-   "inicio": 234,
+   "inicio": 232,
    "duracion": 154,
    "lineas": [
     {
      "id": "recibo-0",
      "archivo": "r11-juicios/voz/recibo-0.wav",
-     "inicio": 237,
+     "inicio": 235,
      "duracion": 148,
      "texto": "Y aún se conserva el recibo del verdugo: diez sueldos por ahorcarla… y diez dineros por unos guantes nuevos.",
      "palabras": [
       {
        "t": "Y",
-       "i": 237,
-       "f": 240
+       "i": 235,
+       "f": 238
       },
       {
        "t": "aún",
-       "i": 240,
-       "f": 244
+       "i": 238,
+       "f": 242
       },
       {
        "t": "se",
-       "i": 244,
-       "f": 249
+       "i": 242,
+       "f": 247
       },
       {
        "t": "conserva",
-       "i": 249,
-       "f": 262
+       "i": 247,
+       "f": 260
       },
       {
        "t": "el",
-       "i": 262,
-       "f": 263
+       "i": 260,
+       "f": 261
       },
       {
        "t": "recibo",
-       "i": 263,
-       "f": 273
+       "i": 261,
+       "f": 271
       },
       {
        "t": "del",
-       "i": 273,
-       "f": 276
+       "i": 271,
+       "f": 274
       },
       {
        "t": "verdugo:",
-       "i": 276,
-       "f": 289
+       "i": 274,
+       "f": 287
       },
       {
        "t": "diez",
-       "i": 289,
-       "f": 298
+       "i": 287,
+       "f": 296
       },
       {
        "t": "sueldos",
-       "i": 298,
-       "f": 310
+       "i": 296,
+       "f": 308
       },
       {
        "t": "por",
-       "i": 310,
-       "f": 315
+       "i": 308,
+       "f": 313
       },
       {
        "t": "ahorcarla…",
-       "i": 315,
-       "f": 328
+       "i": 313,
+       "f": 326
       },
       {
        "t": "y",
-       "i": 333,
-       "f": 334
+       "i": 331,
+       "f": 332
       },
       {
        "t": "diez",
-       "i": 334,
-       "f": 339
+       "i": 332,
+       "f": 337
       },
       {
        "t": "dineros",
-       "i": 339,
-       "f": 349
+       "i": 337,
+       "f": 347
       },
       {
        "t": "por",
-       "i": 349,
-       "f": 354
+       "i": 347,
+       "f": 352
       },
       {
        "t": "unos",
-       "i": 354,
-       "f": 358
+       "i": 352,
+       "f": 356
       },
       {
        "t": "guantes",
-       "i": 358,
-       "f": 366
+       "i": 356,
+       "f": 364
       },
       {
        "t": "nuevos.",
-       "i": 366,
-       "f": 374
+       "i": 364,
+       "f": 372
       }
      ]
     }
@@ -316,100 +321,100 @@
   {
    "id": "ratas",
    "tipo": "escena",
-   "inicio": 388,
+   "inicio": 386,
    "duracion": 125,
    "lineas": [
     {
      "id": "ratas-0",
      "archivo": "r11-juicios/voz/ratas-0.wav",
-     "inicio": 391,
+     "inicio": 389,
      "duracion": 119,
      "texto": "Y no fue el único juicio: en otro pueblo juzgaron a las ratas… por comerse la cebada.",
      "palabras": [
       {
        "t": "Y",
-       "i": 391,
-       "f": 394
+       "i": 389,
+       "f": 392
       },
       {
        "t": "no",
-       "i": 394,
-       "f": 397
+       "i": 392,
+       "f": 395
       },
       {
        "t": "fue",
-       "i": 397,
-       "f": 402
+       "i": 395,
+       "f": 400
       },
       {
        "t": "el",
-       "i": 402,
-       "f": 404
+       "i": 400,
+       "f": 402
       },
       {
        "t": "único",
-       "i": 404,
-       "f": 409
+       "i": 402,
+       "f": 407
       },
       {
        "t": "juicio:",
-       "i": 409,
-       "f": 421
+       "i": 407,
+       "f": 419
       },
       {
        "t": "en",
-       "i": 429,
-       "f": 432
+       "i": 427,
+       "f": 430
       },
       {
        "t": "otro",
-       "i": 432,
-       "f": 436
+       "i": 430,
+       "f": 434
       },
       {
        "t": "pueblo",
-       "i": 436,
-       "f": 443
+       "i": 434,
+       "f": 441
       },
       {
        "t": "juzgaron",
-       "i": 443,
-       "f": 460
+       "i": 441,
+       "f": 458
       },
       {
        "t": "a",
-       "i": 460,
-       "f": 461
+       "i": 458,
+       "f": 459
       },
       {
        "t": "las",
-       "i": 461,
-       "f": 466
+       "i": 459,
+       "f": 464
       },
       {
        "t": "ratas…",
-       "i": 466,
-       "f": 475
+       "i": 464,
+       "f": 473
       },
       {
        "t": "por",
-       "i": 475,
-       "f": 481
+       "i": 473,
+       "f": 479
       },
       {
        "t": "comerse",
-       "i": 481,
-       "f": 493
+       "i": 479,
+       "f": 491
       },
       {
        "t": "la",
-       "i": 493,
-       "f": 496
+       "i": 491,
+       "f": 494
       },
       {
        "t": "cebada.",
-       "i": 496,
-       "f": 505
+       "i": 494,
+       "f": 503
       }
      ]
     }
@@ -418,130 +423,130 @@
   {
    "id": "abogado",
    "tipo": "escena",
-   "inicio": 513,
+   "inicio": 511,
    "duracion": 153,
    "lineas": [
     {
      "id": "abogado-0",
      "archivo": "r11-juicios/voz/abogado-0.wav",
-     "inicio": 516,
+     "inicio": 514,
      "duracion": 147,
      "texto": "Y las ratas tuvieron abogado. Cuentan que dijo que sus clientes no podían venir al juicio… por miedo a los gatos del camino.",
      "palabras": [
       {
        "t": "Y",
-       "i": 516,
-       "f": 519
+       "i": 514,
+       "f": 517
       },
       {
        "t": "las",
-       "i": 519,
-       "f": 523
+       "i": 517,
+       "f": 521
       },
       {
        "t": "ratas",
-       "i": 523,
-       "f": 532
+       "i": 521,
+       "f": 530
       },
       {
        "t": "tuvieron",
-       "i": 532,
-       "f": 541
+       "i": 530,
+       "f": 539
       },
       {
        "t": "abogado.",
-       "i": 541,
-       "f": 555
+       "i": 539,
+       "f": 553
       },
       {
        "t": "Cuentan",
-       "i": 555,
+       "i": 553,
+       "f": 565
+      },
+      {
+       "t": "que",
+       "i": 565,
        "f": 567
       },
       {
-       "t": "que",
-       "i": 567,
-       "f": 569
-      },
-      {
        "t": "dijo",
-       "i": 569,
-       "f": 573
+       "i": 567,
+       "f": 571
       },
       {
        "t": "que",
-       "i": 573,
-       "f": 577
+       "i": 571,
+       "f": 575
       },
       {
        "t": "sus",
-       "i": 577,
-       "f": 580
+       "i": 575,
+       "f": 578
       },
       {
        "t": "clientes",
-       "i": 580,
-       "f": 590
+       "i": 578,
+       "f": 588
       },
       {
        "t": "no",
-       "i": 590,
-       "f": 593
+       "i": 588,
+       "f": 591
       },
       {
        "t": "podían",
-       "i": 593,
-       "f": 600
+       "i": 591,
+       "f": 598
       },
       {
        "t": "venir",
-       "i": 600,
-       "f": 606
+       "i": 598,
+       "f": 604
       },
       {
        "t": "al",
-       "i": 606,
-       "f": 609
+       "i": 604,
+       "f": 607
       },
       {
        "t": "juicio…",
-       "i": 609,
-       "f": 618
+       "i": 607,
+       "f": 616
       },
       {
        "t": "por",
-       "i": 622,
-       "f": 625
+       "i": 620,
+       "f": 623
       },
       {
        "t": "miedo",
-       "i": 625,
-       "f": 630
+       "i": 623,
+       "f": 628
       },
       {
        "t": "a",
-       "i": 630,
-       "f": 633
+       "i": 628,
+       "f": 631
       },
       {
        "t": "los",
-       "i": 633,
-       "f": 636
+       "i": 631,
+       "f": 634
       },
       {
        "t": "gatos",
-       "i": 636,
-       "f": 642
+       "i": 634,
+       "f": 640
       },
       {
        "t": "del",
-       "i": 642,
-       "f": 645
+       "i": 640,
+       "f": 643
       },
       {
        "t": "camino.",
-       "i": 645,
-       "f": 651
+       "i": 643,
+       "f": 649
       }
      ]
     }
@@ -550,95 +555,95 @@
   {
    "id": "final",
    "tipo": "escena",
-   "inicio": 666,
+   "inicio": 664,
    "duracion": 114,
    "lineas": [
     {
      "id": "final-0",
      "archivo": "r11-juicios/voz/final-0.wav",
-     "inicio": 669,
+     "inicio": 667,
      "duracion": 108,
      "texto": "No consta que a las ratas las condenaran. Peor le fue a la cerda, cuando…",
      "palabras": [
       {
        "t": "No",
-       "i": 669,
-       "f": 673
+       "i": 667,
+       "f": 671
       },
       {
        "t": "consta",
-       "i": 673,
-       "f": 684
+       "i": 671,
+       "f": 682
       },
       {
        "t": "que",
-       "i": 684,
-       "f": 687
+       "i": 682,
+       "f": 685
       },
       {
        "t": "a",
-       "i": 687,
+       "i": 685,
+       "f": 686
+      },
+      {
+       "t": "las",
+       "i": 685,
        "f": 688
       },
       {
-       "t": "las",
-       "i": 687,
-       "f": 690
+       "t": "ratas",
+       "i": 688,
+       "f": 698
       },
       {
-       "t": "ratas",
-       "i": 690,
+       "t": "las",
+       "i": 698,
        "f": 700
       },
       {
-       "t": "las",
-       "i": 700,
-       "f": 702
-      },
-      {
        "t": "condenaran.",
-       "i": 702,
-       "f": 717
+       "i": 700,
+       "f": 715
       },
       {
        "t": "Peor",
-       "i": 722,
-       "f": 731
+       "i": 720,
+       "f": 729
       },
       {
        "t": "le",
-       "i": 731,
-       "f": 734
+       "i": 729,
+       "f": 732
       },
       {
        "t": "fue",
-       "i": 734,
-       "f": 738
+       "i": 732,
+       "f": 736
       },
       {
        "t": "a",
-       "i": 738,
-       "f": 740
+       "i": 736,
+       "f": 738
       },
       {
        "t": "la",
-       "i": 740,
-       "f": 741
+       "i": 738,
+       "f": 739
       },
       {
        "t": "cerda,",
-       "i": 741,
-       "f": 751
+       "i": 739,
+       "f": 749
       },
       {
        "t": "cuando…",
-       "i": 751,
-       "f": 775
+       "i": 749,
+       "f": 773
       }
      ]
     }
    ]
   }
  ],
- "total": 780
+ "total": 778
 }

@@ -138,7 +138,7 @@
           "en": "dineros"
         }
       ],
-      "fuente": "Recibo del verdugo, Falaise, 9 de enero de 1387",
+      "fuente": "Recibo del verdugo · 9 de enero de 1387",
       "lineas": [
         {
           "texto": "Y aún se conserva el recibo del verdugo: diez sueldos por ahorcarla… y diez dineros por unos guantes nuevos."
@@ -160,23 +160,23 @@
       "props": [
         {
           "tipo": "raton",
-          "x": 0.22,
-          "y": 0.6,
-          "escala": 1.1,
+          "x": 0.18,
+          "y": 0.58,
+          "escala": 1.5,
           "en": "ratas"
         },
         {
           "tipo": "raton",
           "x": 0.5,
-          "y": 0.62,
-          "escala": 1.2,
+          "y": 0.58,
+          "escala": 1.5,
           "en": "ratas"
         },
         {
           "tipo": "raton",
-          "x": 0.78,
-          "y": 0.6,
-          "escala": 1.1,
+          "x": 0.82,
+          "y": 0.58,
+          "escala": 1.5,
           "en": "ratas"
         },
         {
@@ -214,8 +214,8 @@
         {
           "emoji": "🐀",
           "en": "cebada",
-          "x": 0.84,
-          "y": 0.4
+          "x": 0.82,
+          "y": 0.42
         }
       ]
     },
