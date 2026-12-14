@@ -155,7 +155,7 @@
       "textos": [
         {
           "texto": "año 29 de Ramsés III · hacia 1157 a. C.",
-          "en": "Ramsés",
+          "en": "año",
           "x": 0.5,
           "y": 0.2,
           "estilo": "etiqueta"
@@ -171,7 +171,7 @@
       ],
       "lineas": [
         {
-          "texto": "Les pagaban en trigo y cebada. Pero con Ramsés tercero, el grano dejó de llegar."
+          "texto": "Les pagaban en trigo y cebada. Pero un mal año, el grano dejó de llegar."
         }
       ],
       "reacciones": [
@@ -267,14 +267,14 @@
           "en": "pescado"
         },
         {
-          "texto": "«¡Escribid al faraón!»",
+          "texto": "«¡Escribidle al faraón!»",
           "en": "faraón"
         }
       ],
       "fuente": "Museo Egipcio de Turín, papiro 1880",
       "lineas": [
         {
-          "texto": "Y explicaron: «Tenemos hambre y sed: no hay ropa, no hay aceite, no hay pescado. ¡Escribid al faraón!»"
+          "texto": "Y explicaron: «Tenemos hambre y sed: no hay ropa, no hay aceite, no hay pescado. ¡Escribidle al faraón!»"
         }
       ],
       "reacciones": [

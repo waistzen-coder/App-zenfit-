@@ -6,89 +6,104 @@
    "id": "gancho",
    "tipo": "gancho",
    "inicio": 0,
-   "duracion": 121,
+   "duracion": 140,
    "lineas": [
     {
      "id": "gancho-0",
      "archivo": "r08-huelga/voz/gancho-0.wav",
      "inicio": 3,
-     "duracion": 115,
-     "texto": "Hace más de tres mil años, unos obreros se plantaron al grito de: «¡tenemos hambre!»",
+     "duracion": 134,
+     "texto": "«¡Tenemos hambre!», gritaron unos obreros hace más de tres mil años. Fue la primera huelga de la historia.",
      "palabras": [
       {
-       "t": "Hace",
+       "t": "«¡Tenemos",
        "i": 3,
        "f": 10
       },
       {
-       "t": "más",
+       "t": "hambre!»,",
        "i": 10,
-       "f": 15
-      },
-      {
-       "t": "de",
-       "i": 15,
-       "f": 19
-      },
-      {
-       "t": "tres",
-       "i": 19,
        "f": 24
       },
       {
-       "t": "mil",
-       "i": 24,
-       "f": 28
-      },
-      {
-       "t": "años,",
+       "t": "gritaron",
        "i": 28,
-       "f": 36
-      },
-      {
-       "t": "unos",
-       "i": 40,
        "f": 43
       },
       {
-       "t": "obreros",
+       "t": "unos",
        "i": 43,
-       "f": 55
+       "f": 48
       },
       {
-       "t": "se",
-       "i": 55,
-       "f": 58
+       "t": "obreros",
+       "i": 48,
+       "f": 60
       },
       {
-       "t": "plantaron",
-       "i": 58,
-       "f": 69
+       "t": "hace",
+       "i": 60,
+       "f": 65
       },
       {
-       "t": "al",
-       "i": 69,
-       "f": 72
+       "t": "más",
+       "i": 65,
+       "f": 70
       },
       {
-       "t": "grito",
-       "i": 72,
+       "t": "de",
+       "i": 70,
+       "f": 73
+      },
+      {
+       "t": "tres",
+       "i": 73,
+       "f": 77
+      },
+      {
+       "t": "mil",
+       "i": 77,
        "f": 80
       },
       {
-       "t": "de:",
+       "t": "años.",
        "i": 80,
-       "f": 84
+       "f": 90
       },
       {
-       "t": "«¡tenemos",
-       "i": 84,
-       "f": 99
+       "t": "Fue",
+       "i": 95,
+       "f": 97
       },
       {
-       "t": "hambre!»",
-       "i": 99,
-       "f": 107
+       "t": "la",
+       "i": 97,
+       "f": 100
+      },
+      {
+       "t": "primera",
+       "i": 100,
+       "f": 106
+      },
+      {
+       "t": "huelga",
+       "i": 106,
+       "f": 115
+      },
+      {
+       "t": "de",
+       "i": 115,
+       "f": 118
+      },
+      {
+       "t": "la",
+       "i": 118,
+       "f": 120
+      },
+      {
+       "t": "historia.",
+       "i": 120,
+       "f": 125
       }
      ]
     }
@@ -97,100 +112,100 @@
   {
    "id": "quienes",
    "tipo": "escena",
-   "inicio": 121,
+   "inicio": 140,
    "duracion": 118,
    "lineas": [
     {
      "id": "quienes-0",
      "archivo": "r08-huelga/voz/quienes-0.wav",
-     "inicio": 124,
+     "inicio": 143,
      "duracion": 112,
      "texto": "Eran los que excavaban y decoraban las tumbas de los faraones, en el Valle de los Reyes.",
      "palabras": [
       {
        "t": "Eran",
-       "i": 124,
-       "f": 129
+       "i": 143,
+       "f": 148
       },
       {
        "t": "los",
-       "i": 129,
-       "f": 134
+       "i": 148,
+       "f": 153
       },
       {
        "t": "que",
-       "i": 134,
-       "f": 139
+       "i": 153,
+       "f": 158
       },
       {
        "t": "excavaban",
-       "i": 139,
-       "f": 154
+       "i": 158,
+       "f": 173
       },
       {
        "t": "y",
-       "i": 154,
-       "f": 157
+       "i": 173,
+       "f": 176
       },
       {
        "t": "decoraban",
-       "i": 157,
-       "f": 167
+       "i": 176,
+       "f": 186
       },
       {
        "t": "las",
-       "i": 167,
-       "f": 171
+       "i": 186,
+       "f": 190
       },
       {
        "t": "tumbas",
-       "i": 171,
-       "f": 180
+       "i": 190,
+       "f": 199
       },
       {
        "t": "de",
-       "i": 180,
-       "f": 182
+       "i": 199,
+       "f": 201
       },
       {
        "t": "los",
-       "i": 182,
-       "f": 185
+       "i": 201,
+       "f": 204
       },
       {
        "t": "faraones,",
-       "i": 185,
-       "f": 197
-      },
-      {
-       "t": "en",
-       "i": 197,
-       "f": 203
-      },
-      {
-       "t": "el",
-       "i": 203,
-       "f": 205
-      },
-      {
-       "t": "Valle",
-       "i": 205,
-       "f": 209
-      },
-      {
-       "t": "de",
-       "i": 209,
-       "f": 214
-      },
-      {
-       "t": "los",
-       "i": 214,
+       "i": 204,
        "f": 216
       },
       {
-       "t": "Reyes.",
+       "t": "en",
        "i": 216,
+       "f": 222
+      },
+      {
+       "t": "el",
+       "i": 222,
        "f": 224
+      },
+      {
+       "t": "Valle",
+       "i": 224,
+       "f": 228
+      },
+      {
+       "t": "de",
+       "i": 228,
+       "f": 233
+      },
+      {
+       "t": "los",
+       "i": 233,
+       "f": 235
+      },
+      {
+       "t": "Reyes.",
+       "i": 235,
+       "f": 243
       }
      ]
     }
@@ -199,90 +214,90 @@
   {
    "id": "grano",
    "tipo": "escena",
-   "inicio": 239,
+   "inicio": 258,
    "duracion": 129,
    "lineas": [
     {
      "id": "grano-0",
      "archivo": "r08-huelga/voz/grano-0.wav",
-     "inicio": 242,
+     "inicio": 261,
      "duracion": 123,
      "texto": "Les pagaban en trigo y cebada. Pero con Ramsés tercero, el grano dejó de llegar.",
      "palabras": [
       {
        "t": "Les",
-       "i": 242,
-       "f": 246
+       "i": 261,
+       "f": 265
       },
       {
        "t": "pagaban",
-       "i": 246,
-       "f": 258
+       "i": 265,
+       "f": 277
       },
       {
        "t": "en",
-       "i": 258,
-       "f": 262
-      },
-      {
-       "t": "trigo",
-       "i": 262,
-       "f": 269
-      },
-      {
-       "t": "y",
-       "i": 269,
-       "f": 271
-      },
-      {
-       "t": "cebada.",
-       "i": 271,
+       "i": 277,
        "f": 281
       },
       {
-       "t": "Pero",
+       "t": "trigo",
+       "i": 281,
+       "f": 288
+      },
+      {
+       "t": "y",
+       "i": 288,
+       "f": 290
+      },
+      {
+       "t": "cebada.",
        "i": 290,
-       "f": 297
+       "f": 300
+      },
+      {
+       "t": "Pero",
+       "i": 309,
+       "f": 316
       },
       {
        "t": "con",
-       "i": 297,
-       "f": 302
+       "i": 316,
+       "f": 321
       },
       {
        "t": "Ramsés",
-       "i": 302,
-       "f": 310
+       "i": 321,
+       "f": 329
       },
       {
        "t": "tercero,",
-       "i": 310,
-       "f": 323
+       "i": 329,
+       "f": 342
       },
       {
        "t": "el",
-       "i": 330,
-       "f": 332
+       "i": 349,
+       "f": 351
       },
       {
        "t": "grano",
-       "i": 332,
-       "f": 339
+       "i": 351,
+       "f": 358
       },
       {
        "t": "dejó",
-       "i": 339,
-       "f": 345
+       "i": 358,
+       "f": 364
       },
       {
        "t": "de",
-       "i": 345,
-       "f": 347
+       "i": 364,
+       "f": 366
       },
       {
        "t": "llegar.",
-       "i": 347,
-       "f": 353
+       "i": 366,
+       "f": 372
       }
      ]
     }
@@ -291,105 +306,105 @@
   {
    "id": "sentada",
    "tipo": "escena",
-   "inicio": 368,
+   "inicio": 387,
    "duracion": 137,
    "lineas": [
     {
      "id": "sentada-0",
      "archivo": "r08-huelga/voz/sentada-0.wav",
-     "inicio": 371,
+     "inicio": 390,
      "duracion": 131,
      "texto": "Así que cruzaron los controles gritando, se sentaron detrás de un templo… y de ahí no se movieron.",
      "palabras": [
       {
        "t": "Así",
-       "i": 371,
-       "f": 377
+       "i": 390,
+       "f": 396
       },
       {
        "t": "que",
-       "i": 377,
-       "f": 380
+       "i": 396,
+       "f": 399
       },
       {
        "t": "cruzaron",
-       "i": 380,
-       "f": 389
+       "i": 399,
+       "f": 408
       },
       {
        "t": "los",
-       "i": 389,
-       "f": 393
+       "i": 408,
+       "f": 412
       },
       {
        "t": "controles",
-       "i": 393,
-       "f": 407
+       "i": 412,
+       "f": 426
       },
       {
        "t": "gritando,",
-       "i": 407,
-       "f": 419
-      },
-      {
-       "t": "se",
        "i": 426,
-       "f": 429
-      },
-      {
-       "t": "sentaron",
-       "i": 429,
        "f": 438
       },
       {
+       "t": "se",
+       "i": 445,
+       "f": 448
+      },
+      {
+       "t": "sentaron",
+       "i": 448,
+       "f": 457
+      },
+      {
        "t": "detrás",
-       "i": 438,
-       "f": 447
+       "i": 457,
+       "f": 466
       },
       {
        "t": "de",
-       "i": 447,
-       "f": 449
+       "i": 466,
+       "f": 468
       },
       {
        "t": "un",
-       "i": 449,
-       "f": 451
+       "i": 468,
+       "f": 470
       },
       {
        "t": "templo…",
-       "i": 451,
-       "f": 465
+       "i": 470,
+       "f": 484
       },
       {
        "t": "y",
-       "i": 465,
-       "f": 469
+       "i": 484,
+       "f": 488
       },
       {
        "t": "de",
-       "i": 469,
-       "f": 473
+       "i": 488,
+       "f": 492
       },
       {
        "t": "ahí",
-       "i": 473,
-       "f": 476
+       "i": 492,
+       "f": 495
       },
       {
        "t": "no",
-       "i": 476,
-       "f": 478
+       "i": 495,
+       "f": 497
       },
       {
        "t": "se",
-       "i": 478,
-       "f": 481
+       "i": 497,
+       "f": 500
       },
       {
        "t": "movieron.",
-       "i": 481,
-       "f": 491
+       "i": 500,
+       "f": 510
       }
      ]
     }
@@ -398,105 +413,105 @@
   {
    "id": "papiro",
    "tipo": "cita",
-   "inicio": 505,
+   "inicio": 524,
    "duracion": 134,
    "lineas": [
     {
      "id": "papiro-0",
      "archivo": "r08-huelga/voz/papiro-0.wav",
-     "inicio": 508,
+     "inicio": 527,
      "duracion": 128,
      "texto": "Y explicaron: «Tenemos hambre y sed: no hay ropa, no hay aceite, no hay pescado. ¡Escribid al faraón!»",
      "palabras": [
       {
        "t": "Y",
-       "i": 508,
-       "f": 511
+       "i": 527,
+       "f": 530
       },
       {
        "t": "explicaron:",
-       "i": 511,
-       "f": 526
-      },
-      {
-       "t": "«Tenemos",
-       "i": 529,
-       "f": 536
-      },
-      {
-       "t": "hambre",
-       "i": 536,
+       "i": 530,
        "f": 545
       },
       {
+       "t": "«Tenemos",
+       "i": 548,
+       "f": 555
+      },
+      {
+       "t": "hambre",
+       "i": 555,
+       "f": 564
+      },
+      {
        "t": "y",
-       "i": 545,
-       "f": 547
+       "i": 564,
+       "f": 566
       },
       {
        "t": "sed:",
-       "i": 547,
-       "f": 551
+       "i": 566,
+       "f": 570
       },
       {
        "t": "no",
-       "i": 556,
-       "f": 557
+       "i": 575,
+       "f": 576
       },
       {
        "t": "hay",
-       "i": 557,
-       "f": 559
+       "i": 576,
+       "f": 578
       },
       {
        "t": "ropa,",
-       "i": 559,
-       "f": 568
+       "i": 578,
+       "f": 587
       },
       {
        "t": "no",
-       "i": 571,
-       "f": 572
+       "i": 590,
+       "f": 591
       },
       {
        "t": "hay",
-       "i": 572,
-       "f": 575
+       "i": 591,
+       "f": 594
       },
       {
        "t": "aceite,",
-       "i": 575,
-       "f": 583
-      },
-      {
-       "t": "no",
-       "i": 588,
-       "f": 590
-      },
-      {
-       "t": "hay",
-       "i": 590,
-       "f": 592
-      },
-      {
-       "t": "pescado.",
-       "i": 592,
+       "i": 594,
        "f": 602
       },
       {
+       "t": "no",
+       "i": 607,
+       "f": 609
+      },
+      {
+       "t": "hay",
+       "i": 609,
+       "f": 611
+      },
+      {
+       "t": "pescado.",
+       "i": 611,
+       "f": 621
+      },
+      {
        "t": "¡Escribid",
-       "i": 602,
-       "f": 613
+       "i": 621,
+       "f": 632
       },
       {
        "t": "al",
-       "i": 613,
-       "f": 615
+       "i": 632,
+       "f": 634
       },
       {
        "t": "faraón!»",
-       "i": 615,
-       "f": 625
+       "i": 634,
+       "f": 644
       }
      ]
     }
@@ -505,105 +520,105 @@
   {
    "id": "final",
    "tipo": "escena",
-   "inicio": 639,
+   "inicio": 658,
    "duracion": 146,
    "lineas": [
     {
      "id": "final-0",
      "archivo": "r08-huelga/voz/final-0.wav",
-     "inicio": 642,
+     "inicio": 661,
      "duracion": 140,
      "texto": "¿Funcionó? Les dieron el grano… aunque tuvieron que volver a plantarse más veces. Y todo empezó así:",
      "palabras": [
       {
        "t": "¿Funcionó?",
-       "i": 642,
-       "f": 657
-      },
-      {
-       "t": "Les",
-       "i": 662,
-       "f": 665
-      },
-      {
-       "t": "dieron",
-       "i": 665,
-       "f": 672
-      },
-      {
-       "t": "el",
-       "i": 672,
+       "i": 661,
        "f": 676
       },
       {
+       "t": "Les",
+       "i": 681,
+       "f": 684
+      },
+      {
+       "t": "dieron",
+       "i": 684,
+       "f": 691
+      },
+      {
+       "t": "el",
+       "i": 691,
+       "f": 695
+      },
+      {
        "t": "grano…",
-       "i": 676,
-       "f": 685
+       "i": 695,
+       "f": 704
       },
       {
        "t": "aunque",
-       "i": 692,
-       "f": 696
+       "i": 711,
+       "f": 715
       },
       {
        "t": "tuvieron",
-       "i": 696,
-       "f": 709
+       "i": 715,
+       "f": 728
       },
       {
        "t": "que",
-       "i": 709,
-       "f": 712
+       "i": 728,
+       "f": 731
       },
       {
        "t": "volver",
-       "i": 712,
-       "f": 716
+       "i": 731,
+       "f": 735
       },
       {
        "t": "a",
-       "i": 716,
-       "f": 720
+       "i": 735,
+       "f": 739
       },
       {
        "t": "plantarse",
-       "i": 720,
-       "f": 732
+       "i": 739,
+       "f": 751
       },
       {
        "t": "más",
-       "i": 732,
-       "f": 736
+       "i": 751,
+       "f": 755
       },
       {
        "t": "veces.",
-       "i": 736,
-       "f": 745
+       "i": 755,
+       "f": 764
       },
       {
        "t": "Y",
-       "i": 757,
-       "f": 758
+       "i": 776,
+       "f": 777
       },
       {
        "t": "todo",
-       "i": 758,
-       "f": 762
+       "i": 777,
+       "f": 781
       },
       {
        "t": "empezó",
-       "i": 762,
-       "f": 772
+       "i": 781,
+       "f": 791
       },
       {
        "t": "así:",
-       "i": 772,
-       "f": 777
+       "i": 791,
+       "f": 796
       }
      ]
     }
    ]
   }
  ],
- "total": 785
+ "total": 804
 }
