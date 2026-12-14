@@ -1,0 +1,564 @@
+{
+ "fps": 30,
+ "reel": "r09-excusas",
+ "escenas": [
+  {
+   "id": "gancho",
+   "tipo": "gancho",
+   "inicio": 0,
+   "duracion": 122,
+   "lineas": [
+    {
+     "id": "gancho-0",
+     "archivo": "r09-excusas/voz/gancho-0.wav",
+     "inicio": 3,
+     "duracion": 116,
+     "texto": "Un obrero faltó al trabajo porque… estaba haciendo cerveza. Hace más de tres mil años.",
+     "palabras": [
+      {
+       "t": "Un",
+       "i": 3,
+       "f": 7
+      },
+      {
+       "t": "obrero",
+       "i": 7,
+       "f": 15
+      },
+      {
+       "t": "faltó",
+       "i": 15,
+       "f": 23
+      },
+      {
+       "t": "al",
+       "i": 23,
+       "f": 25
+      },
+      {
+       "t": "trabajo",
+       "i": 25,
+       "f": 34
+      },
+      {
+       "t": "porque…",
+       "i": 34,
+       "f": 42
+      },
+      {
+       "t": "estaba",
+       "i": 42,
+       "f": 51
+      },
+      {
+       "t": "haciendo",
+       "i": 51,
+       "f": 58
+      },
+      {
+       "t": "cerveza.",
+       "i": 58,
+       "f": 73
+      },
+      {
+       "t": "Hace",
+       "i": 73,
+       "f": 85
+      },
+      {
+       "t": "más",
+       "i": 85,
+       "f": 90
+      },
+      {
+       "t": "de",
+       "i": 90,
+       "f": 93
+      },
+      {
+       "t": "tres",
+       "i": 93,
+       "f": 97
+      },
+      {
+       "t": "mil",
+       "i": 97,
+       "f": 100
+      },
+      {
+       "t": "años.",
+       "i": 100,
+       "f": 108
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "registro",
+   "tipo": "escena",
+   "inicio": 122,
+   "duracion": 108,
+   "lineas": [
+    {
+     "id": "registro-0",
+     "archivo": "r09-excusas/voz/registro-0.wav",
+     "inicio": 125,
+     "duracion": 102,
+     "texto": "Lo sabemos porque un escriba apuntaba en una piedra quién faltaba… y por qué.",
+     "palabras": [
+      {
+       "t": "Lo",
+       "i": 125,
+       "f": 128
+      },
+      {
+       "t": "sabemos",
+       "i": 128,
+       "f": 136
+      },
+      {
+       "t": "porque",
+       "i": 136,
+       "f": 143
+      },
+      {
+       "t": "un",
+       "i": 143,
+       "f": 147
+      },
+      {
+       "t": "escriba",
+       "i": 147,
+       "f": 156
+      },
+      {
+       "t": "apuntaba",
+       "i": 156,
+       "f": 167
+      },
+      {
+       "t": "en",
+       "i": 167,
+       "f": 170
+      },
+      {
+       "t": "una",
+       "i": 170,
+       "f": 173
+      },
+      {
+       "t": "piedra",
+       "i": 173,
+       "f": 181
+      },
+      {
+       "t": "quién",
+       "i": 183,
+       "f": 184
+      },
+      {
+       "t": "faltaba…",
+       "i": 184,
+       "f": 198
+      },
+      {
+       "t": "y",
+       "i": 204,
+       "f": 207
+      },
+      {
+       "t": "por",
+       "i": 207,
+       "f": 211
+      },
+      {
+       "t": "qué.",
+       "i": 211,
+       "f": 215
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lista",
+   "tipo": "lista",
+   "inicio": 230,
+   "duracion": 150,
+   "lineas": [
+    {
+     "id": "lista-0",
+     "archivo": "r09-excusas/voz/lista-0.wav",
+     "inicio": 233,
+     "duracion": 144,
+     "texto": "Y las excusas son buenísimas: le picó un escorpión, tenía mal un ojo, estaba embalsamando a su hermano…",
+     "palabras": [
+      {
+       "t": "Y",
+       "i": 233,
+       "f": 236
+      },
+      {
+       "t": "las",
+       "i": 236,
+       "f": 239
+      },
+      {
+       "t": "excusas",
+       "i": 239,
+       "f": 251
+      },
+      {
+       "t": "son",
+       "i": 251,
+       "f": 254
+      },
+      {
+       "t": "buenísimas:",
+       "i": 254,
+       "f": 267
+      },
+      {
+       "t": "le",
+       "i": 268,
+       "f": 272
+      },
+      {
+       "t": "picó",
+       "i": 272,
+       "f": 279
+      },
+      {
+       "t": "un",
+       "i": 279,
+       "f": 282
+      },
+      {
+       "t": "escorpión,",
+       "i": 282,
+       "f": 294
+      },
+      {
+       "t": "tenía",
+       "i": 298,
+       "f": 303
+      },
+      {
+       "t": "mal",
+       "i": 303,
+       "f": 309
+      },
+      {
+       "t": "un",
+       "i": 309,
+       "f": 312
+      },
+      {
+       "t": "ojo,",
+       "i": 312,
+       "f": 320
+      },
+      {
+       "t": "estaba",
+       "i": 327,
+       "f": 333
+      },
+      {
+       "t": "embalsamando",
+       "i": 333,
+       "f": 348
+      },
+      {
+       "t": "a",
+       "i": 348,
+       "f": 350
+      },
+      {
+       "t": "su",
+       "i": 350,
+       "f": 352
+      },
+      {
+       "t": "hermano…",
+       "i": 352,
+       "f": 365
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "regla",
+   "tipo": "escena",
+   "inicio": 380,
+   "duracion": 130,
+   "lineas": [
+    {
+     "id": "regla-0",
+     "archivo": "r09-excusas/voz/regla-0.wav",
+     "inicio": 383,
+     "duracion": 124,
+     "texto": "…o que su mujer o su hija «sangraban»: probablemente, tenían la regla. Y lo apuntaban tal cual.",
+     "palabras": [
+      {
+       "t": "…o",
+       "i": 383,
+       "f": 386
+      },
+      {
+       "t": "que",
+       "i": 386,
+       "f": 389
+      },
+      {
+       "t": "su",
+       "i": 389,
+       "f": 392
+      },
+      {
+       "t": "mujer",
+       "i": 392,
+       "f": 399
+      },
+      {
+       "t": "o",
+       "i": 399,
+       "f": 403
+      },
+      {
+       "t": "su",
+       "i": 403,
+       "f": 406
+      },
+      {
+       "t": "hija",
+       "i": 406,
+       "f": 413
+      },
+      {
+       "t": "«sangraban»:",
+       "i": 413,
+       "f": 425
+      },
+      {
+       "t": "probablemente,",
+       "i": 425,
+       "f": 443
+      },
+      {
+       "t": "tenían",
+       "i": 443,
+       "f": 453
+      },
+      {
+       "t": "la",
+       "i": 453,
+       "f": 457
+      },
+      {
+       "t": "regla.",
+       "i": 457,
+       "f": 467
+      },
+      {
+       "t": "Y",
+       "i": 467,
+       "f": 474
+      },
+      {
+       "t": "lo",
+       "i": 474,
+       "f": 477
+      },
+      {
+       "t": "apuntaban",
+       "i": 477,
+       "f": 486
+      },
+      {
+       "t": "tal",
+       "i": 486,
+       "f": 491
+      },
+      {
+       "t": "cual.",
+       "i": 491,
+       "f": 495
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "malo",
+   "tipo": "escena",
+   "inicio": 510,
+   "duracion": 88,
+   "lineas": [
+    {
+     "id": "malo-0",
+     "archivo": "r09-excusas/voz/malo-0.wav",
+     "inicio": 513,
+     "duracion": 82,
+     "texto": "Pero la excusa que más se repite es la de siempre: «estaba malo».",
+     "palabras": [
+      {
+       "t": "Pero",
+       "i": 513,
+       "f": 518
+      },
+      {
+       "t": "la",
+       "i": 518,
+       "f": 522
+      },
+      {
+       "t": "excusa",
+       "i": 522,
+       "f": 531
+      },
+      {
+       "t": "que",
+       "i": 531,
+       "f": 533
+      },
+      {
+       "t": "más",
+       "i": 533,
+       "f": 537
+      },
+      {
+       "t": "se",
+       "i": 537,
+       "f": 540
+      },
+      {
+       "t": "repite",
+       "i": 540,
+       "f": 550
+      },
+      {
+       "t": "es",
+       "i": 550,
+       "f": 553
+      },
+      {
+       "t": "la",
+       "i": 553,
+       "f": 556
+      },
+      {
+       "t": "de",
+       "i": 556,
+       "f": 559
+      },
+      {
+       "t": "siempre:",
+       "i": 559,
+       "f": 568
+      },
+      {
+       "t": "«estaba",
+       "i": 575,
+       "f": 582
+      },
+      {
+       "t": "malo».",
+       "i": 582,
+       "f": 594
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "final",
+   "tipo": "escena",
+   "inicio": 598,
+   "duracion": 113,
+   "lineas": [
+    {
+     "id": "final-0",
+     "archivo": "r09-excusas/voz/final-0.wav",
+     "inicio": 601,
+     "duracion": 107,
+     "texto": "O sea, que las excusas para no ir a trabajar ya existían. Como cuando",
+     "palabras": [
+      {
+       "t": "O",
+       "i": 601,
+       "f": 605
+      },
+      {
+       "t": "sea,",
+       "i": 605,
+       "f": 611
+      },
+      {
+       "t": "que",
+       "i": 616,
+       "f": 622
+      },
+      {
+       "t": "las",
+       "i": 622,
+       "f": 625
+      },
+      {
+       "t": "excusas",
+       "i": 625,
+       "f": 638
+      },
+      {
+       "t": "para",
+       "i": 638,
+       "f": 644
+      },
+      {
+       "t": "no",
+       "i": 644,
+       "f": 648
+      },
+      {
+       "t": "ir",
+       "i": 648,
+       "f": 650
+      },
+      {
+       "t": "a",
+       "i": 650,
+       "f": 651
+      },
+      {
+       "t": "trabajar",
+       "i": 651,
+       "f": 660
+      },
+      {
+       "t": "ya",
+       "i": 660,
+       "f": 665
+      },
+      {
+       "t": "existían.",
+       "i": 665,
+       "f": 680
+      },
+      {
+       "t": "Como",
+       "i": 680,
+       "f": 689
+      },
+      {
+       "t": "cuando",
+       "i": 689,
+       "f": 697
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "total": 711
+}
