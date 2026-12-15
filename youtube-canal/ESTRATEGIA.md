@@ -156,7 +156,7 @@ Son temas candidatos. Antes de escribir cada guion, se verifica con fuentes prim
 10b. Extra: el impuesto sobre la orina de Vespasiano · hecho: r10-vespasiano (formato corto), lo sube el usuario a mano el sáb 19-12 a las 20:00
 
 **Mesopotamia por dentro**
-10c. La primera reclamación de la historia (Nanni contra Ea-násir, Ur, hacia 1750 a. C.) · hecho: r12-reclamacion (formato corto), publicado por Upload-Post el mar 15-12
+10c. La primera reclamación de la historia (Nanni contra Ea-násir, Ur, hacia 1750 a. C.) · hecho: r12-reclamacion (formato corto), publicado en YouTube con Upload-Post el mar 15-12 a las 10:40 (youtube.com/watch?v=uJuoi1ysNfU)
 
 **Egipto por dentro**
 11. Los obreros de las pirámides cobraban en pan y cerveza

@@ -521,7 +521,7 @@ Fuentes: recibo del verdugo de Falaise (1387); E. P. Evans (1906).
 
 ## Reel 12 · La primera reclamación de la historia
 
-Archivo: `video/out/r12-reclamacion.mp4` · formato corto, final en bucle · publicado con Upload-Post (no subir a mano en YouTube)
+Archivo: `video/out/r12-reclamacion.mp4` · formato corto, final en bucle · publicado en YouTube con Upload-Post el 15-12 a las 10:40: https://www.youtube.com/watch?v=uJuoi1ysNfU (no subir a mano en YouTube)
 
 **YouTube Shorts**
 

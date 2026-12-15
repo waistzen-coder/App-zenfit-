@@ -1,0 +1,574 @@
+{
+ "fps": 30,
+ "reel": "r12-reclamacion",
+ "escenas": [
+  {
+   "id": "gancho",
+   "tipo": "gancho",
+   "inicio": 0,
+   "duracion": 132,
+   "lineas": [
+    {
+     "id": "gancho-0",
+     "archivo": "r12-reclamacion/voz/gancho-0.wav",
+     "inicio": 3,
+     "duracion": 126,
+     "texto": "«¿Quién te crees que soy para tratarme así?». Lo escribió un cliente furioso… hace casi cuatro mil años.",
+     "palabras": [
+      {
+       "t": "«¿Quién",
+       "i": 3,
+       "f": 10
+      },
+      {
+       "t": "te",
+       "i": 10,
+       "f": 12
+      },
+      {
+       "t": "crees",
+       "i": 12,
+       "f": 21
+      },
+      {
+       "t": "que",
+       "i": 21,
+       "f": 24
+      },
+      {
+       "t": "soy",
+       "i": 24,
+       "f": 28
+      },
+      {
+       "t": "para",
+       "i": 28,
+       "f": 33
+      },
+      {
+       "t": "tratarme",
+       "i": 33,
+       "f": 44
+      },
+      {
+       "t": "así?».",
+       "i": 44,
+       "f": 48
+      },
+      {
+       "t": "Lo",
+       "i": 55,
+       "f": 58
+      },
+      {
+       "t": "escribió",
+       "i": 58,
+       "f": 69
+      },
+      {
+       "t": "un",
+       "i": 69,
+       "f": 70
+      },
+      {
+       "t": "cliente",
+       "i": 70,
+       "f": 78
+      },
+      {
+       "t": "furioso…",
+       "i": 78,
+       "f": 88
+      },
+      {
+       "t": "hace",
+       "i": 91,
+       "f": 95
+      },
+      {
+       "t": "casi",
+       "i": 95,
+       "f": 99
+      },
+      {
+       "t": "cuatro",
+       "i": 99,
+       "f": 107
+      },
+      {
+       "t": "mil",
+       "i": 107,
+       "f": 111
+      },
+      {
+       "t": "años.",
+       "i": 111,
+       "f": 117
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "compra",
+   "tipo": "escena",
+   "inicio": 132,
+   "duracion": 115,
+   "lineas": [
+    {
+     "id": "compra-0",
+     "archivo": "r12-reclamacion/voz/compra-0.wav",
+     "inicio": 135,
+     "duracion": 109,
+     "texto": "Había comprado cobre a un mercader llamado Ea-násir… y el cobre era malísimo.",
+     "palabras": [
+      {
+       "t": "Había",
+       "i": 135,
+       "f": 141
+      },
+      {
+       "t": "comprado",
+       "i": 141,
+       "f": 151
+      },
+      {
+       "t": "cobre",
+       "i": 151,
+       "f": 160
+      },
+      {
+       "t": "a",
+       "i": 160,
+       "f": 162
+      },
+      {
+       "t": "un",
+       "i": 162,
+       "f": 163
+      },
+      {
+       "t": "mercader",
+       "i": 162,
+       "f": 172
+      },
+      {
+       "t": "llamado",
+       "i": 172,
+       "f": 184
+      },
+      {
+       "t": "Ea-násir…",
+       "i": 184,
+       "f": 202
+      },
+      {
+       "t": "y",
+       "i": 202,
+       "f": 207
+      },
+      {
+       "t": "el",
+       "i": 207,
+       "f": 210
+      },
+      {
+       "t": "cobre",
+       "i": 210,
+       "f": 216
+      },
+      {
+       "t": "era",
+       "i": 216,
+       "f": 221
+      },
+      {
+       "t": "malísimo.",
+       "i": 221,
+       "f": 232
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "carta",
+   "tipo": "cita",
+   "inicio": 247,
+   "duracion": 146,
+   "lineas": [
+    {
+     "id": "carta-0",
+     "archivo": "r12-reclamacion/voz/carta-0.wav",
+     "inicio": 250,
+     "duracion": 140,
+     "texto": "Mandó a sus hombres a por su dinero… y volvieron con las manos vacías. ¡Cruzando territorio enemigo!",
+     "palabras": [
+      {
+       "t": "Mandó",
+       "i": 250,
+       "f": 257
+      },
+      {
+       "t": "a",
+       "i": 257,
+       "f": 259
+      },
+      {
+       "t": "sus",
+       "i": 259,
+       "f": 262
+      },
+      {
+       "t": "hombres",
+       "i": 262,
+       "f": 268
+      },
+      {
+       "t": "a",
+       "i": 268,
+       "f": 272
+      },
+      {
+       "t": "por",
+       "i": 272,
+       "f": 275
+      },
+      {
+       "t": "su",
+       "i": 275,
+       "f": 279
+      },
+      {
+       "t": "dinero…",
+       "i": 279,
+       "f": 287
+      },
+      {
+       "t": "y",
+       "i": 287,
+       "f": 298
+      },
+      {
+       "t": "volvieron",
+       "i": 298,
+       "f": 307
+      },
+      {
+       "t": "con",
+       "i": 307,
+       "f": 310
+      },
+      {
+       "t": "las",
+       "i": 310,
+       "f": 313
+      },
+      {
+       "t": "manos",
+       "i": 313,
+       "f": 318
+      },
+      {
+       "t": "vacías.",
+       "i": 318,
+       "f": 334
+      },
+      {
+       "t": "¡Cruzando",
+       "i": 340,
+       "f": 354
+      },
+      {
+       "t": "territorio",
+       "i": 354,
+       "f": 369
+      },
+      {
+       "t": "enemigo!",
+       "i": 369,
+       "f": 379
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "respuesta",
+   "tipo": "escena",
+   "inicio": 393,
+   "duracion": 119,
+   "lineas": [
+    {
+     "id": "respuesta-0",
+     "archivo": "r12-reclamacion/voz/respuesta-0.wav",
+     "inicio": 396,
+     "duracion": 113,
+     "texto": "¿Y qué le contestó el mercader? «Si lo quieres, llévatelo. Y si no, vete».",
+     "palabras": [
+      {
+       "t": "¿Y",
+       "i": 396,
+       "f": 400
+      },
+      {
+       "t": "qué",
+       "i": 400,
+       "f": 403
+      },
+      {
+       "t": "le",
+       "i": 403,
+       "f": 406
+      },
+      {
+       "t": "contestó",
+       "i": 406,
+       "f": 418
+      },
+      {
+       "t": "el",
+       "i": 418,
+       "f": 419
+      },
+      {
+       "t": "mercader?",
+       "i": 419,
+       "f": 429
+      },
+      {
+       "t": "«Si",
+       "i": 436,
+       "f": 439
+      },
+      {
+       "t": "lo",
+       "i": 439,
+       "f": 443
+      },
+      {
+       "t": "quieres,",
+       "i": 443,
+       "f": 449
+      },
+      {
+       "t": "llévatelo.",
+       "i": 456,
+       "f": 466
+      },
+      {
+       "t": "Y",
+       "i": 466,
+       "f": 472
+      },
+      {
+       "t": "si",
+       "i": 472,
+       "f": 476
+      },
+      {
+       "t": "no,",
+       "i": 476,
+       "f": 480
+      },
+      {
+       "t": "vete».",
+       "i": 486,
+       "f": 492
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "casa",
+   "tipo": "escena",
+   "inicio": 512,
+   "duracion": 126,
+   "lineas": [
+    {
+     "id": "casa-0",
+     "archivo": "r12-reclamacion/voz/casa-0.wav",
+     "inicio": 515,
+     "duracion": 120,
+     "texto": "Y en la que se cree que era su casa aparecieron más quejas… de clientes enfadados.",
+     "palabras": [
+      {
+       "t": "Y",
+       "i": 515,
+       "f": 519
+      },
+      {
+       "t": "en",
+       "i": 519,
+       "f": 521
+      },
+      {
+       "t": "la",
+       "i": 521,
+       "f": 523
+      },
+      {
+       "t": "que",
+       "i": 523,
+       "f": 527
+      },
+      {
+       "t": "se",
+       "i": 527,
+       "f": 530
+      },
+      {
+       "t": "cree",
+       "i": 530,
+       "f": 536
+      },
+      {
+       "t": "que",
+       "i": 536,
+       "f": 540
+      },
+      {
+       "t": "era",
+       "i": 540,
+       "f": 544
+      },
+      {
+       "t": "su",
+       "i": 544,
+       "f": 548
+      },
+      {
+       "t": "casa",
+       "i": 548,
+       "f": 554
+      },
+      {
+       "t": "aparecieron",
+       "i": 554,
+       "f": 573
+      },
+      {
+       "t": "más",
+       "i": 573,
+       "f": 579
+      },
+      {
+       "t": "quejas…",
+       "i": 579,
+       "f": 589
+      },
+      {
+       "t": "de",
+       "i": 589,
+       "f": 597
+      },
+      {
+       "t": "clientes",
+       "i": 597,
+       "f": 610
+      },
+      {
+       "t": "enfadados.",
+       "i": 610,
+       "f": 624
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "final",
+   "tipo": "escena",
+   "inicio": 638,
+   "duracion": 114,
+   "lineas": [
+    {
+     "id": "final-0",
+     "archivo": "r12-reclamacion/voz/final-0.wav",
+     "inicio": 641,
+     "duracion": 108,
+     "texto": "Hoy le llaman el peor vendedor de la historia. Y todo empezó con una frase:",
+     "palabras": [
+      {
+       "t": "Hoy",
+       "i": 641,
+       "f": 647
+      },
+      {
+       "t": "le",
+       "i": 647,
+       "f": 651
+      },
+      {
+       "t": "llaman",
+       "i": 651,
+       "f": 662
+      },
+      {
+       "t": "el",
+       "i": 662,
+       "f": 667
+      },
+      {
+       "t": "peor",
+       "i": 667,
+       "f": 674
+      },
+      {
+       "t": "vendedor",
+       "i": 674,
+       "f": 683
+      },
+      {
+       "t": "de",
+       "i": 683,
+       "f": 686
+      },
+      {
+       "t": "la",
+       "i": 686,
+       "f": 687
+      },
+      {
+       "t": "historia.",
+       "i": 687,
+       "f": 695
+      },
+      {
+       "t": "Y",
+       "i": 695,
+       "f": 705
+      },
+      {
+       "t": "todo",
+       "i": 705,
+       "f": 711
+      },
+      {
+       "t": "empezó",
+       "i": 711,
+       "f": 729
+      },
+      {
+       "t": "con",
+       "i": 729,
+       "f": 732
+      },
+      {
+       "t": "una",
+       "i": 732,
+       "f": 735
+      },
+      {
+       "t": "frase:",
+       "i": 735,
+       "f": 740
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "total": 752
+}
