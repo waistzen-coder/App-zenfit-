@@ -148,7 +148,7 @@ Son temas candidatos. Antes de escribir cada guion, se verifica con fuentes prim
 **Roma por dentro (4–10)**
 4. ¿Qué pedías en un bar de Pompeya? (los termopolios) · hecho: r04-termopolios (formato corto, 31 s), sale el lun 14-12 a las 20:00
 5. Los baños públicos: vivir encima de unas termas (Séneca, carta 56) · hecho: r05-banos (formato corto), sale el jue 17-12 a las 20:00
-6. Vivir de alquiler en Roma: pisos que se caían y se quemaban · hecho: r06-alquiler (formato corto), lo sube el usuario a mano (YouTube Studio) el mar 15-12 a las 20:00
+6. Vivir de alquiler en Roma: pisos que se caían y se quemaban · hecho: r06-alquiler (formato corto), programado con Upload-Post para el mar 15-12 a las 20:00
 7. Los grafitis de Pompeya: lo que escribían en las paredes · hecho: r07-grafitis (formato corto), sale el lun 21-12 a las 20:00
 8. ¿Cuánto peso cargaba un legionario en marcha? ("las mulas de Mario")
 9. El médico de la legión: cómo curaban una herida
@@ -160,8 +160,8 @@ Son temas candidatos. Antes de escribir cada guion, se verifica con fuentes prim
 
 **Egipto por dentro**
 11. Los obreros de las pirámides cobraban en pan y cerveza
-12. La primera huelga de la historia (Deir el-Medina, Ramsés III) · hecho: r08-huelga (formato corto), lo sube el usuario a mano el mié 16-12 a las 20:00
-13. Bajas por enfermedad en Egipto: los registros de ausencias de los obreros · hecho: r09-excusas (formato corto), lo sube el usuario a mano el vie 18-12 a las 20:00
+12. La primera huelga de la historia (Deir el-Medina, Ramsés III) · hecho: r08-huelga (formato corto), programado con Upload-Post para el mié 16-12 a las 20:00
+13. Bajas por enfermedad en Egipto: los registros de ausencias de los obreros · hecho: r09-excusas (formato corto), programado con Upload-Post para el vie 18-12 a las 20:00
 14. ¿Cómo se maquillaban y por qué?
 15. Lo que costaba una momificación
 

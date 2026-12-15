@@ -233,7 +233,7 @@ Fuente: Séneca, Cartas a Lucilio, 56.
 
 ## Reel 6 · Hasta los ratones se mudaban (vivir de alquiler en Roma)
 
-Archivo: `video/out/r06-alquiler.mp4` · formato corto, final en bucle · **se sube a mano** (ficha: `video/out/r06-alquiler-subir.txt`)
+Archivo: `video/out/r06-alquiler.mp4` · formato corto, final en bucle · programado en YouTube con Upload-Post para el 15-12 a las 20:00 (no subir a mano en YouTube)
 
 **YouTube Shorts**
 
@@ -330,7 +330,7 @@ Fuentes: CIL IV 4957, 1842, 3948, 581, 576 y 1904.
 
 ## Reel 8 · La primera huelga de la historia
 
-Archivo: `video/out/r08-huelga.mp4` · formato corto, final en bucle · se sube a mano (ficha en `video/out/r08-huelga-subir.txt`)
+Archivo: `video/out/r08-huelga.mp4` · formato corto, final en bucle · programado en YouTube con Upload-Post (no subir a mano en YouTube)
 
 **YouTube Shorts**
 
@@ -376,7 +376,7 @@ Fuente: Papiro de la huelga (Museo Egipcio de Turín, 1880).
 
 ## Reel 9 · Excusas para faltar al trabajo en Egipto
 
-Archivo: `video/out/r09-excusas.mp4` · formato corto, final en bucle · se sube a mano (ficha en `video/out/r09-excusas-subir.txt`)
+Archivo: `video/out/r09-excusas.mp4` · formato corto, final en bucle · programado en YouTube con Upload-Post (no subir a mano en YouTube)
 
 **YouTube Shorts**
 
