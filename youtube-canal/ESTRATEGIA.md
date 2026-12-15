@@ -82,6 +82,8 @@ Referencia: en el estudio de vidIQ de julio de 2026 (448.000 canales nuevos), el
 
 **Conclusión:** el formato corto con bucle (reel 4) es el que más rápido ha llegado a las 1.000 vistas, aunque con pocos me gusta (0,9 %). En el reel 2, la gente veía de media 24 s de 67: con vídeos de 23–29 s esa misma atención llega al final y el bucle suma repeticiones. Desde el reel 8, todos duran menos de 30 s.
 
+**Reel 12 a las 6 horas (15 de diciembre, 16:40):** 1.086 vistas y 25 me gusta (2,3 %) en 6 h. El reel 4 tenía 1.111 a las 14 h y sigue en 1.111. El 12 va al doble de velocidad y con más del doble de me gusta por vista. Es el mejor arranque del canal: una frase real que suena actual («¿Quién te crees que soy?»), un personaje que ya es un meme y un giro al final. Hacer más de este tipo.
+
 **Cambios desde el reel 4 (formato corto):**
 - **35–45 s y entre 120 y 150 palabras** (el reel 4, con 109 palabras, dura 31 s), no 65–70 s. En Shorts lo que más pesa es cuánta gente elige verlo en vez de deslizar y qué parte del vídeo ve. Un vídeo de 65 s que se ve 20 s queda en un 30 %; uno de 38 s que se ve entero, en más del 100 % si se repite.
 - **5–7 escenas**: solo los datos más fuertes. Fuera las escenas de contexto.
