@@ -519,6 +519,53 @@ Fuentes: recibo del verdugo de Falaise (1387); E. P. Evans (1906).
 
 ---
 
+## Reel 12 · La primera reclamación de la historia
+
+Archivo: `video/out/r12-reclamacion.mp4` · formato corto, final en bucle · publicado con Upload-Post (no subir a mano en YouTube)
+
+**YouTube Shorts**
+
+- Título: `La primera reclamación de la historia tiene casi 4.000 años #shorts`
+- Descripción:
+
+```
+Hacia el 1750 a. C., en la ciudad de Ur (Mesopotamia), un cliente llamado Nanni escribió en una tablilla de barro la queja más antigua que se conoce: el mercader Ea-násir le había vendido cobre malo, sus hombres volvieron sin el dinero (¡cruzando territorio enemigo!) y la respuesta fue «si lo quieres, llévatelo; y si no, vete». En las ruinas de la que se cree que era su casa aparecieron más quejas de clientes. Hoy en internet le llaman el peor vendedor de la historia. Mesopotamia por dentro · Parte 1.
+
+¿Cuántas estrellas le pondrías? ⭐👇 Mándaselo a quien siempre pone reclamaciones.
+
+Fuentes:
+· Tablilla de la queja a Ea-násir, Museo Británico (BM 131236), Ur, hacia 1750 a. C.
+· A. L. Oppenheim, Letters from Mesopotamia (1967)
+
+#historia #mesopotamia #historiaantigua #curiosidades #eanasir
+```
+
+**TikTok**
+
+```
+La primera reclamación de la historia tiene casi 4.000 años 📜 Y el vendedor contestó: «si lo quieres, llévatelo; y si no, vete» 😂 #historia #mesopotamia #eanasir #curiosidades #aprendeentiktok
+```
+
+**Instagram / Facebook**
+
+```
+La reclamación más antigua del mundo 📜 (Ur, hacia 1750 a. C.)
+«¿Quién te crees que soy para tratarme así?»
+El cobre era malo, el dinero no volvía… y el mercader contestó: «si lo quieres, llévatelo; y si no, vete» 😂
+En su casa aparecieron más quejas de clientes.
+
+Mándaselo a quien siempre pone reclamaciones ⭐
+
+Mesopotamia por dentro · Parte 1
+Fuente: tablilla BM 131236, Museo Británico.
+
+#historia #mesopotamia #historiaantigua #curiosidades #eanasir
+```
+
+**Comentario fijado:** `Si Ea-násir tuviera reseñas en Google, ¿cuántas estrellas le pondrías? ⭐👇`
+
+---
+
 ## Antes de pulsar "Publicar"
 
 - [ ] YouTube: "No, no es contenido creado para niños". En "Contenido alterado o sintético", **No**: son dibujos y la voz no imita a ninguna persona real.

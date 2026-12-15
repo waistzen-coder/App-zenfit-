@@ -411,6 +411,24 @@ const iconos: Record<string, (f: number) => React.ReactNode> = {
       </g>
     );
   },
+  lingote: (f) => (
+    <g {...T}>
+      {/* lingote de cobre en forma de piel de buey */}
+      <path d="M -86 -44 Q -60 -30 0 -36 Q 60 -30 86 -44 Q 70 0 86 44 Q 60 30 0 36 Q -60 30 -86 44 Q -70 0 -86 -44 Z" fill="#C46A3A" />
+      <path d="M -60 -18 Q 0 -26 60 -18" fill="none" stroke="#F0A070" strokeWidth={6} opacity={0.8 + Math.sin(f * 0.2) * 0.2} />
+      {[[-34, 6], [10, 14], [44, -2], [-6, -8]].map(([cx, cy], k) => <circle key={k} cx={cx} cy={cy} r={6 + (k % 2) * 3} fill="#6E8F5A" strokeWidth={3} />)}
+    </g>
+  ),
+  tablilla_barro: () => (
+    <g {...T}>
+      <rect x={-52} y={-70} width={104} height={140} rx={22} fill="#D9B48A" />
+      {[-44, -20, 4, 28, 50].map((y) => (
+        <g key={y} strokeWidth={0} fill="#7A5634" opacity={0.7}>
+          {[-32, -14, 4, 22].map((x, j) => <path key={x} d={(j + y) % 2 ? `M ${x - 6} ${y - 5} L ${x + 6} ${y} L ${x - 6} ${y + 5} Z` : `M ${x - 4} ${y - 7} L ${x + 4} ${y - 7} L ${x} ${y + 6} Z`} />)}
+        </g>
+      ))}
+    </g>
+  ),
   antorcha_pared: (f) => (
     <g {...T}>
       <rect x={-8} y={-10} width={16} height={70} fill={C.madera} />

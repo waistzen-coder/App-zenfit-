@@ -71,6 +71,17 @@ Referencia: en el estudio de vidIQ de julio de 2026 (448.000 canales nuevos), el
 
 **Conclusión:** el 2 y el 3 se paran en torno a 900–1.100 vistas: YouTube les da un día de prueba y no los empuja más. El 3 llegó ahí en 12 h en vez de 26 h, así que el gancho nuevo funciona. Las historias de personas con un giro (la carta pidiendo cerveza, el castigo por dormirse) ganan con mucha diferencia a las cifras (el sueldo). Para pasar del techo de las 1.000 hay que conseguir que más gente vea el vídeo entero: formato corto y bucle desde el reel 4.
 
+**Actualización del 15 de diciembre (10:25):**
+
+| Reel | Publicado | Vistas | Me gusta | Vista media |
+|---|---|---|---|---|
+| 1 · Sueldo (63 s) | 11-12 | 51 | 3 | 33 s |
+| 2 · Cerveza (67 s) | 12-12 | 939 | 28 | 24 s (36 %) |
+| 3 · Guardia (69 s) | 13-12 | 1.272 | 45 | sin dato |
+| 4 · Termopolios (31 s, bucle) | 14-12, 20:00 | **1.111 en 14 h** | 10 | sin dato |
+
+**Conclusión:** el formato corto con bucle (reel 4) es el que más rápido ha llegado a las 1.000 vistas, aunque con pocos me gusta (0,9 %). En el reel 2, la gente veía de media 24 s de 67: con vídeos de 23–29 s esa misma atención llega al final y el bucle suma repeticiones. Desde el reel 8, todos duran menos de 30 s.
+
 **Cambios desde el reel 4 (formato corto):**
 - **35–45 s y entre 120 y 150 palabras** (el reel 4, con 109 palabras, dura 31 s), no 65–70 s. En Shorts lo que más pesa es cuánta gente elige verlo en vez de deslizar y qué parte del vídeo ve. Un vídeo de 65 s que se ve 20 s queda en un 30 %; uno de 38 s que se ve entero, en más del 100 % si se repite.
 - **5–7 escenas**: solo los datos más fuertes. Fuera las escenas de contexto.
@@ -143,6 +154,9 @@ Son temas candidatos. Antes de escribir cada guion, se verifica con fuentes prim
 9. El médico de la legión: cómo curaban una herida
 10. Recopilación larga para YouTube: "Un año en la vida de un legionario"
 10b. Extra: el impuesto sobre la orina de Vespasiano · hecho: r10-vespasiano (formato corto), lo sube el usuario a mano el sáb 19-12 a las 20:00
+
+**Mesopotamia por dentro**
+10c. La primera reclamación de la historia (Nanni contra Ea-násir, Ur, hacia 1750 a. C.) · hecho: r12-reclamacion (formato corto), publicado por Upload-Post el mar 15-12
 
 **Egipto por dentro**
 11. Los obreros de las pirámides cobraban en pan y cerveza

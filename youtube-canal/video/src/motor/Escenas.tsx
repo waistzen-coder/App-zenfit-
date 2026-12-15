@@ -341,6 +341,28 @@ const Soporte: React.FC<{ tipo: string; x: number; y: number; w: number; h: numb
       </g>
     );
   }
+  if (tipo === "barro") {
+    // tablilla de barro cocido con cuñas de escritura cuneiforme de fondo
+    return (
+      <g>
+        <rect x={x - 10} y={y} width={w + 20} height={h} rx={46} fill="#D9B48A" stroke={C.tinta} strokeWidth={9} />
+        <rect x={x + 6} y={y + 16} width={w - 12} height={h - 32} rx={34} fill="none" stroke="#B88A5C" strokeWidth={4} opacity={0.6} />
+        {Array.from({ length: 11 }).map((_, k) => (
+          <g key={k} opacity={0.28}>
+            {Array.from({ length: 13 }).map((__, j) => {
+              const cx = x + 40 + j * ((w - 80) / 12) + (semilla(`cu${k}-${j}`) - 0.5) * 16;
+              const cy = y + 70 + k * ((h - 140) / 10);
+              const t = semilla(`ct${k}-${j}`);
+              return t < 0.55
+                ? <path key={j} d={`M ${cx - 10} ${cy - 8} L ${cx + 10} ${cy} L ${cx - 10} ${cy + 8} Z`} fill="#7A5634" />
+                : <path key={j} d={`M ${cx - 7} ${cy - 12} L ${cx + 7} ${cy - 12} L ${cx} ${cy + 10} Z`} fill="#7A5634" />;
+            })}
+          </g>
+        ))}
+        <path d={`M ${x + w - 60} ${y + 10} l -20 50 l 14 30 l -24 46`} fill="none" stroke="#8A6440" strokeWidth={4} opacity={0.7} />
+      </g>
+    );
+  }
   if (tipo === "pared") {
     return (
       <g>

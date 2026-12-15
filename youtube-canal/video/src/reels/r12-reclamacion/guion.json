@@ -1,0 +1,142 @@
+{
+  "id": "r12-reclamacion",
+  "titulo": "La primera reclamación de la historia",
+  "serie": "Mesopotamia por dentro · 1",
+  "bucle": true,
+  "voz": {
+    "motor": "chatterbox"
+  },
+  "fuentes": [
+    "Tablilla de la queja a Ea-nasir (Museo Británico, BM 131236; UET V 81), Ur, hacia 1750 a. C., excavada por el equipo de Leonard Woolley. Traducción de A. L. Oppenheim, Letters from Mesopotamia (1967): «¿Por quién me tomas para tratar con tanto desprecio a alguien como yo?»; los mensajeros vuelven con las manos vacías «a través de territorio enemigo»; Ea-nasir dijo al mensajero: «Si quieres llevártelos, llévatelos; si no, vete»",
+    "La tablilla apareció en las ruinas de la que se cree que era la casa de Ea-nasir en Ur, junto con otras cartas de clientes que se quejan de sus tratos con el cobre"
+  ],
+  "escenas": [
+    {
+      "id": "gancho",
+      "tipo": "gancho",
+      "fondo": "fuerte",
+      "titular": ["LA PRIMERA", "RECLAMACIÓN", "DE LA HISTORIA"],
+      "resaltar": ["RECLAMACIÓN"],
+      "actor": {
+        "pose": "senalar",
+        "expresion": "enfadado",
+        "equipo": ["tunica_azul"],
+        "cambios": [{ "en": "furioso", "pose": "brazos_cruzados", "expresion": "enfadado" }]
+      },
+      "lineas": [
+        { "texto": "«¿Quién te crees que soy para tratarme así?». Lo escribió un cliente furioso… hace casi cuatro mil años." }
+      ],
+      "reacciones": [
+        { "emoji": "😡", "en": "furioso", "x": 0.2, "y": 0.45 },
+        { "emoji": "📜", "en": "años", "x": 0.8, "y": 0.45 }
+      ]
+    },
+    {
+      "id": "compra",
+      "tipo": "escena",
+      "fondo": "ur",
+      "actores": [
+        { "id": "nanni", "x": 0.25, "pose": "bolsa", "expresion": "feliz", "equipo": ["tunica_azul", "bolsa"],
+          "cambios": [{ "en": "malísimo", "pose": "sorpresa", "expresion": "enfadado" }] },
+        { "id": "eanasir", "x": 0.75, "mirar": "izq", "pose": "quieto", "expresion": "orgulloso", "equipo": ["tunica_marron", "barba_gris"] }
+      ],
+      "props": [
+        { "tipo": "lingote", "x": 0.5, "y": 0.5, "escala": 1.3, "en": "cobre", "anim": "flotar" }
+      ],
+      "textos": [
+        { "texto": "EA-NASIR", "en": "mercader", "x": 0.5, "y": 0.19, "estilo": "grande" },
+        { "texto": "mercader de cobre · Ur, hacia 1750 a. C.", "en": "cobre", "x": 0.5, "y": 0.265, "estilo": "etiqueta" },
+        { "texto": "¡COBRE MALO!", "en": "malísimo", "x": 0.5, "y": 0.35, "estilo": "sello", "color": "rojo" }
+      ],
+      "lineas": [
+        { "texto": "Había comprado cobre a un mercader llamado Ea-násir… y el cobre era malísimo." }
+      ],
+      "reacciones": [
+        { "emoji": "🤢", "en": "malísimo", "x": 0.5, "y": 0.44 }
+      ]
+    },
+    {
+      "id": "carta",
+      "tipo": "cita",
+      "soporte": "barro",
+      "titulo": "La queja de Nanni · tablilla de barro",
+      "renglones": [
+        { "texto": "«Mandé a mis hombres a por mi dinero…»", "en": "dinero" },
+        { "texto": "«…y volvieron con las manos vacías»", "en": "vacías" },
+        { "texto": "«¡Cruzando territorio enemigo!»", "en": "enemigo" }
+      ],
+      "fuente": "Museo Británico · Ur, hacia 1750 a. C.",
+      "lineas": [
+        { "texto": "Mandó a sus hombres a por su dinero… y volvieron con las manos vacías. ¡Cruzando territorio enemigo!" }
+      ],
+      "reacciones": [
+        { "emoji": "😤", "en": "enemigo", "x": 0.82, "y": 0.62 }
+      ]
+    },
+    {
+      "id": "respuesta",
+      "tipo": "escena",
+      "fondo": "ur",
+      "actores": [
+        { "id": "eanasir", "x": 0.3, "pose": "encoger", "expresion": "orgulloso", "equipo": ["tunica_marron", "barba_gris"] }
+      ],
+      "props": [
+        { "tipo": "lingote", "x": 0.74, "y": 0.55, "escala": 1.2, "en": "quieres" }
+      ],
+      "textos": [
+        { "texto": "«O TE LO\nLLEVAS…»", "en": "llévatelo", "x": 0.5, "y": 0.2, "estilo": "grande" },
+        { "texto": "«…O TE VAS»", "en": "vete", "x": 0.5, "y": 0.33, "estilo": "sello", "color": "rojo" }
+      ],
+      "lineas": [
+        { "texto": "¿Y qué le contestó el mercader? «Si lo quieres, llévatelo. Y si no, vete»." }
+      ],
+      "reacciones": [
+        { "emoji": "🙄", "en": "contestó", "x": 0.16, "y": 0.4 }
+      ]
+    },
+    {
+      "id": "casa",
+      "tipo": "escena",
+      "fondo": "ur",
+      "actores": [
+        { "id": "nico", "x": 0.26, "pose": "sorpresa", "expresion": "sorpresa", "equipo": ["tunica"] }
+      ],
+      "props": [
+        { "tipo": "tablilla_barro", "x": 0.62, "y": 0.5, "escala": 1.0, "en": "quejas" },
+        { "tipo": "tablilla_barro", "x": 0.78, "y": 0.47, "escala": 1.0, "en": "clientes" },
+        { "tipo": "tablilla_barro", "x": 0.7, "y": 0.58, "escala": 1.1, "en": "enfadados" }
+      ],
+      "textos": [
+        { "texto": "¡MÁS QUEJAS!", "en": "quejas", "x": 0.5, "y": 0.2, "estilo": "sello", "color": "rojo" },
+        { "texto": "en las ruinas de la que se cree que era su casa", "en": "casa", "x": 0.5, "y": 0.28, "estilo": "etiqueta" }
+      ],
+      "lineas": [
+        { "texto": "Y en la que se cree que era su casa aparecieron más quejas… de clientes enfadados." }
+      ],
+      "reacciones": [
+        { "emoji": "😂", "en": "enfadados", "x": 0.5, "y": 0.4 }
+      ]
+    },
+    {
+      "id": "final",
+      "tipo": "escena",
+      "fondo": "noche",
+      "actores": [
+        { "id": "eanasir", "x": 0.32, "pose": "encoger", "expresion": "pensativo", "equipo": ["tunica_marron", "barba_gris"] }
+      ],
+      "props": [
+        { "tipo": "lingote", "x": 0.72, "y": 0.55, "escala": 1.2, "en": "vendedor" }
+      ],
+      "textos": [
+        { "texto": "EL PEOR\nVENDEDOR", "en": "vendedor", "x": 0.5, "y": 0.2, "estilo": "grande" },
+        { "texto": "así le llaman hoy en internet", "en": "historia", "x": 0.5, "y": 0.31, "estilo": "etiqueta" }
+      ],
+      "lineas": [
+        { "texto": "Hoy le llaman el peor vendedor de la historia. Y todo empezó con una frase:" }
+      ],
+      "reacciones": [
+        { "emoji": "⭐", "en": "peor", "x": 0.82, "y": 0.38 }
+      ]
+    }
+  ]
+}

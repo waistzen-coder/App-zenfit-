@@ -180,6 +180,52 @@ export const Fondo: React.FC<{ tipo?: string; rayos?: string }> = ({ tipo = "pap
             </g>
           </g>
         )}
+        {tipo === "ur" && (
+          <g strokeLinejoin="round" stroke={C.tinta} strokeWidth={5}>
+            <g opacity={0.5}>
+              <circle cx={180} cy={SUELO - 800} r={74} fill="#FFC53D" />
+              <circle cx={180} cy={SUELO - 800} r={104 + Math.sin(f * 0.1) * 6} fill="none" stroke="#FFC53D" strokeWidth={6} opacity={0.6} />
+              {/* zigurat de Ur: tres terrazas y escalera central */}
+              {([[300, 1040, 230], [400, 940, 160], [480, 860, 120]] as const).map(([x1, x2, h], k) => {
+                const base = SUELO - [0, 230, 390][k];
+                return (
+                  <g key={k}>
+                    <path d={`M ${x1} ${base} L ${x1 + 26} ${base - h} L ${x2 - 26} ${base - h} L ${x2} ${base} Z`} fill={["#C99A62", "#D4A872", "#DDB580"][k]} />
+                    {Array.from({ length: Math.floor((x2 - x1 - 80) / 60) }).map((_, j) => (
+                      <line key={j} x1={x1 + 60 + j * 60} y1={base - 12} x2={x1 + 60 + j * 60} y2={base - h + 14} strokeWidth={3} opacity={0.45} />
+                    ))}
+                  </g>
+                );
+              })}
+              <path d={`M 640 ${SUELO} L 700 ${SUELO} L 690 ${SUELO - 510} L 650 ${SUELO - 510} Z`} fill="#B98550" />
+              {Array.from({ length: 12 }).map((_, j) => <line key={j} x1={642 + j * 0.8} y1={SUELO - 40 - j * 40} x2={698 - j * 0.8} y2={SUELO - 40 - j * 40} strokeWidth={3} />)}
+              <rect x={600} y={SUELO - 590} width={140} height={80} fill="#E6C08A" />
+              <rect x={648} y={SUELO - 570} width={44} height={60} fill="#6B4A2E" />
+              {/* casas de adobe */}
+              {([[-20, 190, 170], [150, 160, 120]] as const).map(([x, w, h], k) => (
+                <g key={k}>
+                  <rect x={x} y={SUELO - h} width={w} height={h} fill="#E6C08A" />
+                  <rect x={x + w * 0.38} y={SUELO - 86} width={w * 0.24} height={86} fill="#6B4A2E" />
+                  <rect x={x + 22} y={SUELO - h + 26} width={24} height={20} fill="#6B4A2E" />
+                </g>
+              ))}
+            </g>
+            <g opacity={0.55}>
+              {([[250, 300, -5], [1030, 280, 4]] as const).map(([x, h, inc], k) => (
+                <g key={k}>
+                  <path d={`M ${x} ${SUELO} Q ${x + inc * 3} ${SUELO - h / 2} ${x + inc * 5} ${SUELO - h}`} fill="none" stroke={C.madera} strokeWidth={18} />
+                  {[-150, -110, -70, -30, 10].map((a, j) => {
+                    const ang = ((a + Math.sin(f * 0.06 + j + k) * 4) * Math.PI) / 180;
+                    const cx = x + inc * 5;
+                    const cy = SUELO - h;
+                    return <path key={j} d={`M ${cx} ${cy} Q ${cx + Math.cos(ang) * 70} ${cy + Math.sin(ang) * 70 - 30} ${cx + Math.cos(ang) * 130} ${cy + Math.sin(ang) * 130 + 30}`}
+                      fill="none" stroke={C.verde} strokeWidth={16} strokeLinecap="round" />;
+                  })}
+                </g>
+              ))}
+            </g>
+          </g>
+        )}
         {tipo === "insulas" && (
           <g strokeLinejoin="round" stroke={C.tinta} strokeWidth={5}>
             {/* bloques de pisos (ínsulas): tiendas abajo, ventanas pequeñas arriba */}
