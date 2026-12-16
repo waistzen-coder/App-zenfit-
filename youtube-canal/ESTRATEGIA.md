@@ -164,6 +164,7 @@ Son temas candidatos. Antes de escribir cada guion, se verifica con fuentes prim
 11. Los obreros de las pirámides cobraban en pan y cerveza
 12. La primera huelga de la historia (Deir el-Medina, Ramsés III) · hecho: r08-huelga (formato corto), programado con Upload-Post para el mié 16-12 a las 20:00
 13. Bajas por enfermedad en Egipto: los registros de ausencias de los obreros · hecho: r09-excusas (formato corto), programado con Upload-Post para el vie 18-12 a las 20:00
+13b. La carta del niño Teón a su padre (papiro de Oxirrinco 119) · hecho: r13-chantaje (formato corto, frase real + giro), lo sube el usuario a mano el mié 16-12
 14. ¿Cómo se maquillaban y por qué?
 15. Lo que costaba una momificación
 

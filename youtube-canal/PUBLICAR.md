@@ -566,6 +566,55 @@ Fuente: tablilla BM 131236, Museo Británico.
 
 ---
 
+## Reel 13 · Un niño chantajeó a su padre hace 1.800 años
+
+Archivo: `video/out/r13-chantaje.mp4` · formato corto, final en bucle · se sube a mano (ficha en `video/out/r13-chantaje-subir.txt`)
+
+**YouTube Shorts**
+
+- Título: `Un niño chantajeó a su padre hace 1.800 años (y tenemos la carta) #shorts`
+- Descripción:
+
+```
+En el Egipto romano, hace unos 1.800 años, un niño llamado Teón se enfadó porque su padre se fue de viaje a la ciudad sin él. Y le escribió una carta: «¡Qué bonito, no llevarme contigo! No te escribiré, no te hablaré… ni te daré la mano». Y remató: «Si no mandas a buscarme, no como y no bebo». La carta, llena de faltas de ortografía, se encontró en un basurero de Oxirrinco y hoy está en Oxford. Egipto por dentro · Parte 3.
+
+¿Qué chantaje le hacías tú a tus padres? 👇 Mándaselo a quien tenga un hijo así.
+
+Fuentes:
+· Papiro de Oxirrinco 119 (siglos II-III d. C.), Biblioteca Bodleiana, Oxford
+· Grenfell y Hunt, The Oxyrhynchus Papyri I (1898)
+
+#historia #egipto #antiguoegipto #curiosidades #niños
+```
+
+**TikTok**
+
+```
+Hace 1.800 años un niño le escribió a su padre: «si no me llevas contigo, no te vuelvo a hablar» 😤📜 Y con faltas de ortografía 😂 #historia #egipto #curiosidades #padres #aprendeentiktok
+```
+
+**Instagram / Facebook**
+
+```
+Un niño chantajeando a su padre… hace 1.800 años 📜
+«¡Qué bonito, no llevarme contigo!»
+«No te escribiré, no te hablaré… ni te daré la mano»
+«Si no mandas a buscarme, no como y no bebo» 😤
+
+Y todo con faltas de ortografía 😂
+
+Mándaselo a quien tenga un hijo así 👦
+
+Egipto por dentro · Parte 3
+Fuente: Papiro de Oxirrinco 119, Biblioteca Bodleiana (Oxford).
+
+#historia #egipto #antiguoegipto #curiosidades #niños
+```
+
+**Comentario fijado:** `¿Qué chantaje le hacías tú a tus padres de pequeño? 👇`
+
+---
+
 ## Antes de pulsar "Publicar"
 
 - [ ] YouTube: "No, no es contenido creado para niños". En "Contenido alterado o sintético", **No**: son dibujos y la voz no imita a ninguna persona real.

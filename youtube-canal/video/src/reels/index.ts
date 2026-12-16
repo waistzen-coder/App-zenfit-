@@ -23,6 +23,8 @@ import g11 from "./r11-juicios/guion.json";
 import t11 from "./r11-juicios/timeline.json";
 import g12 from "./r12-reclamacion/guion.json";
 import t12 from "./r12-reclamacion/timeline.json";
+import g13 from "./r13-chantaje/guion.json";
+import t13 from "./r13-chantaje/timeline.json";
 
 /** Para añadir un reel: crea su carpeta con guion.json, ejecuta voz.py y añádelo aquí. */
 export const REELS: { guion: Guion; timeline: Timeline }[] = [
@@ -38,4 +40,5 @@ export const REELS: { guion: Guion; timeline: Timeline }[] = [
   { guion: g10 as Guion, timeline: t10 as Timeline },
   { guion: g11 as Guion, timeline: t11 as Timeline },
   { guion: g12 as Guion, timeline: t12 as Timeline },
+  { guion: g13 as Guion, timeline: t13 as Timeline },
 ];

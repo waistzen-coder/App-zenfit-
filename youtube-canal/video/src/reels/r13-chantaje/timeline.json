@@ -1,0 +1,599 @@
+{
+ "fps": 30,
+ "reel": "r13-chantaje",
+ "escenas": [
+  {
+   "id": "gancho",
+   "tipo": "gancho",
+   "inicio": 0,
+   "duracion": 139,
+   "lineas": [
+    {
+     "id": "gancho-0",
+     "archivo": "r13-chantaje/voz/gancho-0.wav",
+     "inicio": 3,
+     "duracion": 133,
+     "texto": "«Si no me llevas contigo, no te vuelvo a hablar». Se lo escribió un niño a su padre… hace unos mil ochocientos años.",
+     "palabras": [
+      {
+       "t": "«Si",
+       "i": 3,
+       "f": 8
+      },
+      {
+       "t": "no",
+       "i": 8,
+       "f": 10
+      },
+      {
+       "t": "me",
+       "i": 10,
+       "f": 14
+      },
+      {
+       "t": "llevas",
+       "i": 14,
+       "f": 21
+      },
+      {
+       "t": "contigo,",
+       "i": 21,
+       "f": 32
+      },
+      {
+       "t": "no",
+       "i": 32,
+       "f": 35
+      },
+      {
+       "t": "te",
+       "i": 35,
+       "f": 38
+      },
+      {
+       "t": "vuelvo",
+       "i": 38,
+       "f": 45
+      },
+      {
+       "t": "a",
+       "i": 45,
+       "f": 46
+      },
+      {
+       "t": "hablar».",
+       "i": 46,
+       "f": 51
+      },
+      {
+       "t": "Se",
+       "i": 58,
+       "f": 60
+      },
+      {
+       "t": "lo",
+       "i": 60,
+       "f": 63
+      },
+      {
+       "t": "escribió",
+       "i": 63,
+       "f": 72
+      },
+      {
+       "t": "un",
+       "i": 72,
+       "f": 73
+      },
+      {
+       "t": "niño",
+       "i": 73,
+       "f": 78
+      },
+      {
+       "t": "a",
+       "i": 78,
+       "f": 81
+      },
+      {
+       "t": "su",
+       "i": 81,
+       "f": 82
+      },
+      {
+       "t": "padre…",
+       "i": 82,
+       "f": 90
+      },
+      {
+       "t": "hace",
+       "i": 90,
+       "f": 96
+      },
+      {
+       "t": "unos",
+       "i": 96,
+       "f": 100
+      },
+      {
+       "t": "mil",
+       "i": 100,
+       "f": 105
+      },
+      {
+       "t": "ochocientos",
+       "i": 105,
+       "f": 119
+      },
+      {
+       "t": "años.",
+       "i": 119,
+       "f": 124
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "viaje",
+   "tipo": "escena",
+   "inicio": 139,
+   "duracion": 101,
+   "lineas": [
+    {
+     "id": "viaje-0",
+     "archivo": "r13-chantaje/voz/viaje-0.wav",
+     "inicio": 142,
+     "duracion": 95,
+     "texto": "Su padre se había ido de viaje a la ciudad… y no se lo había llevado.",
+     "palabras": [
+      {
+       "t": "Su",
+       "i": 142,
+       "f": 146
+      },
+      {
+       "t": "padre",
+       "i": 146,
+       "f": 155
+      },
+      {
+       "t": "se",
+       "i": 155,
+       "f": 160
+      },
+      {
+       "t": "había",
+       "i": 160,
+       "f": 164
+      },
+      {
+       "t": "ido",
+       "i": 164,
+       "f": 170
+      },
+      {
+       "t": "de",
+       "i": 170,
+       "f": 174
+      },
+      {
+       "t": "viaje",
+       "i": 174,
+       "f": 179
+      },
+      {
+       "t": "a",
+       "i": 179,
+       "f": 184
+      },
+      {
+       "t": "la",
+       "i": 184,
+       "f": 185
+      },
+      {
+       "t": "ciudad…",
+       "i": 184,
+       "f": 191
+      },
+      {
+       "t": "y",
+       "i": 191,
+       "f": 200
+      },
+      {
+       "t": "no",
+       "i": 200,
+       "f": 204
+      },
+      {
+       "t": "se",
+       "i": 204,
+       "f": 208
+      },
+      {
+       "t": "lo",
+       "i": 208,
+       "f": 211
+      },
+      {
+       "t": "había",
+       "i": 211,
+       "f": 214
+      },
+      {
+       "t": "llevado.",
+       "i": 214,
+       "f": 225
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "carta",
+   "tipo": "cita",
+   "inicio": 240,
+   "duracion": 154,
+   "lineas": [
+    {
+     "id": "carta-0",
+     "archivo": "r13-chantaje/voz/carta-0.wav",
+     "inicio": 243,
+     "duracion": 148,
+     "texto": "Así que le escribió: «¡Qué bonito, no llevarme contigo! No te escribiré, no te hablaré… ni te daré la mano».",
+     "palabras": [
+      {
+       "t": "Así",
+       "i": 243,
+       "f": 249
+      },
+      {
+       "t": "que",
+       "i": 249,
+       "f": 253
+      },
+      {
+       "t": "le",
+       "i": 253,
+       "f": 255
+      },
+      {
+       "t": "escribió:",
+       "i": 255,
+       "f": 268
+      },
+      {
+       "t": "«¡Qué",
+       "i": 268,
+       "f": 273
+      },
+      {
+       "t": "bonito,",
+       "i": 273,
+       "f": 284
+      },
+      {
+       "t": "no",
+       "i": 284,
+       "f": 290
+      },
+      {
+       "t": "llevarme",
+       "i": 290,
+       "f": 300
+      },
+      {
+       "t": "contigo!",
+       "i": 300,
+       "f": 315
+      },
+      {
+       "t": "No",
+       "i": 319,
+       "f": 321
+      },
+      {
+       "t": "te",
+       "i": 321,
+       "f": 324
+      },
+      {
+       "t": "escribiré,",
+       "i": 324,
+       "f": 338
+      },
+      {
+       "t": "no",
+       "i": 340,
+       "f": 342
+      },
+      {
+       "t": "te",
+       "i": 342,
+       "f": 345
+      },
+      {
+       "t": "hablaré…",
+       "i": 345,
+       "f": 357
+      },
+      {
+       "t": "ni",
+       "i": 359,
+       "f": 362
+      },
+      {
+       "t": "te",
+       "i": 362,
+       "f": 365
+      },
+      {
+       "t": "daré",
+       "i": 365,
+       "f": 372
+      },
+      {
+       "t": "la",
+       "i": 372,
+       "f": 374
+      },
+      {
+       "t": "mano».",
+       "i": 374,
+       "f": 380
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "huelga",
+   "tipo": "escena",
+   "inicio": 394,
+   "duracion": 101,
+   "lineas": [
+    {
+     "id": "huelga-0",
+     "archivo": "r13-chantaje/voz/huelga-0.wav",
+     "inicio": 397,
+     "duracion": 95,
+     "texto": "Y remató: «Manda a buscarme. Si no, no como y no bebo».",
+     "palabras": [
+      {
+       "t": "Y",
+       "i": 397,
+       "f": 400
+      },
+      {
+       "t": "remató:",
+       "i": 400,
+       "f": 413
+      },
+      {
+       "t": "«Manda",
+       "i": 420,
+       "f": 429
+      },
+      {
+       "t": "a",
+       "i": 429,
+       "f": 430
+      },
+      {
+       "t": "buscarme.",
+       "i": 429,
+       "f": 444
+      },
+      {
+       "t": "Si",
+       "i": 446,
+       "f": 452
+      },
+      {
+       "t": "no,",
+       "i": 452,
+       "f": 457
+      },
+      {
+       "t": "no",
+       "i": 461,
+       "f": 465
+      },
+      {
+       "t": "como",
+       "i": 465,
+       "f": 470
+      },
+      {
+       "t": "y",
+       "i": 470,
+       "f": 474
+      },
+      {
+       "t": "no",
+       "i": 474,
+       "f": 477
+      },
+      {
+       "t": "bebo».",
+       "i": 477,
+       "f": 480
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "faltas",
+   "tipo": "escena",
+   "inicio": 495,
+   "duracion": 93,
+   "lineas": [
+    {
+     "id": "faltas-0",
+     "archivo": "r13-chantaje/voz/faltas-0.wav",
+     "inicio": 498,
+     "duracion": 87,
+     "texto": "Y lo mejor: la carta está llena de faltas de ortografía.",
+     "palabras": [
+      {
+       "t": "Y",
+       "i": 498,
+       "f": 501
+      },
+      {
+       "t": "lo",
+       "i": 501,
+       "f": 504
+      },
+      {
+       "t": "mejor:",
+       "i": 504,
+       "f": 513
+      },
+      {
+       "t": "la",
+       "i": 522,
+       "f": 524
+      },
+      {
+       "t": "carta",
+       "i": 524,
+       "f": 531
+      },
+      {
+       "t": "está",
+       "i": 531,
+       "f": 536
+      },
+      {
+       "t": "llena",
+       "i": 536,
+       "f": 544
+      },
+      {
+       "t": "de",
+       "i": 544,
+       "f": 547
+      },
+      {
+       "t": "faltas",
+       "i": 547,
+       "f": 552
+      },
+      {
+       "t": "de",
+       "i": 552,
+       "f": 558
+      },
+      {
+       "t": "ortografía.",
+       "i": 558,
+       "f": 574
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "final",
+   "tipo": "escena",
+   "inicio": 588,
+   "duracion": 141,
+   "lineas": [
+    {
+     "id": "final-0",
+     "archivo": "r13-chantaje/voz/final-0.wav",
+     "inicio": 591,
+     "duracion": 135,
+     "texto": "Un niño de hace mil ochocientos años… igualito que los de ahora. Como cuando le escribió:",
+     "palabras": [
+      {
+       "t": "Un",
+       "i": 591,
+       "f": 596
+      },
+      {
+       "t": "niño",
+       "i": 596,
+       "f": 603
+      },
+      {
+       "t": "de",
+       "i": 603,
+       "f": 606
+      },
+      {
+       "t": "hace",
+       "i": 606,
+       "f": 609
+      },
+      {
+       "t": "mil",
+       "i": 609,
+       "f": 611
+      },
+      {
+       "t": "ochocientos",
+       "i": 611,
+       "f": 620
+      },
+      {
+       "t": "años…",
+       "i": 620,
+       "f": 635
+      },
+      {
+       "t": "igualito",
+       "i": 643,
+       "f": 659
+      },
+      {
+       "t": "que",
+       "i": 659,
+       "f": 663
+      },
+      {
+       "t": "los",
+       "i": 663,
+       "f": 667
+      },
+      {
+       "t": "de",
+       "i": 667,
+       "f": 670
+      },
+      {
+       "t": "ahora.",
+       "i": 670,
+       "f": 678
+      },
+      {
+       "t": "Como",
+       "i": 688,
+       "f": 693
+      },
+      {
+       "t": "cuando",
+       "i": 693,
+       "f": 699
+      },
+      {
+       "t": "le",
+       "i": 699,
+       "f": 702
+      },
+      {
+       "t": "escribió:",
+       "i": 702,
+       "f": 714
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "total": 729
+}
