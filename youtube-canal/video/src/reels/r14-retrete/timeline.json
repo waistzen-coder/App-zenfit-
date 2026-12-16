@@ -1,0 +1,611 @@
+{
+ "fps": 30,
+ "reel": "r14-retrete",
+ "escenas": [
+  {
+   "id": "gancho",
+   "tipo": "gancho",
+   "inicio": 0,
+   "duracion": 125,
+   "lineas": [
+    {
+     "id": "gancho-0",
+     "archivo": "r14-retrete/voz/gancho-0.wav",
+     "inicio": 3,
+     "duracion": 119,
+     "texto": "Tu trabajo es acompañar al rey… al váter. Y es el puesto más deseado de toda la corte.",
+     "palabras": [
+      {
+       "t": "Tu",
+       "i": 3,
+       "f": 6
+      },
+      {
+       "t": "trabajo",
+       "i": 6,
+       "f": 15
+      },
+      {
+       "t": "es",
+       "i": 15,
+       "f": 18
+      },
+      {
+       "t": "acompañar",
+       "i": 18,
+       "f": 30
+      },
+      {
+       "t": "al",
+       "i": 30,
+       "f": 34
+      },
+      {
+       "t": "rey…",
+       "i": 34,
+       "f": 41
+      },
+      {
+       "t": "al",
+       "i": 46,
+       "f": 48
+      },
+      {
+       "t": "váter.",
+       "i": 48,
+       "f": 61
+      },
+      {
+       "t": "Y",
+       "i": 61,
+       "f": 63
+      },
+      {
+       "t": "es",
+       "i": 63,
+       "f": 66
+      },
+      {
+       "t": "el",
+       "i": 66,
+       "f": 68
+      },
+      {
+       "t": "puesto",
+       "i": 68,
+       "f": 72
+      },
+      {
+       "t": "más",
+       "i": 72,
+       "f": 79
+      },
+      {
+       "t": "deseado",
+       "i": 79,
+       "f": 91
+      },
+      {
+       "t": "de",
+       "i": 91,
+       "f": 94
+      },
+      {
+       "t": "toda",
+       "i": 94,
+       "f": 97
+      },
+      {
+       "t": "la",
+       "i": 97,
+       "f": 101
+      },
+      {
+       "t": "corte.",
+       "i": 101,
+       "f": 111
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trabajo",
+   "tipo": "escena",
+   "inicio": 125,
+   "duracion": 148,
+   "lineas": [
+    {
+     "id": "trabajo-0",
+     "archivo": "r14-retrete/voz/trabajo-0.wav",
+     "inicio": 128,
+     "duracion": 142,
+     "texto": "Inglaterra, Enrique octavo. Él se sienta… y tú le traes agua, toallas… y puede que hasta le limpies.",
+     "palabras": [
+      {
+       "t": "Inglaterra,",
+       "i": 128,
+       "f": 145
+      },
+      {
+       "t": "Enrique",
+       "i": 145,
+       "f": 152
+      },
+      {
+       "t": "octavo.",
+       "i": 152,
+       "f": 165
+      },
+      {
+       "t": "Él",
+       "i": 170,
+       "f": 174
+      },
+      {
+       "t": "se",
+       "i": 174,
+       "f": 176
+      },
+      {
+       "t": "sienta…",
+       "i": 176,
+       "f": 189
+      },
+      {
+       "t": "y",
+       "i": 189,
+       "f": 198
+      },
+      {
+       "t": "tú",
+       "i": 198,
+       "f": 201
+      },
+      {
+       "t": "le",
+       "i": 201,
+       "f": 204
+      },
+      {
+       "t": "traes",
+       "i": 204,
+       "f": 211
+      },
+      {
+       "t": "agua,",
+       "i": 211,
+       "f": 217
+      },
+      {
+       "t": "toallas…",
+       "i": 221,
+       "f": 228
+      },
+      {
+       "t": "y",
+       "i": 228,
+       "f": 234
+      },
+      {
+       "t": "puede",
+       "i": 234,
+       "f": 239
+      },
+      {
+       "t": "que",
+       "i": 239,
+       "f": 242
+      },
+      {
+       "t": "hasta",
+       "i": 242,
+       "f": 246
+      },
+      {
+       "t": "le",
+       "i": 246,
+       "f": 249
+      },
+      {
+       "t": "limpies.",
+       "i": 249,
+       "f": 259
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "secretos",
+   "tipo": "escena",
+   "inicio": 273,
+   "duracion": 141,
+   "lineas": [
+    {
+     "id": "secretos-0",
+     "archivo": "r14-retrete/voz/secretos-0.wav",
+     "inicio": 276,
+     "duracion": 135,
+     "texto": "¿Qué asco? Al revés: eres el único que está a solas con el rey. Oyes todos sus secretos…",
+     "palabras": [
+      {
+       "t": "¿Qué",
+       "i": 276,
+       "f": 279
+      },
+      {
+       "t": "asco?",
+       "i": 279,
+       "f": 288
+      },
+      {
+       "t": "Al",
+       "i": 296,
+       "f": 300
+      },
+      {
+       "t": "revés:",
+       "i": 300,
+       "f": 312
+      },
+      {
+       "t": "eres",
+       "i": 312,
+       "f": 318
+      },
+      {
+       "t": "el",
+       "i": 318,
+       "f": 322
+      },
+      {
+       "t": "único",
+       "i": 322,
+       "f": 327
+      },
+      {
+       "t": "que",
+       "i": 327,
+       "f": 331
+      },
+      {
+       "t": "está",
+       "i": 331,
+       "f": 335
+      },
+      {
+       "t": "a",
+       "i": 335,
+       "f": 336
+      },
+      {
+       "t": "solas",
+       "i": 335,
+       "f": 342
+      },
+      {
+       "t": "con",
+       "i": 342,
+       "f": 346
+      },
+      {
+       "t": "el",
+       "i": 346,
+       "f": 349
+      },
+      {
+       "t": "rey.",
+       "i": 349,
+       "f": 357
+      },
+      {
+       "t": "Oyes",
+       "i": 363,
+       "f": 369
+      },
+      {
+       "t": "todos",
+       "i": 369,
+       "f": 373
+      },
+      {
+       "t": "sus",
+       "i": 373,
+       "f": 379
+      },
+      {
+       "t": "secretos…",
+       "i": 379,
+       "f": 394
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "poder",
+   "tipo": "escena",
+   "inicio": 414,
+   "duracion": 85,
+   "lineas": [
+    {
+     "id": "poder-0",
+     "archivo": "r14-retrete/voz/poder-0.wav",
+     "inicio": 417,
+     "duracion": 79,
+     "texto": "Decides quién puede verle… y controlas su dinero.",
+     "palabras": [
+      {
+       "t": "Decides",
+       "i": 417,
+       "f": 428
+      },
+      {
+       "t": "quién",
+       "i": 428,
+       "f": 434
+      },
+      {
+       "t": "puede",
+       "i": 434,
+       "f": 441
+      },
+      {
+       "t": "verle…",
+       "i": 441,
+       "f": 454
+      },
+      {
+       "t": "y",
+       "i": 454,
+       "f": 460
+      },
+      {
+       "t": "controlas",
+       "i": 460,
+       "f": 472
+      },
+      {
+       "t": "su",
+       "i": 472,
+       "f": 475
+      },
+      {
+       "t": "dinero.",
+       "i": 475,
+       "f": 483
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "firma",
+   "tipo": "escena",
+   "inicio": 499,
+   "duracion": 106,
+   "lineas": [
+    {
+     "id": "firma-0",
+     "archivo": "r14-retrete/voz/firma-0.wav",
+     "inicio": 502,
+     "duracion": 100,
+     "texto": "Uno de ellos llegó a guardar hasta el sello con la firma del rey.",
+     "palabras": [
+      {
+       "t": "Uno",
+       "i": 502,
+       "f": 508
+      },
+      {
+       "t": "de",
+       "i": 508,
+       "f": 513
+      },
+      {
+       "t": "ellos",
+       "i": 513,
+       "f": 521
+      },
+      {
+       "t": "llegó",
+       "i": 521,
+       "f": 534
+      },
+      {
+       "t": "a",
+       "i": 534,
+       "f": 538
+      },
+      {
+       "t": "guardar",
+       "i": 538,
+       "f": 548
+      },
+      {
+       "t": "hasta",
+       "i": 548,
+       "f": 553
+      },
+      {
+       "t": "el",
+       "i": 553,
+       "f": 556
+      },
+      {
+       "t": "sello",
+       "i": 556,
+       "f": 564
+      },
+      {
+       "t": "con",
+       "i": 564,
+       "f": 569
+      },
+      {
+       "t": "la",
+       "i": 569,
+       "f": 572
+      },
+      {
+       "t": "firma",
+       "i": 572,
+       "f": 579
+      },
+      {
+       "t": "del",
+       "i": 579,
+       "f": 583
+      },
+      {
+       "t": "rey.",
+       "i": 583,
+       "f": 591
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hacha",
+   "tipo": "escena",
+   "inicio": 605,
+   "duracion": 116,
+   "lineas": [
+    {
+     "id": "hacha-0",
+     "archivo": "r14-retrete/voz/hacha-0.wav",
+     "inicio": 608,
+     "duracion": 110,
+     "texto": "Pero ojo: otro acabó sin cabeza… acusado de ser el amante de la reina.",
+     "palabras": [
+      {
+       "t": "Pero",
+       "i": 608,
+       "f": 613
+      },
+      {
+       "t": "ojo:",
+       "i": 616,
+       "f": 621
+      },
+      {
+       "t": "otro",
+       "i": 626,
+       "f": 631
+      },
+      {
+       "t": "acabó",
+       "i": 631,
+       "f": 641
+      },
+      {
+       "t": "sin",
+       "i": 641,
+       "f": 645
+      },
+      {
+       "t": "cabeza…",
+       "i": 645,
+       "f": 656
+      },
+      {
+       "t": "acusado",
+       "i": 663,
+       "f": 675
+      },
+      {
+       "t": "de",
+       "i": 675,
+       "f": 678
+      },
+      {
+       "t": "ser",
+       "i": 678,
+       "f": 682
+      },
+      {
+       "t": "el",
+       "i": 682,
+       "f": 686
+      },
+      {
+       "t": "amante",
+       "i": 686,
+       "f": 693
+      },
+      {
+       "t": "de",
+       "i": 693,
+       "f": 696
+      },
+      {
+       "t": "la",
+       "i": 696,
+       "f": 699
+      },
+      {
+       "t": "reina.",
+       "i": 699,
+       "f": 707
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "final",
+   "tipo": "escena",
+   "inicio": 721,
+   "duracion": 82,
+   "lineas": [
+    {
+     "id": "final-0",
+     "archivo": "r14-retrete/voz/final-0.wav",
+     "inicio": 724,
+     "duracion": 76,
+     "texto": "Entonces, ¿aceptarías el puesto? Te lo recuerdo:",
+     "palabras": [
+      {
+       "t": "Entonces,",
+       "i": 724,
+       "f": 734
+      },
+      {
+       "t": "¿aceptarías",
+       "i": 734,
+       "f": 758
+      },
+      {
+       "t": "el",
+       "i": 758,
+       "f": 761
+      },
+      {
+       "t": "puesto?",
+       "i": 761,
+       "f": 767
+      },
+      {
+       "t": "Te",
+       "i": 773,
+       "f": 775
+      },
+      {
+       "t": "lo",
+       "i": 775,
+       "f": 778
+      },
+      {
+       "t": "recuerdo:",
+       "i": 778,
+       "f": 788
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "total": 803
+}

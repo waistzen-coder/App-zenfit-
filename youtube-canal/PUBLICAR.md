@@ -615,6 +615,60 @@ Fuente: Papiro de Oxirrinco 119, Biblioteca Bodleiana (Oxford).
 
 ---
 
+## Reel 14 · El mozo del retrete de Enrique VIII
+
+Archivo: `video/out/r14-retrete.mp4` · formato corto, gancho en segunda persona, final en bucle · se sube a mano (ficha en `video/out/r14-retrete-subir.txt`)
+
+**YouTube Shorts**
+
+- Título: `Su trabajo era acompañar al rey al váter… y era el puesto más deseado #shorts`
+- Descripción:
+
+```
+En la corte de Enrique VIII de Inglaterra existía el «mozo del retrete» (Groom of the Stool). Atendía al rey en su retrete portátil, forrado de terciopelo: le llevaba el agua, las toallas y los paños… y quizá hasta le limpiaba. ¿Un trabajo asqueroso? Al revés: era el único que estaba a solas con el rey, dirigía su Cámara Privada (decidía quién entraba a verle) y manejaba su dinero privado. Sir Anthony Denny llegó a guardar el sello con la firma del rey. Y Sir Henry Norris acabó decapitado en 1536, acusado de ser amante de la reina Ana Bolena. Trabajos de la historia · Parte 1.
+
+¿Aceptarías el puesto? 👇 Mándaselo a quien haría cualquier cosa por un ascenso.
+
+Fuentes:
+· Groom of the Stool, Anthony Denny y Henry Norris (Wikipedia, que cita a David Starkey)
+· The Tudor Society: «The Groom of the Stool»
+· Sobre la limpieza: es posible, pero no está documentada con certeza
+
+#historia #enriqueviii #tudor #curiosidades #trabajos
+```
+
+- Etiquetas: `historia, enrique viii, tudor, groom of the stool, mozo del retrete, trabajos de la historia, corte inglesa, ana bolena, curiosidades, así vivían`
+
+**TikTok**
+
+```
+Tu trabajo: acompañar al rey al váter 🚽👑 Y era el puesto MÁS DESEADO de la corte de Enrique VIII 😳 ¿Lo aceptarías? #historia #enriqueviii #tudor #curiosidades #aprendeentiktok
+```
+
+**Instagram / Facebook**
+
+```
+Tu trabajo: acompañar al rey… al váter 🚽👑
+
+En la corte de Enrique VIII era el puesto más deseado:
+🤫 estabas a solas con el rey
+🔑 decidías quién entraba a verle
+💰 manejabas su dinero
+✍️ uno llegó a guardar el sello con su firma
+
+…y otro acabó decapitado 😱
+
+¿Aceptarías el puesto? 👇
+
+Trabajos de la historia · Parte 1
+
+#historia #enriqueviii #tudor #curiosidades #trabajos
+```
+
+**Comentario fijado:** `¿Aceptarías el puesto? Sí o no 👇`
+
+---
+
 ## Antes de pulsar "Publicar"
 
 - [ ] YouTube: "No, no es contenido creado para niños". En "Contenido alterado o sintético", **No**: son dibujos y la voz no imita a ninguna persona real.

@@ -226,6 +226,58 @@ export const Fondo: React.FC<{ tipo?: string; rayos?: string }> = ({ tipo = "pap
             </g>
           </g>
         )}
+        {tipo === "palacio" && (
+          <g strokeLinejoin="round" stroke={C.tinta} strokeWidth={5}>
+            {/* sala de un palacio Tudor: vidriera emplomada, tapiz con la rosa y zócalo de madera */}
+            <defs>
+              <clipPath id="vidriera-palacio">
+                <path d={`M 80 ${SUELO - 420} L 80 ${SUELO - 840} Q 205 ${SUELO - 990} 330 ${SUELO - 840} L 330 ${SUELO - 420} Z`} />
+              </clipPath>
+            </defs>
+            <path d={`M 80 ${SUELO - 420} L 330 ${SUELO - 420} L 520 ${SUELO} L 40 ${SUELO} Z`} fill="#fff" opacity={0.16 + Math.sin(f * 0.05) * 0.04} stroke="none" />
+            <g opacity={0.55}>
+              <path d={`M 64 ${SUELO - 404} L 64 ${SUELO - 846} Q 205 ${SUELO - 1012} 346 ${SUELO - 846} L 346 ${SUELO - 404} Z`} fill="#B8A27A" />
+              <path d={`M 80 ${SUELO - 420} L 80 ${SUELO - 840} Q 205 ${SUELO - 990} 330 ${SUELO - 840} L 330 ${SUELO - 420} Z`} fill="#D8EEF7" />
+              <g clipPath="url(#vidriera-palacio)" strokeWidth={3} opacity={0.8}>
+                {Array.from({ length: 14 }).map((_, k) => (
+                  <g key={k}>
+                    <line x1={-200 + k * 60} y1={SUELO - 420} x2={400 + k * 60} y2={SUELO - 1020} />
+                    <line x1={-200 + k * 60} y1={SUELO - 1020} x2={400 + k * 60} y2={SUELO - 420} />
+                  </g>
+                ))}
+              </g>
+              <line x1={205} y1={SUELO - 420} x2={205} y2={SUELO - 914} strokeWidth={9} />
+              <line x1={80} y1={SUELO - 640} x2={330} y2={SUELO - 640} strokeWidth={9} />
+              {/* tapiz con la rosa Tudor */}
+              <rect x={690} y={SUELO - 984} width={360} height={18} rx={9} fill={C.madera} />
+              <path d={`M 716 ${SUELO - 966} L 1024 ${SUELO - 966} L 1024 ${SUELO - 440} L 716 ${SUELO - 440} Z`} fill={C.rojoOscuro} />
+              <path d={`M 740 ${SUELO - 942} L 1000 ${SUELO - 942} L 1000 ${SUELO - 464} L 740 ${SUELO - 464} Z`} fill="none" stroke={C.oro} strokeWidth={8} />
+              <g transform={`translate(870 ${SUELO - 700}) rotate(${Math.sin(f * 0.03) * 2})`}>
+                {[0, 72, 144, 216, 288].map((a) => (
+                  <circle key={a} cx={Math.sin((a * Math.PI) / 180) * 50} cy={-Math.cos((a * Math.PI) / 180) * 50} r={52} fill={C.rojo} />
+                ))}
+                {[36, 108, 180, 252, 324].map((a) => (
+                  <circle key={a} cx={Math.sin((a * Math.PI) / 180) * 24} cy={-Math.cos((a * Math.PI) / 180) * 24} r={28} fill={C.papelClaro} />
+                ))}
+                <circle r={16} fill={C.oro} />
+              </g>
+              {Array.from({ length: 13 }).map((_, k) => (
+                <line key={k} x1={724 + k * 24} y1={SUELO - 440} x2={724 + k * 24} y2={SUELO - 410 + Math.sin(f * 0.1 + k) * 3} stroke={C.oro} strokeWidth={6} />
+              ))}
+              {/* zócalo de madera con paneles «de pliegues» */}
+              <rect x={-10} y={SUELO - 356} width={1100} height={26} fill="#6E4426" />
+              <rect x={-10} y={SUELO - 330} width={1100} height={340} fill="#8A5A32" />
+              {Array.from({ length: 8 }).map((_, k) => (
+                <g key={k}>
+                  <rect x={18 + k * 134} y={SUELO - 306} width={110} height={270} rx={6} fill={C.madera} />
+                  {[-24, 0, 24].map((d) => (
+                    <path key={d} d={`M ${73 + k * 134 + d} ${SUELO - 286} q 8 12 0 24 L ${73 + k * 134 + d} ${SUELO - 80} q -8 12 0 24`} fill="none" strokeWidth={3} opacity={0.5} />
+                  ))}
+                </g>
+              ))}
+            </g>
+          </g>
+        )}
         {tipo === "insulas" && (
           <g strokeLinejoin="round" stroke={C.tinta} strokeWidth={5}>
             {/* bloques de pisos (ínsulas): tiendas abajo, ventanas pequeñas arriba */}

@@ -438,6 +438,64 @@ const iconos: Record<string, (f: number) => React.ReactNode> = {
       </g>
     </g>
   ),
+  retrete_real: () => (
+    <g {...T}>
+      {/* el «retrete real» de Enrique VIII: caja forrada de terciopelo con tachuelas doradas */}
+      <path d="M -84 -70 L -74 -190 L 74 -190 L 84 -70 Z" fill="#3B2E45" />
+      <path d="M -62 -84 L -56 -174 L 56 -174 L 62 -84" fill="none" stroke={C.oro} strokeWidth={5} />
+      <rect x={-96} y={-66} width={192} height={132} rx={10} fill="#3B2E45" />
+      <rect x={-108} y={-80} width={216} height={26} rx={10} fill="#5A4468" />
+      <ellipse cx={0} cy={-70} rx={50} ry={8} fill={C.tinta} strokeWidth={0} />
+      {[-76, -50, -24, 2, 28, 54, 80].map((x) => <circle key={x} cx={x - 2} cy={-36} r={6} fill={C.oro} strokeWidth={2} />)}
+      {[-76, -50, -24, 2, 28, 54, 80].map((x) => <circle key={x} cx={x - 2} cy={46} r={6} fill={C.oro} strokeWidth={2} />)}
+      <path d="M -96 66 L -84 86 L -72 66 L -60 86 L -48 66 L -36 86 L -24 66 L -12 86 L 0 66 L 12 86 L 24 66 L 36 86 L 48 66 L 60 86 L 72 66 L 84 86 L 96 66 Z" fill={C.oro} strokeWidth={4} />
+      <rect x={-36} y={-12} width={72} height={30} rx={4} fill={C.rojo} strokeWidth={4} />
+    </g>
+  ),
+  toalla: () => (
+    <g {...T}>
+      <rect x={-70} y={-80} width={140} height={20} rx={8} fill={C.madera} />
+      <path d="M -60 -66 L 60 -66 L 64 70 Q 0 84 -64 70 Z" fill="#fff" />
+      {[34, 50].map((y) => <path key={y} d={`M -63 ${y} Q 0 ${y + 10} 63 ${y}`} fill="none" stroke={C.rojo} strokeWidth={7} />)}
+      <path d="M -40 -50 L -42 20" fill="none" strokeWidth={3} opacity={0.3} />
+    </g>
+  ),
+  sello_seco: () => (
+    <g {...T}>
+      <rect x={-130} y={-10} width={260} height={120} rx={8} fill={C.papelClaro} />
+      <text x={-4} y={72} textAnchor="middle" fontFamily="Georgia, serif" fontStyle="italic" fontWeight={700} fontSize={58} fill={C.tinta} strokeWidth={0}>Henry R</text>
+      <g transform="translate(88 -40) rotate(14)">
+        <rect x={-50} y={-14} width={100} height={36} rx={6} fill={C.madera} />
+        <rect x={-13} y={-82} width={26} height={70} fill={C.maderaClara} />
+        <circle cy={-96} r={26} fill={C.maderaClara} />
+      </g>
+    </g>
+  ),
+  corona: () => (
+    <g {...T}>
+      <path d="M -80 40 L -94 -60 L -44 -14 L 0 -80 L 44 -14 L 94 -60 L 80 40 Z" fill={C.oro} />
+      <rect x={-86} y={14} width={172} height={30} rx={8} fill={C.oroClaro} />
+      {[-44, 0, 44].map((x) => <circle key={x} cx={x} cy={29} r={9} fill={C.rojo} strokeWidth={3} />)}
+      {[[-94, -60], [0, -80], [94, -60]].map(([x, y]) => <circle key={x} cx={x} cy={y} r={13} fill={C.oroClaro} />)}
+    </g>
+  ),
+  hacha: () => (
+    <g {...T}>
+      <rect x={-10} y={-120} width={20} height={240} rx={9} fill={C.madera} />
+      <path d="M 8 -104 L 62 -128 Q 116 -74 62 -16 L 8 -40 Z" fill={C.hierro} />
+      <path d="M 78 -104 Q 100 -74 78 -38" fill="none" stroke="#fff" strokeWidth={6} opacity={0.7} />
+      <rect x={-14} y={-112} width={28} height={78} rx={6} fill={C.madera} />
+    </g>
+  ),
+  llave: () => (
+    <g {...T}>
+      <rect x={-24} y={-11} width={124} height={22} rx={6} fill={C.oro} />
+      <rect x={64} y={6} width={16} height={32} rx={3} fill={C.oro} />
+      <rect x={88} y={6} width={14} height={22} rx={3} fill={C.oro} />
+      <circle cx={-56} cy={0} r={38} fill={C.oro} />
+      <circle cx={-56} cy={0} r={15} fill={C.papel} />
+    </g>
+  ),
 };
 
 export const Icono: React.FC<{ tipo: string; f?: number }> = ({ tipo, f = 0 }) => {

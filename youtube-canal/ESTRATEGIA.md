@@ -84,6 +84,29 @@ Referencia: en el estudio de vidIQ de julio de 2026 (448.000 canales nuevos), el
 
 **Reel 12 a las 6 horas (15 de diciembre, 16:40):** 1.086 vistas y 25 me gusta (2,3 %) en 6 h. El reel 4 tenía 1.111 a las 14 h y sigue en 1.111. El 12 va al doble de velocidad y con más del doble de me gusta por vista. Es el mejor arranque del canal: una frase real que suena actual («¿Quién te crees que soy?»), un personaje que ya es un meme y un giro al final. Hacer más de este tipo.
 
+**Actualización del 16 de diciembre (11:10):**
+
+| Reel | Vistas | Me gusta |
+|---|---|---|
+| 1 · Sueldo | 50 | 3 |
+| 2 · Cerveza | 944 | 28 |
+| 3 · Guardia | 1.312 | 44 |
+| 4 · Termopolios | 1.351 | 11 |
+| 12 · Reclamación | 1.471 (parado desde la mañana) | 28 |
+| 6 · Alquiler (programado con Upload-Post) | **0** | 0 |
+
+**Conclusión:** todos se paran entre 1.000 y 1.500 vistas. Es la prueba con público semilla que YouTube hace a cada Short: si en ese grupo no hay bastante gente que lo vea entero, deja de enseñarlo. Es lo normal en canales nuevos: en el estudio de vidIQ (julio de 2026), solo el 56,6 % de los Shorts de canales nuevos llega a 1.000 vistas y el 20,9 % a 10.000. El reel 6, con 0 vistas, hay que mirarlo en YouTube Studio (visibilidad y restricciones).
+
+**Lo que hace la competencia (16 de diciembre):** en español no hay un canal de Shorts de historia que domine. Lo que se repite en los que funcionan (sobre todo en inglés):
+- **Gancho en segunda persona o POV** («Tu trabajo es…», «Imagina que…»): el espectador se mete en la historia desde la primera palabra. La prueba que hay es de creadores, no un estudio, así que se mide con nuestros datos.
+- **Temas de «qué asco» o «qué fuerte» con premio al final**: el asco frena el dedo y el giro hace que se vea entero.
+- **Cambio visual cada 1–3 s** y una sola idea en el gancho: si necesita una segunda frase para entenderse, es demasiado complejo.
+- **Trabajos raros de la historia**: uno de los temas más virales en inglés es el «Groom of the Stool», el que acompañaba al rey al váter.
+
+**Qué cambia desde el reel 14:** gancho en segunda persona, tema de asco con giro de poder, pregunta final que pide un «sí o no» en los comentarios («¿Aceptarías el puesto?») y nueva serie «Trabajos de la historia».
+
+Fuentes: vidiq.com/research/youtube-first-10-videos-study · vidiq.com/blog/post/viral-video-hooks-youtube-shorts · socialmediaexaminer.com/youtube-shorts-hooks-and-curiosity-loops-that-explode-your-views
+
 **Cambios desde el reel 4 (formato corto):**
 - **35–45 s y entre 120 y 150 palabras** (el reel 4, con 109 palabras, dura 31 s), no 65–70 s. En Shorts lo que más pesa es cuánta gente elige verlo en vez de deslizar y qué parte del vídeo ve. Un vídeo de 65 s que se ve 20 s queda en un 30 %; uno de 38 s que se ve entero, en más del 100 % si se repite.
 - **5–7 escenas**: solo los datos más fuertes. Fuera las escenas de contexto.
@@ -175,6 +198,12 @@ Son temas candidatos. Antes de escribir cada guion, se verifica con fuentes prim
 18. ¿Se bañaban en la Edad Media?
 19. Aprendiz en un gremio: años sin cobrar
 20. Un día de mercado: precios reales
+
+**Trabajos de la historia** (gancho en segunda persona: «Tu trabajo es…»)
+20b. El mozo del retrete de Enrique VIII (Groom of the Stool) · hecho: r14-retrete (formato corto, gancho POV), lo sube el usuario a mano el mié 16-12
+20c. El catador del rey: probar la comida por si estaba envenenada
+20d. El niño de los azotes: le pegaban a él cuando el príncipe se portaba mal
+20e. El despertador humano: cobraba por tocar en las ventanas (knocker-up)
 
 **Piratas por dentro**
 21. ¿Cuánto cobraba un pirata? (el reparto del botín)

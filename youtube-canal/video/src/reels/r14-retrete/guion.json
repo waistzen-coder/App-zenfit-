@@ -1,0 +1,475 @@
+{
+  "id": "r14-retrete",
+  "titulo": "Su trabajo era acompañar al rey al váter",
+  "serie": "Trabajos de la historia · 1",
+  "bucle": true,
+  "voz": {
+    "motor": "chatterbox"
+  },
+  "fuentes": [
+    "Groom of the Stool (mozo del retrete): servidor de la Cámara Privada de Enrique VIII que atendía al rey en su «close stool» (retrete portátil forrado de terciopelo), con agua, toallas y paños. Que limpiara al rey es posible pero no está documentado con certeza; por eso el guion dice «quizá».",
+    "El puesto daba acceso a solas al rey, dirigía la Cámara Privada (quién entraba a verle) y manejaba el dinero privado del rey (privy purse / privy coffers). Wikipedia (Groom of the Stool, Privy chamber, Anthony Denny, Henry Norris), que cita a David Starkey; The Tudor Society.",
+    "Sir Anthony Denny, mozo del retrete desde octubre de 1546, fue uno de los guardianes del «dry stamp», el sello con la firma de Enrique VIII que luego se repasaba con tinta.",
+    "Sir Henry Norris, mozo del retrete, fue decapitado el 17 de mayo de 1536, acusado de adulterio con la reina Ana Bolena."
+  ],
+  "escenas": [
+    {
+      "id": "gancho",
+      "tipo": "gancho",
+      "fondo": "fuerte",
+      "titular": [
+        "TU TRABAJO:",
+        "EL VÁTER",
+        "DEL REY"
+      ],
+      "resaltar": [
+        "VÁTER"
+      ],
+      "actor": {
+        "pose": "sorpresa",
+        "expresion": "asco",
+        "equipo": [
+          "tunica_verde",
+          "gorra_tudor"
+        ],
+        "cambios": [
+          {
+            "en": "deseado",
+            "pose": "celebrar",
+            "expresion": "muy_feliz"
+          }
+        ]
+      },
+      "lineas": [
+        {
+          "texto": "Tu trabajo es acompañar al rey… al váter. Y es el puesto más deseado de toda la corte."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "🚽",
+          "en": "váter",
+          "x": 0.2,
+          "y": 0.45
+        },
+        {
+          "emoji": "👑",
+          "en": "corte",
+          "x": 0.8,
+          "y": 0.45
+        }
+      ]
+    },
+    {
+      "id": "trabajo",
+      "tipo": "escena",
+      "fondo": "palacio",
+      "actores": [
+        {
+          "id": "mozo",
+          "x": 0.27,
+          "escala": 1.3,
+          "pose": "bolsa",
+          "expresion": "serio",
+          "equipo": [
+            "tunica_verde",
+            "gorra_tudor"
+          ],
+          "cambios": [
+            {
+              "en": "limpies",
+              "pose": "sorpresa",
+              "expresion": "asco"
+            }
+          ]
+        },
+        {
+          "id": "rey",
+          "x": 0.7,
+          "escala": 1.3,
+          "mirar": "izq",
+          "pose": "sentado",
+          "expresion": "orgulloso",
+          "equipo": [
+            "tunica_morada",
+            "corona",
+            "barba_roja"
+          ]
+        }
+      ],
+      "props": [
+        {
+          "tipo": "retrete_real",
+          "x": 0.7,
+          "y": 0.575,
+          "escala": 0.85
+        },
+        {
+          "tipo": "cuenco",
+          "x": 0.13,
+          "y": 0.46,
+          "escala": 0.9,
+          "en": "agua",
+          "anim": "flotar"
+        },
+        {
+          "tipo": "toalla",
+          "x": 0.42,
+          "y": 0.43,
+          "escala": 0.85,
+          "en": "toallas",
+          "anim": "flotar"
+        }
+      ],
+      "textos": [
+        {
+          "texto": "Corte de Enrique VIII · s. XVI",
+          "en": "Inglaterra",
+          "x": 0.5,
+          "y": 0.28,
+          "estilo": "etiqueta"
+        },
+        {
+          "texto": "¿LE LIMPIAS?",
+          "en": "limpies",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "sello",
+          "color": "rojo"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Inglaterra, Enrique octavo. Él se sienta… y tú le traes agua, toallas… y puede que hasta le limpies."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "🚽",
+          "en": "sienta",
+          "x": 0.88,
+          "y": 0.4
+        },
+        {
+          "emoji": "🤢",
+          "en": "limpies",
+          "x": 0.14,
+          "y": 0.38
+        }
+      ]
+    },
+    {
+      "id": "secretos",
+      "tipo": "escena",
+      "fondo": "palacio",
+      "actores": [
+        {
+          "id": "mozo",
+          "x": 0.3,
+          "escala": 1.35,
+          "pose": "encoger",
+          "expresion": "pensativo",
+          "equipo": [
+            "tunica_verde",
+            "gorra_tudor"
+          ],
+          "cambios": [
+            {
+              "en": "solas",
+              "pose": "senalar",
+              "expresion": "orgulloso"
+            }
+          ]
+        },
+        {
+          "id": "rey",
+          "x": 0.7,
+          "escala": 1.35,
+          "mirar": "izq",
+          "pose": "pensar",
+          "expresion": "preocupado",
+          "equipo": [
+            "tunica_morada",
+            "corona",
+            "barba_roja"
+          ]
+        }
+      ],
+      "textos": [
+        {
+          "texto": "¡A SOLAS!",
+          "en": "solas",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "sello",
+          "color": "rojo"
+        },
+        {
+          "texto": "oyes todos sus secretos",
+          "en": "secretos",
+          "x": 0.5,
+          "y": 0.28,
+          "estilo": "etiqueta"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "¿Qué asco? Al revés: eres el único que está a solas con el rey. Oyes todos sus secretos…"
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "🤫",
+          "en": "secretos",
+          "x": 0.5,
+          "y": 0.4
+        }
+      ]
+    },
+    {
+      "id": "poder",
+      "tipo": "escena",
+      "fondo": "palacio",
+      "actores": [
+        {
+          "id": "mozo",
+          "x": 0.32,
+          "escala": 1.45,
+          "pose": "musculos",
+          "expresion": "muy_feliz",
+          "equipo": [
+            "tunica_verde",
+            "gorra_tudor"
+          ]
+        }
+      ],
+      "props": [
+        {
+          "tipo": "llave",
+          "x": 0.72,
+          "y": 0.4,
+          "escala": 1.2,
+          "en": "verle",
+          "anim": "latir"
+        },
+        {
+          "tipo": "cofre",
+          "x": 0.72,
+          "y": 0.56,
+          "escala": 1.2,
+          "en": "dinero"
+        },
+        {
+          "tipo": "moneda",
+          "x": 0.86,
+          "y": 0.47,
+          "escala": 0.9,
+          "en": "dinero",
+          "anim": "flotar"
+        }
+      ],
+      "textos": [
+        {
+          "texto": "¡PODER!",
+          "en": "dinero",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "sello",
+          "color": "rojo"
+        },
+        {
+          "texto": "jefe de la Cámara Privada",
+          "en": "verle",
+          "x": 0.5,
+          "y": 0.28,
+          "estilo": "etiqueta"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Decides quién puede verle… y controlas su dinero."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "💰",
+          "en": "dinero",
+          "x": 0.83,
+          "y": 0.3
+        }
+      ]
+    },
+    {
+      "id": "firma",
+      "tipo": "escena",
+      "fondo": "papel",
+      "actores": [
+        {
+          "id": "denny",
+          "x": 0.28,
+          "escala": 1.35,
+          "pose": "senalar",
+          "expresion": "orgulloso",
+          "equipo": [
+            "tunica_negra",
+            "gorra_tudor"
+          ]
+        }
+      ],
+      "props": [
+        {
+          "tipo": "sello_seco",
+          "x": 0.68,
+          "y": 0.5,
+          "escala": 1.15,
+          "en": "sello",
+          "anim": "latir"
+        }
+      ],
+      "textos": [
+        {
+          "texto": "¡SU FIRMA!",
+          "en": "firma",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "sello",
+          "color": "rojo"
+        },
+        {
+          "texto": "Sir Anthony Denny · 1546",
+          "en": "ellos",
+          "x": 0.5,
+          "y": 0.28,
+          "estilo": "etiqueta"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Uno de ellos llegó a guardar hasta el sello con la firma del rey."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "😳",
+          "en": "rey",
+          "x": 0.5,
+          "y": 0.38
+        }
+      ]
+    },
+    {
+      "id": "hacha",
+      "tipo": "escena",
+      "fondo": "noche",
+      "actores": [
+        {
+          "id": "norris",
+          "x": 0.3,
+          "escala": 1.35,
+          "pose": "sorpresa",
+          "expresion": "asustado",
+          "equipo": [
+            "tunica_verde",
+            "gorra_tudor"
+          ],
+          "cambios": [
+            {
+              "en": "reina",
+              "pose": "triste",
+              "expresion": "triste"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "tipo": "hacha",
+          "x": 0.66,
+          "y": 0.5,
+          "escala": 1.3,
+          "en": "cabeza",
+          "anim": "temblar"
+        }
+      ],
+      "textos": [
+        {
+          "texto": "¡DECAPITADO!",
+          "en": "cabeza",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "sello",
+          "color": "rojo"
+        },
+        {
+          "texto": "Henry Norris · 1536 · Ana Bolena",
+          "en": "acusado",
+          "x": 0.5,
+          "y": 0.28,
+          "estilo": "etiqueta"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Pero ojo: otro acabó sin cabeza… acusado de ser el amante de la reina."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "😱",
+          "en": "cabeza",
+          "x": 0.14,
+          "y": 0.38
+        }
+      ]
+    },
+    {
+      "id": "final",
+      "tipo": "escena",
+      "fondo": "palacio",
+      "actores": [
+        {
+          "id": "mozo",
+          "x": 0.34,
+          "escala": 1.4,
+          "pose": "pensar",
+          "expresion": "pensativo",
+          "equipo": [
+            "tunica_verde",
+            "gorra_tudor"
+          ]
+        }
+      ],
+      "props": [
+        {
+          "tipo": "retrete_real",
+          "x": 0.76,
+          "y": 0.575,
+          "escala": 0.85,
+          "en": "puesto"
+        }
+      ],
+      "textos": [
+        {
+          "texto": "¿ACEPTARÍAS?",
+          "en": "aceptarías",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "grande"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Entonces, ¿aceptarías el puesto? Te lo recuerdo:"
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "🤔",
+          "en": "puesto",
+          "x": 0.74,
+          "y": 0.36
+        }
+      ]
+    }
+  ]
+}

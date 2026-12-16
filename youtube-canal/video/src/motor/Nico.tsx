@@ -29,7 +29,7 @@ const punto = (x: number, y: number, lado: number, ang: number, largo: number) =
 export const POSES = [
   "quieto", "saludar", "senalar", "senalar_arriba", "pensar", "sorpresa", "celebrar", "musculos",
   "triste", "cansado", "bolsa", "jarra", "beber", "brindar", "escribir", "brazos_cruzados", "frio",
-  "encoger", "moler", "apoyado", "antorcha", "tocar_palo", "andar",
+  "encoger", "moler", "apoyado", "antorcha", "tocar_palo", "andar", "sentado",
 ] as const;
 
 export const pose = (nombre: string, f: number): Pose => {
@@ -58,6 +58,7 @@ export const pose = (nombre: string, f: number): Pose => {
     case "apoyado": return { ...base, bd: [60, 150], bi: [8, 4], torso: 4, cabeza: 20 + Math.sin(f / 18) * 3 };
     case "antorcha": return { ...base, bd: [65, 150] };
     case "tocar_palo": return { ...base, bd: [78, 82 + Math.sin(f * 0.15) * 4] };
+    case "sentado": return { ...base, bd: [28, 62], bi: [28, 62], pd: [84, 4], pi: [84, 4], salto: -22 + respira * 0.5 };
     case "andar": return { ...base, pd: [10 + 14 * s, 4 + 14 * s], pi: [10 - 14 * s, 4 - 14 * s], bd: [14 - 10 * s, 8], bi: [14 + 10 * s, 8], salto: Math.abs(s) * 7 };
     default: return base;
   }
@@ -65,6 +66,7 @@ export const pose = (nombre: string, f: number): Pose => {
 
 const TUNICAS: Record<string, string> = {
   tunica: C.rojo, tunica_azul: C.azul, tunica_marron: C.madera, tunica_blanca: C.papelClaro,
+  tunica_morada: "#6B3F8E", tunica_verde: C.verde, tunica_negra: "#3A3632",
 };
 
 // ---------------------------------------------------------------- Cara
@@ -154,6 +156,9 @@ const Cabeza: React.FC<{ expresion: string; equipo: string[]; f: number; sem: nu
     <g>
       {tiene("capucha") && <circle r={CABEZA + 10} fill={C.madera} stroke={C.tinta} strokeWidth={TRAZO} />}
       <circle r={CABEZA} fill={C.piel} stroke={C.tinta} strokeWidth={TRAZO} />
+      {tiene("barba_roja") && (
+        <path d="M -56 4 Q -58 70 0 76 Q 58 70 56 4 Q 36 44 0 46 Q -36 44 -56 4 Z" fill="#C8692E" stroke={C.tinta} strokeWidth={6} strokeLinejoin="round" />
+      )}
       {tiene("barba_gris") && (
         <path d="M -54 8 Q -56 74 0 80 Q 56 74 54 8 Q 34 48 0 50 Q -34 48 -54 8 Z" fill="#D6D3CC" stroke={C.tinta} strokeWidth={6} strokeLinejoin="round" />
       )}
@@ -205,8 +210,28 @@ const Cabeza: React.FC<{ expresion: string; equipo: string[]; f: number; sem: nu
 };
 
 const Casco: React.FC<{ equipo: string[]; f: number }> = ({ equipo, f }) => {
-  const tipo = equipo.find((e) => e.startsWith("casco") || e === "sombrero");
+  const tipo = equipo.find((e) => e.startsWith("casco") || e === "sombrero" || e === "corona" || e === "gorra_tudor");
   if (!tipo) return null;
+  if (tipo === "corona") {
+    return (
+      <g stroke={C.tinta} strokeWidth={7} strokeLinejoin="round">
+        <path d="M -58 -44 L -68 -124 L -32 -86 L 0 -136 L 32 -86 L 68 -124 L 58 -44 Z" fill={C.oro} />
+        <rect x={-62} y={-64} width={124} height={22} rx={6} fill={C.oroClaro} />
+        {[-32, 0, 32].map((x) => <circle key={x} cx={x} cy={-53} r={7} fill={C.rojo} strokeWidth={3} />)}
+        {[[-68, -124], [0, -136], [68, -124]].map(([x, y]) => <circle key={x} cx={x} cy={y} r={10} fill={C.oroClaro} strokeWidth={5} />)}
+      </g>
+    );
+  }
+  if (tipo === "gorra_tudor") {
+    return (
+      <g stroke={C.tinta} strokeWidth={7} strokeLinejoin="round">
+        <path d={`M 34 -86 Q 84 -150 ${128 + Math.sin(f / 9) * 5} -118 Q 90 -108 54 -74 Z`} fill="#fff" />
+        <ellipse cx={6} cy={-66} rx={90} ry={20} fill="#2B2530" transform="rotate(-7)" />
+        <path d="M -46 -72 Q -40 -108 6 -110 Q 52 -108 58 -78 Z" fill="#2B2530" />
+        <circle cx={40} cy={-84} r={8} fill={C.oro} strokeWidth={3} />
+      </g>
+    );
+  }
   if (tipo === "sombrero") {
     return (
       <g stroke={C.tinta} strokeWidth={7} strokeLinejoin="round">
