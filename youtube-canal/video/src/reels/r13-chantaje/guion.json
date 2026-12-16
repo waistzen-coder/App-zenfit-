@@ -1,0 +1,130 @@
+{
+  "id": "r13-chantaje",
+  "titulo": "Un niño chantajeó a su padre hace 1.800 años",
+  "serie": "Egipto por dentro · 3",
+  "bucle": true,
+  "voz": {
+    "motor": "chatterbox"
+  },
+  "fuentes": [
+    "Papiro de Oxirrinco 119 (P.Oxy. I 119), siglos II-III d. C., Biblioteca Bodleiana de Oxford (MS. Gr. class. f. 66): carta del niño Teón a su padre Teón. «¡Qué bonito, no llevarme contigo a la ciudad!»; amenaza con no escribirle, no hablarle y no darle la mano; «si no mandas a buscarme, no como, no bebo». Ed. Grenfell y Hunt (1898), que la describen como la carta de un niño malcriado, con faltas y mala gramática. Traducciones: Bodleian Treasures; papyri.info HGV 28410",
+    "Se omiten la lira y el detalle de Alejandría porque las traducciones no coinciden"
+  ],
+  "escenas": [
+    {
+      "id": "gancho",
+      "tipo": "gancho",
+      "fondo": "fuerte",
+      "titular": ["UN NIÑO", "CHANTAJEA", "A SU PADRE"],
+      "resaltar": ["CHANTAJEA"],
+      "actor": {
+        "pose": "brazos_cruzados",
+        "expresion": "enfadado",
+        "equipo": ["tunica_blanca"],
+        "cambios": [{ "en": "padre", "pose": "senalar", "expresion": "enfadado" }]
+      },
+      "lineas": [
+        { "texto": "«Si no me llevas contigo, no te vuelvo a hablar». Se lo escribió un niño a su padre… hace unos mil ochocientos años." }
+      ],
+      "reacciones": [
+        { "emoji": "😤", "en": "hablar", "x": 0.2, "y": 0.45 },
+        { "emoji": "📜", "en": "años", "x": 0.8, "y": 0.45 }
+      ]
+    },
+    {
+      "id": "viaje",
+      "tipo": "escena",
+      "fondo": "egipto",
+      "actores": [
+        { "id": "nino", "x": 0.28, "escala": 1.1, "pose": "quieto", "expresion": "feliz", "equipo": ["tunica_blanca"],
+          "cambios": [{ "en": "llevado", "pose": "triste", "expresion": "enfadado" }] },
+        { "id": "padre", "x": 0.74, "pose": "andar", "expresion": "feliz", "equipo": ["tunica_marron", "bolsa"] }
+      ],
+      "textos": [
+        { "texto": "¡SIN MÍ!", "en": "llevado", "x": 0.5, "y": 0.2, "estilo": "sello", "color": "rojo" },
+        { "texto": "Oxirrinco (Egipto romano) · siglos II-III", "en": "viaje", "x": 0.5, "y": 0.28, "estilo": "etiqueta" }
+      ],
+      "lineas": [
+        { "texto": "Su padre se había ido de viaje a la ciudad… y no se lo había llevado." }
+      ],
+      "reacciones": [
+        { "emoji": "😠", "en": "llevado", "x": 0.14, "y": 0.42 }
+      ]
+    },
+    {
+      "id": "carta",
+      "tipo": "cita",
+      "soporte": "papiro",
+      "titulo": "La carta de Teón a su padre",
+      "renglones": [
+        { "texto": "«¡Qué bonito, no llevarme contigo!»", "en": "bonito" },
+        { "texto": "«No te escribiré, no te hablaré…»", "en": "hablaré" },
+        { "texto": "«…ni te daré la mano»", "en": "mano" }
+      ],
+      "fuente": "Papiro de Oxirrinco 119 · Oxford",
+      "lineas": [
+        { "texto": "Así que le escribió: «¡Qué bonito, no llevarme contigo! No te escribiré, no te hablaré… ni te daré la mano»." }
+      ],
+      "reacciones": [
+        { "emoji": "🙄", "en": "bonito", "x": 0.82, "y": 0.62 }
+      ]
+    },
+    {
+      "id": "huelga",
+      "tipo": "escena",
+      "fondo": "egipto",
+      "actores": [
+        { "id": "nino", "x": 0.3, "escala": 1.1, "pose": "brazos_cruzados", "expresion": "enfadado", "equipo": ["tunica_blanca"] }
+      ],
+      "props": [
+        { "tipo": "cuenco", "x": 0.7, "y": 0.56, "escala": 1.4, "en": "como" },
+        { "tipo": "pan", "x": 0.72, "y": 0.44, "escala": 1.0, "en": "como", "anim": "flotar" }
+      ],
+      "textos": [
+        { "texto": "¡NO COMO!", "en": "como", "x": 0.5, "y": 0.2, "estilo": "sello", "color": "rojo" },
+        { "texto": "«si no mandas a buscarme»", "en": "buscarme", "x": 0.5, "y": 0.28, "estilo": "etiqueta" }
+      ],
+      "lineas": [
+        { "texto": "Y remató: «Manda a buscarme. Si no, no como y no bebo»." }
+      ],
+      "reacciones": [
+        { "emoji": "🙅", "en": "bebo", "x": 0.5, "y": 0.4 }
+      ]
+    },
+    {
+      "id": "faltas",
+      "tipo": "escena",
+      "fondo": "papel",
+      "actores": [
+        { "id": "profe", "x": 0.3, "pose": "sorpresa", "expresion": "sorpresa", "equipo": ["tunica", "tablilla"] }
+      ],
+      "textos": [
+        { "texto": "¡CON FALTAS!", "en": "faltas", "x": 0.5, "y": 0.2, "estilo": "sello", "color": "rojo" },
+        { "texto": "y con la gramática de un niño", "en": "ortografía", "x": 0.5, "y": 0.28, "estilo": "etiqueta" }
+      ],
+      "lineas": [
+        { "texto": "Y lo mejor: la carta está llena de faltas de ortografía." }
+      ],
+      "reacciones": [
+        { "emoji": "😂", "en": "ortografía", "x": 0.72, "y": 0.42 }
+      ]
+    },
+    {
+      "id": "final",
+      "tipo": "escena",
+      "fondo": "noche",
+      "actores": [
+        { "id": "nino", "x": 0.34, "escala": 1.1, "pose": "brazos_cruzados", "expresion": "enfadado", "equipo": ["tunica_blanca"] }
+      ],
+      "textos": [
+        { "texto": "IGUALITO QUE\nLOS DE AHORA", "en": "igualito", "x": 0.5, "y": 0.2, "estilo": "grande" }
+      ],
+      "lineas": [
+        { "texto": "Un niño de hace mil ochocientos años… igualito que los de ahora. Como cuando le escribió:" }
+      ],
+      "reacciones": [
+        { "emoji": "👦", "en": "ahora", "x": 0.74, "y": 0.42 }
+      ]
+    }
+  ]
+}
