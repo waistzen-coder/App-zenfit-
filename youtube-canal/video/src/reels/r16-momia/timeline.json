@@ -1,0 +1,243 @@
+{
+ "fps": 30,
+ "reel": "r16-momia",
+ "escenas": [
+  {
+   "id": "gancho",
+   "tipo": "gancho",
+   "inicio": 0,
+   "duracion": 128,
+   "lineas": [
+    {
+     "id": "gancho-0",
+     "archivo": "r16-momia/voz/gancho-0.wav",
+     "inicio": 3,
+     "duracion": 122,
+     "texto": "Si te dabas un golpe hace cuatrocientos años… el médico te recetaba momia egipcia en polvo.",
+     "palabras": [
+      {
+       "t": "Si",
+       "i": 3,
+       "f": 7
+      },
+      {
+       "t": "te",
+       "i": 7,
+       "f": 11
+      },
+      {
+       "t": "dabas",
+       "i": 11,
+       "f": 18
+      },
+      {
+       "t": "un",
+       "i": 18,
+       "f": 21
+      },
+      {
+       "t": "golpe",
+       "i": 21,
+       "f": 26
+      },
+      {
+       "t": "hace",
+       "i": 26,
+       "f": 31
+      },
+      {
+       "t": "cuatrocientos",
+       "i": 31,
+       "f": 40
+      },
+      {
+       "t": "años…",
+       "i": 40,
+       "f": 54
+      },
+      {
+       "t": "el",
+       "i": 62,
+       "f": 64
+      },
+      {
+       "t": "médico",
+       "i": 64,
+       "f": 72
+      },
+      {
+       "t": "te",
+       "i": 72,
+       "f": 76
+      },
+      {
+       "t": "recetaba",
+       "i": 76,
+       "f": 88
+      },
+      {
+       "t": "momia",
+       "i": 88,
+       "f": 97
+      },
+      {
+       "t": "egipcia",
+       "i": 97,
+       "f": 109
+      },
+      {
+       "t": "en",
+       "i": 109,
+       "f": 112
+      },
+      {
+       "t": "polvo.",
+       "i": 112,
+       "f": 121
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "botica",
+   "tipo": "escena",
+   "inicio": 128,
+   "duracion": 66,
+   "lineas": [
+    {
+     "id": "botica-0",
+     "archivo": "r16-momia/voz/botica-0.wav",
+     "inicio": 131,
+     "duracion": 60,
+     "texto": "La molían, y te la tomabas para casi todo.",
+     "palabras": [
+      {
+       "t": "La",
+       "i": 131,
+       "f": 135
+      },
+      {
+       "t": "molían,",
+       "i": 135,
+       "f": 147
+      },
+      {
+       "t": "y",
+       "i": 147,
+       "f": 155
+      },
+      {
+       "t": "te",
+       "i": 155,
+       "f": 156
+      },
+      {
+       "t": "la",
+       "i": 155,
+       "f": 159
+      },
+      {
+       "t": "tomabas",
+       "i": 159,
+       "f": 170
+      },
+      {
+       "t": "para",
+       "i": 170,
+       "f": 174
+      },
+      {
+       "t": "casi",
+       "i": 174,
+       "f": 179
+      },
+      {
+       "t": "todo.",
+       "i": 179,
+       "f": 185
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "remate",
+   "tipo": "escena",
+   "inicio": 194,
+   "duracion": 121,
+   "lineas": [
+    {
+     "id": "remate-0",
+     "archivo": "r16-momia/voz/remate-0.wav",
+     "inicio": 197,
+     "duracion": 115,
+     "texto": "Y la farmacéutica alemana Merck todavía la vendía… en mil novecientos veinticuatro.",
+     "palabras": [
+      {
+       "t": "Y",
+       "i": 197,
+       "f": 200
+      },
+      {
+       "t": "la",
+       "i": 200,
+       "f": 202
+      },
+      {
+       "t": "farmacéutica",
+       "i": 202,
+       "f": 220
+      },
+      {
+       "t": "alemana",
+       "i": 220,
+       "f": 228
+      },
+      {
+       "t": "Merck",
+       "i": 228,
+       "f": 236
+      },
+      {
+       "t": "todavía",
+       "i": 236,
+       "f": 242
+      },
+      {
+       "t": "la",
+       "i": 242,
+       "f": 248
+      },
+      {
+       "t": "vendía…",
+       "i": 248,
+       "f": 258
+      },
+      {
+       "t": "en",
+       "i": 258,
+       "f": 265
+      },
+      {
+       "t": "mil",
+       "i": 265,
+       "f": 268
+      },
+      {
+       "t": "novecientos",
+       "i": 268,
+       "f": 280
+      },
+      {
+       "t": "veinticuatro.",
+       "i": 280,
+       "f": 294
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "total": 315
+}

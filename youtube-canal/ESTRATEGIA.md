@@ -227,7 +227,7 @@ Son temas candidatos. Antes de escribir cada guion, se verifica con fuentes prim
 
 **Datos bestias** (10–15 s, un solo dato con asco o sorpresa; candidatos por verificar)
 20f. En Hispania se lavaban los dientes con pis (Catulo 39, Diodoro, Estrabón) · hecho: r15-dientes (10,7 s), publicado con Upload-Post el jue 17-12 por la mañana
-20g. En Europa se comían momias en polvo como medicina (siglos XVI–XVII)
+20g. Te recetaban momia egipcia en polvo (Merck aún la vendía en 1924) · hecho: r16-momia (10,5 s), lo sube el usuario a mano el vie 18-12 por la mañana
 20h. Anticonceptivo egipcio con excremento de cocodrilo (papiros médicos)
 20i. El sudor de los gladiadores se vendía como cosmético
 

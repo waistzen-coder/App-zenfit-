@@ -719,6 +719,56 @@ Fuentes: Catulo (poema 39), Diodoro de Sicilia (V 33) y Estrabón (III 4 16).
 
 ---
 
+## Reel 16 · Te recetaban momia egipcia en polvo (formato nuevo: 10,5 s)
+
+Archivo: `video/out/r16-momia.mp4` · formato ultracorto «Datos bestias», un solo dato y bucle · se sube a mano (ficha en `video/out/r16-momia-subir.txt`)
+
+**YouTube Shorts**
+
+- Título: `Hace 400 años te recetaban momia egipcia en polvo #shorts`
+- Descripción:
+
+```
+Durante siglos, las boticas de Europa vendían «mumia»: momia egipcia molida que se tomaba como medicina, sobre todo para golpes, heridas y hemorragias. Y no es cosa solo del pasado lejano: en la lista de precios de la farmacéutica alemana Merck de 1924, el kilo de polvo de momia («Mumia vera aegyptiaca») todavía costaba 12 marcos oro. Datos bestias · Parte 2.
+
+¿Te lo tomarías? 👇 Mándaselo al que se toma cualquier cosa que le den 😂
+
+Fuentes:
+· Merck KGaA, historia corporativa: «Powdered mummies used as medicine»
+· Science Museum de Londres: bote para «mummia» (1601-1800)
+· Wikipedia: «Mummia»
+
+#historia #momias #egipto #medicina #curiosidades
+```
+
+- Etiquetas: `historia, momias, momia en polvo, mumia, medicina antigua, egipto, boticas, curiosidades, datos bestias, así vivían`
+
+**TikTok**
+
+```
+Hace 400 años, si te dabas un golpe, el médico te recetaba… momia egipcia en polvo 🧟‍♂️💊 Y en 1924 todavía se vendía por catálogo 😱 #historia #momias #egipto #medicina #aprendeentiktok
+```
+
+**Instagram / Facebook**
+
+```
+Si te dabas un golpe hace 400 años… te recetaban momia egipcia en polvo 🤢
+
+La molían y te la tomabas para casi todo.
+Y la farmacéutica Merck todavía la vendía en 1924: 12 marcos el kilo 😱
+
+¿Te lo tomarías? 👇
+
+Datos bestias · Parte 2
+Fuentes: Merck KGaA (historia corporativa) y Science Museum de Londres.
+
+#historia #momias #egipto #medicina #curiosidades
+```
+
+**Comentario fijado:** `¿Te lo tomarías? Sí o no 👇`
+
+---
+
 ## Antes de pulsar "Publicar"
 
 - [ ] YouTube: "No, no es contenido creado para niños". En "Contenido alterado o sintético", **No**: son dibujos y la voz no imita a ninguna persona real.
