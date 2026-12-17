@@ -29,7 +29,7 @@ const punto = (x: number, y: number, lado: number, ang: number, largo: number) =
 export const POSES = [
   "quieto", "saludar", "senalar", "senalar_arriba", "pensar", "sorpresa", "celebrar", "musculos",
   "triste", "cansado", "bolsa", "jarra", "beber", "brindar", "escribir", "brazos_cruzados", "frio",
-  "encoger", "moler", "apoyado", "antorcha", "tocar_palo", "andar", "sentado", "cepillar",
+  "encoger", "moler", "apoyado", "antorcha", "tocar_palo", "andar", "sentado", "cepillar", "soplar",
 ] as const;
 
 export const pose = (nombre: string, f: number): Pose => {
@@ -58,6 +58,7 @@ export const pose = (nombre: string, f: number): Pose => {
     case "apoyado": return { ...base, bd: [60, 150], bi: [8, 4], torso: 4, cabeza: 20 + Math.sin(f / 18) * 3 };
     case "antorcha": return { ...base, bd: [65, 150] };
     case "tocar_palo": return { ...base, bd: [78, 82 + Math.sin(f * 0.15) * 4] };
+    case "soplar": return { ...base, bd: [110, -123], bi: [40, -120], cabeza: -6 };
     case "cepillar": return { ...base, bd: [110, -123 + 14 * Math.sin(f * 0.9)], bi: [40, 100] };
     case "sentado": return { ...base, bd: [28, 62], bi: [28, 62], pd: [84, 4], pi: [84, 4], salto: -22 + respira * 0.5 };
     case "andar": return { ...base, pd: [10 + 14 * s, 4 + 14 * s], pi: [10 - 14 * s, 4 - 14 * s], bd: [14 - 10 * s, 8], bi: [14 + 10 * s, 8], salto: Math.abs(s) * 7 };
@@ -224,7 +225,7 @@ const Cabeza: React.FC<{ expresion: string; equipo: string[]; f: number; sem: nu
 };
 
 const Casco: React.FC<{ equipo: string[]; f: number }> = ({ equipo, f }) => {
-  const tipo = equipo.find((e) => e.startsWith("casco") || e === "sombrero" || e === "corona" || e === "gorra_tudor");
+  const tipo = equipo.find((e) => e.startsWith("casco") || e === "sombrero" || e === "corona" || e === "gorra_tudor" || e === "gorra_obrera");
   if (!tipo) return null;
   if (tipo === "corona") {
     return (
@@ -233,6 +234,14 @@ const Casco: React.FC<{ equipo: string[]; f: number }> = ({ equipo, f }) => {
         <rect x={-62} y={-64} width={124} height={22} rx={6} fill={C.oroClaro} />
         {[-32, 0, 32].map((x) => <circle key={x} cx={x} cy={-53} r={7} fill={C.rojo} strokeWidth={3} />)}
         {[[-68, -124], [0, -136], [68, -124]].map(([x, y]) => <circle key={x} cx={x} cy={y} r={10} fill={C.oroClaro} strokeWidth={5} />)}
+      </g>
+    );
+  }
+  if (tipo === "gorra_obrera") {
+    return (
+      <g stroke={C.tinta} strokeWidth={7} strokeLinejoin="round">
+        <path d="M -60 -40 Q -62 -96 0 -100 Q 58 -98 64 -56 Q 100 -50 112 -36 Q 80 -30 52 -36 Z" fill="#6E6A62" />
+        <path d="M -40 -70 Q 0 -86 40 -72" fill="none" strokeWidth={3} opacity={0.5} />
       </g>
     );
   }
@@ -409,6 +418,17 @@ export const Nico: React.FC<NicoProps> = ({ x, suelo, escala = 1.5, pose: nombre
             <rect x={-30} y={-8} width={110} height={16} rx={8} fill="#5BB5E8" stroke={C.tinta} strokeWidth={5} />
             <rect x={-30} y={-24} width={30} height={18} rx={3} fill="#fff" stroke={C.tinta} strokeWidth={4} />
             {[-24, -16, -8].map((x) => <line key={x} x1={x} y1={-22} x2={x} y2={-8} stroke={C.tinta} strokeWidth={2} />)}
+          </g>
+        )}
+        {tiene("cerbatana") && (
+          <g strokeLinejoin="round">
+            <g transform={`translate(${manoD.x} ${manoD.y}) rotate(-12)`}>
+              <rect x={-24} y={-9} width={120} height={18} rx={6} fill="#C9975E" stroke={C.tinta} strokeWidth={5} />
+            </g>
+            {[0, 1, 2].map((k) => {
+              const t = ((f * 1.2 + k * 14) % 42) / 42;
+              return <circle key={k} cx={manoD.x + 100 + t * 260} cy={manoD.y - 22 - t * 120} r={9} fill="#7CB342" stroke={C.tinta} strokeWidth={3} opacity={t < 0.9 ? 1 : 0} />;
+            })}
           </g>
         )}
         {tiene("vaso_pis") && (

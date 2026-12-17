@@ -776,6 +776,20 @@ Fuentes: Merck KGaA, Ambroise Paré, Science Museum de Londres.
 
 ---
 
+## Reel 17 · Su trabajo era despertarte disparando guisantes (Trabajos de la historia 2, 26,4 s)
+
+Archivo: `video/out/r17-despertador.mp4` · se sube a mano, programado para el lun 21-12 a las 20:00 (ficha con todos los textos en `video/out/r17-despertador-subir.txt`). No quedan subidas de Upload-Post hasta el 10 de enero.
+
+**YouTube Shorts**
+
+- Título: `Su trabajo era despertarte disparando guisantes a tu ventana #shorts`
+- Descripción, etiquetas, TikTok e Instagram: copiar de la ficha `video/out/r17-despertador-subir.txt`.
+- Fuentes: BBC («Knocker uppers: Waking up the workers in industrial Britain»), Wikipedia («Knocker-up», «Mary Smith (knocker upper)»), Atlas Obscura.
+
+**Comentario fijado:** `¿Lo contratarías o prefieres la alarma del móvil? 👇`
+
+---
+
 ## Antes de pulsar "Publicar"
 
 - [ ] YouTube: "No, no es contenido creado para niños". En "Contenido alterado o sintético", **No**: son dibujos y la voz no imita a ninguna persona real.

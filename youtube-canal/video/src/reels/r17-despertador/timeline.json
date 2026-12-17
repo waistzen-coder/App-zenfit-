@@ -1,0 +1,594 @@
+{
+ "fps": 30,
+ "reel": "r17-despertador",
+ "escenas": [
+  {
+   "id": "gancho",
+   "tipo": "gancho",
+   "inicio": 0,
+   "duracion": 101,
+   "lineas": [
+    {
+     "id": "gancho-0",
+     "archivo": "r17-despertador/voz/gancho-0.wav",
+     "inicio": 3,
+     "duracion": 95,
+     "texto": "Tu trabajo es despertar a la gente… disparando guisantes a su ventana.",
+     "palabras": [
+      {
+       "t": "Tu",
+       "i": 3,
+       "f": 6
+      },
+      {
+       "t": "trabajo",
+       "i": 6,
+       "f": 14
+      },
+      {
+       "t": "es",
+       "i": 14,
+       "f": 18
+      },
+      {
+       "t": "despertar",
+       "i": 18,
+       "f": 30
+      },
+      {
+       "t": "a",
+       "i": 30,
+       "f": 33
+      },
+      {
+       "t": "la",
+       "i": 33,
+       "f": 34
+      },
+      {
+       "t": "gente…",
+       "i": 34,
+       "f": 43
+      },
+      {
+       "t": "disparando",
+       "i": 50,
+       "f": 65
+      },
+      {
+       "t": "guisantes",
+       "i": 65,
+       "f": 75
+      },
+      {
+       "t": "a",
+       "i": 75,
+       "f": 80
+      },
+      {
+       "t": "su",
+       "i": 80,
+       "f": 83
+      },
+      {
+       "t": "ventana.",
+       "i": 83,
+       "f": 94
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fabrica",
+   "tipo": "escena",
+   "inicio": 101,
+   "duracion": 143,
+   "lineas": [
+    {
+     "id": "fabrica-0",
+     "archivo": "r17-despertador/voz/fabrica-0.wav",
+     "inicio": 104,
+     "duracion": 137,
+     "texto": "Inglaterra, hace unos cien años: casi nadie tenía despertador, y en la fábrica no podías llegar tarde.",
+     "palabras": [
+      {
+       "t": "Inglaterra,",
+       "i": 104,
+       "f": 122
+      },
+      {
+       "t": "hace",
+       "i": 122,
+       "f": 125
+      },
+      {
+       "t": "unos",
+       "i": 125,
+       "f": 129
+      },
+      {
+       "t": "cien",
+       "i": 129,
+       "f": 134
+      },
+      {
+       "t": "años:",
+       "i": 134,
+       "f": 142
+      },
+      {
+       "t": "casi",
+       "i": 142,
+       "f": 149
+      },
+      {
+       "t": "nadie",
+       "i": 149,
+       "f": 156
+      },
+      {
+       "t": "tenía",
+       "i": 156,
+       "f": 164
+      },
+      {
+       "t": "despertador,",
+       "i": 164,
+       "f": 180
+      },
+      {
+       "t": "y",
+       "i": 180,
+       "f": 191
+      },
+      {
+       "t": "en",
+       "i": 191,
+       "f": 193
+      },
+      {
+       "t": "la",
+       "i": 193,
+       "f": 195
+      },
+      {
+       "t": "fábrica",
+       "i": 195,
+       "f": 205
+      },
+      {
+       "t": "no",
+       "i": 205,
+       "f": 209
+      },
+      {
+       "t": "podías",
+       "i": 209,
+       "f": 215
+      },
+      {
+       "t": "llegar",
+       "i": 215,
+       "f": 221
+      },
+      {
+       "t": "tarde.",
+       "i": 221,
+       "f": 230
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "palo",
+   "tipo": "escena",
+   "inicio": 244,
+   "duracion": 162,
+   "lineas": [
+    {
+     "id": "palo-0",
+     "archivo": "r17-despertador/voz/palo-0.wav",
+     "inicio": 247,
+     "duracion": 156,
+     "texto": "Así que le pagabas a un despertador humano: iba casa por casa con un palo larguísimo, dando golpes en tu ventana.",
+     "palabras": [
+      {
+       "t": "Así",
+       "i": 247,
+       "f": 253
+      },
+      {
+       "t": "que",
+       "i": 253,
+       "f": 257
+      },
+      {
+       "t": "le",
+       "i": 257,
+       "f": 259
+      },
+      {
+       "t": "pagabas",
+       "i": 259,
+       "f": 271
+      },
+      {
+       "t": "a",
+       "i": 271,
+       "f": 274
+      },
+      {
+       "t": "un",
+       "i": 274,
+       "f": 277
+      },
+      {
+       "t": "despertador",
+       "i": 277,
+       "f": 290
+      },
+      {
+       "t": "humano:",
+       "i": 290,
+       "f": 299
+      },
+      {
+       "t": "iba",
+       "i": 299,
+       "f": 313
+      },
+      {
+       "t": "casa",
+       "i": 313,
+       "f": 319
+      },
+      {
+       "t": "por",
+       "i": 319,
+       "f": 325
+      },
+      {
+       "t": "casa",
+       "i": 325,
+       "f": 331
+      },
+      {
+       "t": "con",
+       "i": 331,
+       "f": 337
+      },
+      {
+       "t": "un",
+       "i": 337,
+       "f": 339
+      },
+      {
+       "t": "palo",
+       "i": 339,
+       "f": 345
+      },
+      {
+       "t": "larguísimo,",
+       "i": 345,
+       "f": 358
+      },
+      {
+       "t": "dando",
+       "i": 358,
+       "f": 365
+      },
+      {
+       "t": "golpes",
+       "i": 365,
+       "f": 375
+      },
+      {
+       "t": "en",
+       "i": 375,
+       "f": 379
+      },
+      {
+       "t": "tu",
+       "i": 379,
+       "f": 381
+      },
+      {
+       "t": "ventana.",
+       "i": 381,
+       "f": 391
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mary",
+   "tipo": "escena",
+   "inicio": 406,
+   "duracion": 136,
+   "lineas": [
+    {
+     "id": "mary-0",
+     "archivo": "r17-despertador/voz/mary-0.wav",
+     "inicio": 409,
+     "duracion": 130,
+     "texto": "La más famosa, Mary Smith, en Londres, usaba un tubo… y te disparaba guisantes secos.",
+     "palabras": [
+      {
+       "t": "La",
+       "i": 409,
+       "f": 413
+      },
+      {
+       "t": "más",
+       "i": 413,
+       "f": 418
+      },
+      {
+       "t": "famosa,",
+       "i": 418,
+       "f": 431
+      },
+      {
+       "t": "Mary",
+       "i": 431,
+       "f": 439
+      },
+      {
+       "t": "Smith,",
+       "i": 439,
+       "f": 445
+      },
+      {
+       "t": "en",
+       "i": 445,
+       "f": 452
+      },
+      {
+       "t": "Londres,",
+       "i": 452,
+       "f": 462
+      },
+      {
+       "t": "usaba",
+       "i": 462,
+       "f": 470
+      },
+      {
+       "t": "un",
+       "i": 470,
+       "f": 473
+      },
+      {
+       "t": "tubo…",
+       "i": 473,
+       "f": 491
+      },
+      {
+       "t": "y",
+       "i": 491,
+       "f": 496
+      },
+      {
+       "t": "te",
+       "i": 496,
+       "f": 500
+      },
+      {
+       "t": "disparaba",
+       "i": 500,
+       "f": 514
+      },
+      {
+       "t": "guisantes",
+       "i": 514,
+       "f": 523
+      },
+      {
+       "t": "secos.",
+       "i": 523,
+       "f": 534
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pago",
+   "tipo": "escena",
+   "inicio": 542,
+   "duracion": 100,
+   "lineas": [
+    {
+     "id": "pago-0",
+     "archivo": "r17-despertador/voz/pago-0.wav",
+     "inicio": 545,
+     "duracion": 94,
+     "texto": "Te cobraba seis peniques a la semana… y no se iba hasta que te asomabas.",
+     "palabras": [
+      {
+       "t": "Te",
+       "i": 545,
+       "f": 548
+      },
+      {
+       "t": "cobraba",
+       "i": 548,
+       "f": 557
+      },
+      {
+       "t": "seis",
+       "i": 557,
+       "f": 561
+      },
+      {
+       "t": "peniques",
+       "i": 561,
+       "f": 570
+      },
+      {
+       "t": "a",
+       "i": 570,
+       "f": 573
+      },
+      {
+       "t": "la",
+       "i": 573,
+       "f": 575
+      },
+      {
+       "t": "semana…",
+       "i": 575,
+       "f": 583
+      },
+      {
+       "t": "y",
+       "i": 583,
+       "f": 593
+      },
+      {
+       "t": "no",
+       "i": 593,
+       "f": 596
+      },
+      {
+       "t": "se",
+       "i": 596,
+       "f": 600
+      },
+      {
+       "t": "iba",
+       "i": 600,
+       "f": 605
+      },
+      {
+       "t": "hasta",
+       "i": 605,
+       "f": 608
+      },
+      {
+       "t": "que",
+       "i": 608,
+       "f": 612
+      },
+      {
+       "t": "te",
+       "i": 612,
+       "f": 614
+      },
+      {
+       "t": "asomabas.",
+       "i": 614,
+       "f": 628
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "final",
+   "tipo": "escena",
+   "inicio": 642,
+   "duracion": 149,
+   "lineas": [
+    {
+     "id": "final-0",
+     "archivo": "r17-despertador/voz/final-0.wav",
+     "inicio": 645,
+     "duracion": 143,
+     "texto": "¿Y a él, quién le despertaba? Nadie: trabajaba de noche y dormía de día. Así que recuerda:",
+     "palabras": [
+      {
+       "t": "¿Y",
+       "i": 645,
+       "f": 649
+      },
+      {
+       "t": "a",
+       "i": 649,
+       "f": 652
+      },
+      {
+       "t": "él,",
+       "i": 652,
+       "f": 659
+      },
+      {
+       "t": "quién",
+       "i": 659,
+       "f": 669
+      },
+      {
+       "t": "le",
+       "i": 669,
+       "f": 673
+      },
+      {
+       "t": "despertaba?",
+       "i": 673,
+       "f": 690
+      },
+      {
+       "t": "Nadie:",
+       "i": 701,
+       "f": 712
+      },
+      {
+       "t": "trabajaba",
+       "i": 712,
+       "f": 726
+      },
+      {
+       "t": "de",
+       "i": 726,
+       "f": 728
+      },
+      {
+       "t": "noche",
+       "i": 728,
+       "f": 733
+      },
+      {
+       "t": "y",
+       "i": 733,
+       "f": 738
+      },
+      {
+       "t": "dormía",
+       "i": 738,
+       "f": 747
+      },
+      {
+       "t": "de",
+       "i": 747,
+       "f": 750
+      },
+      {
+       "t": "día.",
+       "i": 750,
+       "f": 757
+      },
+      {
+       "t": "Así",
+       "i": 761,
+       "f": 766
+      },
+      {
+       "t": "que",
+       "i": 766,
+       "f": 771
+      },
+      {
+       "t": "recuerda:",
+       "i": 771,
+       "f": 783
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "total": 791
+}

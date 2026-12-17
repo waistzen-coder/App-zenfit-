@@ -278,6 +278,41 @@ export const Fondo: React.FC<{ tipo?: string; rayos?: string }> = ({ tipo = "pap
             </g>
           </g>
         )}
+        {tipo === "fabrica" && (
+          <g strokeLinejoin="round" stroke={C.tinta} strokeWidth={5}>
+            {/* calle obrera británica: casas de ladrillo adosadas y chimenea de fábrica */}
+            <g opacity={0.5}>
+              <rect x={860} y={SUELO - 980} width={90} height={560} fill="#9C4A33" />
+              {[0, 1, 2].map((k) => {
+                const t = ((f * 0.6 + k * 40) % 120) / 120;
+                return <circle key={k} cx={905 + t * 60} cy={SUELO - 1010 - t * 160} r={34 + t * 40} fill="#B8B2A8" opacity={0.8 - t * 0.6} />;
+              })}
+              <rect x={600} y={SUELO - 560} width={480} height={200} fill="#8A7A6A" />
+              {[0, 1, 2, 3, 4].map((k) => <rect key={k} x={630 + k * 90} y={SUELO - 520} width={50} height={60} fill="#E8D49A" />)}
+              {[0, 1, 2, 3].map((k) => {
+                const x = -20 + k * 280;
+                return (
+                  <g key={k}>
+                    <rect x={x} y={SUELO - 470} width={270} height={470} fill={k % 2 ? "#B5563A" : "#A84E35"} />
+                    <path d={`M ${x - 10} ${SUELO - 470} L ${x + 135} ${SUELO - 540} L ${x + 280} ${SUELO - 470} Z`} fill="#5E4A3E" />
+                    <rect x={x + 180} y={SUELO - 590} width={34} height={70} fill="#8A3E2A" />
+                    {[[30, 330], [150, 330], [30, 170]].map(([dx, dy], j) => (
+                      <g key={j}>
+                        <rect x={x + dx} y={SUELO - dy} width={80} height={100} fill={(k + j) % 3 === 0 ? "#F4D77A" : "#3B3F55"} />
+                        <line x1={x + dx + 40} y1={SUELO - dy} x2={x + dx + 40} y2={SUELO - dy + 100} strokeWidth={4} />
+                        <line x1={x + dx} y1={SUELO - dy + 50} x2={x + dx + 80} y2={SUELO - dy + 50} strokeWidth={4} />
+                      </g>
+                    ))}
+                    <rect x={x + 160} y={SUELO - 150} width={70} height={150} fill="#4A3A30" />
+                    {Array.from({ length: 6 }).map((_, j) => (
+                      <line key={j} x1={x} y1={SUELO - 440 + j * 70} x2={x + 270} y2={SUELO - 440 + j * 70} strokeWidth={2} opacity={0.35} />
+                    ))}
+                  </g>
+                );
+              })}
+            </g>
+          </g>
+        )}
         {tipo === "insulas" && (
           <g strokeLinejoin="round" stroke={C.tinta} strokeWidth={5}>
             {/* bloques de pisos (ínsulas): tiendas abajo, ventanas pequeñas arriba */}

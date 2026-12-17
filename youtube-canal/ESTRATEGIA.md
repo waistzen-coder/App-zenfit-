@@ -120,6 +120,21 @@ Fuentes: vidiq.com/research/youtube-first-10-videos-study · vidiq.com/blog/post
 
 **Por qué el 6 y el 8 tienen 0 vistas:** están subidos dos veces (una a mano y otra con Upload-Post). YouTube casi no enseña un vídeo idéntico a otro del mismo canal. No es el contenido: es el duplicado. **Regla:** cada vídeo se sube una sola vez; los que están programados con Upload-Post (r05, r09) no se suben a mano. Las dos copias repetidas se pasan a privado.
 
+**Actualización del 17 de diciembre (10:50, tarea programada):**
+
+| Reel | Publicado | Vistas | Me gusta | Vista media |
+|---|---|---|---|---|
+| 1 · Sueldo | 11-12 | 50 | 3 | 35 s |
+| 2 · Cerveza | 12-12 | 947 | 28 | 24 s |
+| 3 · Guardia | 13-12 | 1.312 | 44 | 33 s |
+| 4 · Termopolios | 14-12 | 1.350 | 11 | sin dato |
+| 12 · Reclamación | 15-12 | 1.519 | 28 | sin dato |
+| 6 · Alquiler (copia repetida) | 15-12 | 1 | 0 | sin dato |
+| 8 · Huelga (copia repetida) | 16-12 | 0 | 0 | sin dato |
+| 15 · Dientes con pis (Datos bestias, 28,8 s) | 17-12, 9:13 | **310 en 1,5 h** | 9 (2,9 %) | sin dato |
+
+**Conclusión:** el 15 (dato bestia en el primer segundo y datos que van a más) arranca a unas 200 vistas por hora con un 2,9 % de me gusta, al ritmo del 12 y del 14, los mejores; las historias de personas y el asco siguen ganando a las cifras. La duración media vista sigue sin dato (cupo de YouTube Analytics agotado). Siguiente: otro «Trabajos de la historia» con gancho «Tu trabajo es…» (el 14 hizo 1.200 en menos de un día).
+
 **Formato nuevo desde el reel 15 («Datos bestias»):** todos los demás se paran en la prueba de las ~1.300 vistas, así que se cambia la forma:
 - **El dato bestia entero en el primer fotograma** («TE LAVABAS LOS DIENTES CON PIS»), no una pregunta: el asco frena el dedo y el resto del vídeo es el «¿cómo que…?».
 - **Datos que van a más**: cada plano sube un nivel (el poeta se burla → sonreía hasta en los entierros → en el norte se bañaban con pis → en Roma lavaban la ropa con él → remate). Así hay motivo para no deslizar a mitad.
@@ -223,7 +238,7 @@ Son temas candidatos. Antes de escribir cada guion, se verifica con fuentes prim
 20b. El mozo del retrete de Enrique VIII (Groom of the Stool) · hecho: r14-retrete (formato corto, gancho POV), lo sube el usuario a mano el mié 16-12
 20c. El catador del rey: probar la comida por si estaba envenenada
 20d. El niño de los azotes: le pegaban a él cuando el príncipe se portaba mal
-20e. El despertador humano: cobraba por tocar en las ventanas (knocker-up)
+20e. El despertador humano: cobraba por tocar en las ventanas (knocker-up) · hecho: r17-despertador, ficha para el lun 21-12 a las 20:00 (sin subidas en Upload-Post)
 
 **Datos bestias** (25–45 s, dato bestia en el primer segundo y datos que van a más; candidatos por verificar)
 20f. En Hispania se lavaban los dientes con pis (Catulo 39, Diodoro, Estrabón) · hecho: r15-dientes (28,8 s), publicado con Upload-Post el jue 17-12 a las 9:13 (youtube.com/watch?v=wjur40DDtJ8)

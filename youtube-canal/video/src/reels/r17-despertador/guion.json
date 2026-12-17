@@ -1,0 +1,314 @@
+{
+  "id": "r17-despertador",
+  "titulo": "Tu trabajo: despertar a la gente disparando guisantes",
+  "serie": "Trabajos de la historia · 2",
+  "bucle": true,
+  "voz": {
+    "motor": "chatterbox"
+  },
+  "fuentes": [
+    "Knocker-up (despertador humano): oficio de las ciudades industriales de Gran Bretaña e Irlanda, antes de que los despertadores fueran baratos y fiables. Golpeaban las ventanas con un palo largo, una porra o una carraca, y no se iban hasta comprobar que el cliente se había despertado (Wikipedia «Knocker-up»; BBC, «Knocker uppers: Waking up the workers in industrial Britain»).",
+    "Mary Smith, de Limehouse (Londres), disparaba guisantes secos con un tubo a las ventanas y cobraba seis peniques a la semana; la fotografiaron en los años 20-30 (Wikipedia «Mary Smith (knocker upper)»; Atlas Obscura). Su hija siguió con el oficio.",
+    "Trabajaban de madrugada y dormían de día (BBC)."
+  ],
+  "escenas": [
+    {
+      "id": "gancho",
+      "tipo": "gancho",
+      "fondo": "noche",
+      "titular": [
+        "TU TRABAJO:",
+        "DISPARAR",
+        "GUISANTES"
+      ],
+      "resaltar": [
+        "GUISANTES"
+      ],
+      "actor": {
+        "pose": "soplar",
+        "expresion": "concentrado",
+        "equipo": [
+          "tunica_negra",
+          "gorra_obrera",
+          "cerbatana"
+        ]
+      },
+      "lineas": [
+        {
+          "texto": "Tu trabajo es despertar a la gente… disparando guisantes a su ventana."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "😴",
+          "en": "despertar",
+          "x": 0.82,
+          "y": 0.42
+        },
+        {
+          "emoji": "🫛",
+          "en": "guisantes",
+          "x": 0.18,
+          "y": 0.45
+        }
+      ]
+    },
+    {
+      "id": "fabrica",
+      "tipo": "escena",
+      "fondo": "fabrica",
+      "actores": [
+        {
+          "id": "obrero",
+          "x": 0.5,
+          "escala": 1.4,
+          "pose": "cansado",
+          "expresion": "dormido",
+          "equipo": [
+            "tunica_azul"
+          ],
+          "cambios": [
+            {
+              "en": "llegar",
+              "pose": "sorpresa",
+              "expresion": "asustado"
+            }
+          ]
+        }
+      ],
+      "textos": [
+        {
+          "texto": "Gran Bretaña · siglos XIX y XX",
+          "en": "Inglaterra",
+          "x": 0.5,
+          "y": 0.29,
+          "estilo": "etiqueta"
+        },
+        {
+          "texto": "¡NO LLEGUES\nTARDE!",
+          "en": "podías",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "sello",
+          "color": "rojo"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Inglaterra, hace unos cien años: casi nadie tenía despertador, y en la fábrica no podías llegar tarde."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "⏰",
+          "en": "despertador",
+          "x": 0.8,
+          "y": 0.4
+        }
+      ]
+    },
+    {
+      "id": "palo",
+      "tipo": "escena",
+      "fondo": "fabrica",
+      "actores": [
+        {
+          "id": "despertador",
+          "x": 0.4,
+          "escala": 1.4,
+          "pose": "tocar_palo",
+          "expresion": "concentrado",
+          "equipo": [
+            "tunica_negra",
+            "gorra_obrera",
+            "vara"
+          ]
+        }
+      ],
+      "textos": [
+        {
+          "texto": "¡TOC, TOC!",
+          "en": "golpes",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "sello",
+          "color": "rojo"
+        },
+        {
+          "texto": "el «knocker-up»",
+          "en": "humano",
+          "x": 0.5,
+          "y": 0.29,
+          "estilo": "etiqueta"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Así que le pagabas a un despertador humano: iba casa por casa con un palo larguísimo, dando golpes en tu ventana."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "🪟",
+          "en": "ventana",
+          "x": 0.82,
+          "y": 0.36
+        }
+      ]
+    },
+    {
+      "id": "mary",
+      "tipo": "escena",
+      "fondo": "fabrica",
+      "actores": [
+        {
+          "id": "mary",
+          "x": 0.3,
+          "escala": 1.4,
+          "pose": "soplar",
+          "expresion": "concentrado",
+          "equipo": [
+            "tunica_morada",
+            "capucha",
+            "cerbatana"
+          ]
+        }
+      ],
+      "textos": [
+        {
+          "texto": "Mary Smith · Londres · años 30",
+          "en": "famosa",
+          "x": 0.5,
+          "y": 0.29,
+          "estilo": "etiqueta"
+        },
+        {
+          "texto": "¡GUISANTES\nSECOS!",
+          "en": "disparaba",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "sello",
+          "color": "rojo"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "La más famosa, Mary Smith, en Londres, usaba un tubo… y te disparaba guisantes secos."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "😂",
+          "en": "tubo",
+          "x": 0.82,
+          "y": 0.44
+        }
+      ]
+    },
+    {
+      "id": "pago",
+      "tipo": "escena",
+      "fondo": "impacto",
+      "actores": [
+        {
+          "id": "obrero",
+          "x": 0.3,
+          "escala": 1.4,
+          "pose": "bolsa",
+          "expresion": "cansado",
+          "equipo": [
+            "tunica_azul",
+            "bolsa"
+          ]
+        }
+      ],
+      "props": [
+        {
+          "tipo": "moneda",
+          "x": 0.72,
+          "y": 0.44,
+          "escala": 1.4,
+          "en": "peniques",
+          "anim": "flotar"
+        }
+      ],
+      "textos": [
+        {
+          "texto": "6 PENIQUES",
+          "en": "peniques",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "sello",
+          "color": "rojo"
+        },
+        {
+          "texto": "y no se iba hasta verte despierto",
+          "en": "iba",
+          "x": 0.5,
+          "y": 0.29,
+          "estilo": "etiqueta"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Te cobraba seis peniques a la semana… y no se iba hasta que te asomabas."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "🥱",
+          "en": "hasta",
+          "x": 0.84,
+          "y": 0.6
+        }
+      ]
+    },
+    {
+      "id": "final",
+      "tipo": "escena",
+      "fondo": "noche",
+      "actores": [
+        {
+          "id": "despertador",
+          "x": 0.36,
+          "escala": 1.45,
+          "pose": "pensar",
+          "expresion": "pensativo",
+          "equipo": [
+            "tunica_negra",
+            "gorra_obrera"
+          ],
+          "cambios": [
+            {
+              "en": "Nadie",
+              "pose": "encoger",
+              "expresion": "cansado"
+            }
+          ]
+        }
+      ],
+      "textos": [
+        {
+          "texto": "¿Y A ÉL\nQUIÉN LE\nDESPERTABA?",
+          "en": "despertaba",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "grande"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "¿Y a él, quién le despertaba? Nadie: trabajaba de noche y dormía de día. Así que recuerda:"
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "🤔",
+          "en": "despertaba",
+          "x": 0.82,
+          "y": 0.44
+        }
+      ]
+    }
+  ]
+}
