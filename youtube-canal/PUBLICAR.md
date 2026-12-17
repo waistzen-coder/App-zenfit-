@@ -280,7 +280,7 @@ Fuentes: Cicerón (Ático 14, 9), Estrabón 5, 3, 7, Juvenal (Sátira 3) y Pluta
 
 ## Reel 7 · Las pintadas de Pompeya
 
-Archivo: `video/out/r07-grafitis.mp4` · formato corto, final en bucle
+Archivo: `video/out/r07-grafitis.mp4` · formato corto, final en bucle · **cancelado en Upload-Post el 17-12 para publicar el reel 15; no está subido: se puede subir a mano**
 
 **YouTube Shorts**
 
@@ -666,6 +666,56 @@ Trabajos de la historia · Parte 1
 ```
 
 **Comentario fijado:** `¿Aceptarías el puesto? Sí o no 👇`
+
+---
+
+## Reel 15 · En Hispania se lavaban los dientes con pis (formato nuevo: 10,7 s)
+
+Archivo: `video/out/r15-dientes.mp4` · formato ultracorto «Datos bestias», un solo dato y bucle · **publicado en YouTube con Upload-Post el 17-12** (reintento automático de Upload-Post a las 9:06 por el cupo diario de YouTube). **No subirlo a mano a YouTube.** Sí a TikTok e Instagram.
+
+**YouTube Shorts**
+
+- Título: `Hace 2.000 años, en la España romana, se lavaban los dientes con pis #shorts`
+- Descripción:
+
+```
+En la Hispania romana, algunos pueblos se lavaban los dientes con orina. Lo cuenta el poeta romano Catulo en su poema 39, burlándose de Egnacio, un celtíbero que sonreía todo el rato para lucir sus dientes blancos: «en tierra celtíbera, cada uno se frota los dientes por la mañana con lo que ha meado». Y le remata: cuanto más te brillan los dientes, más pis has tragado. Diodoro de Sicilia y Estrabón cuentan la misma costumbre. Datos bestias · Parte 1.
+
+¿Desde dónde lo ves? 👇 Mándaselo al que siempre está sonriendo 😁
+
+Fuentes:
+· Catulo, poemas 39 y 37 (siglo I a. C.)
+· Diodoro de Sicilia, Biblioteca histórica V 33
+· Estrabón, Geografía III 4 16
+
+#historia #hispania #roma #curiosidades #españa
+```
+
+- Etiquetas: `historia, hispania, españa romana, celtíberos, catulo, dientes con orina, roma antigua, curiosidades, datos bestias, así vivían`
+
+**TikTok**
+
+```
+Hace 2.000 años en Hispania te lavabas los dientes… con pis 🦷🤢 Y un poeta romano se burló: «cuanto más te brillan, más pis has tragado» 😂 #historia #hispania #roma #curiosidades #aprendeentiktok
+```
+
+**Instagram / Facebook**
+
+```
+Si vivías en Hispania hace 2.000 años… te lavabas los dientes con pis 🦷🤢
+
+Lo cuenta el poeta Catulo, burlándose de un hispano que sonreía todo el rato:
+«cuanto más te brillan los dientes… más pis has tragado» 😂
+
+Mándaselo al que siempre está sonriendo 😁
+
+Datos bestias · Parte 1
+Fuentes: Catulo (poema 39), Diodoro de Sicilia (V 33) y Estrabón (III 4 16).
+
+#historia #hispania #roma #curiosidades #españa
+```
+
+**Comentario fijado:** `¿Desde dónde lo ves? 👇 A ver quién tenía los dientes más blancos 😂`
 
 ---
 

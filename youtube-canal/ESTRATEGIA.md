@@ -107,6 +107,26 @@ Referencia: en el estudio de vidIQ de julio de 2026 (448.000 canales nuevos), el
 
 Fuentes: vidiq.com/research/youtube-first-10-videos-study · vidiq.com/blog/post/viral-video-hooks-youtube-shorts · socialmediaexaminer.com/youtube-shorts-hooks-and-curiosity-loops-that-explode-your-views
 
+**Actualización del 17 de diciembre (8:20, captura del canal):**
+
+| Reel | Vistas |
+|---|---|
+| 12 · Reclamación | 1.519 |
+| 4 · Termopolios | 1.350 |
+| 3 · Guardia | 1.312 |
+| 14 · Mozo del retrete (subido a mano el 16) | 1.200 en menos de un día |
+| 6 · Alquiler, **segunda copia** (Upload-Post) | 1 |
+| 8 · Huelga, **segunda copia** (Upload-Post) | 0 |
+
+**Por qué el 6 y el 8 tienen 0 vistas:** están subidos dos veces (una a mano y otra con Upload-Post). YouTube casi no enseña un vídeo idéntico a otro del mismo canal. No es el contenido: es el duplicado. **Regla:** cada vídeo se sube una sola vez; los que están programados con Upload-Post (r05, r09) no se suben a mano. Las dos copias repetidas se pasan a privado.
+
+**Formato nuevo desde el reel 15 («Datos bestias»):** todos los demás se paran en la prueba de las ~1.300 vistas, así que se cambia la forma:
+- **10–15 s en vez de 25–30 s**: un solo dato bestia, sin contexto. Con 13 s, quien lo ve entero y vuelve a empezar supera el 100 % de vista media, que es lo que hace que YouTube lo enseñe a más gente.
+- **El dato entero en el primer fotograma** («TE LAVABAS LOS DIENTES CON PIS»), no una pregunta: el asco frena el dedo y el resto del vídeo es el «¿cómo que…?».
+- **Tres planos y un remate**, nada más. El remate es una frase que da ganas de reenviar.
+- **Temas cercanos al público**: España, Hispania, comida, cuerpo, trabajo. El comentario fijado pide algo fácil de contestar («¿Desde dónde lo ves?»).
+- Si el 15 pasa de las 1.300 vistas antes que los demás, se hacen todos así.
+
 **Cambios desde el reel 4 (formato corto):**
 - **35–45 s y entre 120 y 150 palabras** (el reel 4, con 109 palabras, dura 31 s), no 65–70 s. En Shorts lo que más pesa es cuánta gente elige verlo en vez de deslizar y qué parte del vídeo ve. Un vídeo de 65 s que se ve 20 s queda en un 30 %; uno de 38 s que se ve entero, en más del 100 % si se repite.
 - **5–7 escenas**: solo los datos más fuertes. Fuera las escenas de contexto.
@@ -174,7 +194,7 @@ Son temas candidatos. Antes de escribir cada guion, se verifica con fuentes prim
 4. ¿Qué pedías en un bar de Pompeya? (los termopolios) · hecho: r04-termopolios (formato corto, 31 s), sale el lun 14-12 a las 20:00
 5. Los baños públicos: vivir encima de unas termas (Séneca, carta 56) · hecho: r05-banos (formato corto), sale el jue 17-12 a las 20:00
 6. Vivir de alquiler en Roma: pisos que se caían y se quemaban · hecho: r06-alquiler (formato corto), programado con Upload-Post para el mar 15-12 a las 20:00
-7. Los grafitis de Pompeya: lo que escribían en las paredes · hecho: r07-grafitis (formato corto), sale el lun 21-12 a las 20:00
+7. Los grafitis de Pompeya: lo que escribían en las paredes · hecho: r07-grafitis (formato corto); se canceló su programación del lun 21-12 para publicar el reel 15, queda para subir a mano
 8. ¿Cuánto peso cargaba un legionario en marcha? ("las mulas de Mario")
 9. El médico de la legión: cómo curaban una herida
 10. Recopilación larga para YouTube: "Un año en la vida de un legionario"
@@ -204,6 +224,12 @@ Son temas candidatos. Antes de escribir cada guion, se verifica con fuentes prim
 20c. El catador del rey: probar la comida por si estaba envenenada
 20d. El niño de los azotes: le pegaban a él cuando el príncipe se portaba mal
 20e. El despertador humano: cobraba por tocar en las ventanas (knocker-up)
+
+**Datos bestias** (10–15 s, un solo dato con asco o sorpresa; candidatos por verificar)
+20f. En Hispania se lavaban los dientes con pis (Catulo 39, Diodoro, Estrabón) · hecho: r15-dientes (10,7 s), publicado con Upload-Post el jue 17-12 por la mañana
+20g. En Europa se comían momias en polvo como medicina (siglos XVI–XVII)
+20h. Anticonceptivo egipcio con excremento de cocodrilo (papiros médicos)
+20i. El sudor de los gladiadores se vendía como cosmético
 
 **Piratas por dentro**
 21. ¿Cuánto cobraba un pirata? (el reparto del botín)

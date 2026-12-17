@@ -29,7 +29,7 @@ const punto = (x: number, y: number, lado: number, ang: number, largo: number) =
 export const POSES = [
   "quieto", "saludar", "senalar", "senalar_arriba", "pensar", "sorpresa", "celebrar", "musculos",
   "triste", "cansado", "bolsa", "jarra", "beber", "brindar", "escribir", "brazos_cruzados", "frio",
-  "encoger", "moler", "apoyado", "antorcha", "tocar_palo", "andar", "sentado",
+  "encoger", "moler", "apoyado", "antorcha", "tocar_palo", "andar", "sentado", "cepillar",
 ] as const;
 
 export const pose = (nombre: string, f: number): Pose => {
@@ -58,6 +58,7 @@ export const pose = (nombre: string, f: number): Pose => {
     case "apoyado": return { ...base, bd: [60, 150], bi: [8, 4], torso: 4, cabeza: 20 + Math.sin(f / 18) * 3 };
     case "antorcha": return { ...base, bd: [65, 150] };
     case "tocar_palo": return { ...base, bd: [78, 82 + Math.sin(f * 0.15) * 4] };
+    case "cepillar": return { ...base, bd: [110, -123 + 14 * Math.sin(f * 0.9)], bi: [40, 100] };
     case "sentado": return { ...base, bd: [28, 62], bi: [28, 62], pd: [84, 4], pi: [84, 4], salto: -22 + respira * 0.5 };
     case "andar": return { ...base, pd: [10 + 14 * s, 4 + 14 * s], pi: [10 - 14 * s, 4 - 14 * s], bd: [14 - 10 * s, 8], bi: [14 + 10 * s, 8], salto: Math.abs(s) * 7 };
     default: return base;
@@ -109,6 +110,7 @@ const CARAS: Record<string, Cara> = {
   concentrado: { ojos: "punto", cejas: [5, 2], boca: "lengua" },
   frio: { ojos: "punto", cejas: [-6, 2], boca: "dientes", extra: ["mejillas_azules"] },
   asco: { ojos: "asco", cejas: [5, -3], boca: "ondulada", extra: ["mejillas_verdes"] },
+  sonrisa_dientes: { ojos: "feliz_cerrado", cejas: [-4, -4], boca: "grande_dientes", extra: ["mejillas", "destello"] },
 };
 
 const Boca: React.FC<{ tipo: string; x: number }> = ({ tipo, x }) => {
@@ -132,6 +134,13 @@ const Boca: React.FC<{ tipo: string; x: number }> = ({ tipo, x }) => {
       <g>
         <path d={`M ${x - 14} ${y} L ${x + 14} ${y}`} {...t} />
         <path d={`M ${x + 2} ${y} q 6 12 12 0`} fill="#E06A6A" stroke={C.tinta} strokeWidth={4} />
+      </g>
+    );
+    case "grande_dientes": return (
+      <g>
+        <path d={`M ${x - 32} ${y - 10} L ${x + 32} ${y - 10} Q ${x + 30} ${y + 24} ${x} ${y + 26} Q ${x - 30} ${y + 24} ${x - 32} ${y - 10} Z`} fill="#fff" stroke={C.tinta} strokeWidth={5} strokeLinejoin="round" />
+        {[-18, -6, 6, 18].map((d) => <line key={d} x1={x + d} y1={y - 10} x2={x + d} y2={y + 6} stroke={C.tinta} strokeWidth={3} />)}
+        <path d={`M ${x - 29} ${y + 4} Q ${x} ${y + 9} ${x + 29} ${y + 4}`} fill="none" stroke={C.tinta} strokeWidth={3} />
       </g>
     );
     case "dientes": return (
@@ -183,6 +192,11 @@ const Cabeza: React.FC<{ expresion: string; equipo: string[]; f: number; sem: nu
         </g>
       )}
       <Boca tipo={cara.boca} x={mira} />
+      {cara.extra?.includes("destello") && (
+        <g transform={`translate(${mira + 50} 30) rotate(${f * 4}) scale(${0.75 + Math.abs(Math.sin(f * 0.18)) * 0.5})`}>
+          <path d="M 0 -26 L 6 -6 L 26 0 L 6 6 L 0 26 L -6 6 L -26 0 L -6 -6 Z" fill="#fff" stroke={C.oro} strokeWidth={4} strokeLinejoin="round" />
+        </g>
+      )}
       {cara.extra?.includes("sudor") && (
         <path d="M 60 -22 q -9 14 0 18 q 9 -4 0 -18 Z" fill="#8EC5F0" stroke={C.tinta} strokeWidth={3} transform={`translate(0 ${(f % 40) * 0.4})`} />
       )}
@@ -388,6 +402,21 @@ export const Nico: React.FC<NicoProps> = ({ x, suelo, escala = 1.5, pose: nombre
             <path d="M -16 -14 L 16 -14" stroke={C.tinta} strokeWidth={6} strokeLinecap="round" />
             <circle cx={0} cy={18} r={13} fill={C.oro} stroke={C.tinta} strokeWidth={4} />
             <text x={0} y={25} textAnchor="middle" fontSize={20} fontWeight={900} fill={C.tinta} fontFamily="Arial Black, sans-serif">D</text>
+          </g>
+        )}
+        {tiene("cepillo") && (
+          <g transform={`translate(${manoD.x} ${manoD.y}) rotate(-12)`} strokeLinejoin="round">
+            <rect x={-30} y={-8} width={110} height={16} rx={8} fill="#5BB5E8" stroke={C.tinta} strokeWidth={5} />
+            <rect x={-30} y={-24} width={30} height={18} rx={3} fill="#fff" stroke={C.tinta} strokeWidth={4} />
+            {[-24, -16, -8].map((x) => <line key={x} x1={x} y1={-22} x2={x} y2={-8} stroke={C.tinta} strokeWidth={2} />)}
+          </g>
+        )}
+        {tiene("vaso_pis") && (
+          <g transform={`translate(${manoI.x - 6} ${manoI.y - 30})`} strokeLinejoin="round">
+            <path d="M -30 -40 L 30 -40 L 22 40 L -22 40 Z" fill="#F2D04B" stroke={C.tinta} strokeWidth={6} />
+            <ellipse cx={0} cy={-40} rx={30} ry={7} fill="#F8E27A" stroke={C.tinta} strokeWidth={4} />
+            <line x1={-16} y1={-28} x2={-12} y2={30} stroke="#fff" strokeWidth={5} opacity={0.55} strokeLinecap="round" />
+            {[0, 1, 2].map((k) => <circle key={k} cx={-6 + k * 9} cy={20 - ((f * 1.5 + k * 13) % 50)} r={3.5} fill="#fff" opacity={0.7} />)}
           </g>
         )}
         {tiene("jarra") && (

@@ -1,0 +1,263 @@
+{
+ "fps": 30,
+ "reel": "r15-dientes",
+ "escenas": [
+  {
+   "id": "gancho",
+   "tipo": "gancho",
+   "inicio": 0,
+   "duracion": 100,
+   "lineas": [
+    {
+     "id": "gancho-0",
+     "archivo": "r15-dientes/voz/gancho-0.wav",
+     "inicio": 3,
+     "duracion": 94,
+     "texto": "Si vivías en Hispania hace dos mil años… te lavabas los dientes con pis.",
+     "palabras": [
+      {
+       "t": "Si",
+       "i": 3,
+       "f": 7
+      },
+      {
+       "t": "vivías",
+       "i": 7,
+       "f": 17
+      },
+      {
+       "t": "en",
+       "i": 17,
+       "f": 20
+      },
+      {
+       "t": "Hispania",
+       "i": 20,
+       "f": 31
+      },
+      {
+       "t": "hace",
+       "i": 31,
+       "f": 35
+      },
+      {
+       "t": "dos",
+       "i": 35,
+       "f": 40
+      },
+      {
+       "t": "mil",
+       "i": 40,
+       "f": 45
+      },
+      {
+       "t": "años…",
+       "i": 45,
+       "f": 52
+      },
+      {
+       "t": "te",
+       "i": 58,
+       "f": 60
+      },
+      {
+       "t": "lavabas",
+       "i": 60,
+       "f": 70
+      },
+      {
+       "t": "los",
+       "i": 70,
+       "f": 73
+      },
+      {
+       "t": "dientes",
+       "i": 73,
+       "f": 79
+      },
+      {
+       "t": "con",
+       "i": 79,
+       "f": 85
+      },
+      {
+       "t": "pis.",
+       "i": 85,
+       "f": 89
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "catulo",
+   "tipo": "escena",
+   "inicio": 100,
+   "duracion": 111,
+   "lineas": [
+    {
+     "id": "catulo-0",
+     "archivo": "r15-dientes/voz/catulo-0.wav",
+     "inicio": 103,
+     "duracion": 105,
+     "texto": "Lo cuenta el poeta Catulo, burlándose de un hispano que sonreía todo el rato.",
+     "palabras": [
+      {
+       "t": "Lo",
+       "i": 103,
+       "f": 106
+      },
+      {
+       "t": "cuenta",
+       "i": 106,
+       "f": 112
+      },
+      {
+       "t": "el",
+       "i": 112,
+       "f": 116
+      },
+      {
+       "t": "poeta",
+       "i": 116,
+       "f": 122
+      },
+      {
+       "t": "Catulo,",
+       "i": 122,
+       "f": 133
+      },
+      {
+       "t": "burlándose",
+       "i": 141,
+       "f": 155
+      },
+      {
+       "t": "de",
+       "i": 155,
+       "f": 159
+      },
+      {
+       "t": "un",
+       "i": 159,
+       "f": 161
+      },
+      {
+       "t": "hispano",
+       "i": 161,
+       "f": 170
+      },
+      {
+       "t": "que",
+       "i": 170,
+       "f": 173
+      },
+      {
+       "t": "sonreía",
+       "i": 173,
+       "f": 183
+      },
+      {
+       "t": "todo",
+       "i": 183,
+       "f": 187
+      },
+      {
+       "t": "el",
+       "i": 187,
+       "f": 191
+      },
+      {
+       "t": "rato.",
+       "i": 191,
+       "f": 197
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "remate",
+   "tipo": "escena",
+   "inicio": 211,
+   "duracion": 111,
+   "lineas": [
+    {
+     "id": "remate-0",
+     "archivo": "r15-dientes/voz/remate-0.wav",
+     "inicio": 214,
+     "duracion": 105,
+     "texto": "Y le suelta: cuanto más te brillan los dientes… más pis has tragado.",
+     "palabras": [
+      {
+       "t": "Y",
+       "i": 214,
+       "f": 217
+      },
+      {
+       "t": "le",
+       "i": 217,
+       "f": 219
+      },
+      {
+       "t": "suelta:",
+       "i": 219,
+       "f": 230
+      },
+      {
+       "t": "cuanto",
+       "i": 230,
+       "f": 236
+      },
+      {
+       "t": "más",
+       "i": 236,
+       "f": 244
+      },
+      {
+       "t": "te",
+       "i": 244,
+       "f": 247
+      },
+      {
+       "t": "brillan",
+       "i": 247,
+       "f": 255
+      },
+      {
+       "t": "los",
+       "i": 255,
+       "f": 257
+      },
+      {
+       "t": "dientes…",
+       "i": 257,
+       "f": 267
+      },
+      {
+       "t": "más",
+       "i": 277,
+       "f": 283
+      },
+      {
+       "t": "pis",
+       "i": 283,
+       "f": 288
+      },
+      {
+       "t": "has",
+       "i": 288,
+       "f": 294
+      },
+      {
+       "t": "tragado.",
+       "i": 294,
+       "f": 307
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "total": 322
+}

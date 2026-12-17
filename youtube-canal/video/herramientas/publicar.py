@@ -114,6 +114,14 @@ def comprobar() -> None:
                 print(f"  Programado {cuando} (Madrid): {job.get('source_filename')} en {', '.join(job.get('platforms') or [])} · job {job.get('job_id')}")
 
 
+def cancelar(job: str) -> None:
+    """Cancela una publicación programada. Si aún no ha empezado, Upload-Post devuelve la subida al cupo del mes."""
+    codigo, r = pedir("DELETE", f"/uploadposts/schedule/{urllib.parse.quote(job)}")
+    if codigo != 200 or not r.get("success"):
+        sys.exit(f"No se pudo cancelar ({codigo}): {r.get('error') or r.get('message') or r}")
+    print(f"Cancelada. Subidas devueltas al cupo: {r.get('credits_refunded', '?')}")
+
+
 def estadisticas(perfil: str) -> None:
     """Vistas, me gusta, comentarios y duración media vista de cada vídeo publicado en YouTube."""
     codigo, hist = pedir("GET", "/uploadposts/history?" + urllib.parse.urlencode({"profile_username": perfil, "platform": "youtube"}))
@@ -291,8 +299,8 @@ Instagram Reels:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("reel", help="comprobar, estadisticas, ficha, o el reel a publicar (p. ej. r01-sueldo)")
-    ap.add_argument("nombre", nargs="?", help="con ficha: el reel (p. ej. r05-banos)")
+    ap.add_argument("reel", help="comprobar, estadisticas, ficha, cancelar, o el reel a publicar (p. ej. r01-sueldo)")
+    ap.add_argument("nombre", nargs="?", help="con ficha: el reel (p. ej. r05-banos); con cancelar: el job de comprobar")
     ap.add_argument("--perfil", help="nombre del perfil en Upload-Post")
     ap.add_argument("--redes", default="youtube,instagram,facebook", help="lista separada por comas")
     ap.add_argument("--privado", action="store_true", help="prueba: YouTube privado y TikTok solo para ti")
@@ -305,6 +313,11 @@ def main() -> None:
         if not a.nombre:
             sys.exit('Uso: publicar.py ficha <reel> [--programar "AAAA-MM-DD HH:MM"]')
         ficha(a.nombre, a.programar)
+        return
+    if a.reel == "cancelar":
+        if not a.nombre:
+            sys.exit("Uso: publicar.py cancelar <job> (el job sale en «comprobar»)")
+        cancelar(a.nombre)
         return
     if a.reel == "estadisticas":
         estadisticas(a.perfil or "Asivivian")
