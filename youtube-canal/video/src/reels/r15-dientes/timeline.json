@@ -177,87 +177,495 @@
    ]
   },
   {
-   "id": "remate",
+   "id": "entierro",
    "tipo": "escena",
    "inicio": 211,
-   "duracion": 111,
+   "duracion": 96,
+   "lineas": [
+    {
+     "id": "entierro-0",
+     "archivo": "r15-dientes/voz/entierro-0.wav",
+     "inicio": 214,
+     "duracion": 90,
+     "texto": "Ese hispano sonreía hasta en los juicios… y en los entierros.",
+     "palabras": [
+      {
+       "t": "Ese",
+       "i": 214,
+       "f": 221
+      },
+      {
+       "t": "hispano",
+       "i": 221,
+       "f": 230
+      },
+      {
+       "t": "sonreía",
+       "i": 230,
+       "f": 242
+      },
+      {
+       "t": "hasta",
+       "i": 242,
+       "f": 246
+      },
+      {
+       "t": "en",
+       "i": 246,
+       "f": 249
+      },
+      {
+       "t": "los",
+       "i": 249,
+       "f": 251
+      },
+      {
+       "t": "juicios…",
+       "i": 251,
+       "f": 264
+      },
+      {
+       "t": "y",
+       "i": 264,
+       "f": 272
+      },
+      {
+       "t": "en",
+       "i": 272,
+       "f": 274
+      },
+      {
+       "t": "los",
+       "i": 274,
+       "f": 276
+      },
+      {
+       "t": "entierros.",
+       "i": 276,
+       "f": 291
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "estrabon",
+   "tipo": "escena",
+   "inicio": 307,
+   "duracion": 165,
+   "lineas": [
+    {
+     "id": "estrabon-0",
+     "archivo": "r15-dientes/voz/estrabon-0.wav",
+     "inicio": 310,
+     "duracion": 159,
+     "texto": "Y no era un invento: el geógrafo Estrabón cuenta que en el norte guardaban el pis en depósitos… y se bañaban con él.",
+     "palabras": [
+      {
+       "t": "Y",
+       "i": 310,
+       "f": 313
+      },
+      {
+       "t": "no",
+       "i": 313,
+       "f": 316
+      },
+      {
+       "t": "era",
+       "i": 316,
+       "f": 319
+      },
+      {
+       "t": "un",
+       "i": 319,
+       "f": 322
+      },
+      {
+       "t": "invento:",
+       "i": 322,
+       "f": 334
+      },
+      {
+       "t": "el",
+       "i": 337,
+       "f": 340
+      },
+      {
+       "t": "geógrafo",
+       "i": 340,
+       "f": 353
+      },
+      {
+       "t": "Estrabón",
+       "i": 353,
+       "f": 362
+      },
+      {
+       "t": "cuenta",
+       "i": 362,
+       "f": 371
+      },
+      {
+       "t": "que",
+       "i": 371,
+       "f": 375
+      },
+      {
+       "t": "en",
+       "i": 375,
+       "f": 377
+      },
+      {
+       "t": "el",
+       "i": 377,
+       "f": 380
+      },
+      {
+       "t": "norte",
+       "i": 380,
+       "f": 386
+      },
+      {
+       "t": "guardaban",
+       "i": 386,
+       "f": 401
+      },
+      {
+       "t": "el",
+       "i": 401,
+       "f": 403
+      },
+      {
+       "t": "pis",
+       "i": 403,
+       "f": 408
+      },
+      {
+       "t": "en",
+       "i": 408,
+       "f": 411
+      },
+      {
+       "t": "depósitos…",
+       "i": 411,
+       "f": 425
+      },
+      {
+       "t": "y",
+       "i": 425,
+       "f": 438
+      },
+      {
+       "t": "se",
+       "i": 438,
+       "f": 441
+      },
+      {
+       "t": "bañaban",
+       "i": 441,
+       "f": 449
+      },
+      {
+       "t": "con",
+       "i": 449,
+       "f": 454
+      },
+      {
+       "t": "él.",
+       "i": 454,
+       "f": 458
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "amoniaco",
+   "tipo": "escena",
+   "inicio": 472,
+   "duracion": 168,
+   "lineas": [
+    {
+     "id": "amoniaco-0",
+     "archivo": "r15-dientes/voz/amoniaco-0.wav",
+     "inicio": 475,
+     "duracion": 162,
+     "texto": "Y tenía su lógica: el pis viejo suelta amoniaco, que limpia. Los romanos lo usaban hasta para lavar la ropa.",
+     "palabras": [
+      {
+       "t": "Y",
+       "i": 475,
+       "f": 478
+      },
+      {
+       "t": "tenía",
+       "i": 478,
+       "f": 482
+      },
+      {
+       "t": "su",
+       "i": 482,
+       "f": 487
+      },
+      {
+       "t": "lógica:",
+       "i": 487,
+       "f": 499
+      },
+      {
+       "t": "el",
+       "i": 503,
+       "f": 507
+      },
+      {
+       "t": "pis",
+       "i": 507,
+       "f": 512
+      },
+      {
+       "t": "viejo",
+       "i": 512,
+       "f": 521
+      },
+      {
+       "t": "suelta",
+       "i": 521,
+       "f": 532
+      },
+      {
+       "t": "amoniaco,",
+       "i": 532,
+       "f": 550
+      },
+      {
+       "t": "que",
+       "i": 550,
+       "f": 551
+      },
+      {
+       "t": "limpia.",
+       "i": 551,
+       "f": 562
+      },
+      {
+       "t": "Los",
+       "i": 571,
+       "f": 574
+      },
+      {
+       "t": "romanos",
+       "i": 574,
+       "f": 585
+      },
+      {
+       "t": "lo",
+       "i": 585,
+       "f": 587
+      },
+      {
+       "t": "usaban",
+       "i": 587,
+       "f": 597
+      },
+      {
+       "t": "hasta",
+       "i": 597,
+       "f": 602
+      },
+      {
+       "t": "para",
+       "i": 602,
+       "f": 608
+      },
+      {
+       "t": "lavar",
+       "i": 608,
+       "f": 615
+      },
+      {
+       "t": "la",
+       "i": 615,
+       "f": 618
+      },
+      {
+       "t": "ropa.",
+       "i": 618,
+       "f": 625
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "remate",
+   "tipo": "escena",
+   "inicio": 640,
+   "duracion": 123,
    "lineas": [
     {
      "id": "remate-0",
      "archivo": "r15-dientes/voz/remate-0.wav",
-     "inicio": 214,
-     "duracion": 105,
-     "texto": "Y le suelta: cuanto más te brillan los dientes… más pis has tragado.",
+     "inicio": 643,
+     "duracion": 117,
+     "texto": "Y Catulo se burla: cuanto más te brillan los dientes… más pis has tragado.",
      "palabras": [
       {
        "t": "Y",
-       "i": 214,
-       "f": 217
+       "i": 643,
+       "f": 646
       },
       {
-       "t": "le",
-       "i": 217,
-       "f": 219
+       "t": "Catulo",
+       "i": 646,
+       "f": 655
       },
       {
-       "t": "suelta:",
-       "i": 219,
-       "f": 230
+       "t": "se",
+       "i": 655,
+       "f": 659
+      },
+      {
+       "t": "burla:",
+       "i": 659,
+       "f": 670
       },
       {
        "t": "cuanto",
-       "i": 230,
-       "f": 236
+       "i": 679,
+       "f": 684
       },
       {
        "t": "más",
-       "i": 236,
-       "f": 244
+       "i": 684,
+       "f": 692
       },
       {
        "t": "te",
-       "i": 244,
-       "f": 247
+       "i": 692,
+       "f": 695
       },
       {
        "t": "brillan",
-       "i": 247,
-       "f": 255
+       "i": 695,
+       "f": 703
       },
       {
        "t": "los",
-       "i": 255,
-       "f": 257
+       "i": 703,
+       "f": 707
       },
       {
        "t": "dientes…",
-       "i": 257,
-       "f": 267
+       "i": 707,
+       "f": 717
       },
       {
        "t": "más",
-       "i": 277,
-       "f": 283
+       "i": 727,
+       "f": 734
       },
       {
        "t": "pis",
-       "i": 283,
-       "f": 288
+       "i": 734,
+       "f": 739
       },
       {
        "t": "has",
-       "i": 288,
-       "f": 294
+       "i": 739,
+       "f": 745
       },
       {
        "t": "tragado.",
-       "i": 294,
-       "f": 307
+       "i": 745,
+       "f": 755
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "final",
+   "tipo": "escena",
+   "inicio": 763,
+   "duracion": 101,
+   "lineas": [
+    {
+     "id": "final-0",
+     "archivo": "r15-dientes/voz/final-0.wav",
+     "inicio": 766,
+     "duracion": 95,
+     "texto": "Así que, si ves a alguien con los dientes muy blancos… ya sabes.",
+     "palabras": [
+      {
+       "t": "Así",
+       "i": 766,
+       "f": 773
+      },
+      {
+       "t": "que,",
+       "i": 773,
+       "f": 779
+      },
+      {
+       "t": "si",
+       "i": 787,
+       "f": 790
+      },
+      {
+       "t": "ves",
+       "i": 790,
+       "f": 796
+      },
+      {
+       "t": "a",
+       "i": 796,
+       "f": 801
+      },
+      {
+       "t": "alguien",
+       "i": 801,
+       "f": 808
+      },
+      {
+       "t": "con",
+       "i": 808,
+       "f": 814
+      },
+      {
+       "t": "los",
+       "i": 814,
+       "f": 817
+      },
+      {
+       "t": "dientes",
+       "i": 817,
+       "f": 826
+      },
+      {
+       "t": "muy",
+       "i": 826,
+       "f": 832
+      },
+      {
+       "t": "blancos…",
+       "i": 832,
+       "f": 844
+      },
+      {
+       "t": "ya",
+       "i": 845,
+       "f": 847
+      },
+      {
+       "t": "sabes.",
+       "i": 847,
+       "f": 854
       }
      ]
     }
    ]
   }
  ],
- "total": 322
+ "total": 864
 }

@@ -496,6 +496,27 @@ const iconos: Record<string, (f: number) => React.ReactNode> = {
       <circle cx={-56} cy={0} r={15} fill={C.papel} />
     </g>
   ),
+  paleta: () => (
+    <g {...T}>
+      <path d="M -10 -80 Q 90 -84 100 -10 Q 108 60 30 66 Q -6 68 -10 40 Q -14 18 -40 26 Q -96 40 -100 -6 Q -100 -70 -10 -80 Z" fill={C.maderaClara} />
+      <circle cx={-44} cy={-26} r={14} fill={C.papelClaro} />
+      <circle cx={8} cy={-46} r={16} fill={C.rojo} />
+      <circle cx={58} cy={-30} r={16} fill={C.azul} />
+      <ellipse cx={56} cy={22} rx={26} ry={20} fill="#6B4226" />
+      <path d="M 60 70 L 120 130" fill="none" stroke={C.madera} strokeWidth={10} />
+    </g>
+  ),
+  bolsita: (f) => (
+    <g {...T}>
+      <path d="M -34 -30 Q -60 40 0 44 Q 60 40 34 -30 Q 0 -40 -34 -30 Z" fill="#8A5A32" />
+      <path d="M -26 -34 Q 0 -24 26 -34 L 18 -54 Q 0 -46 -18 -54 Z" fill="#8A5A32" />
+      <path d="M -30 -34 Q 0 -26 30 -34" fill="none" stroke={C.oro} strokeWidth={6} />
+      {[0, 1, 2, 3].map((k) => {
+        const t = ((f + k * 9) % 36) / 36;
+        return <circle key={k} cx={-10 + k * 8} cy={-58 - t * 50} r={5 - t * 3} fill="#C9A27A" strokeWidth={0} opacity={1 - t} />;
+      })}
+    </g>
+  ),
 };
 
 export const Icono: React.FC<{ tipo: string; f?: number }> = ({ tipo, f = 0 }) => {

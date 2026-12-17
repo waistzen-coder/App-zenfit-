@@ -8,7 +8,10 @@
   },
   "fuentes": [
     "«Mumia»: desde la Edad Media hasta el siglo XVIII, las boticas europeas vendían momia egipcia molida como medicina, sobre todo para golpes, heridas y hemorragias internas (Wikipedia, «Mummia»; Science Museum de Londres, bote para «mummia» de 1601-1800).",
-    "Merck KGaA (historia corporativa, «Powdered mummies used as medicine»): en su lista de precios de 1924 el kilo de polvo de momia («Mumia vera aegyptiaca») costaba 12 marcos oro. Fuentes secundarias citan también el catálogo de 1908 (17,50 marcos el kilo)."
+    "Merck KGaA (historia corporativa, «Powdered mummies used as medicine»): en su lista de precios de 1924 el kilo de polvo de momia («Mumia vera aegyptiaca») costaba 12 marcos oro. Fuentes secundarias citan también el catálogo de 1908 (17,50 marcos el kilo).",
+    "Francisco I de Francia llevaba siempre una mezcla de momia y ruibarbo por si se hería (lo cuenta el naturalista Pierre Belon; Wikipedia, «Mummia»).",
+    "Ambroise Paré denunció que la mayoría de la «momia» que se vendía era falsa, hecha con cadáveres de ajusticiados secados al horno (Medicina nei Secoli, 2025).",
+    "«Marrón momia» (mummy brown): pigmento hecho con momias molidas, a la venta hasta mediados del siglo XX (Smithsonian, Art UK, Wikipedia)."
   ],
   "escenas": [
     {
@@ -123,6 +126,186 @@
       ]
     },
     {
+      "id": "rey",
+      "tipo": "escena",
+      "fondo": "palacio",
+      "actores": [
+        {
+          "id": "rey",
+          "x": 0.32,
+          "escala": 1.4,
+          "pose": "senalar",
+          "expresion": "orgulloso",
+          "equipo": [
+            "tunica_morada",
+            "corona"
+          ]
+        }
+      ],
+      "props": [
+        {
+          "tipo": "bolsita",
+          "x": 0.72,
+          "y": 0.48,
+          "escala": 1.3,
+          "en": "bolsita",
+          "anim": "flotar"
+        }
+      ],
+      "textos": [
+        {
+          "texto": "Francisco I de Francia · s. XVI",
+          "en": "rey",
+          "x": 0.5,
+          "y": 0.29,
+          "estilo": "etiqueta"
+        },
+        {
+          "texto": "¡POR SI\nACASO!",
+          "en": "encima",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "sello",
+          "color": "rojo"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Dicen que el rey de Francia, Francisco primero, llevaba siempre una bolsita encima… por si acaso."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "💊",
+          "en": "bolsita",
+          "x": 0.86,
+          "y": 0.36
+        }
+      ]
+    },
+    {
+      "id": "falsas",
+      "tipo": "escena",
+      "fondo": "noche",
+      "actores": [
+        {
+          "id": "boticario",
+          "x": 0.3,
+          "escala": 1.4,
+          "pose": "moler",
+          "expresion": "orgulloso",
+          "equipo": [
+            "tunica_negra"
+          ],
+          "cambios": [
+            {
+              "en": "horno",
+              "pose": "encoger",
+              "expresion": "orgulloso"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "tipo": "momia",
+          "x": 0.74,
+          "y": 0.48,
+          "escala": 1.6,
+          "en": "falsas",
+          "anim": "temblar"
+        }
+      ],
+      "textos": [
+        {
+          "texto": "¡FALSAS!",
+          "en": "falsas",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "sello",
+          "color": "rojo"
+        },
+        {
+          "texto": "lo denunció el cirujano Ambroise Paré",
+          "en": "demanda",
+          "x": 0.5,
+          "y": 0.29,
+          "estilo": "etiqueta"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Había tanta demanda que muchas eran falsas: cadáveres de ajusticiados… secados al horno."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "😱",
+          "en": "horno",
+          "x": 0.84,
+          "y": 0.36
+        }
+      ]
+    },
+    {
+      "id": "pintores",
+      "tipo": "escena",
+      "fondo": "papel",
+      "actores": [
+        {
+          "id": "pintor",
+          "x": 0.3,
+          "escala": 1.4,
+          "pose": "senalar",
+          "expresion": "muy_feliz",
+          "equipo": [
+            "tunica_blanca",
+            "sombrero"
+          ]
+        }
+      ],
+      "props": [
+        {
+          "tipo": "paleta",
+          "x": 0.72,
+          "y": 0.47,
+          "escala": 1.3,
+          "en": "pintores",
+          "anim": "latir"
+        }
+      ],
+      "textos": [
+        {
+          "texto": "MARRÓN\nMOMIA",
+          "en": "color",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "sello",
+          "color": "rojo"
+        },
+        {
+          "texto": "se vendió hasta el siglo XX",
+          "en": "pintores",
+          "x": 0.5,
+          "y": 0.29,
+          "estilo": "etiqueta"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Hasta los pintores la usaban: un color llamado marrón momia… hecho con momias de verdad."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "🎨",
+          "en": "momia",
+          "x": 0.14,
+          "y": 0.38
+        }
+      ]
+    },
+    {
       "id": "remate",
       "tipo": "escena",
       "fondo": "impacto",
@@ -177,6 +360,46 @@
           "en": "mil",
           "x": 0.8,
           "y": 0.36
+        }
+      ]
+    },
+    {
+      "id": "final",
+      "tipo": "escena",
+      "fondo": "fuerte",
+      "actores": [
+        {
+          "id": "paciente",
+          "x": 0.36,
+          "escala": 1.5,
+          "pose": "pensar",
+          "expresion": "pensativo",
+          "equipo": [
+            "tunica_marron",
+            "vendas"
+          ]
+        }
+      ],
+      "textos": [
+        {
+          "texto": "¿TE LA\nTOMARÍAS?",
+          "en": "tú",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "grande"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Y tú, ¿te la habrías tomado? Dímelo en los comentarios."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "🤔",
+          "en": "tomado",
+          "x": 0.8,
+          "y": 0.4
         }
       ]
     }

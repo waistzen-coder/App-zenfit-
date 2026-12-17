@@ -669,9 +669,9 @@ Trabajos de la historia · Parte 1
 
 ---
 
-## Reel 15 · En Hispania se lavaban los dientes con pis (formato nuevo: 10,7 s)
+## Reel 15 · En Hispania se lavaban los dientes con pis (Datos bestias 1, 28,8 s)
 
-Archivo: `video/out/r15-dientes.mp4` · formato ultracorto «Datos bestias», un solo dato y bucle · **publicado en YouTube con Upload-Post el 17-12** (reintento automático de Upload-Post a las 9:06 por el cupo diario de YouTube). **No subirlo a mano a YouTube.** Sí a TikTok e Instagram.
+Archivo: `video/out/r15-dientes.mp4` · formato «Datos bestias»: el dato bestia en el primer segundo y datos que van a más · **publicado en YouTube con Upload-Post el 17-12 a las 9:13** (youtube.com/watch?v=wjur40DDtJ8). **No subirlo a mano a YouTube.** Sí a TikTok e Instagram.
 
 **YouTube Shorts**
 
@@ -679,7 +679,7 @@ Archivo: `video/out/r15-dientes.mp4` · formato ultracorto «Datos bestias», un
 - Descripción:
 
 ```
-En la Hispania romana, algunos pueblos se lavaban los dientes con orina. Lo cuenta el poeta romano Catulo en su poema 39, burlándose de Egnacio, un celtíbero que sonreía todo el rato para lucir sus dientes blancos: «en tierra celtíbera, cada uno se frota los dientes por la mañana con lo que ha meado». Y le remata: cuanto más te brillan los dientes, más pis has tragado. Diodoro de Sicilia y Estrabón cuentan la misma costumbre. Datos bestias · Parte 1.
+En la Hispania romana, algunos pueblos se lavaban los dientes con orina. Lo cuenta el poeta romano Catulo en su poema 39, burlándose de Egnacio, un celtíbero que sonreía todo el rato para lucir sus dientes blancos: «en tierra celtíbera, cada uno se frota los dientes por la mañana con lo que ha meado». Egnacio sonreía hasta en los juicios y en los entierros. Y Catulo le remata: cuanto más te brillan los dientes, más pis has tragado. Y no era un invento: Diodoro de Sicilia y Estrabón cuentan la misma costumbre, y Estrabón dice que en el norte guardaban la orina en depósitos y se bañaban con ella. Tenía su lógica: la orina vieja suelta amoniaco, y los romanos la usaban hasta para lavar la ropa. Datos bestias · Parte 1.
 
 ¿Desde dónde lo ves? 👇 Mándaselo al que siempre está sonriendo 😁
 
@@ -687,6 +687,7 @@ Fuentes:
 · Catulo, poemas 39 y 37 (siglo I a. C.)
 · Diodoro de Sicilia, Biblioteca histórica V 33
 · Estrabón, Geografía III 4 16
+· Batanes romanos (fullonicae): lavado de ropa con orina
 
 #historia #hispania #roma #curiosidades #españa
 ```
@@ -707,6 +708,9 @@ Si vivías en Hispania hace 2.000 años… te lavabas los dientes con pis 🦷�
 Lo cuenta el poeta Catulo, burlándose de un hispano que sonreía todo el rato:
 «cuanto más te brillan los dientes… más pis has tragado» 😂
 
+En el norte hasta se bañaban con pis guardado en depósitos 🛁
+Y en Roma lavaban la ropa con él 🧺
+
 Mándaselo al que siempre está sonriendo 😁
 
 Datos bestias · Parte 1
@@ -719,9 +723,9 @@ Fuentes: Catulo (poema 39), Diodoro de Sicilia (V 33) y Estrabón (III 4 16).
 
 ---
 
-## Reel 16 · Te recetaban momia egipcia en polvo (formato nuevo: 10,5 s)
+## Reel 16 · Te recetaban momia egipcia en polvo (Datos bestias 2, 26,1 s)
 
-Archivo: `video/out/r16-momia.mp4` · formato ultracorto «Datos bestias», un solo dato y bucle · se sube a mano (ficha en `video/out/r16-momia-subir.txt`)
+Archivo: `video/out/r16-momia.mp4` · formato «Datos bestias» · se sube a mano, programado para el vie 18-12 a las 10:00 (ficha en `video/out/r16-momia-subir.txt`)
 
 **YouTube Shorts**
 
@@ -729,14 +733,15 @@ Archivo: `video/out/r16-momia.mp4` · formato ultracorto «Datos bestias», un s
 - Descripción:
 
 ```
-Durante siglos, las boticas de Europa vendían «mumia»: momia egipcia molida que se tomaba como medicina, sobre todo para golpes, heridas y hemorragias. Y no es cosa solo del pasado lejano: en la lista de precios de la farmacéutica alemana Merck de 1924, el kilo de polvo de momia («Mumia vera aegyptiaca») todavía costaba 12 marcos oro. Datos bestias · Parte 2.
+Durante siglos, las boticas de Europa vendían «mumia»: momia egipcia molida que se tomaba como medicina, sobre todo para golpes, heridas y hemorragias. El rey Francisco I de Francia llevaba siempre encima una mezcla de momia y ruibarbo, por si se hería. Había tanta demanda que muchas eran falsas: el cirujano Ambroise Paré denunció que se hacían con cadáveres de ajusticiados secados al horno. Hasta los pintores usaban un color hecho con momias de verdad, el «marrón momia». Y en la lista de precios de la farmacéutica alemana Merck de 1924, el kilo de polvo de momia («Mumia vera aegyptiaca») todavía costaba 12 marcos oro. Datos bestias · Parte 2.
 
-¿Te lo tomarías? 👇 Mándaselo al que se toma cualquier cosa que le den 😂
+¿Te la habrías tomado? 👇 Mándaselo al que se toma cualquier cosa que le den 😂
 
 Fuentes:
 · Merck KGaA, historia corporativa: «Powdered mummies used as medicine»
+· Ambroise Paré, Discurso sobre la momia (1582); Medicina nei Secoli (2025)
+· Smithsonian y Art UK: «mummy brown»
 · Science Museum de Londres: bote para «mummia» (1601-1800)
-· Wikipedia: «Mummia»
 
 #historia #momias #egipto #medicina #curiosidades
 ```
@@ -746,7 +751,7 @@ Fuentes:
 **TikTok**
 
 ```
-Hace 400 años, si te dabas un golpe, el médico te recetaba… momia egipcia en polvo 🧟‍♂️💊 Y en 1924 todavía se vendía por catálogo 😱 #historia #momias #egipto #medicina #aprendeentiktok
+Hace 400 años, si te dabas un golpe, te recetaban… momia egipcia en polvo 🧟‍♂️💊 Muchas eran falsas (y peor) y en 1924 todavía se vendía 😱 #historia #momias #egipto #medicina #aprendeentiktok
 ```
 
 **Instagram / Facebook**
@@ -754,18 +759,20 @@ Hace 400 años, si te dabas un golpe, el médico te recetaba… momia egipcia en
 ```
 Si te dabas un golpe hace 400 años… te recetaban momia egipcia en polvo 🤢
 
-La molían y te la tomabas para casi todo.
-Y la farmacéutica Merck todavía la vendía en 1924: 12 marcos el kilo 😱
+👑 El rey de Francia llevaba una bolsita encima, por si acaso
+💀 Muchas eran falsas: cadáveres de ajusticiados secados al horno
+🎨 Los pintores tenían un color llamado «marrón momia»
+💊 Y Merck todavía la vendía en 1924: 12 marcos el kilo 😱
 
-¿Te lo tomarías? 👇
+¿Te la habrías tomado? 👇
 
 Datos bestias · Parte 2
-Fuentes: Merck KGaA (historia corporativa) y Science Museum de Londres.
+Fuentes: Merck KGaA, Ambroise Paré, Science Museum de Londres.
 
 #historia #momias #egipto #medicina #curiosidades
 ```
 
-**Comentario fijado:** `¿Te lo tomarías? Sí o no 👇`
+**Comentario fijado:** `¿Te la habrías tomado? Sí o no 👇`
 
 ---
 

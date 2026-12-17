@@ -7,8 +7,9 @@
     "motor": "chatterbox"
   },
   "fuentes": [
-    "Catulo, poema 39 (siglo I a. C.): se burla de Egnacio, un celtíbero que sonríe siempre para lucir los dientes. «En tierra celtíbera, lo que cada uno ha meado, con eso suele frotarse por la mañana los dientes y las encías rojas». Remate: cuanto más pulido tienes el diente, más orina proclama que has bebido. Ver también el poema 37 («dens Hibera defricatus urina»).",
-    "Diodoro de Sicilia V 33 (celtíberos) y Estrabón III 4 16 (pueblos del norte de Iberia) cuentan la misma costumbre de lavarse los dientes con orina."
+    "Catulo, poema 39 (siglo I a. C.): se burla de Egnacio, un celtíbero que sonríe siempre para lucir los dientes. «En tierra celtíbera, lo que cada uno ha meado, con eso suele frotarse por la mañana los dientes y las encías rojas». Remate: cuanto más pulido tienes el diente, más orina proclama que has bebido. Ver también el poema 37 («dens Hibera defricatus urina»). En el mismo poema, Egnacio sonríe en los juicios y hasta en los entierros.",
+    "Diodoro de Sicilia V 33 (celtíberos) y Estrabón III 4 16 (pueblos del norte de Iberia) cuentan la misma costumbre de lavarse los dientes con orina.",
+    "Batanes romanos (fullonicae): usaban orina vieja, rica en amoniaco, para lavar y blanquear la ropa."
   ],
   "escenas": [
     {
@@ -125,6 +126,179 @@
       ]
     },
     {
+      "id": "entierro",
+      "tipo": "escena",
+      "fondo": "noche",
+      "actores": [
+        {
+          "id": "viuda",
+          "x": 0.27,
+          "escala": 1.3,
+          "pose": "triste",
+          "expresion": "triste",
+          "equipo": [
+            "tunica_marron",
+            "capucha"
+          ]
+        },
+        {
+          "id": "egnacio",
+          "x": 0.72,
+          "escala": 1.3,
+          "mirar": "izq",
+          "pose": "saludar",
+          "expresion": "sonrisa_dientes",
+          "equipo": [
+            "tunica_azul"
+          ]
+        }
+      ],
+      "textos": [
+        {
+          "texto": "¡EN UN\nENTIERRO!",
+          "en": "juicios",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "sello",
+          "color": "rojo"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Ese hispano sonreía hasta en los juicios… y en los entierros."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "😬",
+          "en": "entierros",
+          "x": 0.5,
+          "y": 0.4
+        }
+      ]
+    },
+    {
+      "id": "estrabon",
+      "tipo": "escena",
+      "fondo": "termas",
+      "actores": [
+        {
+          "id": "cantabro",
+          "x": 0.3,
+          "escala": 1.35,
+          "pose": "celebrar",
+          "expresion": "muy_feliz",
+          "equipo": [
+            "tunica_marron"
+          ]
+        }
+      ],
+      "props": [
+        {
+          "tipo": "anfora",
+          "x": 0.74,
+          "y": 0.5,
+          "escala": 1.4,
+          "en": "depósitos",
+          "anim": "latir"
+        }
+      ],
+      "textos": [
+        {
+          "texto": "Estrabón · Geografía III 4 16",
+          "en": "geógrafo",
+          "x": 0.5,
+          "y": 0.29,
+          "estilo": "etiqueta"
+        },
+        {
+          "texto": "¡SE BAÑABAN!",
+          "en": "bañaban",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "sello",
+          "color": "rojo"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Y no era un invento: el geógrafo Estrabón cuenta que en el norte guardaban el pis en depósitos… y se bañaban con él."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "🛁",
+          "en": "bañaban",
+          "x": 0.8,
+          "y": 0.4
+        }
+      ]
+    },
+    {
+      "id": "amoniaco",
+      "tipo": "escena",
+      "fondo": "insulas",
+      "actores": [
+        {
+          "id": "lavandero",
+          "x": 0.3,
+          "escala": 1.35,
+          "pose": "moler",
+          "expresion": "concentrado",
+          "equipo": [
+            "tunica_blanca"
+          ]
+        }
+      ],
+      "props": [
+        {
+          "tipo": "tunica",
+          "x": 0.72,
+          "y": 0.42,
+          "escala": 1.2,
+          "en": "romanos",
+          "anim": "flotar"
+        },
+        {
+          "tipo": "anfora",
+          "x": 0.76,
+          "y": 0.58,
+          "escala": 1.0,
+          "en": "amoniaco"
+        }
+      ],
+      "textos": [
+        {
+          "texto": "¡AMONIACO!",
+          "en": "amoniaco",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "sello",
+          "color": "rojo"
+        },
+        {
+          "texto": "en Roma lavaban la ropa con pis",
+          "en": "romanos",
+          "x": 0.5,
+          "y": 0.29,
+          "estilo": "etiqueta"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Y tenía su lógica: el pis viejo suelta amoniaco, que limpia. Los romanos lo usaban hasta para lavar la ropa."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "🧺",
+          "en": "ropa",
+          "x": 0.14,
+          "y": 0.38
+        }
+      ]
+    },
+    {
       "id": "remate",
       "tipo": "escena",
       "fondo": "impacto",
@@ -169,13 +343,52 @@
       ],
       "lineas": [
         {
-          "texto": "Y le suelta: cuanto más te brillan los dientes… más pis has tragado."
+          "texto": "Y Catulo se burla: cuanto más te brillan los dientes… más pis has tragado."
         }
       ],
       "reacciones": [
         {
           "emoji": "🤮",
           "en": "tragado",
+          "x": 0.8,
+          "y": 0.4
+        }
+      ]
+    },
+    {
+      "id": "final",
+      "tipo": "escena",
+      "fondo": "noche",
+      "actores": [
+        {
+          "id": "egnacio",
+          "x": 0.36,
+          "escala": 1.5,
+          "pose": "saludar",
+          "expresion": "sonrisa_dientes",
+          "equipo": [
+            "tunica_azul"
+          ]
+        }
+      ],
+      "textos": [
+        {
+          "texto": "¿DIENTES\nBLANCOS?",
+          "en": "alguien",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "grande"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Así que, si ves a alguien con los dientes muy blancos… ya sabes."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "😏",
+          "en": "blancos",
           "x": 0.8,
           "y": 0.4
         }

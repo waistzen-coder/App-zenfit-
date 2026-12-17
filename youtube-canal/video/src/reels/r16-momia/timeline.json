@@ -162,82 +162,420 @@
    ]
   },
   {
-   "id": "remate",
+   "id": "rey",
    "tipo": "escena",
    "inicio": 194,
+   "duracion": 138,
+   "lineas": [
+    {
+     "id": "rey-0",
+     "archivo": "r16-momia/voz/rey-0.wav",
+     "inicio": 197,
+     "duracion": 132,
+     "texto": "Dicen que el rey de Francia, Francisco primero, llevaba siempre una bolsita encima… por si acaso.",
+     "palabras": [
+      {
+       "t": "Dicen",
+       "i": 197,
+       "f": 207
+      },
+      {
+       "t": "que",
+       "i": 207,
+       "f": 211
+      },
+      {
+       "t": "el",
+       "i": 211,
+       "f": 213
+      },
+      {
+       "t": "rey",
+       "i": 213,
+       "f": 217
+      },
+      {
+       "t": "de",
+       "i": 217,
+       "f": 221
+      },
+      {
+       "t": "Francia,",
+       "i": 221,
+       "f": 232
+      },
+      {
+       "t": "Francisco",
+       "i": 232,
+       "f": 243
+      },
+      {
+       "t": "primero,",
+       "i": 243,
+       "f": 252
+      },
+      {
+       "t": "llevaba",
+       "i": 252,
+       "f": 270
+      },
+      {
+       "t": "siempre",
+       "i": 270,
+       "f": 277
+      },
+      {
+       "t": "una",
+       "i": 277,
+       "f": 283
+      },
+      {
+       "t": "bolsita",
+       "i": 283,
+       "f": 292
+      },
+      {
+       "t": "encima…",
+       "i": 292,
+       "f": 302
+      },
+      {
+       "t": "por",
+       "i": 309,
+       "f": 311
+      },
+      {
+       "t": "si",
+       "i": 311,
+       "f": 315
+      },
+      {
+       "t": "acaso.",
+       "i": 315,
+       "f": 324
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "falsas",
+   "tipo": "escena",
+   "inicio": 332,
+   "duracion": 133,
+   "lineas": [
+    {
+     "id": "falsas-0",
+     "archivo": "r16-momia/voz/falsas-0.wav",
+     "inicio": 335,
+     "duracion": 127,
+     "texto": "Había tanta demanda que muchas eran falsas: cadáveres de ajusticiados… secados al horno.",
+     "palabras": [
+      {
+       "t": "Había",
+       "i": 335,
+       "f": 342
+      },
+      {
+       "t": "tanta",
+       "i": 342,
+       "f": 348
+      },
+      {
+       "t": "demanda",
+       "i": 348,
+       "f": 362
+      },
+      {
+       "t": "que",
+       "i": 362,
+       "f": 364
+      },
+      {
+       "t": "muchas",
+       "i": 364,
+       "f": 370
+      },
+      {
+       "t": "eran",
+       "i": 370,
+       "f": 375
+      },
+      {
+       "t": "falsas:",
+       "i": 375,
+       "f": 390
+      },
+      {
+       "t": "cadáveres",
+       "i": 393,
+       "f": 405
+      },
+      {
+       "t": "de",
+       "i": 405,
+       "f": 406
+      },
+      {
+       "t": "ajusticiados…",
+       "i": 406,
+       "f": 423
+      },
+      {
+       "t": "secados",
+       "i": 429,
+       "f": 439
+      },
+      {
+       "t": "al",
+       "i": 439,
+       "f": 443
+      },
+      {
+       "t": "horno.",
+       "i": 443,
+       "f": 451
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pintores",
+   "tipo": "escena",
+   "inicio": 465,
+   "duracion": 123,
+   "lineas": [
+    {
+     "id": "pintores-0",
+     "archivo": "r16-momia/voz/pintores-0.wav",
+     "inicio": 468,
+     "duracion": 117,
+     "texto": "Hasta los pintores la usaban: un color llamado marrón momia… hecho con momias de verdad.",
+     "palabras": [
+      {
+       "t": "Hasta",
+       "i": 468,
+       "f": 473
+      },
+      {
+       "t": "los",
+       "i": 473,
+       "f": 477
+      },
+      {
+       "t": "pintores",
+       "i": 477,
+       "f": 487
+      },
+      {
+       "t": "la",
+       "i": 487,
+       "f": 490
+      },
+      {
+       "t": "usaban:",
+       "i": 490,
+       "f": 501
+      },
+      {
+       "t": "un",
+       "i": 501,
+       "f": 510
+      },
+      {
+       "t": "color",
+       "i": 510,
+       "f": 514
+      },
+      {
+       "t": "llamado",
+       "i": 514,
+       "f": 522
+      },
+      {
+       "t": "marrón",
+       "i": 522,
+       "f": 532
+      },
+      {
+       "t": "momia…",
+       "i": 532,
+       "f": 543
+      },
+      {
+       "t": "hecho",
+       "i": 548,
+       "f": 553
+      },
+      {
+       "t": "con",
+       "i": 553,
+       "f": 558
+      },
+      {
+       "t": "momias",
+       "i": 558,
+       "f": 565
+      },
+      {
+       "t": "de",
+       "i": 565,
+       "f": 567
+      },
+      {
+       "t": "verdad.",
+       "i": 567,
+       "f": 573
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "remate",
+   "tipo": "escena",
+   "inicio": 588,
    "duracion": 121,
    "lineas": [
     {
      "id": "remate-0",
      "archivo": "r16-momia/voz/remate-0.wav",
-     "inicio": 197,
+     "inicio": 591,
      "duracion": 115,
      "texto": "Y la farmacéutica alemana Merck todavía la vendía… en mil novecientos veinticuatro.",
      "palabras": [
       {
        "t": "Y",
-       "i": 197,
-       "f": 200
+       "i": 591,
+       "f": 594
       },
       {
        "t": "la",
-       "i": 200,
-       "f": 202
+       "i": 594,
+       "f": 596
       },
       {
        "t": "farmacéutica",
-       "i": 202,
-       "f": 220
+       "i": 596,
+       "f": 614
       },
       {
        "t": "alemana",
-       "i": 220,
-       "f": 228
+       "i": 614,
+       "f": 622
       },
       {
        "t": "Merck",
-       "i": 228,
-       "f": 236
+       "i": 622,
+       "f": 630
       },
       {
        "t": "todavía",
-       "i": 236,
-       "f": 242
+       "i": 630,
+       "f": 636
       },
       {
        "t": "la",
-       "i": 242,
-       "f": 248
+       "i": 636,
+       "f": 642
       },
       {
        "t": "vendía…",
-       "i": 248,
-       "f": 258
+       "i": 642,
+       "f": 652
       },
       {
        "t": "en",
-       "i": 258,
-       "f": 265
+       "i": 652,
+       "f": 659
       },
       {
        "t": "mil",
-       "i": 265,
-       "f": 268
+       "i": 659,
+       "f": 662
       },
       {
        "t": "novecientos",
-       "i": 268,
-       "f": 280
+       "i": 662,
+       "f": 674
       },
       {
        "t": "veinticuatro.",
-       "i": 280,
-       "f": 294
+       "i": 674,
+       "f": 688
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "final",
+   "tipo": "escena",
+   "inicio": 709,
+   "duracion": 74,
+   "lineas": [
+    {
+     "id": "final-0",
+     "archivo": "r16-momia/voz/final-0.wav",
+     "inicio": 712,
+     "duracion": 68,
+     "texto": "Y tú, ¿te la habrías tomado? Dímelo en los comentarios.",
+     "palabras": [
+      {
+       "t": "Y",
+       "i": 712,
+       "f": 715
+      },
+      {
+       "t": "tú,",
+       "i": 715,
+       "f": 718
+      },
+      {
+       "t": "¿te",
+       "i": 718,
+       "f": 722
+      },
+      {
+       "t": "la",
+       "i": 722,
+       "f": 725
+      },
+      {
+       "t": "habrías",
+       "i": 725,
+       "f": 730
+      },
+      {
+       "t": "tomado?",
+       "i": 730,
+       "f": 741
+      },
+      {
+       "t": "Dímelo",
+       "i": 747,
+       "f": 755
+      },
+      {
+       "t": "en",
+       "i": 755,
+       "f": 758
+      },
+      {
+       "t": "los",
+       "i": 758,
+       "f": 760
+      },
+      {
+       "t": "comentarios.",
+       "i": 760,
+       "f": 770
       }
      ]
     }
    ]
   }
  ],
- "total": 315
+ "total": 783
 }
