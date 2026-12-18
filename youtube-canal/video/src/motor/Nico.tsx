@@ -210,6 +210,25 @@ const Cabeza: React.FC<{ expresion: string; equipo: string[]; f: number; sem: nu
         </g>
       )}
       <Casco equipo={equipo} f={f} />
+      {tiene("espejo_medico") && (
+        <g stroke={C.tinta} strokeLinejoin="round">
+          <path d="M -60 -36 Q 0 -58 60 -36" fill="none" strokeWidth={10} />
+          <path d="M -60 -36 Q 0 -58 60 -36" fill="none" stroke="#9A9A9A" strokeWidth={4} />
+          <circle cx={-6} cy={-58} r={26} fill="#DCE6EC" strokeWidth={6} />
+          <circle cx={-6} cy={-58} r={7} fill={C.tinta} strokeWidth={0} />
+          <path d="M -22 -68 Q -16 -78 -4 -80" fill="none" stroke="#fff" strokeWidth={5} strokeLinecap="round" />
+        </g>
+      )}
+      {tiene("cigarro") && (
+        <g stroke={C.tinta} strokeLinejoin="round">
+          <rect x={mira + 14} y={24} width={62} height={13} rx={3} fill="#fff" strokeWidth={4} />
+          <rect x={mira + 66} y={24} width={12} height={13} rx={3} fill={Math.sin(f * 0.3) > 0 ? "#FF7A1A" : "#E0451F"} strokeWidth={4} />
+          {[0, 1, 2].map((k) => {
+            const t = ((f + k * 16) % 48) / 48;
+            return <circle key={k} cx={mira + 80 + Math.sin(t * 7 + k) * 12} cy={20 - t * 110} r={8 + t * 16} fill="#E4E4E4" strokeWidth={3} opacity={0.85 - t * 0.85} />;
+          })}
+        </g>
+      )}
       {cara.extra?.includes("zzz") && (
         <g fontFamily="Arial Black, sans-serif" fontWeight={900} fill={C.tinta}>
           {[0, 1, 2].map((k) => {
@@ -429,6 +448,19 @@ export const Nico: React.FC<NicoProps> = ({ x, suelo, escala = 1.5, pose: nombre
               const t = ((f * 1.2 + k * 14) % 42) / 42;
               return <circle key={k} cx={manoD.x + 100 + t * 260} cy={manoD.y - 22 - t * 120} r={9} fill="#7CB342" stroke={C.tinta} strokeWidth={3} opacity={t < 0.9 ? 1 : 0} />;
             })}
+          </g>
+        )}
+        {tiene("cuchara") && (
+          <g stroke={C.tinta} strokeLinejoin="round" strokeLinecap="round">
+            <Linea a={manoD} b={{ x: manoD.x + unidad.x * 62, y: manoD.y + unidad.y * 62 }} color={C.hierro} ancho={8} />
+            <g transform={`translate(${manoD.x + unidad.x * 84} ${manoD.y + unidad.y * 84}) rotate(${(Math.atan2(unidad.y, unidad.x) * 180) / Math.PI})`}>
+              <ellipse rx={26} ry={16} fill={C.hierro} strokeWidth={5} />
+              <ellipse cx={2} cy={2} rx={17} ry={9} fill="#7A3B1E" strokeWidth={0} />
+            </g>
+            {(() => {
+              const t = (f % 30) / 30;
+              return <path d={`M ${manoD.x + unidad.x * 88} ${manoD.y + unidad.y * 88 + 16 + t * 60} q -7 12 0 16 q 7 -4 0 -16 Z`} fill="#7A3B1E" strokeWidth={2} opacity={1 - t} />;
+            })()}
           </g>
         )}
         {tiene("vaso_pis") && (

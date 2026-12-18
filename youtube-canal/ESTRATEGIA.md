@@ -118,7 +118,7 @@ Fuentes: vidiq.com/research/youtube-first-10-videos-study · vidiq.com/blog/post
 | 6 · Alquiler, **segunda copia** (Upload-Post) | 1 |
 | 8 · Huelga, **segunda copia** (Upload-Post) | 0 |
 
-**Por qué el 6 y el 8 tienen 0 vistas:** están subidos dos veces (una a mano y otra con Upload-Post). YouTube casi no enseña un vídeo idéntico a otro del mismo canal. No es el contenido: es el duplicado. **Regla:** cada vídeo se sube una sola vez; los que están programados con Upload-Post (r05, r09) no se suben a mano. Las dos copias repetidas se pasan a privado.
+**Por qué el 6 y el 8 tienen 0 vistas:** están subidos dos veces (una a mano y otra con Upload-Post). YouTube casi no enseña un vídeo idéntico a otro del mismo canal. No es el contenido: es el duplicado. **Regla:** cada vídeo se sube una sola vez; los que están programados con Upload-Post (r05, r18) no se suben a mano. Las dos copias repetidas se pasan a privado.
 
 **Actualización del 17 de diciembre (10:50, tarea programada):**
 
@@ -221,7 +221,7 @@ Son temas candidatos. Antes de escribir cada guion, se verifica con fuentes prim
 **Egipto por dentro**
 11. Los obreros de las pirámides cobraban en pan y cerveza
 12. La primera huelga de la historia (Deir el-Medina, Ramsés III) · hecho: r08-huelga (formato corto), programado con Upload-Post para el mié 16-12 a las 20:00
-13. Bajas por enfermedad en Egipto: los registros de ausencias de los obreros · hecho: r09-excusas (formato corto), programado con Upload-Post para el vie 18-12 a las 20:00
+13. Bajas por enfermedad en Egipto: los registros de ausencias de los obreros · hecho: r09-excusas (formato corto); su hora del vie 18-12 a las 20:00 en Upload-Post se canceló para dar paso a r18 (más fuerte). Lo puede subir el usuario a mano otro día
 13b. La carta del niño Teón a su padre (papiro de Oxirrinco 119) · hecho: r13-chantaje (formato corto, frase real + giro), lo sube el usuario a mano el mié 16-12
 14. ¿Cómo se maquillaban y por qué?
 15. Lo que costaba una momificación
@@ -244,7 +244,8 @@ Son temas candidatos. Antes de escribir cada guion, se verifica con fuentes prim
 20f. En Hispania se lavaban los dientes con pis (Catulo 39, Diodoro, Estrabón) · hecho: r15-dientes (28,8 s), publicado con Upload-Post el jue 17-12 a las 9:13 (youtube.com/watch?v=wjur40DDtJ8)
 20g. Te recetaban momia egipcia en polvo (Merck aún la vendía en 1924) · hecho: r16-momia (26,1 s), lo sube el usuario a mano el vie 18-12 por la mañana
 20h. Anticonceptivo egipcio con excremento de cocodrilo (papiros médicos)
-20i. El sudor de los gladiadores se vendía como cosmético
+20i. El sudor de los gladiadores se vendía como cosmético (ojo: fuente floja; Plinio habla de raspaduras de gimnasios, no de gladiadores)
+20j. Medicinas bestias de hace 100 años: heroína de Bayer para la tos, morfina para bebés («matabebés»), Coca-Cola con cocaína y cigarrillos para el asma · hecho: r18-jarabes (29,6 s), programado con Upload-Post para el vie 18-12 a las 20:00
 
 **Piratas por dentro**
 21. ¿Cuánto cobraba un pirata? (el reparto del botín)

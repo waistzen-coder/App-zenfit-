@@ -1,0 +1,362 @@
+{
+  "id": "r18-jarabes",
+  "titulo": "Hace 100 años, si tenías tos, te daban heroína",
+  "serie": "Datos bestias · 3",
+  "bucle": true,
+  "voz": {
+    "motor": "chatterbox"
+  },
+  "fuentes": [
+    "Bayer fabricó y vendió heroína desde 1898 como remedio para la tos (asma, bronquitis, tuberculosis) y la presentó como no adictiva; dejó de fabricarla en 1913. Atlas Obscura, «Would You Like Some Heroin For Your Cough?»; DEA, «Did you know heroin was originally a cough remedy?».",
+    "Jarabe calmante de la señora Winslow (Mrs. Winslow's Soothing Syrup), EE. UU., desde 1849: llevaba morfina y se daba a los bebés con dolor de dientes; la Asociación Médica Americana lo incluyó entre los «baby killers» (Nostrums and Quackery, 1911). Se siguió vendiendo hasta 1930. Museo de la DEA; Biblioteca Nacional de Medicina de EE. UU.; Pharmacy Times.",
+    "Coca-Cola llevaba cocaína del extracto de hoja de coca y se anunciaba como tónico para el cerebro; la compañía quitó casi toda la cocaína en 1903. Smithsonian Magazine; Live Science; JSTOR Daily.",
+    "Cigarrillos para el asma (de estramonio) recetados y vendidos en farmacias durante el siglo XIX y buena parte del XX. M. Jackson, «Divine stramonium: the rise and fall of smoking for asthma», Medical History (2010); Snopes."
+  ],
+  "escenas": [
+    {
+      "id": "gancho",
+      "tipo": "gancho",
+      "fondo": "botica",
+      "titular": [
+        "TE DABAN",
+        "HEROÍNA",
+        "PARA LA TOS"
+      ],
+      "resaltar": [
+        "HEROÍNA"
+      ],
+      "actor": {
+        "pose": "senalar",
+        "expresion": "muy_feliz",
+        "equipo": [
+          "tunica_blanca",
+          "espejo_medico",
+          "cuchara"
+        ]
+      },
+      "lineas": [
+        {
+          "texto": "Hace algo más de cien años, si tenías tos… te daban heroína."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "🤧",
+          "en": "tos",
+          "x": 0.2,
+          "y": 0.45
+        },
+        {
+          "emoji": "😱",
+          "en": "daban",
+          "x": 0.82,
+          "y": 0.45
+        }
+      ]
+    },
+    {
+      "id": "bayer",
+      "tipo": "escena",
+      "fondo": "botica",
+      "actores": [
+        {
+          "id": "doctor",
+          "x": 0.32,
+          "escala": 1.4,
+          "pose": "senalar",
+          "expresion": "muy_feliz",
+          "equipo": [
+            "tunica_blanca",
+            "espejo_medico",
+            "cuchara"
+          ]
+        }
+      ],
+      "props": [
+        {
+          "tipo": "jarabe_heroina",
+          "x": 0.76,
+          "y": 0.52,
+          "escala": 1.9,
+          "en": "vendía",
+          "anim": "flotar"
+        }
+      ],
+      "textos": [
+        {
+          "texto": "Bayer · de 1898 a 1913",
+          "en": "Bayer",
+          "x": 0.5,
+          "y": 0.29,
+          "estilo": "etiqueta"
+        },
+        {
+          "texto": "¡NO\nENGANCHA!",
+          "en": "juraba",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "sello",
+          "color": "rojo"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "La vendía Bayer, la de las aspirinas, como jarabe para la tos… y juraba que no enganchaba.",
+          "voz": "La vendía Báyer, la de las aspirinas, como jarabe para la tos… y juraba que no enganchaba."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "💊",
+          "en": "aspirinas",
+          "x": 0.56,
+          "y": 0.38
+        }
+      ]
+    },
+    {
+      "id": "bebes",
+      "tipo": "escena",
+      "fondo": "noche",
+      "actores": [
+        {
+          "id": "madre",
+          "x": 0.27,
+          "escala": 1.4,
+          "pose": "senalar",
+          "expresion": "feliz",
+          "equipo": [
+            "tunica_verde",
+            "cuchara"
+          ],
+          "cambios": [
+            {
+              "en": "algunos",
+              "pose": "sorpresa",
+              "expresion": "asustado"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "tipo": "cuna",
+          "x": 0.7,
+          "y": 0.56,
+          "escala": 1.5,
+          "en": "bebés",
+          "anim": "flotar"
+        }
+      ],
+      "textos": [
+        {
+          "texto": "jarabe con morfina · hasta 1930",
+          "en": "morfina",
+          "x": 0.5,
+          "y": 0.29,
+          "estilo": "etiqueta"
+        },
+        {
+          "texto": "EL\nMATABEBÉS",
+          "en": "despertar",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "sello",
+          "color": "rojo"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "A los bebés que les salían los dientes les daban un jarabe con morfina. Dormían tan bien… que algunos no volvían a despertar. Los médicos lo llamaron «matabebés»."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "😴",
+          "en": "Dormían",
+          "x": 0.82,
+          "y": 0.38
+        },
+        {
+          "emoji": "😨",
+          "en": "algunos",
+          "x": 0.18,
+          "y": 0.36
+        }
+      ]
+    },
+    {
+      "id": "coca",
+      "tipo": "escena",
+      "fondo": "botica",
+      "actores": [
+        {
+          "id": "cliente",
+          "x": 0.32,
+          "escala": 1.4,
+          "pose": "saludar",
+          "expresion": "feliz",
+          "equipo": [
+            "tunica_azul",
+            "sombrero"
+          ],
+          "cambios": [
+            {
+              "en": "cocaína",
+              "pose": "sorpresa",
+              "expresion": "sorpresa"
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "tipo": "tonico",
+          "x": 0.76,
+          "y": 0.52,
+          "escala": 1.9,
+          "en": "principio",
+          "anim": "latir"
+        }
+      ],
+      "textos": [
+        {
+          "texto": "¡COCAÍNA!",
+          "en": "cocaína",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "sello",
+          "color": "rojo"
+        },
+        {
+          "texto": "se la quitaron en 1903",
+          "en": "vendían",
+          "x": 0.5,
+          "y": 0.29,
+          "estilo": "etiqueta"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Y la Coca-Cola, al principio, llevaba cocaína de verdad… y la vendían como tónico para el cerebro."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "🧠",
+          "en": "tónico",
+          "x": 0.56,
+          "y": 0.38
+        }
+      ]
+    },
+    {
+      "id": "asma",
+      "tipo": "escena",
+      "fondo": "impacto",
+      "actores": [
+        {
+          "id": "paciente",
+          "x": 0.36,
+          "escala": 1.6,
+          "pose": "frio",
+          "expresion": "preocupado",
+          "equipo": [
+            "tunica_azul"
+          ],
+          "cambios": [
+            {
+              "en": "fumar",
+              "pose": "brazos_cruzados",
+              "expresion": "orgulloso",
+              "equipo": [
+                "tunica_azul",
+                "cigarro"
+              ]
+            }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "tipo": "cigarrillos_asma",
+          "x": 0.76,
+          "y": 0.5,
+          "escala": 2.3,
+          "en": "fumar",
+          "anim": "latir"
+        }
+      ],
+      "textos": [
+        {
+          "texto": "¡A FUMAR!",
+          "en": "mandaba",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "sello",
+          "color": "rojo"
+        },
+        {
+          "texto": "se vendían en farmacias",
+          "en": "Vendían",
+          "x": 0.5,
+          "y": 0.29,
+          "estilo": "etiqueta"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Y lo más bestia: si tenías asma… el médico te mandaba fumar. Vendían cigarrillos para el asma."
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "🤯",
+          "en": "bestia",
+          "x": 0.82,
+          "y": 0.36
+        }
+      ]
+    },
+    {
+      "id": "final",
+      "tipo": "escena",
+      "fondo": "botica",
+      "actores": [
+        {
+          "id": "nino",
+          "x": 0.4,
+          "escala": 1.15,
+          "pose": "senalar",
+          "expresion": "asco",
+          "equipo": [
+            "tunica",
+            "cuchara"
+          ]
+        }
+      ],
+      "textos": [
+        {
+          "texto": "¿TE QUEJAS\nDEL\nJARABE?",
+          "en": "quejes",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "grande"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Así que, la próxima vez que te quejes del jarabe, recuerda:"
+        }
+      ],
+      "reacciones": [
+        {
+          "emoji": "🤢",
+          "en": "jarabe",
+          "x": 0.8,
+          "y": 0.44
+        }
+      ]
+    }
+  ]
+}

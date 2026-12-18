@@ -376,7 +376,7 @@ Fuente: Papiro de la huelga (Museo Egipcio de Turín, 1880).
 
 ## Reel 9 · Excusas para faltar al trabajo en Egipto
 
-Archivo: `video/out/r09-excusas.mp4` · formato corto, final en bucle · programado en YouTube con Upload-Post (no subir a mano en YouTube)
+Archivo: `video/out/r09-excusas.mp4` · formato corto, final en bucle · **su subida programada se canceló el 18-12** (la hora de las 20:00 es ahora del reel 18). No está en YouTube: lo puedes subir a mano otro día con la ficha `video/out/r09-excusas-subir.txt`
 
 **YouTube Shorts**
 
@@ -787,6 +787,17 @@ Archivo: `video/out/r17-despertador.mp4` · se sube a mano, programado para el l
 - Fuentes: BBC («Knocker uppers: Waking up the workers in industrial Britain»), Wikipedia («Knocker-up», «Mary Smith (knocker upper)»), Atlas Obscura.
 
 **Comentario fijado:** `¿Lo contratarías o prefieres la alarma del móvil? 👇`
+
+---
+
+## Reel 18 · Hace 100 años, si tenías tos, te daban heroína (Datos bestias 3, 29,6 s)
+
+Archivo: `video/out/r18-jarabes.mp4` · **programado en YouTube con Upload-Post para el vie 18-12 a las 20:00 (Madrid): NO lo subas a mano a YouTube.** TikTok e Instagram sí, a mano (textos en `video/out/r18-jarabes-otras-redes.txt`).
+
+- Título: `Hace 100 años, si tenías tos, te daban HEROÍNA #shorts`
+- Fuentes: Atlas Obscura y DEA (heroína de Bayer, 1898–1913); Museo de la DEA y AMA, «Nostrums and Quackery» (1911) (jarabe de la señora Winslow); Smithsonian y Live Science (cocaína en la Coca-Cola hasta 1903); M. Jackson, Medical History (2010) (cigarrillos para el asma).
+
+**Comentario fijado:** `¿Qué te daban a ti de pequeño para la tos? 👇`
 
 ---
 

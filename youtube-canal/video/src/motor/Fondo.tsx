@@ -313,6 +313,53 @@ export const Fondo: React.FC<{ tipo?: string; rayos?: string }> = ({ tipo = "pap
             </g>
           </g>
         )}
+        {tipo === "botica" && (
+          <g strokeLinejoin="round" stroke={C.tinta} strokeWidth={5}>
+            {/* botica de hacia 1900: estanterías con frascos de colores y mostrador de madera */}
+            <g opacity={0.55}>
+              <rect x={-10} y={SUELO - 1010} width={1100} height={700} fill="#E9D9B8" stroke="none" />
+              {[0, 1, 2].map((fila) => {
+                const y = SUELO - 820 + fila * 170;
+                return (
+                  <g key={fila}>
+                    <rect x={-10} y={y} width={1100} height={20} fill={C.madera} />
+                    {Array.from({ length: 9 }).map((_, k) => {
+                      const x = 50 + k * 120 + (fila % 2) * 40;
+                      const col = ["#8A4B2A", "#3E7CB1", "#4F8A3C", "#B03A2E", "#D9A441", "#6B3F8E"][(k + fila * 2) % 6];
+                      const alto = 70 + ((k * 7 + fila * 3) % 4) * 18;
+                      return (k + fila) % 3 === 0 ? (
+                        <g key={k}>
+                          <rect x={x - 30} y={y - alto + 10} width={60} height={alto - 10} rx={10} fill="#F4EEE0" />
+                          <rect x={x - 34} y={y - alto} width={68} height={16} rx={5} fill={col} />
+                          <rect x={x - 20} y={y - alto + 34} width={40} height={22} rx={3} fill="#fff" strokeWidth={3} />
+                        </g>
+                      ) : (
+                        <g key={k}>
+                          <path d={`M ${x - 26} ${y} L ${x - 26} ${y - alto + 34} Q ${x - 26} ${y - alto + 14} ${x - 10} ${y - alto + 10} L ${x - 10} ${y - alto} L ${x + 10} ${y - alto} L ${x + 10} ${y - alto + 10} Q ${x + 26} ${y - alto + 14} ${x + 26} ${y - alto + 34} L ${x + 26} ${y} Z`} fill={col} />
+                          <rect x={x - 12} y={y - alto - 12} width={24} height={14} rx={3} fill={C.maderaClara} />
+                          <rect x={x - 18} y={y - alto * 0.55} width={36} height={22} rx={3} fill="#fff" strokeWidth={3} />
+                          <line x1={x - 16} y1={y - alto + 40} x2={x - 16} y2={y - 14} stroke="#fff" strokeWidth={5} opacity={0.5} />
+                        </g>
+                      );
+                    })}
+                  </g>
+                );
+              })}
+              {/* cartel de la botica */}
+              <g transform={`translate(${ANCHO / 2} ${SUELO - 940}) rotate(${Math.sin(f * 0.04) * 1.5})`}>
+                <rect x={-200} y={-54} width={400} height={92} rx={12} fill="#2F5D50" />
+                <rect x={-186} y={-42} width={372} height={68} rx={8} fill="none" stroke={C.oro} strokeWidth={4} />
+                <text x={0} y={12} textAnchor="middle" fontSize={50} fontWeight={900} fill={C.oroClaro} stroke="none" fontFamily="Georgia, serif" letterSpacing={6}>BOTICA</text>
+              </g>
+              {/* mostrador */}
+              <rect x={-10} y={SUELO - 330} width={1100} height={28} fill="#6E4426" />
+              <rect x={-10} y={SUELO - 302} width={1100} height={310} fill="#8A5A32" />
+              {Array.from({ length: 6 }).map((_, k) => (
+                <rect key={k} x={26 + k * 180} y={SUELO - 280} width={150} height={240} rx={8} fill={C.madera} />
+              ))}
+            </g>
+          </g>
+        )}
         {tipo === "insulas" && (
           <g strokeLinejoin="round" stroke={C.tinta} strokeWidth={5}>
             {/* bloques de pisos (ínsulas): tiendas abajo, ventanas pequeñas arriba */}

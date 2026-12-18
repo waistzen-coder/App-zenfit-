@@ -13,6 +13,20 @@ export const Moneda: React.FC<{ r?: number; brillo?: number }> = ({ r = 40, bril
   </g>
 );
 
+
+/** Frasco de botica con etiqueta de una o dos líneas. */
+const Frasco: React.FC<{ vidrio: string; etiqueta: string[]; colorEtiqueta?: string }> = ({ vidrio, etiqueta, colorEtiqueta = C.papelClaro }) => (
+  <g {...T}>
+    <path d="M -62 74 L -62 -18 Q -62 -46 -24 -52 L -24 -80 L 24 -80 L 24 -52 Q 62 -46 62 -18 L 62 74 Q 0 86 -62 74 Z" fill={vidrio} />
+    <rect x={-19} y={-104} width={38} height={28} rx={6} fill="#C9975E" />
+    <rect x={-56} y={-8} width={112} height={etiqueta.length > 1 ? 62 : 42} rx={6} fill={colorEtiqueta} strokeWidth={4} />
+    {etiqueta.map((t, k) => (
+      <text key={k} x={0} y={(etiqueta.length > 1 ? 18 : 22) + k * 26} textAnchor="middle" fontSize={k === 0 ? 18 : 13} fontWeight={900} fill={C.tinta} strokeWidth={0} fontFamily="Arial Black, sans-serif">{t}</text>
+    ))}
+    <path d="M -48 -22 L -48 60" fill="none" stroke="#fff" strokeWidth={7} opacity={0.45} />
+  </g>
+);
+
 const iconos: Record<string, (f: number) => React.ReactNode> = {
   moneda: () => <Moneda r={48} />,
   heno: () => (
@@ -504,6 +518,44 @@ const iconos: Record<string, (f: number) => React.ReactNode> = {
       <circle cx={58} cy={-30} r={16} fill={C.azul} />
       <ellipse cx={56} cy={22} rx={26} ry={20} fill="#6B4226" />
       <path d="M 60 70 L 120 130" fill="none" stroke={C.madera} strokeWidth={10} />
+    </g>
+  ),
+  jarabe_heroina: () => <Frasco vidrio="#8A4B2A" etiqueta={["HEROÍNA", "para la tos"]} />,
+  jarabe_calmante: () => <Frasco vidrio="#3E7CB1" etiqueta={["CALMANTE", "para bebés"]} />,
+  tonico: () => <Frasco vidrio="#3A2418" etiqueta={["TÓNICO", "para el cerebro"]} colorEtiqueta="#F2E2B6" />,
+  cuna: (f) => (
+    <g {...T}>
+      <g transform={`rotate(${Math.sin(f * 0.08) * 4} 0 60)`}>
+        <path d="M -96 -10 Q -96 52 0 56 Q 96 52 96 -10 Z" fill={C.madera} />
+        <path d="M -96 -10 L -110 -64" fill="none" strokeWidth={8} />
+        <circle cx={-34} cy={-24} r={30} fill="#FFF3E2" />
+        <path d="M -46 -24 q 5 5 10 0 M -30 -24 q 5 5 10 0" fill="none" strokeWidth={4} />
+        <path d="M -8 -20 Q 40 -44 86 -14 L 86 -4 L -8 -4 Z" fill="#8EC5F0" />
+        <path d="M -96 -10 L 96 -10" fill="none" strokeWidth={6} />
+        <path d="M -60 56 Q 0 84 60 56" fill="none" strokeWidth={8} />
+      </g>
+      {[0, 1, 2].map((k) => {
+        const t = ((f + k * 20) % 60) / 60;
+        return <text key={k} x={-10 + t * 40} y={-62 - t * 70} fontSize={28 + k * 6} fontWeight={900} fill={C.tinta} strokeWidth={0} opacity={1 - t} fontFamily="Arial Black, sans-serif">z</text>;
+      })}
+    </g>
+  ),
+  cigarrillos_asma: (f) => (
+    <g {...T}>
+      {[-24, 0, 24].map((x, k) => (
+        <g key={x}>
+          <rect x={x - 9} y={-92 + k * 10} width={18} height={70} rx={4} fill="#fff" />
+          <rect x={x - 9} y={-92 + k * 10} width={18} height={12} rx={4} fill="#E67E22" />
+        </g>
+      ))}
+      <rect x={-58} y={-40} width={116} height={110} rx={8} fill="#4F8A3C" />
+      <rect x={-48} y={-18} width={96} height={64} rx={5} fill={C.papelClaro} strokeWidth={4} />
+      <text x={0} y={8} textAnchor="middle" fontSize={17} fontWeight={900} fill={C.tinta} strokeWidth={0} fontFamily="Arial Black, sans-serif">PARA EL</text>
+      <text x={0} y={34} textAnchor="middle" fontSize={24} fontWeight={900} fill={C.rojo} strokeWidth={0} fontFamily="Arial Black, sans-serif">ASMA</text>
+      {[0, 1].map((k) => {
+        const t = ((f + k * 22) % 44) / 44;
+        return <circle key={k} cx={0 + Math.sin(t * 6) * 10} cy={-96 - t * 70} r={10 + t * 14} fill="#ddd" strokeWidth={3} opacity={0.8 - t * 0.8} />;
+      })}
     </g>
   ),
   bolsita: (f) => (

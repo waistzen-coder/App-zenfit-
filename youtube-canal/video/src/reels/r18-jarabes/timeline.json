@@ -1,0 +1,619 @@
+{
+ "fps": 30,
+ "reel": "r18-jarabes",
+ "escenas": [
+  {
+   "id": "gancho",
+   "tipo": "gancho",
+   "inicio": 0,
+   "duracion": 97,
+   "lineas": [
+    {
+     "id": "gancho-0",
+     "archivo": "r18-jarabes/voz/gancho-0.wav",
+     "inicio": 3,
+     "duracion": 91,
+     "texto": "Hace algo más de cien años, si tenías tos… te daban heroína.",
+     "palabras": [
+      {
+       "t": "Hace",
+       "i": 3,
+       "f": 9
+      },
+      {
+       "t": "algo",
+       "i": 9,
+       "f": 13
+      },
+      {
+       "t": "más",
+       "i": 13,
+       "f": 19
+      },
+      {
+       "t": "de",
+       "i": 19,
+       "f": 24
+      },
+      {
+       "t": "cien",
+       "i": 24,
+       "f": 28
+      },
+      {
+       "t": "años,",
+       "i": 28,
+       "f": 36
+      },
+      {
+       "t": "si",
+       "i": 42,
+       "f": 45
+      },
+      {
+       "t": "tenías",
+       "i": 45,
+       "f": 54
+      },
+      {
+       "t": "tos…",
+       "i": 54,
+       "f": 65
+      },
+      {
+       "t": "te",
+       "i": 65,
+       "f": 67
+      },
+      {
+       "t": "daban",
+       "i": 67,
+       "f": 73
+      },
+      {
+       "t": "heroína.",
+       "i": 73,
+       "f": 82
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bayer",
+   "tipo": "escena",
+   "inicio": 97,
+   "duracion": 151,
+   "lineas": [
+    {
+     "id": "bayer-0",
+     "archivo": "r18-jarabes/voz/bayer-0.wav",
+     "inicio": 100,
+     "duracion": 145,
+     "texto": "La vendía Bayer, la de las aspirinas, como jarabe para la tos… y juraba que no enganchaba.",
+     "palabras": [
+      {
+       "t": "La",
+       "i": 100,
+       "f": 104
+      },
+      {
+       "t": "vendía",
+       "i": 104,
+       "f": 115
+      },
+      {
+       "t": "Bayer,",
+       "i": 115,
+       "f": 133
+      },
+      {
+       "t": "la",
+       "i": 133,
+       "f": 136
+      },
+      {
+       "t": "de",
+       "i": 136,
+       "f": 139
+      },
+      {
+       "t": "las",
+       "i": 139,
+       "f": 142
+      },
+      {
+       "t": "aspirinas,",
+       "i": 142,
+       "f": 158
+      },
+      {
+       "t": "como",
+       "i": 158,
+       "f": 164
+      },
+      {
+       "t": "jarabe",
+       "i": 164,
+       "f": 175
+      },
+      {
+       "t": "para",
+       "i": 175,
+       "f": 180
+      },
+      {
+       "t": "la",
+       "i": 180,
+       "f": 184
+      },
+      {
+       "t": "tos…",
+       "i": 184,
+       "f": 199
+      },
+      {
+       "t": "y",
+       "i": 199,
+       "f": 205
+      },
+      {
+       "t": "juraba",
+       "i": 205,
+       "f": 214
+      },
+      {
+       "t": "que",
+       "i": 214,
+       "f": 218
+      },
+      {
+       "t": "no",
+       "i": 218,
+       "f": 221
+      },
+      {
+       "t": "enganchaba.",
+       "i": 221,
+       "f": 234
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bebes",
+   "tipo": "escena",
+   "inicio": 248,
+   "duracion": 223,
+   "lineas": [
+    {
+     "id": "bebes-0",
+     "archivo": "r18-jarabes/voz/bebes-0.wav",
+     "inicio": 251,
+     "duracion": 217,
+     "texto": "A los bebés que les salían los dientes les daban un jarabe con morfina. Dormían tan bien… que algunos no volvían a despertar. Los médicos lo llamaron «matabebés».",
+     "palabras": [
+      {
+       "t": "A",
+       "i": 251,
+       "f": 254
+      },
+      {
+       "t": "los",
+       "i": 254,
+       "f": 258
+      },
+      {
+       "t": "bebés",
+       "i": 258,
+       "f": 266
+      },
+      {
+       "t": "que",
+       "i": 266,
+       "f": 269
+      },
+      {
+       "t": "les",
+       "i": 269,
+       "f": 272
+      },
+      {
+       "t": "salían",
+       "i": 272,
+       "f": 281
+      },
+      {
+       "t": "los",
+       "i": 281,
+       "f": 284
+      },
+      {
+       "t": "dientes",
+       "i": 284,
+       "f": 294
+      },
+      {
+       "t": "les",
+       "i": 294,
+       "f": 300
+      },
+      {
+       "t": "daban",
+       "i": 300,
+       "f": 307
+      },
+      {
+       "t": "un",
+       "i": 307,
+       "f": 311
+      },
+      {
+       "t": "jarabe",
+       "i": 311,
+       "f": 320
+      },
+      {
+       "t": "con",
+       "i": 320,
+       "f": 324
+      },
+      {
+       "t": "morfina.",
+       "i": 324,
+       "f": 336
+      },
+      {
+       "t": "Dormían",
+       "i": 346,
+       "f": 358
+      },
+      {
+       "t": "tan",
+       "i": 358,
+       "f": 362
+      },
+      {
+       "t": "bien…",
+       "i": 362,
+       "f": 367
+      },
+      {
+       "t": "que",
+       "i": 367,
+       "f": 375
+      },
+      {
+       "t": "algunos",
+       "i": 375,
+       "f": 382
+      },
+      {
+       "t": "no",
+       "i": 382,
+       "f": 387
+      },
+      {
+       "t": "volvían",
+       "i": 387,
+       "f": 396
+      },
+      {
+       "t": "a",
+       "i": 396,
+       "f": 398
+      },
+      {
+       "t": "despertar.",
+       "i": 398,
+       "f": 412
+      },
+      {
+       "t": "Los",
+       "i": 420,
+       "f": 423
+      },
+      {
+       "t": "médicos",
+       "i": 423,
+       "f": 433
+      },
+      {
+       "t": "lo",
+       "i": 433,
+       "f": 437
+      },
+      {
+       "t": "llamaron",
+       "i": 437,
+       "f": 447
+      },
+      {
+       "t": "«matabebés».",
+       "i": 447,
+       "f": 466
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "coca",
+   "tipo": "escena",
+   "inicio": 471,
+   "duracion": 150,
+   "lineas": [
+    {
+     "id": "coca-0",
+     "archivo": "r18-jarabes/voz/coca-0.wav",
+     "inicio": 474,
+     "duracion": 144,
+     "texto": "Y la Coca-Cola, al principio, llevaba cocaína de verdad… y la vendían como tónico para el cerebro.",
+     "palabras": [
+      {
+       "t": "Y",
+       "i": 474,
+       "f": 477
+      },
+      {
+       "t": "la",
+       "i": 477,
+       "f": 480
+      },
+      {
+       "t": "Coca-Cola,",
+       "i": 480,
+       "f": 496
+      },
+      {
+       "t": "al",
+       "i": 496,
+       "f": 499
+      },
+      {
+       "t": "principio,",
+       "i": 499,
+       "f": 512
+      },
+      {
+       "t": "llevaba",
+       "i": 525,
+       "f": 535
+      },
+      {
+       "t": "cocaína",
+       "i": 535,
+       "f": 546
+      },
+      {
+       "t": "de",
+       "i": 546,
+       "f": 550
+      },
+      {
+       "t": "verdad…",
+       "i": 550,
+       "f": 556
+      },
+      {
+       "t": "y",
+       "i": 556,
+       "f": 565
+      },
+      {
+       "t": "la",
+       "i": 565,
+       "f": 569
+      },
+      {
+       "t": "vendían",
+       "i": 569,
+       "f": 580
+      },
+      {
+       "t": "como",
+       "i": 580,
+       "f": 586
+      },
+      {
+       "t": "tónico",
+       "i": 586,
+       "f": 596
+      },
+      {
+       "t": "para",
+       "i": 596,
+       "f": 601
+      },
+      {
+       "t": "el",
+       "i": 601,
+       "f": 605
+      },
+      {
+       "t": "cerebro.",
+       "i": 605,
+       "f": 615
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "asma",
+   "tipo": "escena",
+   "inicio": 621,
+   "duracion": 167,
+   "lineas": [
+    {
+     "id": "asma-0",
+     "archivo": "r18-jarabes/voz/asma-0.wav",
+     "inicio": 624,
+     "duracion": 161,
+     "texto": "Y lo más bestia: si tenías asma… el médico te mandaba fumar. Vendían cigarrillos para el asma.",
+     "palabras": [
+      {
+       "t": "Y",
+       "i": 624,
+       "f": 627
+      },
+      {
+       "t": "lo",
+       "i": 627,
+       "f": 630
+      },
+      {
+       "t": "más",
+       "i": 630,
+       "f": 634
+      },
+      {
+       "t": "bestia:",
+       "i": 634,
+       "f": 647
+      },
+      {
+       "t": "si",
+       "i": 655,
+       "f": 658
+      },
+      {
+       "t": "tenías",
+       "i": 658,
+       "f": 667
+      },
+      {
+       "t": "asma…",
+       "i": 667,
+       "f": 676
+      },
+      {
+       "t": "el",
+       "i": 685,
+       "f": 690
+      },
+      {
+       "t": "médico",
+       "i": 690,
+       "f": 697
+      },
+      {
+       "t": "te",
+       "i": 697,
+       "f": 702
+      },
+      {
+       "t": "mandaba",
+       "i": 702,
+       "f": 711
+      },
+      {
+       "t": "fumar.",
+       "i": 712,
+       "f": 721
+      },
+      {
+       "t": "Vendían",
+       "i": 732,
+       "f": 743
+      },
+      {
+       "t": "cigarrillos",
+       "i": 743,
+       "f": 757
+      },
+      {
+       "t": "para",
+       "i": 757,
+       "f": 763
+      },
+      {
+       "t": "el",
+       "i": 763,
+       "f": 766
+      },
+      {
+       "t": "asma.",
+       "i": 766,
+       "f": 774
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "final",
+   "tipo": "escena",
+   "inicio": 788,
+   "duracion": 99,
+   "lineas": [
+    {
+     "id": "final-0",
+     "archivo": "r18-jarabes/voz/final-0.wav",
+     "inicio": 791,
+     "duracion": 93,
+     "texto": "Así que, la próxima vez que te quejes del jarabe, recuerda:",
+     "palabras": [
+      {
+       "t": "Así",
+       "i": 791,
+       "f": 797
+      },
+      {
+       "t": "que,",
+       "i": 797,
+       "f": 803
+      },
+      {
+       "t": "la",
+       "i": 803,
+       "f": 806
+      },
+      {
+       "t": "próxima",
+       "i": 806,
+       "f": 813
+      },
+      {
+       "t": "vez",
+       "i": 813,
+       "f": 822
+      },
+      {
+       "t": "que",
+       "i": 822,
+       "f": 826
+      },
+      {
+       "t": "te",
+       "i": 826,
+       "f": 829
+      },
+      {
+       "t": "quejes",
+       "i": 829,
+       "f": 836
+      },
+      {
+       "t": "del",
+       "i": 836,
+       "f": 841
+      },
+      {
+       "t": "jarabe,",
+       "i": 841,
+       "f": 852
+      },
+      {
+       "t": "recuerda:",
+       "i": 858,
+       "f": 872
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "total": 887
+}
