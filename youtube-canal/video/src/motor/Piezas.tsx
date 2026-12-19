@@ -36,7 +36,12 @@ export const Texto: React.FC<{ def: TextoDef }> = ({ def }) => {
     opacity: sello ? Math.min(1, (f - inicio) / 3) : 1, whiteSpace: "pre", textAlign: "center",
   };
   let contenido: React.ReactNode;
-  if (estilo === "grande") {
+  if (estilo === "pov") {
+    contenido = (
+      <div style={{ ...base, transform: `translate(-50%, -50%) scale(${interpolate(s, [0, 1], [0.85, 1])})`, fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: 74,
+        lineHeight: 1.12, color: def.color ? color : "#fff", WebkitTextStroke: `12px #000`, paintOrder: "stroke fill", textShadow: "0 6px 18px rgba(0,0,0,0.6)" }}>{def.texto}</div>
+    );
+  } else if (estilo === "grande") {
     contenido = (
       <div style={{ ...base, fontFamily: FUENTE_TITULO, fontSize: 104, lineHeight: 1, color: def.color ? color : oscuro ? C.papelClaro : C.tinta,
         WebkitTextStroke: `10px ${oscuro ? C.tinta : C.papelClaro}`, paintOrder: "stroke fill" }}>{def.texto}</div>
@@ -56,7 +61,7 @@ export const Texto: React.FC<{ def: TextoDef }> = ({ def }) => {
     <>
       {sello && <Estallido x={def.x * ANCHO} y={def.y * ALTO} radio={Math.min(240, 90 + def.texto.length * 24)} local={f - inicio} />}
       {contenido}
-      <Sfx src={sello ? "golpe" : "pop"} en={inicio} vol={sello ? 0.55 : 0.4} />
+      {estilo !== "pov" && <Sfx src={sello ? "golpe" : "pop"} en={inicio} vol={sello ? 0.55 : 0.4} />}
     </>
   );
 };

@@ -47,11 +47,12 @@ const Plano: React.FC<{ children: React.ReactNode; duracion: number; indice: num
   const primera = indice === 0;
   const s = spring({ frame: f, fps, config: { stiffness: 300, damping: 22 } });
   const [dx, dy] = DIRECCIONES[indice % DIRECCIONES.length];
-  const barrido = primera ? 0 : (1 - s) * 300;
-  const desenfoque = primera ? 0 : interpolate(f, [0, 6], [16, 0], clamp);
-  const entrada = primera ? interpolate(f, [0, 8], [1.08, 1], clamp) : interpolate(s, [0, 1], [1.14, 1]);
-  const lento = interpolate(f, [0, duracion], indice % 2 ? [1.05, 1] : [1, 1.05], clamp);
-  const giro = primera ? 0 : interpolate(s, [0, 1], [indice % 2 ? 3 : -3, 0]);
+  const foto = def.tipo === "foto";
+  const barrido = primera || foto ? 0 : (1 - s) * 300;
+  const desenfoque = primera ? 0 : interpolate(f, [0, 6], [foto ? 8 : 16, 0], clamp);
+  const entrada = primera ? interpolate(f, [0, 8], [1.08, 1], clamp) : foto ? interpolate(s, [0, 1], [1.05, 1]) : interpolate(s, [0, 1], [1.14, 1]);
+  const lento = def.tipo === "foto" ? 1 : interpolate(f, [0, duracion], indice % 2 ? [1.05, 1] : [1, 1.05], clamp);
+  const giro = primera || foto ? 0 : interpolate(s, [0, 1], [indice % 2 ? 3 : -3, 0]);
   // Temblor: al empezar el gancho y en cada golpe de la escena.
   const momentos = useMemo(() => [...(primera ? [0] : []), ...golpes(def, t)], [def, t, primera]);
   let tx = 0, ty = 0;
@@ -65,7 +66,8 @@ const Plano: React.FC<{ children: React.ReactNode; duracion: number; indice: num
   }
   const destello = primera ? 0 : interpolate(f, [0, 5], [0.45, 0], clamp);
   // Encuadre por cortes: salto seco (3 fotogramas con un pequeño rebote) al encuadre siguiente.
-  const saltos = useMemo(() => cortes(t, duracion), [t, duracion]);
+  // En los planos con foto (POV) no hay saltos de zoom: la cámara se mueve sola, como en mano.
+  const saltos = useMemo(() => (def.tipo === "foto" ? [] : cortes(t, duracion)), [def.tipo, t, duracion]);
   let encuadre = 1;
   saltos.forEach((c, j) => {
     if (f < c) return;
@@ -83,7 +85,7 @@ const Plano: React.FC<{ children: React.ReactNode; duracion: number; indice: num
       </AbsoluteFill>
       {saltos.map((c, j) => ENCUADRES[j % ENCUADRES.length] > (j ? ENCUADRES[(j - 1) % ENCUADRES.length] : 1) &&
         <Sfx key={c} src="whoosh" en={c} vol={0.1} />)}
-      {destello > 0.01 && <AbsoluteFill style={{ background: "#FFFDF2", opacity: destello }} />}
+      {destello > 0.01 && <AbsoluteFill style={{ background: foto ? "#000" : "#FFFDF2", opacity: foto ? destello * 1.6 : destello }} />}
     </AbsoluteFill>
   );
 };
@@ -139,8 +141,8 @@ export const Reel: React.FC<{ guion: Guion; timeline: Timeline; conAudio?: boole
         </Sequence>
       ))}
       {conAudio && (
-        <Audio src={staticFile("musica/fondo.wav")} loop
-          volume={(f) => interpolate(f, guion.bucle ? [0, 2, timeline.total - 3, timeline.total] : [0, 8, timeline.total - 25, timeline.total], [0, 1, 1, 0], clamp) * (0.2 - 0.12 * (volumenMusica[Math.min(f, timeline.total)] ?? 0))} />
+        <Audio src={staticFile(guion.musica ?? "musica/fondo.wav")} loop
+          volume={(f) => interpolate(f, guion.bucle ? [0, 2, timeline.total - 3, timeline.total] : [0, 8, timeline.total - 25, timeline.total], [0, 1, 1, 0], clamp) * (guion.volumenMusica ?? 1) * (0.2 - 0.12 * (volumenMusica[Math.min(f, timeline.total)] ?? 0))} />
       )}
       {conSubtitulos && <Subtitulos tl={timeline} />}
       <Marca serie={guion.serie} total={timeline.total} finGancho={timeline.escenas[0]?.duracion ?? 90} />

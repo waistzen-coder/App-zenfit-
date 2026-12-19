@@ -142,6 +142,20 @@ Fuentes: vidiq.com/research/youtube-first-10-videos-study · vidiq.com/blog/post
 - **Temas cercanos al público**: España, Hispania, comida, cuerpo, trabajo. El comentario fijado pide algo fácil de contestar («¿Desde dónde lo ves?», «¿Te la habrías tomado?»).
 - Si el 15 y el 16 pasan de las 1.300 vistas antes que los demás, se hacen todos así.
 
+**Investigación del 19 de diciembre: qué se hace viral de verdad en historia (y lo copiamos):**
+
+Estadísticas a las 9:30: r01 50 · r02 947 · r03 1.312 · r04 1.352 · r12 1.569 · r15 1.226 · r05 1.063 · r18 894 (en 14 h). Todos se paran en la prueba de las ~1.000–1.500 vistas, con dibujos, sea cual sea el tema o el gancho.
+
+Lo que sí revienta en historia ahora mismo no son dibujos: son **vídeos realistas hechos con IA en primera persona**:
+- **«POV: te despiertas en 1351 durante la peste negra»** (TimeTravellerPOV y copias): 19,5 millones de vistas; otros del mismo formato, 44–53 millones. Cuentas con 11 suscriptores sacan millones: el formato funciona aunque el canal sea nuevo.
+- La fórmula: título «POV: te despiertas en [lugar], [año]», planos en primera persona (despertar, salir a la calle, el desastre, el final), ritmo muy denso con texto en pantalla y sonido ambiente, y la sensación de «estar ahí».
+- En diciembre de 2026 sigue en auge: TechCrunch (13-12) habla del «Viking slop» (vídeos de vikingos con IA con millones de vistas) y de un POV de un poblado del siglo XVII con más de 3 millones en TikTok.
+- Riesgo: muchos de esos vídeos tienen errores históricos. Nuestra ventaja: mismo formato, pero con datos reales y fuentes (y la declaración de «contenido sintético» marcada en YouTube).
+
+**Qué cambia desde el reel 19:** se copia el formato POV realista. Imágenes generadas aquí con un modelo abierto (DreamShaper XL Turbo, sin coste, unos 85 s por imagen) con movimiento de cámara en mano, párpados que se abren, sonido ambiente (Mixkit) y música de tensión; misma voz y subtítulos. Si el POV pasa de las 1.500 vistas, la serie sigue: te despiertas en la peste negra, en el incendio de Roma, en el Titanic... El paso siguiente sería vídeo real con IA (Veo/Gemini, de pago, unos 3–5 € por reel).
+
+Fuentes: yahoo.com/lifestyle/tiktok-ai-viral-history-trend-132045856.html · techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet · thepostathens.com/article/2025/03/ai-history-tiktok-pov-videosv · arxiv.org/pdf/2606.23300
+
 **Cambios desde el reel 4 (formato corto):**
 - **35–45 s y entre 120 y 150 palabras** (el reel 4, con 109 palabras, dura 31 s), no 65–70 s. En Shorts lo que más pesa es cuánta gente elige verlo en vez de deslizar y qué parte del vídeo ve. Un vídeo de 65 s que se ve 20 s queda en un 30 %; uno de 38 s que se ve entero, en más del 100 % si se repite.
 - **5–7 escenas**: solo los datos más fuertes. Fuera las escenas de contexto.

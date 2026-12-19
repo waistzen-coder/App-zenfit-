@@ -801,6 +801,19 @@ Archivo: `video/out/r18-jarabes.mp4` · **programado en YouTube con Upload-Post 
 
 ---
 
+## Reel 19 · POV: te despiertas en Pompeya el día de la erupción (formato POV realista, 30 s)
+
+Archivo: `video/out/r19-pompeya.mp4` · **formato nuevo copiado de los POV con IA que tienen millones de vistas** · se sube a mano (no quedan subidas de Upload-Post hasta el 10 de enero): ficha en `video/out/r19-pompeya-subir.txt`, programado para el sáb 19-12 a las 20:00.
+
+- Título: `POV: te despiertas en Pompeya el día de la erupción (año 79) #shorts`
+- **Importante:** en «Contenido alterado o sintético» marca **Sí** (las imágenes son realistas y están hechas con IA). No baja el alcance y evita problemas con YouTube.
+- Portada: en el móvil, elige el fotograma del volcán (segundo 9 aprox.).
+- Fuentes: Plinio el Joven, Cartas 6.16 y 6.20; Mastrolorenzo et al., PLoS ONE (2010); Parque Arqueológico de Pompeya.
+
+**Comentario fijado:** `¿Tú huirías o te quedarías en casa? 👇`
+
+---
+
 ## Antes de pulsar "Publicar"
 
 - [ ] YouTube: "No, no es contenido creado para niños". En "Contenido alterado o sintético", **No**: son dibujos y la voz no imita a ninguna persona real.

@@ -186,7 +186,8 @@ def publicar(reel: str, perfil: str, redes: list[str], privado: bool, programar:
             ("categoryId", "27"),  # Educación
             ("privacyStatus", "private" if privado else "public"),
             ("selfDeclaredMadeForKids", "false"),
-            ("containsSyntheticMedia", "false"),  # dibujos animados, nada realista
+            # Dibujos animados: no es realista. Las fotos hechas con IA (reels POV) sí se declaran.
+            ("containsSyntheticMedia", "true" if t.get("ia_realista") else "false"),
             ("defaultLanguage", "es"),
             ("defaultAudioLanguage", "es-ES"),
         ]
@@ -270,7 +271,7 @@ No inicies sesión, no cambies contraseñas ni ajustes del canal, y no abras otr
 3. Descripción (cópiala tal cual):
 {datos["descripcion"]}
 4. Público: «No, no es contenido creado para niños».
-5. «Mostrar más»: en «Contenido alterado o sintético» marca No (son dibujos y la voz no imita a nadie real).
+5. «Mostrar más»: en «Contenido alterado o sintético» {"marca SÍ (las imágenes son realistas y están hechas con IA)" if datos.get("ia_realista") else "marca No (son dibujos y la voz no imita a nadie real)"}.
    Etiquetas: {", ".join(datos.get("tags", []))}
 6. Elementos del vídeo: en «Vídeo relacionado» elige el Short del canal con más visualizaciones
    (así quien termina este pasa a otro tuyo). Comprobaciones: sigue sin cambiar nada.

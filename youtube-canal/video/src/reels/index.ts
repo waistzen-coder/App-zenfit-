@@ -29,12 +29,14 @@ import g15 from "./r15-dientes/guion.json";
 import g16 from "./r16-momia/guion.json";
 import g17 from "./r17-despertador/guion.json";
 import g18 from "./r18-jarabes/guion.json";
+import g19 from "./r19-pompeya/guion.json";
 import t13 from "./r13-chantaje/timeline.json";
 import t14 from "./r14-retrete/timeline.json";
 import t15 from "./r15-dientes/timeline.json";
 import t16 from "./r16-momia/timeline.json";
 import t17 from "./r17-despertador/timeline.json";
 import t18 from "./r18-jarabes/timeline.json";
+import t19 from "./r19-pompeya/timeline.json";
 
 /** Para añadir un reel: crea su carpeta con guion.json, ejecuta voz.py y añádelo aquí. */
 export const REELS: { guion: Guion; timeline: Timeline }[] = [
@@ -56,4 +58,5 @@ export const REELS: { guion: Guion; timeline: Timeline }[] = [
   { guion: g16 as Guion, timeline: t16 as Timeline },
   { guion: g17 as Guion, timeline: t17 as Timeline },
   { guion: g18 as Guion, timeline: t18 as Timeline },
+  { guion: g19 as Guion, timeline: t19 as Timeline },
 ];

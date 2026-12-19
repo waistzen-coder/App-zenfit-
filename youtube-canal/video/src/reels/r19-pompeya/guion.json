@@ -1,0 +1,248 @@
+{
+  "id": "r19-pompeya",
+  "titulo": "POV: te despiertas en Pompeya el día de la erupción",
+  "serie": "POV",
+  "bucle": true,
+  "voz": {
+    "motor": "chatterbox"
+  },
+  "musica": "musica/tension.wav",
+  "volumenMusica": 1.0,
+  "fuentes": [
+    "Plinio el Joven, Cartas 6.16 y 6.20 (testigo de la erupción): la tierra llevaba muchos días temblando sin alarmar a nadie, «porque en Campania es frecuente»; la nube tenía forma de pino; la gente se ataba almohadas a la cabeza con paños contra las piedras; oscuridad más negra que cualquier noche.",
+    "Lluvia de piedra pómez durante horas: muchos tejados de Pompeya se hundieron por el peso. Al día siguiente, las nubes ardientes (oleadas piroclásticas) mataron a los que se habían quedado; Mastrolorenzo et al., PLoS ONE (2010): unos 250–300 °C en Pompeya.",
+    "La mayoría de los habitantes huyó; se han encontrado unas 1.150 víctimas. Panes carbonizados (81 en la panadería de Modesto) excavados en el siglo XIX; Giuseppe Fiorelli rellenó de yeso los huecos de los cuerpos en 1863."
+  ],
+  "escenas": [
+    {
+      "id": "despertar",
+      "tipo": "foto",
+      "fondo": "noche",
+      "foto": "r19-pompeya/fotos/despertar.jpg",
+      "movimiento": "alejar",
+      "despertar": true,
+      "temblor": 0.6,
+      "textos": [
+        {
+          "texto": "POV: te despiertas\nen Pompeya,\nel día del volcán",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "pov",
+          "en": 0
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Te despiertas en Pompeya, en el año 79. La tierra lleva días temblando… pero aquí eso es normal."
+        }
+      ],
+      "sonidos": [
+        {
+          "src": "retumbo",
+          "en": "temblando",
+          "vol": 0.3
+        }
+      ],
+      "sacudidas": [
+        "temblando"
+      ]
+    },
+    {
+      "id": "pan",
+      "tipo": "foto",
+      "fondo": "noche",
+      "foto": "r19-pompeya/fotos/pan.jpg",
+      "movimiento": "derecha",
+      "lineas": [
+        {
+          "texto": "Bajas a por pan. La ciudad está llena: tiendas, tabernas, gente gritando."
+        }
+      ],
+      "sonidos": [
+        {
+          "src": "ciudad",
+          "vol": 0.17
+        }
+      ]
+    },
+    {
+      "id": "nube",
+      "tipo": "foto",
+      "fondo": "noche",
+      "foto": "r19-pompeya/fotos/nube.jpg",
+      "movimiento": "arriba",
+      "textos": [
+        {
+          "texto": "MEDIODÍA",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "pov",
+          "en": "mediodía"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Y a mediodía… un estruendo. Del Vesubio sale una nube gigante con forma de pino."
+        }
+      ],
+      "sonidos": [
+        {
+          "src": "explosion",
+          "en": "estruendo",
+          "vol": 0.45
+        },
+        {
+          "src": "trueno",
+          "en": "estruendo",
+          "vol": 0.3
+        }
+      ],
+      "sacudidas": [
+        "estruendo"
+      ]
+    },
+    {
+      "id": "piedras",
+      "tipo": "foto",
+      "fondo": "noche",
+      "foto": "r19-pompeya/fotos/piedras.jpg",
+      "movimiento": "acercar",
+      "temblor": 1.4,
+      "lineas": [
+        {
+          "texto": "Empieza a llover piedra pómez. La gente se ata almohadas a la cabeza."
+        }
+      ],
+      "sonidos": [
+        {
+          "src": "gritos",
+          "vol": 0.17
+        }
+      ],
+      "particulas": [
+        "ceniza",
+        "piedras"
+      ]
+    },
+    {
+      "id": "noche",
+      "tipo": "foto",
+      "fondo": "noche",
+      "foto": "r19-pompeya/fotos/noche.jpg",
+      "movimiento": "izquierda",
+      "textos": [
+        {
+          "texto": "15:00",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "pov",
+          "en": "tarde"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "A media tarde ya es de noche. Los techos se hunden por el peso."
+        }
+      ],
+      "sonidos": [
+        {
+          "src": "retumbo",
+          "en": "hunden",
+          "vol": 0.35
+        }
+      ],
+      "sacudidas": [
+        "hunden"
+      ],
+      "particulas": [
+        "ceniza"
+      ]
+    },
+    {
+      "id": "huida",
+      "tipo": "foto",
+      "fondo": "noche",
+      "foto": "r19-pompeya/fotos/huida.jpg",
+      "movimiento": "acercar",
+      "temblor": 1.3,
+      "lineas": [
+        {
+          "texto": "La mayoría huye. Otros se encierran en casa… a esperar."
+        }
+      ],
+      "sonidos": [
+        {
+          "src": "gritos",
+          "vol": 0.15
+        }
+      ],
+      "particulas": [
+        "ceniza"
+      ]
+    },
+    {
+      "id": "ardiente",
+      "tipo": "foto",
+      "fondo": "noche",
+      "foto": "r19-pompeya/fotos/ardiente.jpg",
+      "movimiento": "acercar",
+      "temblor": 1.6,
+      "textos": [
+        {
+          "texto": "AMANECER",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "pov",
+          "en": "amanecer"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Al amanecer, baja del volcán una nube ardiente… a casi trescientos grados."
+        }
+      ],
+      "sonidos": [
+        {
+          "src": "trueno",
+          "en": "nube",
+          "vol": 0.4
+        },
+        {
+          "src": "explosion",
+          "en": "ardiente",
+          "vol": 0.35
+        }
+      ],
+      "sacudidas": [
+        "nube",
+        "ardiente"
+      ],
+      "particulas": [
+        "brasas",
+        "ceniza"
+      ]
+    },
+    {
+      "id": "final",
+      "tipo": "foto",
+      "fondo": "noche",
+      "foto": "r19-pompeya/fotos/carbonizado.jpg",
+      "movimiento": "acercar",
+      "temblor": 0.3,
+      "textos": [
+        {
+          "texto": "¿HUYES\nO TE QUEDAS?",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "pov",
+          "en": "horno"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Tu pan se queda en el horno… y lo encuentran mil ochocientos años después."
+        }
+      ]
+    }
+  ]
+}

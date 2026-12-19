@@ -1,0 +1,683 @@
+{
+ "fps": 30,
+ "reel": "r19-pompeya",
+ "escenas": [
+  {
+   "id": "despertar",
+   "tipo": "foto",
+   "inicio": 0,
+   "duracion": 147,
+   "lineas": [
+    {
+     "id": "despertar-0",
+     "archivo": "r19-pompeya/voz/despertar-0.wav",
+     "inicio": 3,
+     "duracion": 141,
+     "texto": "Te despiertas en Pompeya, en el año 79. La tierra lleva días temblando… pero aquí eso es normal.",
+     "palabras": [
+      {
+       "t": "Te",
+       "i": 3,
+       "f": 6
+      },
+      {
+       "t": "despiertas",
+       "i": 6,
+       "f": 21
+      },
+      {
+       "t": "en",
+       "i": 21,
+       "f": 24
+      },
+      {
+       "t": "Pompeya,",
+       "i": 24,
+       "f": 36
+      },
+      {
+       "t": "en",
+       "i": 40,
+       "f": 42
+      },
+      {
+       "t": "el",
+       "i": 42,
+       "f": 45
+      },
+      {
+       "t": "año",
+       "i": 45,
+       "f": 49
+      },
+      {
+       "t": "79.",
+       "i": 49,
+       "f": 64
+      },
+      {
+       "t": "La",
+       "i": 75,
+       "f": 78
+      },
+      {
+       "t": "tierra",
+       "i": 78,
+       "f": 82
+      },
+      {
+       "t": "lleva",
+       "i": 82,
+       "f": 90
+      },
+      {
+       "t": "días",
+       "i": 90,
+       "f": 94
+      },
+      {
+       "t": "temblando…",
+       "i": 94,
+       "f": 106
+      },
+      {
+       "t": "pero",
+       "i": 109,
+       "f": 112
+      },
+      {
+       "t": "aquí",
+       "i": 112,
+       "f": 118
+      },
+      {
+       "t": "eso",
+       "i": 118,
+       "f": 123
+      },
+      {
+       "t": "es",
+       "i": 123,
+       "f": 125
+      },
+      {
+       "t": "normal.",
+       "i": 125,
+       "f": 132
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pan",
+   "tipo": "foto",
+   "inicio": 147,
+   "duracion": 123,
+   "lineas": [
+    {
+     "id": "pan-0",
+     "archivo": "r19-pompeya/voz/pan-0.wav",
+     "inicio": 150,
+     "duracion": 117,
+     "texto": "Bajas a por pan. La ciudad está llena: tiendas, tabernas, gente gritando.",
+     "palabras": [
+      {
+       "t": "Bajas",
+       "i": 150,
+       "f": 159
+      },
+      {
+       "t": "a",
+       "i": 159,
+       "f": 162
+      },
+      {
+       "t": "por",
+       "i": 162,
+       "f": 165
+      },
+      {
+       "t": "pan.",
+       "i": 165,
+       "f": 171
+      },
+      {
+       "t": "La",
+       "i": 175,
+       "f": 179
+      },
+      {
+       "t": "ciudad",
+       "i": 179,
+       "f": 186
+      },
+      {
+       "t": "está",
+       "i": 186,
+       "f": 193
+      },
+      {
+       "t": "llena:",
+       "i": 193,
+       "f": 203
+      },
+      {
+       "t": "tiendas,",
+       "i": 208,
+       "f": 219
+      },
+      {
+       "t": "tabernas,",
+       "i": 222,
+       "f": 235
+      },
+      {
+       "t": "gente",
+       "i": 238,
+       "f": 243
+      },
+      {
+       "t": "gritando.",
+       "i": 243,
+       "f": 256
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nube",
+   "tipo": "foto",
+   "inicio": 270,
+   "duracion": 119,
+   "lineas": [
+    {
+     "id": "nube-0",
+     "archivo": "r19-pompeya/voz/nube-0.wav",
+     "inicio": 273,
+     "duracion": 113,
+     "texto": "Y a mediodía… un estruendo. Del Vesubio sale una nube gigante con forma de pino.",
+     "palabras": [
+      {
+       "t": "Y",
+       "i": 273,
+       "f": 276
+      },
+      {
+       "t": "a",
+       "i": 276,
+       "f": 278
+      },
+      {
+       "t": "mediodía…",
+       "i": 278,
+       "f": 292
+      },
+      {
+       "t": "un",
+       "i": 292,
+       "f": 300
+      },
+      {
+       "t": "estruendo.",
+       "i": 300,
+       "f": 313
+      },
+      {
+       "t": "Del",
+       "i": 323,
+       "f": 328
+      },
+      {
+       "t": "Vesubio",
+       "i": 328,
+       "f": 338
+      },
+      {
+       "t": "sale",
+       "i": 338,
+       "f": 342
+      },
+      {
+       "t": "una",
+       "i": 342,
+       "f": 347
+      },
+      {
+       "t": "nube",
+       "i": 347,
+       "f": 351
+      },
+      {
+       "t": "gigante",
+       "i": 351,
+       "f": 362
+      },
+      {
+       "t": "con",
+       "i": 362,
+       "f": 366
+      },
+      {
+       "t": "forma",
+       "i": 366,
+       "f": 371
+      },
+      {
+       "t": "de",
+       "i": 371,
+       "f": 376
+      },
+      {
+       "t": "pino.",
+       "i": 376,
+       "f": 382
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "piedras",
+   "tipo": "foto",
+   "inicio": 389,
+   "duracion": 98,
+   "lineas": [
+    {
+     "id": "piedras-0",
+     "archivo": "r19-pompeya/voz/piedras-0.wav",
+     "inicio": 392,
+     "duracion": 92,
+     "texto": "Empieza a llover piedra pómez. La gente se ata almohadas a la cabeza.",
+     "palabras": [
+      {
+       "t": "Empieza",
+       "i": 392,
+       "f": 403
+      },
+      {
+       "t": "a",
+       "i": 403,
+       "f": 405
+      },
+      {
+       "t": "llover",
+       "i": 405,
+       "f": 412
+      },
+      {
+       "t": "piedra",
+       "i": 412,
+       "f": 420
+      },
+      {
+       "t": "pómez.",
+       "i": 420,
+       "f": 436
+      },
+      {
+       "t": "La",
+       "i": 436,
+       "f": 438
+      },
+      {
+       "t": "gente",
+       "i": 438,
+       "f": 444
+      },
+      {
+       "t": "se",
+       "i": 444,
+       "f": 450
+      },
+      {
+       "t": "ata",
+       "i": 450,
+       "f": 453
+      },
+      {
+       "t": "almohadas",
+       "i": 453,
+       "f": 464
+      },
+      {
+       "t": "a",
+       "i": 464,
+       "f": 467
+      },
+      {
+       "t": "la",
+       "i": 467,
+       "f": 468
+      },
+      {
+       "t": "cabeza.",
+       "i": 467,
+       "f": 473
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "noche",
+   "tipo": "foto",
+   "inicio": 487,
+   "duracion": 101,
+   "lineas": [
+    {
+     "id": "noche-0",
+     "archivo": "r19-pompeya/voz/noche-0.wav",
+     "inicio": 490,
+     "duracion": 95,
+     "texto": "A media tarde ya es de noche. Los techos se hunden por el peso.",
+     "palabras": [
+      {
+       "t": "A",
+       "i": 490,
+       "f": 494
+      },
+      {
+       "t": "media",
+       "i": 494,
+       "f": 497
+      },
+      {
+       "t": "tarde",
+       "i": 497,
+       "f": 507
+      },
+      {
+       "t": "ya",
+       "i": 507,
+       "f": 515
+      },
+      {
+       "t": "es",
+       "i": 515,
+       "f": 518
+      },
+      {
+       "t": "de",
+       "i": 518,
+       "f": 521
+      },
+      {
+       "t": "noche.",
+       "i": 521,
+       "f": 526
+      },
+      {
+       "t": "Los",
+       "i": 535,
+       "f": 538
+      },
+      {
+       "t": "techos",
+       "i": 538,
+       "f": 550
+      },
+      {
+       "t": "se",
+       "i": 550,
+       "f": 554
+      },
+      {
+       "t": "hunden",
+       "i": 554,
+       "f": 559
+      },
+      {
+       "t": "por",
+       "i": 559,
+       "f": 565
+      },
+      {
+       "t": "el",
+       "i": 565,
+       "f": 568
+      },
+      {
+       "t": "peso.",
+       "i": 568,
+       "f": 571
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "huida",
+   "tipo": "foto",
+   "inicio": 588,
+   "duracion": 78,
+   "lineas": [
+    {
+     "id": "huida-0",
+     "archivo": "r19-pompeya/voz/huida-0.wav",
+     "inicio": 591,
+     "duracion": 72,
+     "texto": "La mayoría huye. Otros se encierran en casa… a esperar.",
+     "palabras": [
+      {
+       "t": "La",
+       "i": 591,
+       "f": 595
+      },
+      {
+       "t": "mayoría",
+       "i": 595,
+       "f": 603
+      },
+      {
+       "t": "huye.",
+       "i": 603,
+       "f": 612
+      },
+      {
+       "t": "Otros",
+       "i": 615,
+       "f": 621
+      },
+      {
+       "t": "se",
+       "i": 621,
+       "f": 622
+      },
+      {
+       "t": "encierran",
+       "i": 621,
+       "f": 634
+      },
+      {
+       "t": "en",
+       "i": 634,
+       "f": 636
+      },
+      {
+       "t": "casa…",
+       "i": 636,
+       "f": 642
+      },
+      {
+       "t": "a",
+       "i": 642,
+       "f": 646
+      },
+      {
+       "t": "esperar.",
+       "i": 646,
+       "f": 651
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ardiente",
+   "tipo": "foto",
+   "inicio": 666,
+   "duracion": 124,
+   "lineas": [
+    {
+     "id": "ardiente-0",
+     "archivo": "r19-pompeya/voz/ardiente-0.wav",
+     "inicio": 669,
+     "duracion": 118,
+     "texto": "Al amanecer, baja del volcán una nube ardiente… a casi trescientos grados.",
+     "palabras": [
+      {
+       "t": "Al",
+       "i": 669,
+       "f": 673
+      },
+      {
+       "t": "amanecer,",
+       "i": 673,
+       "f": 685
+      },
+      {
+       "t": "baja",
+       "i": 689,
+       "f": 695
+      },
+      {
+       "t": "del",
+       "i": 695,
+       "f": 700
+      },
+      {
+       "t": "volcán",
+       "i": 700,
+       "f": 709
+      },
+      {
+       "t": "una",
+       "i": 709,
+       "f": 714
+      },
+      {
+       "t": "nube",
+       "i": 714,
+       "f": 719
+      },
+      {
+       "t": "ardiente…",
+       "i": 719,
+       "f": 732
+      },
+      {
+       "t": "a",
+       "i": 732,
+       "f": 744
+      },
+      {
+       "t": "casi",
+       "i": 744,
+       "f": 747
+      },
+      {
+       "t": "trescientos",
+       "i": 747,
+       "f": 757
+      },
+      {
+       "t": "grados.",
+       "i": 757,
+       "f": 775
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "final",
+   "tipo": "foto",
+   "inicio": 790,
+   "duracion": 108,
+   "lineas": [
+    {
+     "id": "final-0",
+     "archivo": "r19-pompeya/voz/final-0.wav",
+     "inicio": 793,
+     "duracion": 102,
+     "texto": "Tu pan se queda en el horno… y lo encuentran mil ochocientos años después.",
+     "palabras": [
+      {
+       "t": "Tu",
+       "i": 793,
+       "f": 795
+      },
+      {
+       "t": "pan",
+       "i": 795,
+       "f": 801
+      },
+      {
+       "t": "se",
+       "i": 801,
+       "f": 805
+      },
+      {
+       "t": "queda",
+       "i": 805,
+       "f": 810
+      },
+      {
+       "t": "en",
+       "i": 810,
+       "f": 814
+      },
+      {
+       "t": "el",
+       "i": 814,
+       "f": 817
+      },
+      {
+       "t": "horno…",
+       "i": 817,
+       "f": 825
+      },
+      {
+       "t": "y",
+       "i": 825,
+       "f": 834
+      },
+      {
+       "t": "lo",
+       "i": 834,
+       "f": 836
+      },
+      {
+       "t": "encuentran",
+       "i": 836,
+       "f": 849
+      },
+      {
+       "t": "mil",
+       "i": 849,
+       "f": 852
+      },
+      {
+       "t": "ochocientos",
+       "i": 852,
+       "f": 865
+      },
+      {
+       "t": "años",
+       "i": 865,
+       "f": 875
+      },
+      {
+       "t": "después.",
+       "i": 875,
+       "f": 883
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "total": 898
+}

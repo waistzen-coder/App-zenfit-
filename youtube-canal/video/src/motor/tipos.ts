@@ -39,7 +39,7 @@ export interface EscenaDef {
   [k: string]: any;
 }
 /** bucle: el final enlaza con el principio (la música no se apaga al acabar). */
-export interface Guion { id: string; titulo: string; serie?: string; bucle?: boolean; escenas: EscenaDef[] }
+export interface Guion { id: string; titulo: string; serie?: string; bucle?: boolean; musica?: string; volumenMusica?: number; escenas: EscenaDef[] }
 
 // ---- Contexto de la escena que se está dibujando ----
 export interface Ctx { def: EscenaDef; t: EscenaT; oscuro: boolean; indice: number }

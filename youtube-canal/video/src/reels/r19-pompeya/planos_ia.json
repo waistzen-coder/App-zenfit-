@@ -1,0 +1,38 @@
+{
+  "modelo": "Lykon/dreamshaper-xl-v2-turbo, bf16, 768x1344, 6 pasos, cfg 2, DPM++ SDE Karras",
+  "planos": {
+    "despertar": {
+      "prompt": "POV first person view, waking up in bed in a small ancient roman bedroom in Pompeii, red frescoes on the walls, small oil lamp, early morning light through a small window, woolen blanket over the legs in the foreground",
+      "semilla": 23
+    },
+    "pan": {
+      "prompt": "POV first person view inside an ancient roman bakery in Pompeii, big domed stone bread oven with fire, a roman baker in a simple tunic holding out a round loaf of bread toward the camera, stone millstones, warm morning light",
+      "semilla": 11
+    },
+    "nube": {
+      "prompt": "POV first person view, standing in an ancient roman street in Pompeii 79 AD, Mount Vesuvius erupting behind the houses, gigantic black ash column, terrified romans in tunics running toward the camera, dramatic cinematic lighting, photorealistic, film still, 35mm",
+      "semilla": 11,
+      "nota": "pasos 6, cfg 2, sin el sufijo ni la negativa ampliada"
+    },
+    "piedras": {
+      "prompt": "POV first person view, ancient roman stone street in Pompeii during a volcanic eruption, thick grey ash and small pumice stones falling from a dark brown sky like heavy hail, panicked roman men and women in tunics running past with cushions on their heads, motion blur",
+      "semilla": 11
+    },
+    "noche": {
+      "prompt": "POV first person view, ancient roman town in total darkness during volcanic ash fall, people holding torches, collapsed tiled roof of a roman house, thick grey ash on the ground, dramatic orange torch light",
+      "semilla": 23
+    },
+    "huida": {
+      "prompt": "POV first person view, crowd of terrified romans fleeing through a stone city gate of Pompeii, carrying children and bundles, ash falling, torches, chaos",
+      "semilla": 11
+    },
+    "ardiente": {
+      "prompt": "POV first person view from a narrow ancient roman stone street with red plastered walls, at dawn a gigantic avalanche of dark grey volcanic ash and glowing embers is rolling down the mountain toward the ancient town, wall of ash filling the sky, apocalyptic",
+      "semilla": 11
+    },
+    "carbonizado": {
+      "prompt": "close up photo of an ancient carbonized round loaf of bread from Pompeii in a museum display case, black charred bread divided into eight segments, dramatic museum lighting",
+      "semilla": 23
+    }
+  }
+}

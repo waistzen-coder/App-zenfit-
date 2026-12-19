@@ -3,6 +3,7 @@
 // Antes: python herramientas/voz.py todos  y  python herramientas/musica.py
 import { bundle } from "@remotion/bundler";
 import { renderMedia, renderStill, selectComposition } from "@remotion/renderer";
+import { execFileSync } from "child_process";
 import fs from "fs";
 import path from "path";
 
@@ -35,6 +36,13 @@ for (const reel of lista) {
       if (p !== ultimo) { ultimo = p; console.log(`${reel}: ${p * 10}%`); }
     },
   });
+  // Los reels POV llevan explosiones y música de tensión: se normaliza el audio (-15 LUFS, pico -1,5 dB) sin tocar la imagen.
+  const guion = JSON.parse(fs.readFileSync(path.join(raiz, "src/reels", reel, "guion.json"), "utf8"));
+  if (guion.musica) {
+    const tmp = mp4.replace(/\.mp4$/, "-n.mp4");
+    execFileSync("ffmpeg", ["-hide_banner", "-loglevel", "error", "-y", "-i", mp4, "-c:v", "copy", "-af", "loudnorm=I=-15:TP=-1.5:LRA=11", "-ar", "48000", "-c:a", "aac", "-b:a", "192k", tmp]);
+    fs.renameSync(tmp, mp4);
+  }
   const portada = await selectComposition({ serveUrl, id: `Portada-${reel}`, browserExecutable: navegador });
   const png = path.join(out, `${reel}-portada.png`);
   await renderStill({ serveUrl, composition: portada, frame: 30, output: png, browserExecutable: navegador });
