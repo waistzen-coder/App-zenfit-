@@ -820,6 +820,7 @@ Archivo: `video/out/r20-peste.mp4` · segundo POV realista · se sube a mano (no
 
 - Título: `POV: te despiertas en 1348 y llega la peste negra #shorts`
 - **Importante:** en «Contenido alterado o sintético» marca **Sí** (imágenes realistas hechas con IA).
+- Portada: en el móvil, elige el fotograma del vecino enfermo (segundo 7 aprox.), engancha más que el dormitorio.
 - Fuentes: Boccaccio, Decamerón (introducción, 1348); informe de la Facultad de Medicina de París (octubre de 1348); carta de Louis Heyligen desde Aviñón (abril de 1348), en R. Horrox, *The Black Death* (1994); O. Benedictow, *The Black Death 1346–1353* (2004); Crónica de Alfonso XI (muerte en el cerco de Gibraltar, 1350).
 
 **Comentario fijado:** `Dato: el médico con máscara de pájaro NO existía en 1348, apareció unos 300 años después. ¿Tú huirías al campo o te quedarías? 👇`
