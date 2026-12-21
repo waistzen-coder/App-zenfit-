@@ -814,9 +814,21 @@ Archivo: `video/out/r19-pompeya.mp4` · **formato nuevo copiado de los POV con I
 
 ---
 
+## Reel 20 · POV: te despiertas en 1348 y llega la peste negra (formato POV realista, 33,6 s)
+
+Archivo: `video/out/r20-peste.mp4` · segundo POV realista · se sube a mano (no quedan subidas de Upload-Post hasta el 10 de enero): ficha en `video/out/r20-peste-subir.txt`, para el **jue 24-12 a las 20:00**.
+
+- Título: `POV: te despiertas en 1348 y llega la peste negra #shorts`
+- **Importante:** en «Contenido alterado o sintético» marca **Sí** (imágenes realistas hechas con IA).
+- Fuentes: Boccaccio, Decamerón (introducción, 1348); informe de la Facultad de Medicina de París (octubre de 1348); carta de Louis Heyligen desde Aviñón (abril de 1348), en R. Horrox, *The Black Death* (1994); O. Benedictow, *The Black Death 1346–1353* (2004); Crónica de Alfonso XI (muerte en el cerco de Gibraltar, 1350).
+
+**Comentario fijado:** `Dato: el médico con máscara de pájaro NO existía en 1348, apareció unos 300 años después. ¿Tú huirías al campo o te quedarías? 👇`
+
+---
+
 ## Antes de pulsar "Publicar"
 
-- [ ] YouTube: "No, no es contenido creado para niños". En "Contenido alterado o sintético", **No**: son dibujos y la voz no imita a ninguna persona real.
+- [ ] YouTube: "No, no es contenido creado para niños". En "Contenido alterado o sintético", **No** en los reels de dibujos (la voz no imita a ninguna persona real) y **Sí** en los POV realistas con IA (reel 19 en adelante).
 - [ ] TikTok: activar la etiqueta "Contenido generado por IA". TikTok la pide para audio realista hecho con IA, y la voz es sintética: mejor ir sobre seguro.
 - [ ] Instagram: activar "Compartir también en Facebook" solo si no lo subes aparte (no lo publiques dos veces).
 - [ ] Responder a los primeros comentarios en la primera hora.

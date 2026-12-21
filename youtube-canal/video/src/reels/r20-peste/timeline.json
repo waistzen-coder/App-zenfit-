@@ -1,0 +1,788 @@
+{
+ "fps": 30,
+ "reel": "r20-peste",
+ "escenas": [
+  {
+   "id": "despertar",
+   "tipo": "foto",
+   "inicio": 0,
+   "duracion": 161,
+   "lineas": [
+    {
+     "id": "despertar-0",
+     "archivo": "r20-peste/voz/despertar-0.wav",
+     "inicio": 3,
+     "duracion": 155,
+     "texto": "Te despiertas en 1348. Dicen que al puerto han llegado barcos llenos de marineros enfermos.",
+     "palabras": [
+      {
+       "t": "Te",
+       "i": 3,
+       "f": 6
+      },
+      {
+       "t": "despiertas",
+       "i": 6,
+       "f": 23
+      },
+      {
+       "t": "en",
+       "i": 23,
+       "f": 27
+      },
+      {
+       "t": "1348.",
+       "i": 27,
+       "f": 62
+      },
+      {
+       "t": "Dicen",
+       "i": 70,
+       "f": 82
+      },
+      {
+       "t": "que",
+       "i": 82,
+       "f": 85
+      },
+      {
+       "t": "al",
+       "i": 85,
+       "f": 89
+      },
+      {
+       "t": "puerto",
+       "i": 89,
+       "f": 97
+      },
+      {
+       "t": "han",
+       "i": 97,
+       "f": 100
+      },
+      {
+       "t": "llegado",
+       "i": 100,
+       "f": 109
+      },
+      {
+       "t": "barcos",
+       "i": 109,
+       "f": 118
+      },
+      {
+       "t": "llenos",
+       "i": 118,
+       "f": 127
+      },
+      {
+       "t": "de",
+       "i": 127,
+       "f": 129
+      },
+      {
+       "t": "marineros",
+       "i": 129,
+       "f": 141
+      },
+      {
+       "t": "enfermos.",
+       "i": 141,
+       "f": 152
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vecino",
+   "tipo": "foto",
+   "inicio": 161,
+   "duracion": 176,
+   "lineas": [
+    {
+     "id": "vecino-0",
+     "archivo": "r20-peste/voz/vecino-0.wav",
+     "inicio": 164,
+     "duracion": 170,
+     "texto": "A los pocos días, a tu vecino le salen bultos como huevos en las axilas… y manchas negras por el cuerpo. En tres días, muere.",
+     "palabras": [
+      {
+       "t": "A",
+       "i": 164,
+       "f": 167
+      },
+      {
+       "t": "los",
+       "i": 167,
+       "f": 170
+      },
+      {
+       "t": "pocos",
+       "i": 170,
+       "f": 180
+      },
+      {
+       "t": "días,",
+       "i": 180,
+       "f": 186
+      },
+      {
+       "t": "a",
+       "i": 197,
+       "f": 201
+      },
+      {
+       "t": "tu",
+       "i": 201,
+       "f": 203
+      },
+      {
+       "t": "vecino",
+       "i": 203,
+       "f": 212
+      },
+      {
+       "t": "le",
+       "i": 212,
+       "f": 215
+      },
+      {
+       "t": "salen",
+       "i": 215,
+       "f": 222
+      },
+      {
+       "t": "bultos",
+       "i": 222,
+       "f": 231
+      },
+      {
+       "t": "como",
+       "i": 231,
+       "f": 237
+      },
+      {
+       "t": "huevos",
+       "i": 237,
+       "f": 246
+      },
+      {
+       "t": "en",
+       "i": 246,
+       "f": 249
+      },
+      {
+       "t": "las",
+       "i": 249,
+       "f": 252
+      },
+      {
+       "t": "axilas…",
+       "i": 252,
+       "f": 267
+      },
+      {
+       "t": "y",
+       "i": 267,
+       "f": 271
+      },
+      {
+       "t": "manchas",
+       "i": 271,
+       "f": 278
+      },
+      {
+       "t": "negras",
+       "i": 278,
+       "f": 288
+      },
+      {
+       "t": "por",
+       "i": 288,
+       "f": 291
+      },
+      {
+       "t": "el",
+       "i": 291,
+       "f": 294
+      },
+      {
+       "t": "cuerpo.",
+       "i": 294,
+       "f": 302
+      },
+      {
+       "t": "En",
+       "i": 308,
+       "f": 309
+      },
+      {
+       "t": "tres",
+       "i": 309,
+       "f": 314
+      },
+      {
+       "t": "días,",
+       "i": 314,
+       "f": 320
+      },
+      {
+       "t": "muere.",
+       "i": 320,
+       "f": 332
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "flores",
+   "tipo": "foto",
+   "inicio": 337,
+   "duracion": 135,
+   "lineas": [
+    {
+     "id": "flores-0",
+     "archivo": "r20-peste/voz/flores-0.wav",
+     "inicio": 340,
+     "duracion": 129,
+     "texto": "La gente va por la calle con flores y hierbas pegadas a la nariz, para no respirar el aire podrido.",
+     "palabras": [
+      {
+       "t": "La",
+       "i": 340,
+       "f": 344
+      },
+      {
+       "t": "gente",
+       "i": 344,
+       "f": 350
+      },
+      {
+       "t": "va",
+       "i": 350,
+       "f": 356
+      },
+      {
+       "t": "por",
+       "i": 356,
+       "f": 360
+      },
+      {
+       "t": "la",
+       "i": 360,
+       "f": 363
+      },
+      {
+       "t": "calle",
+       "i": 363,
+       "f": 368
+      },
+      {
+       "t": "con",
+       "i": 368,
+       "f": 373
+      },
+      {
+       "t": "flores",
+       "i": 373,
+       "f": 381
+      },
+      {
+       "t": "y",
+       "i": 381,
+       "f": 385
+      },
+      {
+       "t": "hierbas",
+       "i": 385,
+       "f": 392
+      },
+      {
+       "t": "pegadas",
+       "i": 392,
+       "f": 402
+      },
+      {
+       "t": "a",
+       "i": 402,
+       "f": 405
+      },
+      {
+       "t": "la",
+       "i": 405,
+       "f": 407
+      },
+      {
+       "t": "nariz,",
+       "i": 407,
+       "f": 415
+      },
+      {
+       "t": "para",
+       "i": 415,
+       "f": 421
+      },
+      {
+       "t": "no",
+       "i": 421,
+       "f": 427
+      },
+      {
+       "t": "respirar",
+       "i": 427,
+       "f": 438
+      },
+      {
+       "t": "el",
+       "i": 438,
+       "f": 440
+      },
+      {
+       "t": "aire",
+       "i": 440,
+       "f": 445
+      },
+      {
+       "t": "podrido.",
+       "i": 445,
+       "f": 457
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "planetas",
+   "tipo": "foto",
+   "inicio": 472,
+   "duracion": 109,
+   "lineas": [
+    {
+     "id": "planetas-0",
+     "archivo": "r20-peste/voz/planetas-0.wav",
+     "inicio": 475,
+     "duracion": 103,
+     "texto": "Y los sabios de París anuncian la causa: una mala conjunción de planetas.",
+     "palabras": [
+      {
+       "t": "Y",
+       "i": 475,
+       "f": 478
+      },
+      {
+       "t": "los",
+       "i": 478,
+       "f": 481
+      },
+      {
+       "t": "sabios",
+       "i": 481,
+       "f": 490
+      },
+      {
+       "t": "de",
+       "i": 490,
+       "f": 491
+      },
+      {
+       "t": "París",
+       "i": 491,
+       "f": 500
+      },
+      {
+       "t": "anuncian",
+       "i": 500,
+       "f": 509
+      },
+      {
+       "t": "la",
+       "i": 509,
+       "f": 512
+      },
+      {
+       "t": "causa:",
+       "i": 512,
+       "f": 521
+      },
+      {
+       "t": "una",
+       "i": 528,
+       "f": 532
+      },
+      {
+       "t": "mala",
+       "i": 532,
+       "f": 538
+      },
+      {
+       "t": "conjunción",
+       "i": 538,
+       "f": 552
+      },
+      {
+       "t": "de",
+       "i": 552,
+       "f": 553
+      },
+      {
+       "t": "planetas.",
+       "i": 553,
+       "f": 567
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "flagelantes",
+   "tipo": "foto",
+   "inicio": 581,
+   "duracion": 128,
+   "lineas": [
+    {
+     "id": "flagelantes-0",
+     "archivo": "r20-peste/voz/flagelantes-0.wav",
+     "inicio": 584,
+     "duracion": 122,
+     "texto": "Por los caminos pasan hombres que se azotan la espalda hasta sangrar, para que Dios los perdone.",
+     "palabras": [
+      {
+       "t": "Por",
+       "i": 584,
+       "f": 587
+      },
+      {
+       "t": "los",
+       "i": 587,
+       "f": 591
+      },
+      {
+       "t": "caminos",
+       "i": 591,
+       "f": 600
+      },
+      {
+       "t": "pasan",
+       "i": 600,
+       "f": 610
+      },
+      {
+       "t": "hombres",
+       "i": 610,
+       "f": 615
+      },
+      {
+       "t": "que",
+       "i": 615,
+       "f": 619
+      },
+      {
+       "t": "se",
+       "i": 619,
+       "f": 622
+      },
+      {
+       "t": "azotan",
+       "i": 622,
+       "f": 630
+      },
+      {
+       "t": "la",
+       "i": 630,
+       "f": 633
+      },
+      {
+       "t": "espalda",
+       "i": 633,
+       "f": 642
+      },
+      {
+       "t": "hasta",
+       "i": 642,
+       "f": 646
+      },
+      {
+       "t": "sangrar,",
+       "i": 646,
+       "f": 657
+      },
+      {
+       "t": "para",
+       "i": 657,
+       "f": 670
+      },
+      {
+       "t": "que",
+       "i": 670,
+       "f": 674
+      },
+      {
+       "t": "Dios",
+       "i": 674,
+       "f": 679
+      },
+      {
+       "t": "los",
+       "i": 679,
+       "f": 684
+      },
+      {
+       "t": "perdone.",
+       "i": 684,
+       "f": 696
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fosas",
+   "tipo": "foto",
+   "inicio": 709,
+   "duracion": 171,
+   "lineas": [
+    {
+     "id": "fosas-0",
+     "archivo": "r20-peste/voz/fosas-0.wav",
+     "inicio": 712,
+     "duracion": 165,
+     "texto": "Los muertos ya no caben en los cementerios. Se cavan fosas enormes… y en Aviñón el papa bendice el río para echarlos allí.",
+     "palabras": [
+      {
+       "t": "Los",
+       "i": 712,
+       "f": 716
+      },
+      {
+       "t": "muertos",
+       "i": 716,
+       "f": 725
+      },
+      {
+       "t": "ya",
+       "i": 725,
+       "f": 730
+      },
+      {
+       "t": "no",
+       "i": 730,
+       "f": 733
+      },
+      {
+       "t": "caben",
+       "i": 733,
+       "f": 740
+      },
+      {
+       "t": "en",
+       "i": 740,
+       "f": 742
+      },
+      {
+       "t": "los",
+       "i": 742,
+       "f": 744
+      },
+      {
+       "t": "cementerios.",
+       "i": 744,
+       "f": 759
+      },
+      {
+       "t": "Se",
+       "i": 767,
+       "f": 770
+      },
+      {
+       "t": "cavan",
+       "i": 770,
+       "f": 779
+      },
+      {
+       "t": "fosas",
+       "i": 779,
+       "f": 786
+      },
+      {
+       "t": "enormes…",
+       "i": 786,
+       "f": 800
+      },
+      {
+       "t": "y",
+       "i": 800,
+       "f": 806
+      },
+      {
+       "t": "en",
+       "i": 806,
+       "f": 809
+      },
+      {
+       "t": "Aviñón",
+       "i": 809,
+       "f": 817
+      },
+      {
+       "t": "el",
+       "i": 817,
+       "f": 822
+      },
+      {
+       "t": "papa",
+       "i": 822,
+       "f": 827
+      },
+      {
+       "t": "bendice",
+       "i": 827,
+       "f": 838
+      },
+      {
+       "t": "el",
+       "i": 838,
+       "f": 841
+      },
+      {
+       "t": "río",
+       "i": 841,
+       "f": 847
+      },
+      {
+       "t": "para",
+       "i": 847,
+       "f": 851
+      },
+      {
+       "t": "echarlos",
+       "i": 851,
+       "f": 860
+      },
+      {
+       "t": "allí.",
+       "i": 860,
+       "f": 866
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rey",
+   "tipo": "foto",
+   "inicio": 880,
+   "duracion": 83,
+   "lineas": [
+    {
+     "id": "rey-0",
+     "archivo": "r20-peste/voz/rey-0.wav",
+     "inicio": 883,
+     "duracion": 77,
+     "texto": "Muere hasta la mitad de Europa. Incluso el rey de Castilla.",
+     "palabras": [
+      {
+       "t": "Muere",
+       "i": 883,
+       "f": 890
+      },
+      {
+       "t": "hasta",
+       "i": 890,
+       "f": 893
+      },
+      {
+       "t": "la",
+       "i": 893,
+       "f": 897
+      },
+      {
+       "t": "mitad",
+       "i": 897,
+       "f": 901
+      },
+      {
+       "t": "de",
+       "i": 901,
+       "f": 905
+      },
+      {
+       "t": "Europa.",
+       "i": 905,
+       "f": 913
+      },
+      {
+       "t": "Incluso",
+       "i": 922,
+       "f": 925
+      },
+      {
+       "t": "el",
+       "i": 925,
+       "f": 932
+      },
+      {
+       "t": "rey",
+       "i": 932,
+       "f": 937
+      },
+      {
+       "t": "de",
+       "i": 937,
+       "f": 938
+      },
+      {
+       "t": "Castilla.",
+       "i": 937,
+       "f": 949
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "final",
+   "tipo": "foto",
+   "inicio": 963,
+   "duracion": 44,
+   "lineas": [
+    {
+     "id": "final-0",
+     "archivo": "r20-peste/voz/final-0.wav",
+     "inicio": 966,
+     "duracion": 38,
+     "texto": "Y a la mañana siguiente…",
+     "palabras": [
+      {
+       "t": "Y",
+       "i": 966,
+       "f": 969
+      },
+      {
+       "t": "a",
+       "i": 969,
+       "f": 970
+      },
+      {
+       "t": "la",
+       "i": 970,
+       "f": 972
+      },
+      {
+       "t": "mañana",
+       "i": 972,
+       "f": 978
+      },
+      {
+       "t": "siguiente…",
+       "i": 978,
+       "f": 987
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "total": 1007
+}

@@ -1,0 +1,29 @@
+{
+  "modelo": "Lykon/dreamshaper-xl-v2-turbo, bf16, 768x1344, 6 pasos, cfg 2, DPM++ SDE Karras (herramientas/imagenes_ia.py)",
+  "planos": {
+    "despertar": {
+      "prompt": "POV first person view, waking up in a straw bed in a small dark medieval peasant house in the year 1348, wooden beams, rough stone walls, coarse wool blanket over the legs in the foreground, dim cold morning light through a small wooden shutter, a candle"
+    },
+    "vecino": {
+      "prompt": "a sick medieval peasant man lying on a straw mattress in a dark medieval hut, pale sweaty face, dark blotches on his neck and arms, linen shirt, a worried woman in a headscarf kneeling beside him, candlelight, grim atmosphere, 14th century"
+    },
+    "flores": {
+      "prompt": "POV first person view, narrow muddy medieval street in 1348, medieval townspeople in hoods and wool cloaks walking past holding bunches of flowers and herbs pressed against their noses, timber-framed houses, grey foggy morning"
+    },
+    "planetas": {
+      "prompt": "medieval physicians in long red robes and caps in a candlelit stone hall at night, studying a large brass astrolabe and parchment star charts on a wooden table, three bright planets in the night sky through a gothic window, 14th century Paris"
+    },
+    "flagelantes": {
+      "prompt": "procession of medieval penitents walking barefoot on a dirt road, men with bare backs holding leather whips, red welts on their backs, monks in brown habits carrying a big wooden cross and banners, grey sky, dust, 14th century"
+    },
+    "fosas": {
+      "prompt": "large mass grave outside a medieval city wall in 1348, many bodies wrapped in white linen shrouds lying in rows in a deep earth pit, gravediggers with wooden shovels, medieval church tower in the background, grey sky, black crows"
+    },
+    "rey": {
+      "prompt": "a medieval Spanish king with a golden crown and red royal cloak lying ill in bed inside a large military tent at a siege camp, candles, worried armored knights standing around the bed, 14th century, dark dramatic lighting"
+    },
+    "final": {
+      "prompt": "POV first person view, lying in a straw bed in a dark medieval peasant house at dawn, cold blue morning light through a small wooden shutter, coarse wool blanket over the legs in the foreground, a hooded figure standing silent in the doorway"
+    }
+  }
+}

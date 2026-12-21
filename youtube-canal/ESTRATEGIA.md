@@ -156,6 +156,22 @@ Lo que sí revienta en historia ahora mismo no son dibujos: son **vídeos realis
 
 Fuentes: yahoo.com/lifestyle/tiktok-ai-viral-history-trend-132045856.html · techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet · thepostathens.com/article/2025/03/ai-history-tiktok-pov-videosv · arxiv.org/pdf/2606.23300
 
+**Actualización del 21 de diciembre (10:40, tarea programada; solo los subidos con Upload-Post):**
+
+| Reel | Vistas | Me gusta | Vista media |
+|---|---|---|---|
+| 1 · Sueldo | 50 | 3 | 36 s |
+| 2 · Cerveza | 948 | 28 | 24 s |
+| 3 · Guardia | 1.312 | 44 | 34 s |
+| 4 · Termopolios | 1.355 | 11 | 30 s |
+| 12 · Reclamación | 1.570 | 28 | 18 s |
+| 15 · Dientes con pis (28,8 s) | 1.238 | 15 | 16 s (56 %) |
+| 5 · Séneca | 1.078 | 6 | 18 s |
+| 18 · Jarabes (Datos bestias 3, 29,6 s) | 1.120 | 14 | 18 s (61 %) |
+| 6 y 8 (copias repetidas) | 0 | — | — |
+
+**Conclusión:** todos se paran entre 1.000 y 1.600 vistas y la gente se va a mitad de vídeo (16–18 s de unos 29 s), así que el problema no es el tema sino que el dibujo no retiene hasta el final; se sigue con el POV realista (r19 Pompeya, r20 peste negra), que es el formato que llega a millones, y se compara su vista media con este 56–61 %.
+
 **Cambios desde el reel 4 (formato corto):**
 - **35–45 s y entre 120 y 150 palabras** (el reel 4, con 109 palabras, dura 31 s), no 65–70 s. En Shorts lo que más pesa es cuánta gente elige verlo en vez de deslizar y qué parte del vídeo ve. Un vídeo de 65 s que se ve 20 s queda en un 30 %; uno de 38 s que se ve entero, en más del 100 % si se repite.
 - **5–7 escenas**: solo los datos más fuertes. Fuera las escenas de contexto.
@@ -260,6 +276,13 @@ Son temas candidatos. Antes de escribir cada guion, se verifica con fuentes prim
 20h. Anticonceptivo egipcio con excremento de cocodrilo (papiros médicos)
 20i. El sudor de los gladiadores se vendía como cosmético (ojo: fuente floja; Plinio habla de raspaduras de gimnasios, no de gladiadores)
 20j. Medicinas bestias de hace 100 años: heroína de Bayer para la tos, morfina para bebés («matabebés»), Coca-Cola con cocaína y cigarrillos para el asma · hecho: r18-jarabes (29,6 s), programado con Upload-Post para el vie 18-12 a las 20:00
+
+**POV realistas con IA** (formato de los vídeos de historia con millones de vistas; imágenes hechas con IA y «contenido sintético» marcado en YouTube)
+20k. POV: te despiertas en Pompeya el día de la erupción (Plinio el Joven) · hecho: r19-pompeya (30 s), lo sube el usuario a mano (ficha para el sáb 19-12 a las 20:00)
+20l. POV: te despiertas en 1348 y llega la peste negra (Boccaccio, informe de París, Heyligen) · hecho: r20-peste (33,6 s), ficha para el jue 24-12 a las 20:00 (sin subidas en Upload-Post)
+20m. POV: te despiertas en Roma la noche del gran incendio (64 d. C., Tácito, Anales 15.38–44)
+20n. POV: te despiertas en Lisboa el 1 de noviembre de 1755 (terremoto, maremoto e incendio)
+20o. POV: eres un niño de 8 años en una fábrica de 1833 (informes de la Factory Commission)
 
 **Piratas por dentro**
 21. ¿Cuánto cobraba un pirata? (el reparto del botín)

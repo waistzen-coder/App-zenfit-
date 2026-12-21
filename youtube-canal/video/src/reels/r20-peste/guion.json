@@ -1,0 +1,219 @@
+{
+  "id": "r20-peste",
+  "titulo": "POV: te despiertas en 1348 y llega la peste negra",
+  "serie": "POV · 2",
+  "bucle": true,
+  "voz": {
+    "motor": "chatterbox"
+  },
+  "musica": "musica/tension.wav",
+  "volumenMusica": 1.0,
+  "fuentes": [
+    "Boccaccio, Decamerón, introducción (Florencia, 1348): bultos en ingles y axilas del tamaño de una manzana o un huevo, manchas negras en brazos y muslos, casi todos mueren en tres días; la gente salía con flores, hierbas o especias en la mano y se las acercaba a la nariz.",
+    "Informe de la Facultad de Medicina de París (octubre de 1348, por encargo de Felipe VI): la causa lejana es la conjunción de Saturno, Júpiter y Marte del 20 de marzo de 1345.",
+    "Flagelantes (1348–1349): procesiones de penitentes que se azotaban; Clemente VI las condenó en 1349.",
+    "Carta de Louis Heyligen desde Aviñón (27 de abril de 1348), en R. Horrox, The Black Death (1994): no cabían los muertos en los cementerios y el papa consagró el Ródano para echar allí los cuerpos.",
+    "Alfonso XI de Castilla murió de peste en el cerco de Gibraltar (marzo de 1350). Mortalidad en Europa: entre un tercio y la mitad de la población (Benedictow, 2004, hasta el 60 %).",
+    "La máscara de pájaro del «médico de la peste» es del siglo XVII (1619–1656), unos 300 años después: National Geographic, Live Science."
+  ],
+  "escenas": [
+    {
+      "id": "despertar",
+      "tipo": "foto",
+      "fondo": "noche",
+      "foto": "r20-peste/fotos/despertar.jpg",
+      "movimiento": "alejar",
+      "despertar": true,
+      "temblor": 0.6,
+      "textos": [
+        {
+          "texto": "POV: te despiertas\nen 1348 y llega\nla peste negra",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "pov",
+          "en": 0
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Te despiertas en 1348. Dicen que al puerto han llegado barcos llenos de marineros enfermos.",
+          "voz": "Te despiertas en mil trescientos cuarenta y ocho. Dicen que al puerto han llegado barcos llenos de marineros enfermos."
+        }
+      ],
+      "sonidos": [
+        {
+          "src": "campana",
+          "en": "puerto",
+          "vol": 0.3
+        }
+      ]
+    },
+    {
+      "id": "vecino",
+      "tipo": "foto",
+      "fondo": "noche",
+      "foto": "r20-peste/fotos/vecino.jpg",
+      "movimiento": "acercar",
+      "temblor": 0.8,
+      "textos": [
+        {
+          "texto": "EN 3 DÍAS",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "pov",
+          "en": "días"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "A los pocos días, a tu vecino le salen bultos como huevos en las axilas… y manchas negras por el cuerpo. En tres días, muere."
+        }
+      ],
+      "sonidos": [
+        {
+          "src": "tos",
+          "en": "vecino",
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "id": "flores",
+      "tipo": "foto",
+      "fondo": "noche",
+      "foto": "r20-peste/fotos/flores.jpg",
+      "movimiento": "derecha",
+      "lineas": [
+        {
+          "texto": "La gente va por la calle con flores y hierbas pegadas a la nariz, para no respirar el aire podrido."
+        }
+      ],
+      "sonidos": [
+        {
+          "src": "cuervo",
+          "vol": 0.3
+        }
+      ]
+    },
+    {
+      "id": "planetas",
+      "tipo": "foto",
+      "fondo": "noche",
+      "foto": "r20-peste/fotos/planetas.jpg",
+      "movimiento": "arriba",
+      "textos": [
+        {
+          "texto": "«LA CULPA ES\nDE LOS PLANETAS»",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "pov",
+          "en": "causa"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Y los sabios de París anuncian la causa: una mala conjunción de planetas."
+        }
+      ]
+    },
+    {
+      "id": "flagelantes",
+      "tipo": "foto",
+      "fondo": "noche",
+      "foto": "r20-peste/fotos/flagelantes.jpg",
+      "movimiento": "acercar",
+      "temblor": 1.2,
+      "lineas": [
+        {
+          "texto": "Por los caminos pasan hombres que se azotan la espalda hasta sangrar, para que Dios los perdone."
+        }
+      ],
+      "sonidos": [
+        {
+          "src": "latigo",
+          "en": "azotan",
+          "vol": 0.4
+        }
+      ],
+      "sacudidas": [
+        "azotan"
+      ]
+    },
+    {
+      "id": "fosas",
+      "tipo": "foto",
+      "fondo": "noche",
+      "foto": "r20-peste/fotos/fosas.jpg",
+      "movimiento": "izquierda",
+      "particulas": [
+        "ceniza"
+      ],
+      "lineas": [
+        {
+          "texto": "Los muertos ya no caben en los cementerios. Se cavan fosas enormes… y en Aviñón el papa bendice el río para echarlos allí."
+        }
+      ],
+      "sonidos": [
+        {
+          "src": "campana",
+          "en": "fosas",
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "id": "rey",
+      "tipo": "foto",
+      "fondo": "noche",
+      "foto": "r20-peste/fotos/rey.jpg",
+      "movimiento": "acercar",
+      "temblor": 0.5,
+      "textos": [
+        {
+          "texto": "HASTA LA MITAD\nDE EUROPA",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "pov",
+          "en": "mitad"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Muere hasta la mitad de Europa. Incluso el rey de Castilla."
+        }
+      ],
+      "sonidos": [
+        {
+          "src": "retumbo",
+          "en": "rey",
+          "vol": 0.3
+        }
+      ],
+      "sacudidas": [
+        "rey"
+      ]
+    },
+    {
+      "id": "final",
+      "tipo": "foto",
+      "fondo": "noche",
+      "foto": "r20-peste/fotos/final.jpg",
+      "movimiento": "acercar",
+      "temblor": 0.4,
+      "textos": [
+        {
+          "texto": "¿Y EL MÉDICO\nCON PICO? 👇",
+          "x": 0.5,
+          "y": 0.2,
+          "estilo": "pov",
+          "en": "mañana"
+        }
+      ],
+      "lineas": [
+        {
+          "texto": "Y a la mañana siguiente…"
+        }
+      ]
+    }
+  ]
+}
