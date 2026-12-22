@@ -1,0 +1,560 @@
+[
+ {
+  "text": "Mandas",
+  "start": 0.12,
+  "end": 0.577,
+  "frase": 1
+ },
+ {
+  "text": "a",
+  "start": 0.587,
+  "end": 0.71,
+  "frase": 1
+ },
+ {
+  "text": "tu",
+  "start": 0.72,
+  "end": 0.893,
+  "frase": 1
+ },
+ {
+  "text": "abuela",
+  "start": 0.903,
+  "end": 1.37,
+  "frase": 1
+ },
+ {
+  "text": "a",
+  "start": 1.38,
+  "end": 1.51,
+  "frase": 1
+ },
+ {
+  "text": "por",
+  "start": 1.52,
+  "end": 1.71,
+  "frase": 1
+ },
+ {
+  "text": "tu",
+  "start": 1.72,
+  "end": 1.86,
+  "frase": 1
+ },
+ {
+  "text": "proteína.",
+  "start": 1.87,
+  "end": 2.47,
+  "frase": 1
+ },
+ {
+  "text": "Hijo,",
+  "start": 2.71,
+  "end": 3.07,
+  "frase": 2
+ },
+ {
+  "text": "ponme",
+  "start": 3.08,
+  "end": 3.33,
+  "frase": 2
+ },
+ {
+  "text": "proteína,",
+  "start": 3.34,
+  "end": 3.98,
+  "frase": 2
+ },
+ {
+  "text": "que",
+  "start": 3.99,
+  "end": 4.086,
+  "frase": 2
+ },
+ {
+  "text": "el",
+  "start": 4.096,
+  "end": 4.189,
+  "frase": 2
+ },
+ {
+  "text": "niño",
+  "start": 4.199,
+  "end": 4.458,
+  "frase": 2
+ },
+ {
+  "text": "está",
+  "start": 4.468,
+  "end": 4.6,
+  "frase": 2
+ },
+ {
+  "text": "en",
+  "start": 4.61,
+  "end": 4.743,
+  "frase": 2
+ },
+ {
+  "text": "los",
+  "start": 4.753,
+  "end": 4.94,
+  "frase": 2
+ },
+ {
+  "text": "huesos.",
+  "start": 4.95,
+  "end": 5.4,
+  "frase": 2
+ },
+ {
+  "text": "¿Y",
+  "start": 5.52,
+  "end": 5.61,
+  "frase": 3
+ },
+ {
+  "text": "cuánto",
+  "start": 5.62,
+  "end": 6.07,
+  "frase": 3
+ },
+ {
+  "text": "pesa",
+  "start": 6.08,
+  "end": 6.457,
+  "frase": 3
+ },
+ {
+  "text": "el",
+  "start": 6.467,
+  "end": 6.6,
+  "frase": 3
+ },
+ {
+  "text": "niño?",
+  "start": 6.61,
+  "end": 6.96,
+  "frase": 3
+ },
+ {
+  "text": "¡Cien",
+  "start": 7.08,
+  "end": 7.32,
+  "frase": 4
+ },
+ {
+  "text": "kilos!",
+  "start": 7.33,
+  "end": 7.63,
+  "frase": 4
+ },
+ {
+  "text": "¡Se",
+  "start": 7.64,
+  "end": 7.838,
+  "frase": 4
+ },
+ {
+  "text": "me",
+  "start": 7.848,
+  "end": 8.01,
+  "frase": 4
+ },
+ {
+  "text": "queda",
+  "start": 8.02,
+  "end": 8.302,
+  "frase": 4
+ },
+ {
+  "text": "en",
+  "start": 8.312,
+  "end": 8.431,
+  "frase": 4
+ },
+ {
+  "text": "nada!",
+  "start": 8.441,
+  "end": 8.747,
+  "frase": 4
+ },
+ {
+  "text": "Es",
+  "start": 8.987,
+  "end": 9.062,
+  "frase": 5
+ },
+ {
+  "text": "proteína",
+  "start": 9.072,
+  "end": 9.514,
+  "frase": 5
+ },
+ {
+  "text": "de",
+  "start": 9.524,
+  "end": 9.6,
+  "frase": 5
+ },
+ {
+  "text": "suero,",
+  "start": 9.61,
+  "end": 10.18,
+  "frase": 5
+ },
+ {
+  "text": "señora.",
+  "start": 10.19,
+  "end": 10.56,
+  "frase": 5
+ },
+ {
+  "text": "Sale",
+  "start": 10.57,
+  "end": 10.864,
+  "frase": 5
+ },
+ {
+  "text": "de",
+  "start": 10.874,
+  "end": 10.976,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 10.986,
+  "end": 11.097,
+  "frase": 5
+ },
+ {
+  "text": "leche.",
+  "start": 11.107,
+  "end": 11.487,
+  "frase": 5
+ },
+ {
+  "text": "¡Haber",
+  "start": 11.727,
+  "end": 11.899,
+  "frase": 6
+ },
+ {
+  "text": "empezado",
+  "start": 11.909,
+  "end": 12.44,
+  "frase": 6
+ },
+ {
+  "text": "por",
+  "start": 12.45,
+  "end": 12.617,
+  "frase": 6
+ },
+ {
+  "text": "ahí!",
+  "start": 12.627,
+  "end": 12.87,
+  "frase": 6
+ },
+ {
+  "text": "Ponme",
+  "start": 12.88,
+  "end": 13.194,
+  "frase": 6
+ },
+ {
+  "text": "dos.",
+  "start": 13.204,
+  "end": 13.507,
+  "frase": 6
+ },
+ {
+  "text": "Pero",
+  "start": 13.747,
+  "end": 14.021,
+  "frase": 7
+ },
+ {
+  "text": "antes,",
+  "start": 14.031,
+  "end": 14.48,
+  "frase": 7
+ },
+ {
+  "text": "tres",
+  "start": 14.49,
+  "end": 14.733,
+  "frase": 7
+ },
+ {
+  "text": "preguntas.",
+  "start": 14.743,
+  "end": 15.447,
+  "frase": 7
+ },
+ {
+  "text": "Una:",
+  "start": 15.627,
+  "end": 15.94,
+  "frase": 8
+ },
+ {
+  "text": "¿cuántos",
+  "start": 15.95,
+  "end": 16.287,
+  "frase": 8
+ },
+ {
+  "text": "gramos",
+  "start": 16.297,
+  "end": 16.669,
+  "frase": 8
+ },
+ {
+  "text": "lleva",
+  "start": 16.679,
+  "end": 16.925,
+  "frase": 8
+ },
+ {
+  "text": "el",
+  "start": 16.935,
+  "end": 17.03,
+  "frase": 8
+ },
+ {
+  "text": "cacito?",
+  "start": 17.04,
+  "end": 17.597,
+  "frase": 8
+ },
+ {
+  "text": "Dos:",
+  "start": 17.837,
+  "end": 18.12,
+  "frase": 9
+ },
+ {
+  "text": "¿cuánta",
+  "start": 18.13,
+  "end": 18.43,
+  "frase": 9
+ },
+ {
+  "text": "come",
+  "start": 18.44,
+  "end": 18.687,
+  "frase": 9
+ },
+ {
+  "text": "ya",
+  "start": 18.697,
+  "end": 18.87,
+  "frase": 9
+ },
+ {
+  "text": "con",
+  "start": 18.88,
+  "end": 18.996,
+  "frase": 9
+ },
+ {
+  "text": "mis",
+  "start": 19.006,
+  "end": 19.167,
+  "frase": 9
+ },
+ {
+  "text": "lentejas?",
+  "start": 19.177,
+  "end": 19.822,
+  "frase": 9
+ },
+ {
+  "text": "Y",
+  "start": 20.062,
+  "end": 20.18,
+  "frase": 10
+ },
+ {
+  "text": "tres:",
+  "start": 20.19,
+  "end": 20.559,
+  "frase": 10
+ },
+ {
+  "text": "¿esto",
+  "start": 20.569,
+  "end": 20.8,
+  "frase": 10
+ },
+ {
+  "text": "sustituye",
+  "start": 20.81,
+  "end": 21.373,
+  "frase": 10
+ },
+ {
+  "text": "a",
+  "start": 21.383,
+  "end": 21.443,
+  "frase": 10
+ },
+ {
+  "text": "mi",
+  "start": 21.453,
+  "end": 21.53,
+  "frase": 10
+ },
+ {
+  "text": "cocido?",
+  "start": 21.54,
+  "end": 22.1,
+  "frase": 10
+ },
+ {
+  "text": "Jamás,",
+  "start": 22.34,
+  "end": 22.879,
+  "frase": 11
+ },
+ {
+  "text": "señora.",
+  "start": 22.889,
+  "end": 23.16,
+  "frase": 11
+ },
+ {
+  "text": "Solo",
+  "start": 23.17,
+  "end": 23.499,
+  "frase": 11
+ },
+ {
+  "text": "lo",
+  "start": 23.509,
+  "end": 23.66,
+  "frase": 11
+ },
+ {
+  "text": "completa.",
+  "start": 23.67,
+  "end": 24.28,
+  "frase": 11
+ },
+ {
+  "text": "Pediste",
+  "start": 24.83,
+  "end": 25.344,
+  "frase": 12
+ },
+ {
+  "text": "un",
+  "start": 25.354,
+  "end": 25.476,
+  "frase": 12
+ },
+ {
+  "text": "bote.",
+  "start": 25.486,
+  "end": 25.79,
+  "frase": 12
+ },
+ {
+  "text": "Te",
+  "start": 25.8,
+  "end": 25.94,
+  "frase": 12
+ },
+ {
+  "text": "trae",
+  "start": 25.95,
+  "end": 26.163,
+  "frase": 12
+ },
+ {
+  "text": "dos,",
+  "start": 26.173,
+  "end": 26.625,
+  "frase": 12
+ },
+ {
+  "text": "y",
+  "start": 26.635,
+  "end": 26.705,
+  "frase": 12
+ },
+ {
+  "text": "doce",
+  "start": 26.715,
+  "end": 27.04,
+  "frase": 12
+ },
+ {
+  "text": "táperes.",
+  "start": 27.05,
+  "end": 27.583,
+  "frase": 12
+ },
+ {
+  "text": "Etiqueta",
+  "start": 28.483,
+  "end": 28.986,
+  "frase": 13
+ },
+ {
+  "text": "al",
+  "start": 28.996,
+  "end": 29.097,
+  "frase": 13
+ },
+ {
+  "text": "nieto",
+  "start": 29.107,
+  "end": 29.44,
+  "frase": 13
+ },
+ {
+  "text": "que",
+  "start": 29.45,
+  "end": 29.539,
+  "frase": 13
+ },
+ {
+  "text": "manda",
+  "start": 29.549,
+  "end": 29.882,
+  "frase": 13
+ },
+ {
+  "text": "a",
+  "start": 29.892,
+  "end": 29.952,
+  "frase": 13
+ },
+ {
+  "text": "su",
+  "start": 29.962,
+  "end": 30.162,
+  "frase": 13
+ },
+ {
+  "text": "abuela.",
+  "start": 30.172,
+  "end": 30.59,
+  "frase": 13
+ },
+ {
+  "text": "Y",
+  "start": 30.6,
+  "end": 30.67,
+  "frase": 13
+ },
+ {
+  "text": "síguenos.",
+  "start": 30.68,
+  "end": 31.323,
+  "frase": 13
+ }
+]

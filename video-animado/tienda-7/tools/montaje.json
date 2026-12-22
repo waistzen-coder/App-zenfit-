@@ -1,0 +1,71 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Te tomas el pre-entreno, y el gimnasio está cerrado por Navidad.",
+   "inicio": 0.12,
+   "fin": 3.67
+  },
+  {
+   "n": 2,
+   "texto": "Llevas la cafeína dentro, y ni una sola pesa.",
+   "inicio": 3.91,
+   "fin": 6.55
+  },
+  {
+   "n": 3,
+   "texto": "Así que haces press con tu cuñado.",
+   "inicio": 6.79,
+   "fin": 8.86
+  },
+  {
+   "n": 4,
+   "texto": "Sentadillas, con dos jamones.",
+   "inicio": 9.1,
+   "fin": 10.86
+  },
+  {
+   "n": 5,
+   "texto": "Y a las cuatro de la mañana, corres la San Silvestre tú solo.",
+   "inicio": 11.1,
+   "fin": 14.42
+  },
+  {
+   "n": 6,
+   "texto": "Antes del cacito, mira tres cosas.",
+   "inicio": 14.66,
+   "fin": 16.78
+  },
+  {
+   "n": 7,
+   "texto": "Una: el horario del gimnasio.",
+   "inicio": 17.02,
+   "fin": 18.643
+  },
+  {
+   "n": 8,
+   "texto": "Dos: la cafeína. Un adulto, máximo cuatrocientos miligramos al día, contando el café.",
+   "inicio": 18.883,
+   "fin": 23.733
+  },
+  {
+   "n": 9,
+   "texto": "Y tres: la hora. Por la noche, ni tocarlo.",
+   "inicio": 23.973,
+   "fin": 26.203
+  },
+  {
+   "n": 10,
+   "texto": "¿Y tu cuñado? Sigue ahí arriba.",
+   "inicio": 26.703,
+   "fin": 28.533
+  },
+  {
+   "n": 11,
+   "texto": "Etiqueta a tu cuñado. Y síguenos.",
+   "inicio": 29.533,
+   "fin": 31.571
+  }
+ ],
+ "duracion": 32.121
+}

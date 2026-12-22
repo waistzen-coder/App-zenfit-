@@ -1,0 +1,83 @@
+{
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Mandas a tu abuela a por tu proteína.",
+   "inicio": 0.12,
+   "fin": 2.47
+  },
+  {
+   "n": 2,
+   "texto": "Hijo, ponme proteína, que el niño está en los huesos.",
+   "inicio": 2.71,
+   "fin": 5.4
+  },
+  {
+   "n": 3,
+   "texto": "¿Y cuánto pesa el niño?",
+   "inicio": 5.52,
+   "fin": 6.96
+  },
+  {
+   "n": 4,
+   "texto": "¡Cien kilos! ¡Se me queda en nada!",
+   "inicio": 7.08,
+   "fin": 8.747
+  },
+  {
+   "n": 5,
+   "texto": "Es proteína de suero, señora. Sale de la leche.",
+   "inicio": 8.987,
+   "fin": 11.487
+  },
+  {
+   "n": 6,
+   "texto": "¡Haber empezado por ahí! Ponme dos.",
+   "inicio": 11.727,
+   "fin": 13.507
+  },
+  {
+   "n": 7,
+   "texto": "Pero antes, tres preguntas.",
+   "inicio": 13.747,
+   "fin": 15.447
+  },
+  {
+   "n": 8,
+   "texto": "Una: ¿cuántos gramos lleva el cacito?",
+   "inicio": 15.627,
+   "fin": 17.597
+  },
+  {
+   "n": 9,
+   "texto": "Dos: ¿cuánta come ya con mis lentejas?",
+   "inicio": 17.837,
+   "fin": 19.822
+  },
+  {
+   "n": 10,
+   "texto": "Y tres: ¿esto sustituye a mi cocido?",
+   "inicio": 20.062,
+   "fin": 22.1
+  },
+  {
+   "n": 11,
+   "texto": "Jamás, señora. Solo lo completa.",
+   "inicio": 22.34,
+   "fin": 24.28
+  },
+  {
+   "n": 12,
+   "texto": "Pediste un bote. Te trae dos, y doce táperes.",
+   "inicio": 24.83,
+   "fin": 27.583
+  },
+  {
+   "n": 13,
+   "texto": "Etiqueta al nieto que manda a su abuela. Y síguenos.",
+   "inicio": 28.483,
+   "fin": 31.323
+  }
+ ],
+ "duracion": 31.873
+}

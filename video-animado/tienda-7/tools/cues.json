@@ -1,0 +1,249 @@
+{
+  "duracion": 32.13333333333333,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.05,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -15,
+      "que": "el batido",
+      "dur": null
+    },
+    {
+      "t": 2.73,
+      "archivo": "assets/sfx/portazo.mp3",
+      "db": -7,
+      "que": "la persiana",
+      "dur": null
+    },
+    {
+      "t": 2.77,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -12,
+      "que": "la persiana",
+      "dur": null
+    },
+    {
+      "t": 3.244,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -11,
+      "que": "el cartel",
+      "dur": null
+    },
+    {
+      "t": 3.86,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -16,
+      "que": "primer plano",
+      "dur": null
+    },
+    {
+      "t": 4.35,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "CAFEÍNA: DENTRO",
+      "dur": null
+    },
+    {
+      "t": 6.15,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -13,
+      "que": "PESAS: CERO",
+      "dur": null
+    },
+    {
+      "t": 6.73,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -13,
+      "que": "al salón",
+      "dur": null
+    },
+    {
+      "t": 7.582,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -13,
+      "que": "arriba el cuñado",
+      "dur": null
+    },
+    {
+      "t": 8.3,
+      "archivo": "assets/sfx/punch.mp3",
+      "db": -12,
+      "que": "80 KG DE CUÑADO",
+      "dur": null
+    },
+    {
+      "t": 9.15,
+      "archivo": "assets/sfx/disco-metal.mp3",
+      "db": -14,
+      "que": "la barra",
+      "dur": null
+    },
+    {
+      "t": 10.294,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -12,
+      "que": "¡el jamón!",
+      "dur": null
+    },
+    {
+      "t": 11.11,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -14,
+      "que": "a la calle",
+      "dur": null
+    },
+    {
+      "t": 11.41,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -13,
+      "que": "04:00 H",
+      "dur": null
+    },
+    {
+      "t": 13.98,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -11,
+      "que": "la meta",
+      "dur": null
+    },
+    {
+      "t": 15.1,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -12,
+      "que": "el bote en el mostrador",
+      "dur": null
+    },
+    {
+      "t": 16.28,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "la tarjeta",
+      "dur": null
+    },
+    {
+      "t": 17.552,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila horario",
+      "dur": null
+    },
+    {
+      "t": 18.066,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -13,
+      "que": "corte al cartel",
+      "dur": null
+    },
+    {
+      "t": 20.87,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "fila 400 mg",
+      "dur": null
+    },
+    {
+      "t": 23.99,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -15,
+      "que": "corte a la carrera",
+      "dur": null
+    },
+    {
+      "t": 25.216,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila de noche",
+      "dur": null
+    },
+    {
+      "t": 26.7,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -15,
+      "que": "otra vez en el gimnasio",
+      "dur": null
+    },
+    {
+      "t": 27.533,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -12,
+      "que": "la cámara sube",
+      "dur": null
+    },
+    {
+      "t": 28.176,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -11,
+      "que": "el cuñado, arriba",
+      "dur": null
+    },
+    {
+      "t": 29.483,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -12,
+      "que": "la llamada",
+      "dur": null
+    },
+    {
+      "t": 31.047,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 31.197,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "SEGUIR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "pre": 0.72,
+    "gimnasio1": 1.72,
+    "cerrado": 2.57,
+    "navidad": 3.194,
+    "llevas": 3.91,
+    "cafeina1": 4.35,
+    "ni": 5.47,
+    "pesa": 6.15,
+    "asi": 6.79,
+    "haces": 7.304,
+    "press": 7.582,
+    "cunado1": 8.3,
+    "sent": 9.1,
+    "dosj": 10.088,
+    "jamones": 10.294,
+    "cuatro": 11.41,
+    "corres": 12.6,
+    "san": 12.98,
+    "solo": 13.98,
+    "antes": 14.66,
+    "cacito": 15.1,
+    "cosas": 16.28,
+    "horario": 17.552,
+    "gim2": 18.066,
+    "dosc": 18.883,
+    "tresc": 24.07,
+    "por2": 24.98,
+    "cafeina2": 19.254,
+    "cuatroc": 20.87,
+    "cafe": 23.39,
+    "hora": 24.769,
+    "noche": 25.216,
+    "tocarlo": 25.8,
+    "ytu": 26.82,
+    "cunado2": 26.96,
+    "sigue": 27.383,
+    "arriba": 28.076,
+    "eti": 29.533,
+    "siguenos": 30.947,
+    "fin": 31.571
+  }
+}

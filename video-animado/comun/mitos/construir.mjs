@@ -6,6 +6,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
+import { piezasViral } from "./piezas-viral.mjs";
 import { pathToFileURL } from "node:url";
 
 export async function construir(RAIZ, EP) {
@@ -171,7 +172,7 @@ export async function construir(RAIZ, EP) {
     <rect x="${-w / 2}" y="${-h}" width="${w}" height="${h}" rx="18" fill="${cuerpo}"/>
     <rect x="${-w / 2 - 6}" y="${-h - 22}" width="${w + 12}" height="38" rx="10" fill="${tapa}"/>
     <rect x="${-w / 2}" y="${y0}" width="${w}" height="${h * 0.5}" fill="${etiqueta}"/>
-    ${txt(0, y0 + 32, "IRON FUEL", 22, etiqueta === "#111317" || etiqueta === "#0E1013" ? C.azulClaro : C.azulTxt, 900, "middle", 'letter-spacing="2" data-layout-ignore')}
+    ${txt(0, y0 + 32, "IRON FUEL", 22, etiqueta === C.azul ? "#DCE8FF" : etiqueta === "#111317" || etiqueta === "#0E1013" ? C.azulClaro : C.azulTxt, 900, "middle", 'letter-spacing="2" data-layout-ignore')}
     ${txt(0, y0 + (texto2 ? 66 : 72), texto, texto2 ? 32 : 30, colorTexto, 900)}
     ${texto2 ? txt(0, y0 + 92, texto2, 20, colorTexto, 900, "middle", 'letter-spacing="1" data-layout-ignore') : ""}
     <rect id="${sub}" x="${-w / 2 + 16}" y="${y0 + (texto2 ? 100 : 84)}" width="${w - 32}" height="8" rx="4" fill="${C.azul}" transform="scale(0 1)"/>
@@ -241,7 +242,7 @@ export async function construir(RAIZ, EP) {
     s += `<rect x="2760" y="580" width="1780" height="250" rx="18" fill="#0C0E11"/>`;
     s += `<g id="neon-gym-off">${icono("barbell", 3010, 705, 160, "#2E3A33")}${txt(3330, 775, "GYM", 200, "#2E3A33", 900, "middle", 'letter-spacing="12" data-layout-ignore')}</g>`;
     s += `<g id="neon-gym" opacity="0" filter="url(#neon)">${icono("barbell", 3010, 705, 160, "#3CFF8F")}${txt(3330, 775, "GYM", 200, "#3CFF8F", 900, "middle", 'letter-spacing="12"')}</g>`;
-    s += txt(4050, 752, "ABIERTO 24 H", 70, "#C9D4DE", 900, "middle", 'letter-spacing="4"');
+    s += txt(4050, 752, EP.rotuloGym ?? "ABIERTO 24 H", 70, "#C9D4DE", 900, "middle", 'letter-spacing="4"');
     return s;
   }
 
@@ -256,6 +257,8 @@ export async function construir(RAIZ, EP) {
     marta: { piel: "#8D5A3B", ropa: "#1FA39A", pantalon: "#1F2430", tibia: "pantalon", zapato: "#EEE", raya: "#1FA39A", pelo: "#1C1412", m0: 0.1, seed: 5.9, genero: "f", coleta: true, peinado: "coleta" },
     comp: { piel: "#E8B98F", ropa: "#3D7BD9", pantalon: "#C9B79C", tibia: "pantalon", zapato: "#333", pelo: "#4A3020", m0: 0.25, seed: 4.1, mangaLarga: true, peinado: "gafas" },
     vec: { piel: "#8D5A3B", ropa: "#8E5BD9", pantalon: "#8E5BD9", tibia: "pantalon", zapato: "#EEE", pelo: "#1C1412", m0: 0.15, seed: 5.9, mangaLarga: true, genero: "f", coleta: true, peinado: "coleta" },
+    // la abuela (episodios virales): rebeca malva, falda, collar de perlas, gafas y moño
+    abuela: { piel: "#F0CBB0", ropa: "#A85FB0", pantalon: "#6A5563", tibia: "pantalon", zapato: "#3A2A20", pelo: "#E4E4EA", m0: 0.2, seed: 6.1, genero: "f", mangaLarga: true, peinado: "abuela", falda: "#3F3561", iris: "#3E7CA8" },
     gym: { piel: "#D9A27A", ropa: "#8C939C", pantalon: "#202327", tibia: "piel", zapato: "#E74C3C", pelo: "#2B1E16", m0: 0.5, seed: 8.8, sinMangas: true, peinado: "cinta", cinta: "#34C759" },
   };
   for (const [id, r] of Object.entries(EP.ropa || {})) PJS[id] = { ...PJS[id], ...r };
@@ -282,6 +285,11 @@ export async function construir(RAIZ, EP) {
     } else if (p.peinado === "abuelo") {
       delante += `<path d="M-62 -10 Q-66 -40 -40 -52 M62 -10 Q66 -40 40 -52" stroke="${p.pelo}" stroke-width="16" stroke-linecap="round" fill="none"/><ellipse cx="0" cy="-58" rx="74" ry="26" fill="#2B2B33"/><circle cx="0" cy="-84" r="9" fill="#2B2B33"/>`;
       delante += `<path d="M${fx * 0.7 - 34} 22 Q${fx * 0.7} 6 ${fx * 0.7 + 34} 22 Q${fx * 0.7} 32 ${fx * 0.7 - 34} 22 Z" fill="${p.pelo}"/>`;
+    } else if (p.peinado === "abuela") {
+      atras += `<circle cx="-16" cy="-96" r="34" fill="${oscurece(p.pelo, 0.9)}"/>`;
+      delante += `<path d="M-68 6 Q-80 -84 2 -86 Q80 -84 68 2 Q62 -26 40 -44 Q18 -54 -4 -46 Q-34 -50 -52 -28 Q-60 -12 -68 6 Z" fill="${p.pelo}"/><path d="M-40 -92 Q-16 -132 10 -92 Q-14 -78 -40 -92 Z" fill="${p.pelo}"/><path d="M-38 -66 Q-6 -84 34 -66" stroke="${oscurece(p.pelo, 0.86)}" stroke-width="5" fill="none" stroke-linecap="round"/>`;
+      delante += `<circle cx="${fx - 23}" cy="-7" r="24" fill="#fff" fill-opacity="0.1" stroke="#C99A2E" stroke-width="5"/><circle cx="${fx + 23}" cy="-7" r="24" fill="#fff" fill-opacity="0.1" stroke="#C99A2E" stroke-width="5"/>`;
+      delante += [-36, -24, -11, 3, 17, 29, 39].map((x, k) => `<circle cx="${x}" cy="${[68, 76, 81, 83, 81, 76, 68][k]}" r="7.5" fill="#FBF7EF"/>`).join("") + `<circle cx="-54" cy="24" r="7" fill="#FBF7EF"/>`;
     } else if (p.peinado === "corto") {
       delante += `<path d="M-64 -16 Q-62 -80 2 -82 Q66 -80 64 -18 Q34 -50 -2 -52 Q-36 -50 -64 -16 Z" fill="${p.pelo}"/>`;
     } else if (p.peinado === "cinta") {
@@ -296,6 +304,10 @@ export async function construir(RAIZ, EP) {
     }
     // cascos (EP.ropa: { quien: { cascos: "#color" } }): diadema y dos orejeras
     if (p.cascos) delante += `<path d="M-68 0 Q-74 -104 0 -106 Q74 -104 68 0" stroke="${p.cascos}" stroke-width="13" fill="none" stroke-linecap="round"/><rect x="-90" y="-26" width="34" height="60" rx="14" fill="#111317"/><rect x="56" y="-26" width="34" height="60" rx="14" fill="#111317"/><rect x="-84" y="-14" width="8" height="36" rx="4" fill="${p.cascos}"/><rect x="76" y="-14" width="8" height="36" rx="4" fill="${p.cascos}"/>`;
+    // gorro de Navidad (EP.ropa: { quien: { gorroNavidad: true } })
+    if (p.gorroNavidad) delante += `<path d="M-62 -46 Q-40 -150 40 -142 Q104 -134 100 -66 Q84 -98 62 -92 Q66 -66 62 -44 Z" fill="#D3262E"/><path d="M44 -122 Q74 -112 62 -92" stroke="#A81B22" stroke-width="7" fill="none" stroke-linecap="round"/><rect x="-74" y="-66" width="146" height="36" rx="18" fill="#fff"/><circle cx="100" cy="-58" r="20" fill="#fff"/>`;
+    // babero (EP.ropa: { quien: { babero: true } }), atado bajo la barbilla
+    if (p.babero) atras += `<path d="M-46 56 H46 Q70 150 0 158 Q-70 150 -46 56 Z" fill="#fff" stroke="#EF4444" stroke-width="7"/><path d="M0 132 q-30 -20 -22 -38 q12 -14 22 4 q10 -18 22 -4 q8 18 -22 38 Z" fill="#EF4444"/>`;
     // gafas de sol (EP.ropa: { quien: { gafasSol: true } }); el actor se las quita en los tramos «sinGafas»
     if (p.gafasSol) delante += `<g id="${id}-gsol"><path d="M-64 -14 L${fx - 50} -14 M${fx + 50} -14 L64 -14" stroke="#111317" stroke-width="5"/><rect x="${fx - 52}" y="-32" width="48" height="38" rx="13" fill="#111317"/><rect x="${fx + 4}" y="-32" width="48" height="38" rx="13" fill="#111317"/><path d="M${fx - 6} -20 h12" stroke="#111317" stroke-width="6"/><path d="M${fx - 42} -22 h16 M${fx + 14} -22 h16" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity="0.45"/></g>`;
     return { atras, delante };
@@ -327,8 +339,8 @@ export async function construir(RAIZ, EP) {
     // cinturón de pesas (EP.ropa: { quien: { cinturon: "#color" } }); el actor se lo quita en los tramos «sinCinturon»
     const cintu = p.cinturon ? `<g id="${id}-cintu"><path id="${id}-cintuB" fill="${p.cinturon}" stroke="${oscurece(p.cinturon, 0.7)}" stroke-width="4"/><path id="${id}-hebilla" fill="none" stroke="#D9DDE3" stroke-width="7" stroke-linejoin="round"/></g>` : "";
     const detalle = id === "flaco" ? `<path id="flaco-detalle" fill="none" stroke="${oscurece(p.ropa, 0.75)}" stroke-width="6" stroke-linecap="round"/>` : "";
-    return `<g id="${id}-root">${E3D ? `<ellipse id="${id}-suelo" cx="10" cy="6" rx="${Math.round(100 + 40 * (p.m0 || 0))}" ry="20" fill="#000" opacity="0.4" filter="url(#difu)"/>` : ""}<g id="${id}-cuerpo">${pierna("L")}${pierna("R")}<path id="${id}-pelvis" fill="${p.pantalon}"${VOL}/>
-    <g id="${id}-superior">${brazo("L")}<path id="${id}-cuello" fill="${p.piel}"/><path id="${id}-tronco" fill="${p.ropa}"${VOL}/>${detalle}${logo}${cintu}
+    return `<g id="${id}-root">${E3D ? `<ellipse id="${id}-suelo" cx="10" cy="6" rx="${Math.round(100 + 40 * (p.m0 || 0))}" ry="20" fill="#000" opacity="0.4" filter="url(#difu)"/>` : ""}<g id="${id}-cuerpo">${pierna("L")}${pierna("R")}<path id="${id}-pelvis" fill="${p.pantalon}"${VOL}/>${p.falda ? `<path d="M-68 -276 H68 Q84 -190 98 -92 Q0 -70 -98 -92 Q-84 -190 -68 -276 Z" fill="${p.falda}"${VOL}/>` : ""}
+    <g id="${id}-superior">${brazo("L")}<path id="${id}-cuello" fill="${p.piel}"/><path id="${id}-tronco" fill="${p.ropa}"${VOL}/>${detalle}${logo}${cintu}${p.dorsal ? `<g transform="translate(6 ${-252 - (198 + 30 * (EP.actores[id]?.m ?? p.m0)) * 0.48})"><rect x="-62" y="-46" width="124" height="96" rx="10" fill="#fff"/><rect x="-62" y="-46" width="124" height="24" rx="10" fill="${C.azul}"/>${txt(0, 40, p.dorsal, 72, C.tinta, 900, "middle", "data-layout-ignore")}</g>` : ""}
     <g id="${id}-cabeza">${E3D ? `<g transform="translate(0 -13) scale(1.2)">` : ""}${atras}<circle r="66" fill="${p.piel}"${VOL}/><circle cx="-52" cy="6" r="14" fill="${oscurece(p.piel, 0.9)}"/><ellipse cx="32" cy="10" rx="10" ry="12" fill="${oscurece(p.piel, 0.88)}"/>
     ${E3D ? `<ellipse cx="-28" cy="22" rx="13" ry="8" fill="#FF6F7D" opacity="0.38"/><ellipse cx="52" cy="22" rx="11" ry="8" fill="#FF6F7D" opacity="0.38"/>` : ""}${ojo("L")}${ojo("R")}${ceja("L")}${ceja("R")}<path id="${id}-boca" fill="#4A1E1E" stroke="#4A1E1E" stroke-width="3" stroke-linejoin="round"/>${E3D ? `<g filter="url(#vol3dS)">${delante}</g></g>` : delante}</g>
     ${brazo("R")}</g></g></g>`;
@@ -519,7 +531,7 @@ export async function construir(RAIZ, EP) {
         for (let y = 1188; y < 1500; y += 52) for (let x = x0 + 80; x < x0 + 1380; x += 52) azulejos += `<rect x="${x + 2}" y="${y + 2}" width="48" height="48" rx="4" fill="#3E4A5C"/>`;
         let tablas = "";
         for (let x = x0; x < x0 + 1800; x += 150) tablas += `<rect x="${x}" y="1804" width="4" height="900" fill="#4E3828"/>`;
-        return `<g id="o${o.i}">
+        const cocina = `<g id="o${o.i}">
           <rect x="${x0}" y="-900" width="1800" height="2700" fill="#2B3442"/>
           <rect x="${x0 + 80}" y="1188" width="1300" height="312" fill="#364253"/>${azulejos}
           <g><rect x="${x0 + 760}" y="560" width="560" height="300" rx="10" fill="#3B4556"/><rect x="${x0 + 772}" y="572" width="262" height="276" rx="6" fill="#444F62"/><rect x="${x0 + 1046}" y="572" width="262" height="276" rx="6" fill="#444F62"/><rect x="${x0 + 1010}" y="810" width="10" height="30" rx="5" fill="#C9CED6"/><rect x="${x0 + 1060}" y="810" width="10" height="30" rx="5" fill="#C9CED6"/></g>
@@ -529,6 +541,10 @@ export async function construir(RAIZ, EP) {
           <g><rect x="${x0 + 1440}" y="1000" width="330" height="804" rx="24" fill="#DDE2E8"/><rect x="${x0 + 1440}" y="1290" width="330" height="8" fill="#B9C0C8"/><rect x="${x0 + 1470}" y="1060" width="16" height="170" rx="8" fill="#9AA2AD"/><rect x="${x0 + 1470}" y="1340" width="16" height="220" rx="8" fill="#9AA2AD"/></g>
           <rect x="${x0}" y="1764" width="1800" height="940" fill="#5E4532"/><rect x="${x0}" y="1764" width="1800" height="40" fill="#7A5A3E"/>${tablas}
         </g>`;
+        // con «claro: true», la cocina de la abuela: pared crema, azulejo blanco y muebles verdes
+        if (!o.claro) return cocina;
+        const CL = { "#2B3442": "#F1D8B4", "#364253": "#D9B98C", "#3E4A5C": "#FFF6E6", "#3B4556": "#3C8C7C", "#444F62": "#4DA392", "#262C36": "#2F7265", "#2F3744": "#4DA392", "#5E4532": "#B98A5C", "#7A5A3E": "#D3A677", "#4E3828": "#A87848" };
+        return cocina.replace(/#[0-9A-F]{6}/g, (h) => CL[h] || h);
       }
       case "calendario":
         return `<g id="o${o.i}"><g transform="translate(${o.x} ${o.y})"><rect x="-115" y="-140" width="230" height="290" rx="16" fill="#F4F6F8" filter="url(#sombra)"/><rect x="-115" y="-140" width="230" height="78" rx="16" fill="${C.rojo}"/><rect x="-115" y="-90" width="230" height="28" fill="${C.rojo}"/>${txt(0, -84, "DÍA", 50, "#fff", 900)}<circle cx="-60" cy="-140" r="10" fill="#555"/><circle cx="60" cy="-140" r="10" fill="#555"/><g id="o${o.i}-hoja"><text id="o${o.i}-num" x="0" y="100" text-anchor="middle" font-family="Inter" font-weight="900" font-size="130" fill="${C.tinta}">1</text></g></g></g>`;
@@ -1147,24 +1163,29 @@ export async function construir(RAIZ, EP) {
         for (const q of [0.35, 0.6, 0.85]) { d += `M${(r * q).toFixed(0)} 0 `; for (let k = 1; k <= 4; k++) { const a = (k / 4) * (Math.PI / 2); d += `Q${(Math.cos(a - 0.2) * r * q * 0.8).toFixed(0)} ${(Math.sin(a - 0.2) * r * q * 0.8).toFixed(0)} ${(Math.cos(a) * r * q).toFixed(0)} ${(Math.sin(a) * r * q).toFixed(0)} `; } }
         return `<g id="o${o.i}" opacity="0"><g transform="translate(${o.x} ${o.y}) scale(${o.sx || 1} 1)"><path d="${d}" fill="none" stroke="#E5E7EB" stroke-width="4" opacity="0.8"/></g></g>`;
       }
-      default:
+      default: {
+        // las piezas de los episodios virales (piezas-viral.mjs y _viral.js)
+        const V2 = piezasViral({ C, icono, txt, logo, productoDe });
+        if (V2[o.tipo]) return V2[o.tipo](o);
         throw new Error("objeto desconocido: " + o.tipo);
+      }
     }
   }
   // el producto: bote genérico de la tienda
   function productoSVG() {
-    const pr = EP.producto;
-    if (!pr) return "";
+    return EP.producto ? productoDe(EP.producto.tipo, "producto") : "";
+  }
+  function productoDe(tipo, id) {
     const tipos = {
-      creatina: () => bote("producto", 160, 210, "#F4F5F7", C.azul, "#111317", "CREATINA", "#FFFFFF", "sub-prod", "", "MONOHIDRATO"),
-      proteina: () => bote("producto", 180, 240, "#111317", C.azul, C.azul, "PROTEÍNA", "#FFFFFF", "sub-prod", "", "DE SUERO"),
-      preentreno: () => bote("producto", 190, 210, "#B3261E", "#111317", "#111317", "PRE-WORK", "#FFFFFF", "sub-prod", "", "CON CAFEÍNA"),
-      magnesio: () => bote("producto", 190, 200, "#F4F5F7", "#7C3AED", "#111317", "MAGNESIO", "#FFFFFF", "sub-prod", "", "COMPRIMIDOS"),
-      vitaminaD: () => bote("producto", 214, 190, "#FFF7E0", "#F59E0B", "#111317", "VITAMINA D", "#FFFFFF", "sub-prod", "", "D3 · CÁPSULAS"),
-      omega3: () => bote("producto", 180, 200, "#F4F5F7", "#0EA5E9", "#111317", "OMEGA 3", "#FFFFFF", "sub-prod", "", "EPA + DHA"),
-      isotonica: () => bote("producto", 206, 240, "#F4F5F7", "#22C55E", "#111317", "ISOTÓNICA", "#FFFFFF", "sub-prod", "", "ELECTROLITOS"),
+      creatina: () => bote(id, 160, 210, "#F4F5F7", C.azul, "#111317", "CREATINA", "#FFFFFF", id === "producto" ? "sub-prod" : id + "-sub", "", "MONOHIDRATO"),
+      proteina: () => bote(id, 180, 240, "#111317", C.azul, C.azul, "PROTEÍNA", "#FFFFFF", id === "producto" ? "sub-prod" : id + "-sub", "", "DE SUERO"),
+      preentreno: () => bote(id, 190, 210, "#B3261E", "#111317", "#111317", "PRE-WORK", "#FFFFFF", id === "producto" ? "sub-prod" : id + "-sub", "", "CON CAFEÍNA"),
+      magnesio: () => bote(id, 190, 200, "#F4F5F7", "#7C3AED", "#111317", "MAGNESIO", "#FFFFFF", id === "producto" ? "sub-prod" : id + "-sub", "", "COMPRIMIDOS"),
+      vitaminaD: () => bote(id, 214, 190, "#FFF7E0", "#F59E0B", "#111317", "VITAMINA D", "#FFFFFF", id === "producto" ? "sub-prod" : id + "-sub", "", "D3 · CÁPSULAS"),
+      omega3: () => bote(id, 180, 200, "#F4F5F7", "#0EA5E9", "#111317", "OMEGA 3", "#FFFFFF", id === "producto" ? "sub-prod" : id + "-sub", "", "EPA + DHA"),
+      isotonica: () => bote(id, 206, 240, "#F4F5F7", "#22C55E", "#111317", "ISOTÓNICA", "#FFFFFF", id === "producto" ? "sub-prod" : id + "-sub", "", "ELECTROLITOS"),
     };
-    return tipos[pr.tipo]();
+    return tipos[tipo]();
   }
   // la tarjeta REALIDAD, por datos: crece fila a fila, cada fila en su palabra
   function tarjetaReal() {
@@ -1216,7 +1237,7 @@ export async function construir(RAIZ, EP) {
 
   const defs = `<defs>
   <linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05070B"/><stop offset="0.6" stop-color="#0F1522"/><stop offset="1" stop-color="#1B1626"/></linearGradient>
-  <linearGradient id="pared-tienda" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#30343B"/><stop offset="1" stop-color="#1F2228"/></linearGradient>
+  <linearGradient id="pared-tienda" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${EP.claro ? "#8FA3BF" : "#30343B"}"/><stop offset="1" stop-color="${EP.claro ? "#5D6E88" : "#1F2228"}"/></linearGradient>
   <linearGradient id="acero" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4F6F8"/><stop offset="0.45" stop-color="#9AA2AD"/><stop offset="0.55" stop-color="#E3E7EC"/><stop offset="1" stop-color="#6E7681"/></linearGradient>
   <linearGradient id="acero-claro" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.6" stop-color="#E4E8EE"/><stop offset="1" stop-color="#AEB5BF"/></linearGradient>
   <linearGradient id="pared-gym" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2E3A46"/><stop offset="1" stop-color="#1D242C"/></linearGradient>
@@ -1262,7 +1283,7 @@ export async function construir(RAIZ, EP) {
   const VER = EP.veredicto ? { x: 1350, y: -850, ...EP.veredicto } : null;
   const CTAd = { x: 1350, y: 450, ejemplo: "tu mito aquí…", ...EP.cta };
   const IF = { T, D, PJ, F: V.fraseIni.map((a, k) => [+a.toFixed(3), +V.fraseFin[k].toFixed(3)]), CARDS: CARDS.map(sinSVG), EP: { ...EP, veredicto: VER, cta: CTAd }, W: V.palabras.filter((w) => Number.isFinite(w.start)).map((w) => [+w.start.toFixed(3), +w.end.toFixed(3)]) };
-  const motor = ["_util.js", "_rig.js", "_obj.js", "serie.js"].map(rdC).join("\n");
+  const motor = ["_util.js", "_rig.js", "_obj.js", "_viral.js", "serie.js"].map(rdC).join("\n");
   const mundoHtml = `<template>
 <style>
   #root { position: absolute; inset: 0; background: #07090D; overflow: hidden; }
@@ -1352,8 +1373,11 @@ ${motor}
       })
       .join(" ");
     const chars = g.reduce((a, w) => a + w.text.length + 1, 0);
-    const fs_ = Math.max(58, Math.min(84, Math.floor(940 / (chars * 0.66))));
-    subs += `<div id="s${gi}" class="grupo clip" data-start="${ini.toFixed(3)}" data-duration="${(fin - ini).toFixed(3)}" data-track-index="0" style="font-size:${fs_}px"><div id="s${gi}i" class="caja">${palabras}</div></div>\n`;
+    const fs_ = EP.subs === "trazo" ? Math.max(76, Math.min(104, Math.floor(1500 / (chars * 0.66)))) : Math.max(58, Math.min(84, Math.floor(940 / (chars * 0.66))));
+    // EP.voces: { frase: "#color" } pinta cada voz de un color (para seguir el diálogo sin sonido)
+    const nf = V.fraseIni.reduce((r, a, k) => (g[0].start >= a - 0.06 ? k + 1 : r), 1);
+    const col = (EP.voces || {})[nf];
+    subs += `<div id="s${gi}" class="grupo${col ? " voz" + nf : ""} clip" data-start="${ini.toFixed(3)}" data-duration="${(fin - ini).toFixed(3)}" data-track-index="0" style="font-size:${fs_}px"><div id="s${gi}i" class="caja">${palabras}</div></div>\n`;
     g.forEach((w, wi) => {
       const t = Math.max(ini, w.start) - ini; // tiempos locales del grupo… pero la línea de tiempo es de la composición
       void t;
@@ -1370,8 +1394,11 @@ ${motor}
       font-family: Inter; font-weight: 900; line-height: 1.18; color: #fff; overflow: visible;
       text-shadow: 0 4px 0 rgba(0,0,0,0.55), 0 0 18px rgba(0,0,0,0.65); letter-spacing: 0.5px; }
     #root .caja { display: inline-block; max-width: 960px; background: rgba(10,11,15,0.92); border-radius: 30px; padding: 12px 20px 16px; }
-    #root .pal { display: inline-block; padding: 2px 6px; }
-    #root .clave { background: ${C.azul}; color: #fff; border-radius: 16px; padding: 2px 18px; text-shadow: none; box-shadow: 0 6px 0 rgba(0,0,0,0.35); }
+    #root .pal { display: inline-block; padding: 2px 6px; }${EP.subs === "trazo" ? `
+    #root .grupo { top: 232px; line-height: 1.14; text-shadow: 0 8px 0 rgba(0,0,0,0.45); -webkit-text-stroke: 16px #0B0C10; paint-order: stroke fill; }
+    #root .caja { background: none; padding: 0; }${Object.entries(EP.voces || {}).map(([n, c]) => `
+    #root .voz${n} { color: ${c}; }`).join("")}` : ""}
+    #root .clave { background: ${C.azul}; color: #fff; border-radius: 16px; padding: 2px 18px; text-shadow: none; box-shadow: 0 6px 0 rgba(0,0,0,0.35);${EP.subs === "trazo" ? " -webkit-text-stroke: 0; margin: 0 8px;" : ""} }
   </style>
   <div id="root" data-composition-id="subtitulos" data-width="1080" data-height="1920">
   ${subs}</div>

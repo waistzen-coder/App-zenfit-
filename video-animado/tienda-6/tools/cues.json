@@ -1,0 +1,231 @@
+{
+  "duracion": 31.866666666666667,
+  "voz": "assets/audio/voz.wav",
+  "musica": {
+    "archivo": "assets/music/basketball-training.mp3",
+    "desde": 60,
+    "db": -27
+  },
+  "efectos": [
+    {
+      "t": 0.05,
+      "archivo": "assets/sfx/whoosh-2.mp3",
+      "db": -13,
+      "que": "la abuela entra a paso de estrella",
+      "dur": null
+    },
+    {
+      "t": 1.05,
+      "archivo": "assets/sfx/portazo.mp3",
+      "db": -13,
+      "que": "abre la puerta",
+      "dur": null
+    },
+    {
+      "t": 1.87,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -12,
+      "que": "MISIÓN: PROTEÍNA",
+      "dur": null
+    },
+    {
+      "t": 5,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -16,
+      "que": "en los huesos",
+      "dur": null
+    },
+    {
+      "t": 5.52,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -17,
+      "que": "primer plano del dependiente",
+      "dur": null
+    },
+    {
+      "t": 7.06,
+      "archivo": "assets/sfx/golpe-climax.mp3",
+      "db": -11,
+      "que": "el «niño» de cien kilos",
+      "dur": null
+    },
+    {
+      "t": 8.12,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -14,
+      "que": "saca músculo",
+      "dur": null
+    },
+    {
+      "t": 9.072,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -12,
+      "que": "el bote en el mostrador",
+      "dur": null
+    },
+    {
+      "t": 11.107,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -13,
+      "que": "DE LA LECHE",
+      "dur": null
+    },
+    {
+      "t": 11.707,
+      "archivo": "assets/sfx/whoosh-3.mp3",
+      "db": -15,
+      "que": "primer plano de la abuela",
+      "dur": null
+    },
+    {
+      "t": 13.204,
+      "archivo": "assets/sfx/golpe-madera.mp3",
+      "db": -10,
+      "que": "el segundo bote",
+      "dur": null
+    },
+    {
+      "t": 14.743,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -11,
+      "que": "la tarjeta",
+      "dur": null
+    },
+    {
+      "t": 16.297,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila gramos",
+      "dur": null
+    },
+    {
+      "t": 18.13,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -14,
+      "que": "fila cuánta comes",
+      "dur": null
+    },
+    {
+      "t": 19.177,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -16,
+      "que": "corte al «niño»",
+      "dur": null
+    },
+    {
+      "t": 20.81,
+      "archivo": "assets/sfx/pop-2.mp3",
+      "db": -14,
+      "que": "fila sustituye",
+      "dur": null
+    },
+    {
+      "t": 21.54,
+      "archivo": "assets/sfx/boing.mp3",
+      "db": -13,
+      "que": "el «niño» se asusta",
+      "dur": null
+    },
+    {
+      "t": 22.39,
+      "archivo": "assets/sfx/punch.mp3",
+      "db": -13,
+      "que": "¡jamás!",
+      "dur": null
+    },
+    {
+      "t": 23.67,
+      "archivo": "assets/sfx/campanilla.mp3",
+      "db": -14,
+      "que": "la completa",
+      "dur": null
+    },
+    {
+      "t": 24.78,
+      "archivo": "assets/sfx/whoosh-1.mp3",
+      "db": -14,
+      "que": "a la calle",
+      "dur": null
+    },
+    {
+      "t": 26.173,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "2 BOTES",
+      "dur": null
+    },
+    {
+      "t": 26.715,
+      "archivo": "assets/sfx/teclado-2.mp3",
+      "db": -9,
+      "que": "caen los táperes",
+      "dur": 0.9
+    },
+    {
+      "t": 27.3,
+      "archivo": "assets/sfx/crujido.mp3",
+      "db": -13,
+      "que": "la torre se tambalea",
+      "dur": null
+    },
+    {
+      "t": 28.433,
+      "archivo": "assets/sfx/pop-3.mp3",
+      "db": -12,
+      "que": "la llamada",
+      "dur": null
+    },
+    {
+      "t": 30.78,
+      "archivo": "assets/sfx/pop-1.mp3",
+      "db": -13,
+      "que": "la mano",
+      "dur": null
+    },
+    {
+      "t": 30.93,
+      "archivo": "assets/sfx/click-1.mp3",
+      "db": -8,
+      "que": "SEGUIR",
+      "dur": null
+    }
+  ],
+  "apariciones": {
+    "abuela1": 0.903,
+    "prote1": 1.87,
+    "hijo": 2.71,
+    "prote2": 3.34,
+    "nino1": 4.199,
+    "huesos": 4.95,
+    "cuanto": 5.62,
+    "pesa": 6.08,
+    "cien": 7.08,
+    "queda": 8.02,
+    "es": 8.987,
+    "prote3": 9.072,
+    "leche": 11.107,
+    "haber": 11.727,
+    "ahi": 12.627,
+    "dos1": 13.204,
+    "pero": 13.747,
+    "preguntas": 14.743,
+    "una": 15.627,
+    "gramos": 16.297,
+    "dosb": 17.837,
+    "cuanta": 18.13,
+    "lentejas": 19.177,
+    "tres2": 20.19,
+    "sustituye": 20.81,
+    "cocido": 21.54,
+    "jamas": 22.34,
+    "completa": 23.67,
+    "pediste": 24.83,
+    "bote": 25.486,
+    "dos3": 26.173,
+    "doce": 26.715,
+    "taperes": 27.05,
+    "eti": 28.483,
+    "siguenos": 30.68,
+    "fin": 31.323
+  }
+}

@@ -1,0 +1,536 @@
+[
+ {
+  "text": "Te",
+  "start": 0.12,
+  "end": 0.25,
+  "frase": 1
+ },
+ {
+  "text": "tomas",
+  "start": 0.26,
+  "end": 0.555,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 0.565,
+  "end": 0.71,
+  "frase": 1
+ },
+ {
+  "text": "pre-entreno,",
+  "start": 0.72,
+  "end": 1.57,
+  "frase": 1
+ },
+ {
+  "text": "y",
+  "start": 1.58,
+  "end": 1.64,
+  "frase": 1
+ },
+ {
+  "text": "el",
+  "start": 1.65,
+  "end": 1.71,
+  "frase": 1
+ },
+ {
+  "text": "gimnasio",
+  "start": 1.72,
+  "end": 2.264,
+  "frase": 1
+ },
+ {
+  "text": "está",
+  "start": 2.274,
+  "end": 2.56,
+  "frase": 1
+ },
+ {
+  "text": "cerrado",
+  "start": 2.57,
+  "end": 3.05,
+  "frase": 1
+ },
+ {
+  "text": "por",
+  "start": 3.06,
+  "end": 3.184,
+  "frase": 1
+ },
+ {
+  "text": "Navidad.",
+  "start": 3.194,
+  "end": 3.67,
+  "frase": 1
+ },
+ {
+  "text": "Llevas",
+  "start": 3.91,
+  "end": 4.227,
+  "frase": 2
+ },
+ {
+  "text": "la",
+  "start": 4.237,
+  "end": 4.34,
+  "frase": 2
+ },
+ {
+  "text": "cafeína",
+  "start": 4.35,
+  "end": 4.796,
+  "frase": 2
+ },
+ {
+  "text": "dentro,",
+  "start": 4.806,
+  "end": 5.39,
+  "frase": 2
+ },
+ {
+  "text": "y",
+  "start": 5.4,
+  "end": 5.46,
+  "frase": 2
+ },
+ {
+  "text": "ni",
+  "start": 5.47,
+  "end": 5.598,
+  "frase": 2
+ },
+ {
+  "text": "una",
+  "start": 5.608,
+  "end": 5.77,
+  "frase": 2
+ },
+ {
+  "text": "sola",
+  "start": 5.78,
+  "end": 6.14,
+  "frase": 2
+ },
+ {
+  "text": "pesa.",
+  "start": 6.15,
+  "end": 6.55,
+  "frase": 2
+ },
+ {
+  "text": "Así",
+  "start": 6.79,
+  "end": 7.12,
+  "frase": 3
+ },
+ {
+  "text": "que",
+  "start": 7.13,
+  "end": 7.294,
+  "frase": 3
+ },
+ {
+  "text": "haces",
+  "start": 7.304,
+  "end": 7.572,
+  "frase": 3
+ },
+ {
+  "text": "press",
+  "start": 7.582,
+  "end": 7.908,
+  "frase": 3
+ },
+ {
+  "text": "con",
+  "start": 7.918,
+  "end": 8.15,
+  "frase": 3
+ },
+ {
+  "text": "tu",
+  "start": 8.16,
+  "end": 8.29,
+  "frase": 3
+ },
+ {
+  "text": "cuñado.",
+  "start": 8.3,
+  "end": 8.86,
+  "frase": 3
+ },
+ {
+  "text": "Sentadillas,",
+  "start": 9.1,
+  "end": 9.92,
+  "frase": 4
+ },
+ {
+  "text": "con",
+  "start": 9.93,
+  "end": 10.078,
+  "frase": 4
+ },
+ {
+  "text": "dos",
+  "start": 10.088,
+  "end": 10.284,
+  "frase": 4
+ },
+ {
+  "text": "jamones.",
+  "start": 10.294,
+  "end": 10.86,
+  "frase": 4
+ },
+ {
+  "text": "Y",
+  "start": 11.1,
+  "end": 11.192,
+  "frase": 5
+ },
+ {
+  "text": "a",
+  "start": 11.202,
+  "end": 11.262,
+  "frase": 5
+ },
+ {
+  "text": "las",
+  "start": 11.272,
+  "end": 11.4,
+  "frase": 5
+ },
+ {
+  "text": "cuatro",
+  "start": 11.41,
+  "end": 11.734,
+  "frase": 5
+ },
+ {
+  "text": "de",
+  "start": 11.744,
+  "end": 11.841,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 11.851,
+  "end": 11.956,
+  "frase": 5
+ },
+ {
+  "text": "mañana,",
+  "start": 11.966,
+  "end": 12.59,
+  "frase": 5
+ },
+ {
+  "text": "corres",
+  "start": 12.6,
+  "end": 12.85,
+  "frase": 5
+ },
+ {
+  "text": "la",
+  "start": 12.86,
+  "end": 12.97,
+  "frase": 5
+ },
+ {
+  "text": "San",
+  "start": 12.98,
+  "end": 13.23,
+  "frase": 5
+ },
+ {
+  "text": "Silvestre",
+  "start": 13.24,
+  "end": 13.86,
+  "frase": 5
+ },
+ {
+  "text": "tú",
+  "start": 13.87,
+  "end": 13.97,
+  "frase": 5
+ },
+ {
+  "text": "solo.",
+  "start": 13.98,
+  "end": 14.42,
+  "frase": 5
+ },
+ {
+  "text": "Antes",
+  "start": 14.66,
+  "end": 14.93,
+  "frase": 6
+ },
+ {
+  "text": "del",
+  "start": 14.94,
+  "end": 15.09,
+  "frase": 6
+ },
+ {
+  "text": "cacito,",
+  "start": 15.1,
+  "end": 15.726,
+  "frase": 6
+ },
+ {
+  "text": "mira",
+  "start": 15.736,
+  "end": 15.98,
+  "frase": 6
+ },
+ {
+  "text": "tres",
+  "start": 15.99,
+  "end": 16.27,
+  "frase": 6
+ },
+ {
+  "text": "cosas.",
+  "start": 16.28,
+  "end": 16.78,
+  "frase": 6
+ },
+ {
+  "text": "Una:",
+  "start": 17.02,
+  "end": 17.415,
+  "frase": 7
+ },
+ {
+  "text": "el",
+  "start": 17.425,
+  "end": 17.542,
+  "frase": 7
+ },
+ {
+  "text": "horario",
+  "start": 17.552,
+  "end": 17.882,
+  "frase": 7
+ },
+ {
+  "text": "del",
+  "start": 17.892,
+  "end": 18.056,
+  "frase": 7
+ },
+ {
+  "text": "gimnasio.",
+  "start": 18.066,
+  "end": 18.643,
+  "frase": 7
+ },
+ {
+  "text": "Dos:",
+  "start": 18.883,
+  "end": 19.174,
+  "frase": 8
+ },
+ {
+  "text": "la",
+  "start": 19.184,
+  "end": 19.244,
+  "frase": 8
+ },
+ {
+  "text": "cafeína.",
+  "start": 19.254,
+  "end": 19.751,
+  "frase": 8
+ },
+ {
+  "text": "Un",
+  "start": 19.761,
+  "end": 19.869,
+  "frase": 8
+ },
+ {
+  "text": "adulto,",
+  "start": 19.879,
+  "end": 20.415,
+  "frase": 8
+ },
+ {
+  "text": "máximo",
+  "start": 20.425,
+  "end": 20.86,
+  "frase": 8
+ },
+ {
+  "text": "cuatrocientos",
+  "start": 20.87,
+  "end": 21.764,
+  "frase": 8
+ },
+ {
+  "text": "miligramos",
+  "start": 21.774,
+  "end": 22.324,
+  "frase": 8
+ },
+ {
+  "text": "al",
+  "start": 22.334,
+  "end": 22.441,
+  "frase": 8
+ },
+ {
+  "text": "día,",
+  "start": 22.451,
+  "end": 22.84,
+  "frase": 8
+ },
+ {
+  "text": "contando",
+  "start": 22.85,
+  "end": 23.281,
+  "frase": 8
+ },
+ {
+  "text": "el",
+  "start": 23.291,
+  "end": 23.38,
+  "frase": 8
+ },
+ {
+  "text": "café.",
+  "start": 23.39,
+  "end": 23.733,
+  "frase": 8
+ },
+ {
+  "text": "Y",
+  "start": 23.973,
+  "end": 24.06,
+  "frase": 9
+ },
+ {
+  "text": "tres:",
+  "start": 24.07,
+  "end": 24.574,
+  "frase": 9
+ },
+ {
+  "text": "la",
+  "start": 24.584,
+  "end": 24.759,
+  "frase": 9
+ },
+ {
+  "text": "hora.",
+  "start": 24.769,
+  "end": 24.97,
+  "frase": 9
+ },
+ {
+  "text": "Por",
+  "start": 24.98,
+  "end": 25.075,
+  "frase": 9
+ },
+ {
+  "text": "la",
+  "start": 25.085,
+  "end": 25.206,
+  "frase": 9
+ },
+ {
+  "text": "noche,",
+  "start": 25.216,
+  "end": 25.648,
+  "frase": 9
+ },
+ {
+  "text": "ni",
+  "start": 25.658,
+  "end": 25.79,
+  "frase": 9
+ },
+ {
+  "text": "tocarlo.",
+  "start": 25.8,
+  "end": 26.203,
+  "frase": 9
+ },
+ {
+  "text": "¿Y",
+  "start": 26.703,
+  "end": 26.81,
+  "frase": 10
+ },
+ {
+  "text": "tu",
+  "start": 26.82,
+  "end": 26.95,
+  "frase": 10
+ },
+ {
+  "text": "cuñado?",
+  "start": 26.96,
+  "end": 27.373,
+  "frase": 10
+ },
+ {
+  "text": "Sigue",
+  "start": 27.383,
+  "end": 27.8,
+  "frase": 10
+ },
+ {
+  "text": "ahí",
+  "start": 27.81,
+  "end": 28.066,
+  "frase": 10
+ },
+ {
+  "text": "arriba.",
+  "start": 28.076,
+  "end": 28.533,
+  "frase": 10
+ },
+ {
+  "text": "Etiqueta",
+  "start": 29.533,
+  "end": 30.13,
+  "frase": 11
+ },
+ {
+  "text": "a",
+  "start": 30.14,
+  "end": 30.26,
+  "frase": 11
+ },
+ {
+  "text": "tu",
+  "start": 30.27,
+  "end": 30.373,
+  "frase": 11
+ },
+ {
+  "text": "cuñado.",
+  "start": 30.383,
+  "end": 30.867,
+  "frase": 11
+ },
+ {
+  "text": "Y",
+  "start": 30.877,
+  "end": 30.937,
+  "frase": 11
+ },
+ {
+  "text": "síguenos.",
+  "start": 30.947,
+  "end": 31.571,
+  "frase": 11
+ }
+]

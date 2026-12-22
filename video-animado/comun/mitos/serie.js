@@ -67,6 +67,7 @@
       cadencia: resolver(a.cadencia),
       agacha: resolver(a.agacha),
       barraFija: a.barraFija ?? null,
+      encima: (a.encima || []).map(([d, h, q, dx, alto]) => [tkx(d), h == null ? 1e9 : tkx(h), q, dx ?? 0, alto ?? 72]), // tumbado sobre las manos de otro (que va antes en «actores»)
       colgado: rangos(a.colgado),
       descalzoL: rangos(a.descalzoL), // sin la chancla de ese pie (con «chanclas» en la ropa)
       descalzoR: rangos(a.descalzoR),
@@ -239,6 +240,12 @@
     for (const id of Object.keys(ACT)) {
       const st = actor(id, t);
       H[id] = dibujarPJ(id, st, t);
+      for (const [d, h, q, dx, alto] of ACT[id].encima)
+        if (t >= d && t < h) {
+          st.x = (H[q].manoL.x + H[q].manoR.x) / 2 + dx;
+          st.y = (H[q].manoL.y + H[q].manoR.y) / 2 - alto;
+          H[id] = dibujarPJ(id, st, t);
+        }
       // colgado de la barra de dominadas: sube o baja todo el cuerpo hasta que las manos quedan en la barra
       if (ACT[id].barraFija != null && dentro(ACT[id].colgado, t)) {
         st.y += ACT[id].barraFija - (H[id].manoL.y + H[id].manoR.y) / 2;
@@ -263,7 +270,8 @@
     for (const o of OBJ) {
       const g = R.o[o.i];
       const vis = visible(o, t);
-      if (o.tipo === "bocadillo") {
+      if (VIRAL[o.tipo]) VIRAL[o.tipo]({ o, g, t, H, c, vis });
+      else if (o.tipo === "bocadillo") {
         const h = cabeza(o.quien);
         const p = pop(t, o.t0, 0.32);
         setOp(g.root, p.o * popOut(t, o.t1, 0.2));

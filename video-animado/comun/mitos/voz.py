@@ -33,6 +33,7 @@ def leer(nombre):
     f = os.path.join(RAIZ, "tools", nombre)
     return json.load(open(f)) if os.path.exists(f) else {}
 VOCES, PRONUNCIA = leer("voces.json"), leer("pronuncia.json")
+PAUSAS = leer("pausas.json")  # opcional: {"13": 0.9} segundos de silencio antes de esa línea
 os.makedirs(os.path.join(RAIZ, "tools/frases"), exist_ok=True)
 kokoro = None
 clips = []
@@ -59,7 +60,7 @@ for n, texto in enumerate(lineas, 1):
 t, frases = INICIO, []
 for n, (texto, x) in enumerate(zip(lineas, clips), 1):
     if n > 1:
-        t += 1.1 if texto.startswith("¿Qué producto") else HUECO_LARGO if texto.startswith(("Veredicto", "¿Qué mito")) else HUECO
+        t += PAUSAS[str(n)] if str(n) in PAUSAS else 1.1 if texto.startswith("¿Qué producto") else HUECO_LARGO if texto.startswith(("Veredicto", "¿Qué mito")) else HUECO
     frases.append({"n": n, "texto": texto, "inicio": round(t, 3), "fin": round(t + len(x) / SR, 3)})
     t += len(x) / SR
 total = t + COLA
