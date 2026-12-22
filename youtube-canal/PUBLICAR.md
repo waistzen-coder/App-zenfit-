@@ -827,9 +827,24 @@ Archivo: `video/out/r20-peste.mp4` · segundo POV realista · se sube a mano (no
 
 ---
 
+## Reel 21 · Elige un muñequito: ¿llega vivo a viejo? (formato juego, con muñequitos)
+
+Archivo: `video/out/r21-elige.mp4` · **formato nuevo «elige uno»**: cien muñequitos numerados, el espectador escoge el suyo y tiene que quedarse hasta el final para saber si sobrevive · se sube a mano: ficha en `video/out/r21-elige-subir.txt`.
+
+- Título: `Elige un muñequito: ¿llega vivo a viejo? (Londres, 1662) #shorts`
+- En «Contenido alterado o sintético» marca **No** (son dibujos).
+- Portada: en el móvil, elige el primer segundo (los cien muñequitos con el título «ELIGE UN MUÑEQUITO»).
+- El vídeo enlaza en bucle: el final «Pues…» sigue con «Elige un muñequito». No le recortes nada.
+- Fuentes: John Graunt, *Natural and Political Observations Made upon the Bills of Mortality* (1662); lista de causas de muerte de Londres de 1632, reproducida en ese libro.
+- Honestidad: parte de la tabla de Graunt es una estimación suya, y qué número muere en cada momento lo decidimos nosotros (está dicho en la descripción).
+
+**Comentario fijado:** `¿Qué número elegiste y a qué edad murió? 👇` · Contesta a cada uno con lo que le pasó a su número: da para muchas respuestas.
+
+---
+
 ## Antes de pulsar "Publicar"
 
-- [ ] YouTube: "No, no es contenido creado para niños". En "Contenido alterado o sintético", **No** en los reels de dibujos (la voz no imita a ninguna persona real) y **Sí** en los POV realistas con IA (reel 19 en adelante).
+- [ ] YouTube: "No, no es contenido creado para niños". En "Contenido alterado o sintético", **No** en los reels de dibujos (la voz no imita a ninguna persona real) y **Sí** en los POV realistas con IA (reels 19 y 20).
 - [ ] TikTok: activar la etiqueta "Contenido generado por IA". TikTok la pide para audio realista hecho con IA, y la voz es sintética: mejor ir sobre seguro.
 - [ ] Instagram: activar "Compartir también en Facebook" solo si no lo subes aparte (no lo publiques dos veces).
 - [ ] Responder a los primeros comentarios en la primera hora.

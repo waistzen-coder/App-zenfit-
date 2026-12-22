@@ -1,3 +1,4 @@
+import { Cien } from "./Cien";
 import { Foto } from "./Foto";
 import React from "react";
 import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
@@ -535,5 +536,5 @@ export const Cta: React.FC = () => {
 };
 
 export const ESCENAS: Record<string, React.FC> = {
-  foto: Foto, gancho: Gancho, escena: Escena, cifra: Cifra, lista: Lista, monedas: Monedas, barras: Barras, cita: Cita, cta: Cta,
+  cien: Cien, foto: Foto, gancho: Gancho, escena: Escena, cifra: Cifra, lista: Lista, monedas: Monedas, barras: Barras, cita: Cita, cta: Cta,
 };

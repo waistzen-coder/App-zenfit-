@@ -393,7 +393,8 @@ def procesar(reel, voz_cache, whisper):
                     for t, a, b in palabras
                 ],
             })
-            cursor += frames + ritmo["entre_frases"]
+            # "pausa" (segundos) deja aire después de una frase, para que la animación respire.
+            cursor += frames + ritmo["entre_frases"] + round(lin.get("pausa", 0) * FPS)
         cursor += -ritmo["entre_frases"] + ritmo["salida"] + round(esc.get("pausa_final", 0) * FPS)
         timeline["escenas"].append({
             "id": esc["id"], "tipo": esc["tipo"], "inicio": inicio_esc,

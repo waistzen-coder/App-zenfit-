@@ -39,7 +39,9 @@ export interface EscenaDef {
   [k: string]: any;
 }
 /** bucle: el final enlaza con el principio (la música no se apaga al acabar). */
-export interface Guion { id: string; titulo: string; serie?: string; bucle?: boolean; musica?: string; volumenMusica?: number; escenas: EscenaDef[] }
+export interface Guion { id: string; titulo: string; serie?: string; bucle?: boolean; musica?: string; volumenMusica?: number;
+  /** Altura de los subtítulos (px) si la escena necesita dejar libre el centro. */ ySubtitulos?: number;
+  /** Sin barra de progreso ni etiqueta de serie (plano secuencia en bucle). */ sinMarca?: boolean; escenas: EscenaDef[] }
 
 // ---- Contexto de la escena que se está dibujando ----
 export interface Ctx { def: EscenaDef; t: EscenaT; oscuro: boolean; indice: number }

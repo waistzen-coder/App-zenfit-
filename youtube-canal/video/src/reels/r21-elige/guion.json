@@ -1,0 +1,187 @@
+{
+  "id": "r21-elige",
+  "titulo": "Elige un muñequito: ¿llega a viejo?",
+  "bucle": true,
+  "voz": {
+    "motor": "chatterbox"
+  },
+  "escenas": [
+    {
+      "id": "cien",
+      "tipo": "cien",
+      "fondo": "noche",
+      "lineas": [
+        {
+          "texto": "Elige un muñequito. Rápido. Tres, dos, uno…",
+          "pausa": 0.1,
+          "expresividad": 0.8
+        },
+        {
+          "texto": "Acabas de nacer en el Londres de 1662. No lo pierdas de vista.",
+          "voz": "Acabas de nacer en el Londres de mil seiscientos sesenta y dos. No lo pierdas de vista.",
+          "pausa": 0.15,
+          "expresividad": 0.7
+        },
+        {
+          "texto": "Con 6 años, ya solo quedan 64.",
+          "voz": "Con seis años, ya solo quedan sesenta y cuatro.",
+          "pausa": 0.5,
+          "expresividad": 0.6
+        },
+        {
+          "texto": "¿Y de qué morían? Londres lo apuntaba todo.",
+          "pausa": 0.05,
+          "expresividad": 0.6
+        },
+        {
+          "texto": "Este, de los dientes.",
+          "pausa": 0.35,
+          "expresividad": 0.6
+        },
+        {
+          "texto": "Este, de pena.",
+          "pausa": 0.35,
+          "expresividad": 0.6
+        },
+        {
+          "texto": "Y este… por culpa de un planeta.",
+          "pausa": 0.6,
+          "expresividad": 0.7
+        },
+        {
+          "texto": "Con 16, quedan 40.",
+          "voz": "Con dieciséis, quedan cuarenta.",
+          "pausa": 0.3,
+          "expresividad": 0.6
+        },
+        {
+          "texto": "A este lo mató un susto.",
+          "pausa": 0.7,
+          "expresividad": 0.7
+        },
+        {
+          "texto": "Con 26, quedan 25. ¿Sigue vivo el tuyo?",
+          "voz": "Con veintiséis, quedan veinticinco. ¿Sigue vivo el tuyo?",
+          "pausa": 0.2,
+          "expresividad": 0.7
+        },
+        {
+          "texto": "Con 36, quedan 16. Con 46, quedan 10.",
+          "voz": "Con treinta y seis, quedan dieciséis. Con cuarenta y seis, quedan diez.",
+          "pausa": 0.2,
+          "expresividad": 0.6
+        },
+        {
+          "texto": "Con 56, seis. Con 66, tres.",
+          "voz": "Con cincuenta y seis, seis. Con sesenta y seis, tres.",
+          "pausa": 0.4,
+          "expresividad": 0.6
+        },
+        {
+          "texto": "Y con 76 años… solo queda uno. El 47.",
+          "voz": "Y con setenta y seis años, solo queda uno. El cuarenta y siete.",
+          "pausa": 0.4,
+          "expresividad": 0.7
+        },
+        {
+          "texto": "¿No era el tuyo? Pues…",
+          "voz": "¿No era el tuyo? Pues",
+          "pausa": 0.1,
+          "expresividad": 0.7
+        }
+      ],
+      "momentos": {
+        "tres": {
+          "linea": 0,
+          "palabra": "Tres"
+        },
+        "dos": {
+          "linea": 0,
+          "palabra": "dos"
+        },
+        "uno": {
+          "linea": 0,
+          "palabra": "uno"
+        },
+        "nacer": {
+          "linea": 1,
+          "retraso": -2
+        },
+        "parca": {
+          "linea": 1,
+          "palabra": "pierdas"
+        },
+        "e6": {
+          "linea": 2,
+          "palabra": "solo",
+          "retraso": -14
+        },
+        "dientes": {
+          "linea": 4
+        },
+        "pena": {
+          "linea": 5
+        },
+        "planeta": {
+          "linea": 6
+        },
+        "planeta_golpe": {
+          "linea": 6,
+          "palabra": "planeta",
+          "retraso": 10
+        },
+        "e16": {
+          "linea": 7,
+          "palabra": "quedan",
+          "retraso": -14
+        },
+        "susto": {
+          "linea": 8
+        },
+        "susto_bu": {
+          "linea": 8,
+          "palabra": "susto"
+        },
+        "e26": {
+          "linea": 9,
+          "palabra": "quedan",
+          "retraso": -4
+        },
+        "e36": {
+          "linea": 10,
+          "palabra": "quedan",
+          "retraso": -18
+        },
+        "e46": {
+          "linea": 10,
+          "retraso": 53
+        },
+        "e56": {
+          "linea": 11,
+          "retraso": 2
+        },
+        "e66": {
+          "linea": 11,
+          "retraso": 42
+        },
+        "e76": {
+          "linea": 12,
+          "palabra": "solo",
+          "retraso": -16
+        },
+        "ganador": {
+          "linea": 12,
+          "palabra": "El"
+        },
+        "vuelta": {
+          "linea": 13,
+          "retraso": 10
+        }
+      }
+    }
+  ],
+  "musica": "musica/cien.wav",
+  "volumenMusica": 1.6,
+  "ySubtitulos": 1512,
+  "sinMarca": true
+}

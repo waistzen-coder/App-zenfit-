@@ -48,6 +48,8 @@ const Plano: React.FC<{ children: React.ReactNode; duracion: number; indice: num
   const s = spring({ frame: f, fps, config: { stiffness: 300, damping: 22 } });
   const [dx, dy] = DIRECCIONES[indice % DIRECCIONES.length];
   const foto = def.tipo === "foto";
+  // «cien» es un plano secuencia que mueve su propia cámara y enlaza en bucle: aquí no se le añade nada.
+  if (def.tipo === "cien") return <AbsoluteFill>{children}</AbsoluteFill>;
   const barrido = primera || foto ? 0 : (1 - s) * 300;
   const desenfoque = primera ? 0 : interpolate(f, [0, 6], [foto ? 8 : 16, 0], clamp);
   const entrada = primera ? interpolate(f, [0, 8], [1.08, 1], clamp) : foto ? interpolate(s, [0, 1], [1.05, 1]) : interpolate(s, [0, 1], [1.14, 1]);
@@ -144,8 +146,8 @@ export const Reel: React.FC<{ guion: Guion; timeline: Timeline; conAudio?: boole
         <Audio src={staticFile(guion.musica ?? "musica/fondo.wav")} loop
           volume={(f) => interpolate(f, guion.bucle ? [0, 2, timeline.total - 3, timeline.total] : [0, 8, timeline.total - 25, timeline.total], [0, 1, 1, 0], clamp) * (guion.volumenMusica ?? 1) * (0.2 - 0.12 * (volumenMusica[Math.min(f, timeline.total)] ?? 0))} />
       )}
-      {conSubtitulos && <Subtitulos tl={timeline} />}
-      <Marca serie={guion.serie} total={timeline.total} finGancho={timeline.escenas[0]?.duracion ?? 90} />
+      {conSubtitulos && <Subtitulos tl={timeline} y={guion.ySubtitulos} />}
+      {!guion.sinMarca && <Marca serie={guion.serie} total={timeline.total} finGancho={timeline.escenas[0]?.duracion ?? 90} />}
     </AbsoluteFill>
   );
 };

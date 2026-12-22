@@ -1,0 +1,616 @@
+{
+ "fps": 30,
+ "reel": "r21-elige",
+ "escenas": [
+  {
+   "id": "cien",
+   "tipo": "cien",
+   "inicio": 0,
+   "duracion": 1143,
+   "lineas": [
+    {
+     "id": "cien-0",
+     "archivo": "r21-elige/voz/cien-0.wav",
+     "inicio": 3,
+     "duracion": 100,
+     "texto": "Elige un muñequito. Rápido. Tres, dos, uno…",
+     "palabras": [
+      {
+       "t": "Elige",
+       "i": 3,
+       "f": 13
+      },
+      {
+       "t": "un",
+       "i": 13,
+       "f": 16
+      },
+      {
+       "t": "muñequito.",
+       "i": 16,
+       "f": 30
+      },
+      {
+       "t": "Rápido.",
+       "i": 37,
+       "f": 48
+      },
+      {
+       "t": "Tres,",
+       "i": 48,
+       "f": 66
+      },
+      {
+       "t": "dos,",
+       "i": 66,
+       "f": 80
+      },
+      {
+       "t": "uno…",
+       "i": 80,
+       "f": 94
+      }
+     ]
+    },
+    {
+     "id": "cien-1",
+     "archivo": "r21-elige/voz/cien-1.wav",
+     "inicio": 111,
+     "duracion": 115,
+     "texto": "Acabas de nacer en el Londres de 1662. No lo pierdas de vista.",
+     "palabras": [
+      {
+       "t": "Acabas",
+       "i": 111,
+       "f": 122
+      },
+      {
+       "t": "de",
+       "i": 122,
+       "f": 124
+      },
+      {
+       "t": "nacer",
+       "i": 124,
+       "f": 132
+      },
+      {
+       "t": "en",
+       "i": 132,
+       "f": 136
+      },
+      {
+       "t": "el",
+       "i": 136,
+       "f": 139
+      },
+      {
+       "t": "Londres",
+       "i": 139,
+       "f": 148
+      },
+      {
+       "t": "de",
+       "i": 148,
+       "f": 152
+      },
+      {
+       "t": "1662.",
+       "i": 152,
+       "f": 187
+      },
+      {
+       "t": "No",
+       "i": 194,
+       "f": 196
+      },
+      {
+       "t": "lo",
+       "i": 196,
+       "f": 199
+      },
+      {
+       "t": "pierdas",
+       "i": 199,
+       "f": 207
+      },
+      {
+       "t": "de",
+       "i": 207,
+       "f": 210
+      },
+      {
+       "t": "vista.",
+       "i": 210,
+       "f": 214
+      }
+     ]
+    },
+    {
+     "id": "cien-2",
+     "archivo": "r21-elige/voz/cien-2.wav",
+     "inicio": 235,
+     "duracion": 69,
+     "texto": "Con 6 años, ya solo quedan 64.",
+     "palabras": [
+      {
+       "t": "Con",
+       "i": 235,
+       "f": 239
+      },
+      {
+       "t": "6",
+       "i": 239,
+       "f": 247
+      },
+      {
+       "t": "años,",
+       "i": 247,
+       "f": 257
+      },
+      {
+       "t": "ya",
+       "i": 265,
+       "f": 267
+      },
+      {
+       "t": "solo",
+       "i": 267,
+       "f": 274
+      },
+      {
+       "t": "quedan",
+       "i": 274,
+       "f": 281
+      },
+      {
+       "t": "64.",
+       "i": 281,
+       "f": 287
+      }
+     ]
+    },
+    {
+     "id": "cien-3",
+     "archivo": "r21-elige/voz/cien-3.wav",
+     "inicio": 324,
+     "duracion": 62,
+     "texto": "¿Y de qué morían? Londres lo apuntaba todo.",
+     "palabras": [
+      {
+       "t": "¿Y",
+       "i": 324,
+       "f": 327
+      },
+      {
+       "t": "de",
+       "i": 327,
+       "f": 330
+      },
+      {
+       "t": "qué",
+       "i": 330,
+       "f": 332
+      },
+      {
+       "t": "morían?",
+       "i": 332,
+       "f": 342
+      },
+      {
+       "t": "Londres",
+       "i": 342,
+       "f": 354
+      },
+      {
+       "t": "lo",
+       "i": 354,
+       "f": 360
+      },
+      {
+       "t": "apuntaba",
+       "i": 360,
+       "f": 369
+      },
+      {
+       "t": "todo.",
+       "i": 369,
+       "f": 375
+      }
+     ]
+    },
+    {
+     "id": "cien-4",
+     "archivo": "r21-elige/voz/cien-4.wav",
+     "inicio": 393,
+     "duracion": 41,
+     "texto": "Este, de los dientes.",
+     "palabras": [
+      {
+       "t": "Este,",
+       "i": 393,
+       "f": 401
+      },
+      {
+       "t": "de",
+       "i": 401,
+       "f": 409
+      },
+      {
+       "t": "los",
+       "i": 409,
+       "f": 413
+      },
+      {
+       "t": "dientes.",
+       "i": 413,
+       "f": 422
+      }
+     ]
+    },
+    {
+     "id": "cien-5",
+     "archivo": "r21-elige/voz/cien-5.wav",
+     "inicio": 449,
+     "duracion": 28,
+     "texto": "Este, de pena.",
+     "palabras": [
+      {
+       "t": "Este,",
+       "i": 449,
+       "f": 458
+      },
+      {
+       "t": "de",
+       "i": 462,
+       "f": 465
+      },
+      {
+       "t": "pena.",
+       "i": 465,
+       "f": 470
+      }
+     ]
+    },
+    {
+     "id": "cien-6",
+     "archivo": "r21-elige/voz/cien-6.wav",
+     "inicio": 492,
+     "duracion": 49,
+     "texto": "Y este… por culpa de un planeta.",
+     "palabras": [
+      {
+       "t": "Y",
+       "i": 492,
+       "f": 496
+      },
+      {
+       "t": "este…",
+       "i": 496,
+       "f": 502
+      },
+      {
+       "t": "por",
+       "i": 502,
+       "f": 509
+      },
+      {
+       "t": "culpa",
+       "i": 509,
+       "f": 516
+      },
+      {
+       "t": "de",
+       "i": 516,
+       "f": 520
+      },
+      {
+       "t": "un",
+       "i": 520,
+       "f": 521
+      },
+      {
+       "t": "planeta.",
+       "i": 521,
+       "f": 530
+      }
+     ]
+    },
+    {
+     "id": "cien-7",
+     "archivo": "r21-elige/voz/cien-7.wav",
+     "inicio": 564,
+     "duracion": 46,
+     "texto": "Con 16, quedan 40.",
+     "palabras": [
+      {
+       "t": "Con",
+       "i": 564,
+       "f": 568
+      },
+      {
+       "t": "16,",
+       "i": 568,
+       "f": 580
+      },
+      {
+       "t": "quedan",
+       "i": 585,
+       "f": 592
+      },
+      {
+       "t": "40.",
+       "i": 592,
+       "f": 598
+      }
+     ]
+    },
+    {
+     "id": "cien-8",
+     "archivo": "r21-elige/voz/cien-8.wav",
+     "inicio": 624,
+     "duracion": 47,
+     "texto": "A este lo mató un susto.",
+     "palabras": [
+      {
+       "t": "A",
+       "i": 624,
+       "f": 628
+      },
+      {
+       "t": "este",
+       "i": 628,
+       "f": 634
+      },
+      {
+       "t": "lo",
+       "i": 634,
+       "f": 639
+      },
+      {
+       "t": "mató",
+       "i": 639,
+       "f": 646
+      },
+      {
+       "t": "un",
+       "i": 646,
+       "f": 648
+      },
+      {
+       "t": "susto.",
+       "i": 648,
+       "f": 660
+      }
+     ]
+    },
+    {
+     "id": "cien-9",
+     "archivo": "r21-elige/voz/cien-9.wav",
+     "inicio": 697,
+     "duracion": 81,
+     "texto": "Con 26, quedan 25. ¿Sigue vivo el tuyo?",
+     "palabras": [
+      {
+       "t": "Con",
+       "i": 697,
+       "f": 701
+      },
+      {
+       "t": "26,",
+       "i": 701,
+       "f": 713
+      },
+      {
+       "t": "quedan",
+       "i": 713,
+       "f": 724
+      },
+      {
+       "t": "25.",
+       "i": 724,
+       "f": 736
+      },
+      {
+       "t": "¿Sigue",
+       "i": 745,
+       "f": 751
+      },
+      {
+       "t": "vivo",
+       "i": 751,
+       "f": 756
+      },
+      {
+       "t": "el",
+       "i": 756,
+       "f": 760
+      },
+      {
+       "t": "tuyo?",
+       "i": 760,
+       "f": 767
+      }
+     ]
+    },
+    {
+     "id": "cien-10",
+     "archivo": "r21-elige/voz/cien-10.wav",
+     "inicio": 789,
+     "duracion": 93,
+     "texto": "Con 36, quedan 16. Con 46, quedan 10.",
+     "palabras": [
+      {
+       "t": "Con",
+       "i": 789,
+       "f": 793
+      },
+      {
+       "t": "36,",
+       "i": 793,
+       "f": 806
+      },
+      {
+       "t": "quedan",
+       "i": 811,
+       "f": 817
+      },
+      {
+       "t": "16.",
+       "i": 817,
+       "f": 826
+      },
+      {
+       "t": "Con",
+       "i": 832,
+       "f": 834
+      },
+      {
+       "t": "46,",
+       "i": 834,
+       "f": 847
+      },
+      {
+       "t": "quedan",
+       "i": 856,
+       "f": 864
+      },
+      {
+       "t": "10.",
+       "i": 864,
+       "f": 870
+      }
+     ]
+    },
+    {
+     "id": "cien-11",
+     "archivo": "r21-elige/voz/cien-11.wav",
+     "inicio": 893,
+     "duracion": 82,
+     "texto": "Con 56, seis. Con 66, tres.",
+     "palabras": [
+      {
+       "t": "Con",
+       "i": 893,
+       "f": 897
+      },
+      {
+       "t": "56,",
+       "i": 897,
+       "f": 909
+      },
+      {
+       "t": "seis.",
+       "i": 909,
+       "f": 934
+      },
+      {
+       "t": "Con",
+       "i": 934,
+       "f": 938
+      },
+      {
+       "t": "66,",
+       "i": 938,
+       "f": 950
+      },
+      {
+       "t": "tres.",
+       "i": 950,
+       "f": 967
+      }
+     ]
+    },
+    {
+     "id": "cien-12",
+     "archivo": "r21-elige/voz/cien-12.wav",
+     "inicio": 992,
+     "duracion": 89,
+     "texto": "Y con 76 años… solo queda uno. El 47.",
+     "palabras": [
+      {
+       "t": "Y",
+       "i": 992,
+       "f": 995
+      },
+      {
+       "t": "con",
+       "i": 995,
+       "f": 999
+      },
+      {
+       "t": "76",
+       "i": 999,
+       "f": 1014
+      },
+      {
+       "t": "años…",
+       "i": 1014,
+       "f": 1025
+      },
+      {
+       "t": "solo",
+       "i": 1025,
+       "f": 1036
+      },
+      {
+       "t": "queda",
+       "i": 1036,
+       "f": 1043
+      },
+      {
+       "t": "uno.",
+       "i": 1043,
+       "f": 1050
+      },
+      {
+       "t": "El",
+       "i": 1055,
+       "f": 1058
+      },
+      {
+       "t": "47.",
+       "i": 1058,
+       "f": 1067
+      }
+     ]
+    },
+    {
+     "id": "cien-13",
+     "archivo": "r21-elige/voz/cien-13.wav",
+     "inicio": 1098,
+     "duracion": 39,
+     "texto": "¿No era el tuyo? Pues…",
+     "palabras": [
+      {
+       "t": "¿No",
+       "i": 1098,
+       "f": 1104
+      },
+      {
+       "t": "era",
+       "i": 1104,
+       "f": 1108
+      },
+      {
+       "t": "el",
+       "i": 1108,
+       "f": 1112
+      },
+      {
+       "t": "tuyo?",
+       "i": 1112,
+       "f": 1121
+      },
+      {
+       "t": "Pues…",
+       "i": 1125,
+       "f": 1135
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "total": 1143
+}

@@ -284,6 +284,13 @@ Son temas candidatos. Antes de escribir cada guion, se verifica con fuentes prim
 20n. POV: te despiertas en Lisboa el 1 de noviembre de 1755 (terremoto, maremoto e incendio)
 20o. POV: eres un niño de 8 años en una fábrica de 1833 (informes de la Factory Commission)
 
+**Elige uno** (formato juego con muñequitos: el espectador escoge un número y tiene que ver el final para saber qué le pasa al suyo; pensado contra el fallo de siempre, que la gente se va a mitad de vídeo)
+20p. Elige un muñequito: 100 nacen en Londres en 1662, ¿el tuyo llega a viejo? (tabla de vida de Graunt, 1662; lista de muertes de Londres de 1632) · hecho: r21-elige, lo sube el usuario a mano
+20q. Elige un marinero: la vuelta al mundo de Magallanes (cuántos salieron y cuántos volvieron; por verificar)
+20r. Elige un gladiador: ¿sobrevive a sus combates? (lápidas y estudios de mortalidad; por verificar)
+
+Qué mirar en r21: la vista media tiene que superar el 56–61 % de los reels de dibujos, y en los comentarios tiene que haber números. Si pasa, se hace serie; el motor (`src/motor/Cien.tsx`) ya está preparado para cambiar cifras y época.
+
 **Piratas por dentro**
 21. ¿Cuánto cobraba un pirata? (el reparto del botín)
 22. El "seguro" pirata: lo que te pagaban por perder un brazo

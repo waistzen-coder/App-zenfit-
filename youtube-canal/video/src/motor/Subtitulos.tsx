@@ -34,7 +34,7 @@ const bloques = (tl: Timeline): Bloque[] => {
 
 const limpiar = (t: string) => t.replace(/[«»"]/g, "");
 
-export const Subtitulos: React.FC<{ tl: Timeline }> = ({ tl }) => {
+export const Subtitulos: React.FC<{ tl: Timeline; y?: number }> = ({ tl, y = Y_SUBTITULOS }) => {
   const f = useCurrentFrame();
   const lista = useMemo(() => bloques(tl), [tl]);
   const b = lista.find((x) => f >= x.desde && f < x.hasta);
@@ -42,7 +42,7 @@ export const Subtitulos: React.FC<{ tl: Timeline }> = ({ tl }) => {
   const local = f - b.desde;
   const pop = local < 5 ? 0.78 + (local / 5) * 0.22 + Math.sin((local / 5) * Math.PI) * 0.08 : 1;
   return (
-    <div style={{ position: "absolute", left: 60, width: ANCHO - 120, top: Y_SUBTITULOS, transform: `translateY(-50%) scale(${pop})`,
+    <div style={{ position: "absolute", left: 60, width: ANCHO - 120, top: y, transform: `translateY(-50%) scale(${pop})`,
       display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "10px 30px", textAlign: "center" }}>
       {b.palabras.map((p, k) => {
         const activa = f >= p.i && f < (b.palabras[k + 1]?.i ?? b.hasta);
