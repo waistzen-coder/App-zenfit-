@@ -27,12 +27,12 @@ Todo cae en su palabra.
 
 ## Zonas seguras
 
-- ✓ pildora 13 (4.75–5.17 s) · letra mínima 55.9 px
-- ✓ pildora 14 (6.55–6.47 s)
-- ✓ pildora 15 (8.70–8.78 s) · letra mínima 55.6 px
-- ✓ bocadillo 16 (10.69–10.85 s) · letra mínima 59.8 px
-- ✓ pildora 17 (11.81–13.69 s) · letra mínima 70.2 px
-- ✓ pildora 18 (24.37–24.61 s) · letra mínima 72.4 px
-- ✓ pildora 19 (14.38–14.34 s)
+- ✓ pildora 14 (4.75–5.17 s) · letra mínima 55.9 px
+- ✓ pildora 15 (6.55–6.47 s)
+- ✓ pildora 16 (8.70–8.78 s) · letra mínima 55.6 px
+- ✓ bocadillo 17 (10.69–10.85 s) · letra mínima 59.8 px
+- ✓ pildora 18 (11.81–13.69 s) · letra mínima 70.2 px
+- ✓ pildora 19 (24.37–24.61 s) · letra mínima 72.4 px
+- ✓ pildora 20 (14.38–14.34 s)
 - ✓ tarjeta REALIDAD (25.72–26.37 s) · letra mínima 55.2 px
 - ✓ llamada (29.95–32.13 s) · letra mínima 47.3 px
