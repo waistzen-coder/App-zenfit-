@@ -72,8 +72,8 @@
           "expresividad": 0.6
         },
         {
-          "texto": "Con 56, seis. Con 66, tres.",
-          "voz": "Con cincuenta y seis, seis. Con sesenta y seis, tres.",
+          "texto": "Con 56, quedan 6. Con 66, quedan 3.",
+          "voz": "Con cincuenta y seis, quedan seis. Con sesenta y seis, quedan tres.",
           "pausa": 0.4,
           "expresividad": 0.6
         },
