@@ -1,0 +1,618 @@
+{
+ "fps": 30,
+ "reel": "r22-barco",
+ "escenas": [
+  {
+   "id": "barcos",
+   "tipo": "barcos",
+   "inicio": 0,
+   "duracion": 1022,
+   "lineas": [
+    {
+     "id": "barcos-0",
+     "archivo": "r22-barco/voz/barcos-0.wav",
+     "inicio": 3,
+     "duracion": 60,
+     "texto": "Elige un barco. Tres, dos, uno…",
+     "palabras": [
+      {
+       "t": "Elige",
+       "i": 3,
+       "f": 11
+      },
+      {
+       "t": "un",
+       "i": 11,
+       "f": 13
+      },
+      {
+       "t": "barco.",
+       "i": 13,
+       "f": 22
+      },
+      {
+       "t": "Tres,",
+       "i": 22,
+       "f": 33
+      },
+      {
+       "t": "dos,",
+       "i": 33,
+       "f": 42
+      },
+      {
+       "t": "uno…",
+       "i": 42,
+       "f": 51
+      }
+     ]
+    },
+    {
+     "id": "barcos-1",
+     "archivo": "r22-barco/voz/barcos-1.wav",
+     "inicio": 71,
+     "duracion": 109,
+     "texto": "Salen 5 de Sevilla, en 1519. Solo uno dará la vuelta al mundo.",
+     "palabras": [
+      {
+       "t": "Salen",
+       "i": 71,
+       "f": 80
+      },
+      {
+       "t": "5",
+       "i": 80,
+       "f": 86
+      },
+      {
+       "t": "de",
+       "i": 86,
+       "f": 92
+      },
+      {
+       "t": "Sevilla,",
+       "i": 92,
+       "f": 104
+      },
+      {
+       "t": "en",
+       "i": 107,
+       "f": 110
+      },
+      {
+       "t": "1519.",
+       "i": 110,
+       "f": 135
+      },
+      {
+       "t": "Solo",
+       "i": 140,
+       "f": 144
+      },
+      {
+       "t": "uno",
+       "i": 144,
+       "f": 150
+      },
+      {
+       "t": "dará",
+       "i": 150,
+       "f": 158
+      },
+      {
+       "t": "la",
+       "i": 158,
+       "f": 159
+      },
+      {
+       "t": "vuelta",
+       "i": 159,
+       "f": 164
+      },
+      {
+       "t": "al",
+       "i": 164,
+       "f": 168
+      },
+      {
+       "t": "mundo.",
+       "i": 168,
+       "f": 173
+      }
+     ]
+    },
+    {
+     "id": "barcos-2",
+     "archivo": "r22-barco/voz/barcos-2.wav",
+     "inicio": 191,
+     "duracion": 90,
+     "texto": "El 5, el más pequeño, se estrella en la Patagonia.",
+     "palabras": [
+      {
+       "t": "El",
+       "i": 191,
+       "f": 195
+      },
+      {
+       "t": "5,",
+       "i": 195,
+       "f": 204
+      },
+      {
+       "t": "el",
+       "i": 209,
+       "f": 211
+      },
+      {
+       "t": "más",
+       "i": 211,
+       "f": 214
+      },
+      {
+       "t": "pequeño,",
+       "i": 214,
+       "f": 224
+      },
+      {
+       "t": "se",
+       "i": 237,
+       "f": 240
+      },
+      {
+       "t": "estrella",
+       "i": 240,
+       "f": 249
+      },
+      {
+       "t": "en",
+       "i": 249,
+       "f": 251
+      },
+      {
+       "t": "la",
+       "i": 251,
+       "f": 253
+      },
+      {
+       "t": "Patagonia.",
+       "i": 253,
+       "f": 270
+      }
+     ]
+    },
+    {
+     "id": "barcos-3",
+     "archivo": "r22-barco/voz/barcos-3.wav",
+     "inicio": 300,
+     "duracion": 69,
+     "texto": "El 2… se da la vuelta y se escapa a España.",
+     "palabras": [
+      {
+       "t": "El",
+       "i": 300,
+       "f": 305
+      },
+      {
+       "t": "2…",
+       "i": 305,
+       "f": 312
+      },
+      {
+       "t": "se",
+       "i": 312,
+       "f": 324
+      },
+      {
+       "t": "da",
+       "i": 324,
+       "f": 328
+      },
+      {
+       "t": "la",
+       "i": 328,
+       "f": 331
+      },
+      {
+       "t": "vuelta",
+       "i": 331,
+       "f": 337
+      },
+      {
+       "t": "y",
+       "i": 337,
+       "f": 342
+      },
+      {
+       "t": "se",
+       "i": 342,
+       "f": 343
+      },
+      {
+       "t": "escapa",
+       "i": 343,
+       "f": 352
+      },
+      {
+       "t": "a",
+       "i": 352,
+       "f": 353
+      },
+      {
+       "t": "España.",
+       "i": 352,
+       "f": 357
+      }
+     ]
+    },
+    {
+     "id": "barcos-4",
+     "archivo": "r22-barco/voz/barcos-4.wav",
+     "inicio": 388,
+     "duracion": 52,
+     "texto": "Quedan 3. Y delante, el Pacífico.",
+     "palabras": [
+      {
+       "t": "Quedan",
+       "i": 388,
+       "f": 394
+      },
+      {
+       "t": "3.",
+       "i": 394,
+       "f": 402
+      },
+      {
+       "t": "Y",
+       "i": 409,
+       "f": 410
+      },
+      {
+       "t": "delante,",
+       "i": 410,
+       "f": 419
+      },
+      {
+       "t": "el",
+       "i": 419,
+       "f": 422
+      },
+      {
+       "t": "Pacífico.",
+       "i": 422,
+       "f": 436
+      }
+     ]
+    },
+    {
+     "id": "barcos-5",
+     "archivo": "r22-barco/voz/barcos-5.wav",
+     "inicio": 449,
+     "duracion": 94,
+     "texto": "Más de 3 meses comiendo galleta con gusanos, cuero… y ratas.",
+     "palabras": [
+      {
+       "t": "Más",
+       "i": 449,
+       "f": 456
+      },
+      {
+       "t": "de",
+       "i": 456,
+       "f": 460
+      },
+      {
+       "t": "3",
+       "i": 460,
+       "f": 465
+      },
+      {
+       "t": "meses",
+       "i": 465,
+       "f": 473
+      },
+      {
+       "t": "comiendo",
+       "i": 473,
+       "f": 483
+      },
+      {
+       "t": "galleta",
+       "i": 483,
+       "f": 492
+      },
+      {
+       "t": "con",
+       "i": 492,
+       "f": 497
+      },
+      {
+       "t": "gusanos,",
+       "i": 497,
+       "f": 507
+      },
+      {
+       "t": "cuero…",
+       "i": 512,
+       "f": 518
+      },
+      {
+       "t": "y",
+       "i": 518,
+       "f": 521
+      },
+      {
+       "t": "ratas.",
+       "i": 521,
+       "f": 531
+      }
+     ]
+    },
+    {
+     "id": "barcos-6",
+     "archivo": "r22-barco/voz/barcos-6.wav",
+     "inicio": 560,
+     "duracion": 48,
+     "texto": "En Filipinas matan a Magallanes.",
+     "palabras": [
+      {
+       "t": "En",
+       "i": 560,
+       "f": 563
+      },
+      {
+       "t": "Filipinas",
+       "i": 563,
+       "f": 575
+      },
+      {
+       "t": "matan",
+       "i": 575,
+       "f": 584
+      },
+      {
+       "t": "a",
+       "i": 584,
+       "f": 585
+      },
+      {
+       "t": "Magallanes.",
+       "i": 585,
+       "f": 597
+      }
+     ]
+    },
+    {
+     "id": "barcos-7",
+     "archivo": "r22-barco/voz/barcos-7.wav",
+     "inicio": 627,
+     "duracion": 56,
+     "texto": "El 3 se queda sin gente. Lo queman.",
+     "palabras": [
+      {
+       "t": "El",
+       "i": 627,
+       "f": 631
+      },
+      {
+       "t": "3",
+       "i": 631,
+       "f": 637
+      },
+      {
+       "t": "se",
+       "i": 637,
+       "f": 642
+      },
+      {
+       "t": "queda",
+       "i": 642,
+       "f": 647
+      },
+      {
+       "t": "sin",
+       "i": 647,
+       "f": 654
+      },
+      {
+       "t": "gente.",
+       "i": 654,
+       "f": 662
+      },
+      {
+       "t": "Lo",
+       "i": 664,
+       "f": 667
+      },
+      {
+       "t": "queman.",
+       "i": 667,
+       "f": 676
+      }
+     ]
+    },
+    {
+     "id": "barcos-8",
+     "archivo": "r22-barco/voz/barcos-8.wav",
+     "inicio": 703,
+     "duracion": 50,
+     "texto": "Quedan 2. ¿Sigue el tuyo?",
+     "palabras": [
+      {
+       "t": "Quedan",
+       "i": 703,
+       "f": 712
+      },
+      {
+       "t": "2.",
+       "i": 712,
+       "f": 724
+      },
+      {
+       "t": "¿Sigue",
+       "i": 724,
+       "f": 731
+      },
+      {
+       "t": "el",
+       "i": 731,
+       "f": 734
+      },
+      {
+       "t": "tuyo?",
+       "i": 734,
+       "f": 742
+      }
+     ]
+    },
+    {
+     "id": "barcos-9",
+     "archivo": "r22-barco/voz/barcos-9.wav",
+     "inicio": 764,
+     "duracion": 67,
+     "texto": "El 1 hace agua por todas partes. Capturado.",
+     "palabras": [
+      {
+       "t": "El",
+       "i": 764,
+       "f": 768
+      },
+      {
+       "t": "1",
+       "i": 768,
+       "f": 773
+      },
+      {
+       "t": "hace",
+       "i": 773,
+       "f": 778
+      },
+      {
+       "t": "agua",
+       "i": 778,
+       "f": 784
+      },
+      {
+       "t": "por",
+       "i": 784,
+       "f": 789
+      },
+      {
+       "t": "todas",
+       "i": 789,
+       "f": 793
+      },
+      {
+       "t": "partes.",
+       "i": 793,
+       "f": 805
+      },
+      {
+       "t": "Capturado.",
+       "i": 812,
+       "f": 827
+      }
+     ]
+    },
+    {
+     "id": "barcos-10",
+     "archivo": "r22-barco/voz/barcos-10.wav",
+     "inicio": 851,
+     "duracion": 106,
+     "texto": "3 años después, vuelve uno solo. El 4, con 18 hombres.",
+     "palabras": [
+      {
+       "t": "3",
+       "i": 851,
+       "f": 857
+      },
+      {
+       "t": "años",
+       "i": 857,
+       "f": 861
+      },
+      {
+       "t": "después,",
+       "i": 861,
+       "f": 872
+      },
+      {
+       "t": "vuelve",
+       "i": 872,
+       "f": 890
+      },
+      {
+       "t": "uno",
+       "i": 890,
+       "f": 893
+      },
+      {
+       "t": "solo.",
+       "i": 893,
+       "f": 902
+      },
+      {
+       "t": "El",
+       "i": 906,
+       "f": 909
+      },
+      {
+       "t": "4,",
+       "i": 909,
+       "f": 917
+      },
+      {
+       "t": "con",
+       "i": 917,
+       "f": 926
+      },
+      {
+       "t": "18",
+       "i": 926,
+       "f": 936
+      },
+      {
+       "t": "hombres.",
+       "i": 936,
+       "f": 955
+      }
+     ]
+    },
+    {
+     "id": "barcos-11",
+     "archivo": "r22-barco/voz/barcos-11.wav",
+     "inicio": 977,
+     "duracion": 39,
+     "texto": "¿No era el tuyo? Pues…",
+     "palabras": [
+      {
+       "t": "¿No",
+       "i": 977,
+       "f": 983
+      },
+      {
+       "t": "era",
+       "i": 983,
+       "f": 987
+      },
+      {
+       "t": "el",
+       "i": 987,
+       "f": 991
+      },
+      {
+       "t": "tuyo?",
+       "i": 991,
+       "f": 1000
+      },
+      {
+       "t": "Pues…",
+       "i": 1004,
+       "f": 1014
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "total": 1022
+}

@@ -1,0 +1,184 @@
+{
+  "id": "r22-barco",
+  "titulo": "Elige un barco: solo uno da la vuelta al mundo",
+  "bucle": true,
+  "voz": {
+    "motor": "chatterbox"
+  },
+  "musica": "musica/barcos.wav",
+  "volumenMusica": 1.6,
+  "ySubtitulos": 1512,
+  "sinMarca": true,
+  "escenas": [
+    {
+      "id": "barcos",
+      "tipo": "barcos",
+      "fondo": "noche",
+      "lineas": [
+        {
+          "texto": "Elige un barco. Tres, dos, uno…",
+          "voz": "Elige un barco. Tres, dos, uno.",
+          "pausa": 0.1,
+          "expresividad": 0.8
+        },
+        {
+          "texto": "Salen 5 de Sevilla, en 1519. Solo uno dará la vuelta al mundo.",
+          "voz": "Salen cinco de Sevilla, en mil quinientos diecinueve. Solo uno dará la vuelta al mundo.",
+          "pausa": 0.2,
+          "expresividad": 0.65
+        },
+        {
+          "texto": "El 5, el más pequeño, se estrella en la Patagonia.",
+          "voz": "El cinco, el más pequeño, se estrella en la Patagonia.",
+          "pausa": 0.45,
+          "expresividad": 0.65
+        },
+        {
+          "texto": "El 2… se da la vuelta y se escapa a España.",
+          "voz": "El dos, se da la vuelta y se escapa a España.",
+          "pausa": 0.45,
+          "expresividad": 0.7
+        },
+        {
+          "texto": "Quedan 3. Y delante, el Pacífico.",
+          "voz": "Quedan tres. Y delante, el Pacífico.",
+          "pausa": 0.15,
+          "expresividad": 0.6
+        },
+        {
+          "texto": "Más de 3 meses comiendo galleta con gusanos, cuero… y ratas.",
+          "voz": "Más de tres meses comiendo galleta con gusanos, cuero, y ratas.",
+          "pausa": 0.4,
+          "expresividad": 0.7
+        },
+        {
+          "texto": "En Filipinas matan a Magallanes.",
+          "pausa": 0.45,
+          "expresividad": 0.65
+        },
+        {
+          "texto": "El 3 se queda sin gente. Lo queman.",
+          "voz": "El tres se queda sin gente. Lo queman.",
+          "pausa": 0.5,
+          "expresividad": 0.65
+        },
+        {
+          "texto": "Quedan 2. ¿Sigue el tuyo?",
+          "voz": "Quedan dos. ¿Sigue el tuyo?",
+          "pausa": 0.2,
+          "expresividad": 0.7
+        },
+        {
+          "texto": "El 1 hace agua por todas partes. Capturado.",
+          "voz": "El uno hace agua por todas partes. Capturado.",
+          "pausa": 0.5,
+          "expresividad": 0.65
+        },
+        {
+          "texto": "3 años después, vuelve uno solo. El 4, con 18 hombres.",
+          "voz": "Tres años después, vuelve uno solo. El cuatro, con dieciocho hombres.",
+          "pausa": 0.5,
+          "expresividad": 0.65
+        },
+        {
+          "texto": "¿No era el tuyo? Pues…",
+          "voz": "¿No era el tuyo? Pues",
+          "pausa": 0.1,
+          "expresividad": 0.75
+        }
+      ],
+      "momentos": {
+        "tres": {
+          "linea": 0,
+          "palabra": "Tres"
+        },
+        "dos": {
+          "linea": 0,
+          "palabra": "dos"
+        },
+        "uno": {
+          "linea": 0,
+          "palabra": "uno"
+        },
+        "salen": {
+          "linea": 1,
+          "retraso": -2
+        },
+        "el5": {
+          "linea": 2,
+          "retraso": -4
+        },
+        "choque": {
+          "linea": 2,
+          "palabra": "estrella",
+          "retraso": 4
+        },
+        "el2": {
+          "linea": 3,
+          "retraso": -2
+        },
+        "gira": {
+          "linea": 3,
+          "palabra": "da"
+        },
+        "pacifico": {
+          "linea": 4,
+          "palabra": "delante"
+        },
+        "galleta": {
+          "linea": 5,
+          "palabra": "galleta"
+        },
+        "cuero": {
+          "linea": 5,
+          "palabra": "cuero"
+        },
+        "ratas": {
+          "linea": 5,
+          "palabra": "ratas"
+        },
+        "filipinas": {
+          "linea": 6
+        },
+        "muerte": {
+          "linea": 6,
+          "palabra": "Magallanes",
+          "retraso": -2
+        },
+        "el3": {
+          "linea": 7
+        },
+        "queman": {
+          "linea": 7,
+          "palabra": "queman"
+        },
+        "quedan2": {
+          "linea": 8
+        },
+        "el1": {
+          "linea": 9
+        },
+        "agua": {
+          "linea": 9,
+          "palabra": "agua"
+        },
+        "capturado": {
+          "linea": 9,
+          "palabra": "Capturado"
+        },
+        "vuelve": {
+          "linea": 10,
+          "palabra": "vuelve"
+        },
+        "el4": {
+          "linea": 10,
+          "palabra": "El"
+        },
+        "vuelta": {
+          "linea": 11,
+          "retraso": 10
+        }
+      }
+    }
+  ]
+}

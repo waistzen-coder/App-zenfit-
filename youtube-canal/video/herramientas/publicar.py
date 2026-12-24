@@ -136,8 +136,13 @@ def estadisticas(perfil: str) -> None:
             continue
         vistos.add(vid)
         codigo, d = pedir("GET", "/uploadposts/post-analytics?" + urllib.parse.urlencode({"platform_post_id": vid, "platform": "youtube", "user": perfil}))
-        m = ((d.get("platforms") or {}).get("youtube") or {}).get("post_metrics") or {}
+        yt = (d.get("platforms") or {}).get("youtube") or {}
+        m = yt.get("post_metrics") or {}
         reel = (h.get("request_id") or vid).rsplit("-", 1)[0]
+        if not m:  # sin métricas no son cero vistas: se dice por qué no se han podido leer
+            motivo = yt.get("post_metrics_error") or d.get("message") or f"respuesta {codigo}"
+            print(f"{reel:22} {(h.get('upload_timestamp') or '')[:16].replace('T', ' '):16} SIN DATOS: {motivo}")
+            continue
         vistas = m.get("views") or 0
         gusta = m.get("likes") or 0
         media = m.get("average_view_duration_seconds") or m.get("average_view_duration")

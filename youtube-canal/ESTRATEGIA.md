@@ -172,6 +172,24 @@ Fuentes: yahoo.com/lifestyle/tiktok-ai-viral-history-trend-132045856.html · tec
 
 **Conclusión:** todos se paran entre 1.000 y 1.600 vistas y la gente se va a mitad de vídeo (16–18 s de unos 29 s), así que el problema no es el tema sino que el dibujo no retiene hasta el final; se sigue con el POV realista (r19 Pompeya, r20 peste negra), que es el formato que llega a millones, y se compara su vista media con este 56–61 %.
 
+**Actualización del 24 de diciembre (9:50, tarea programada): sin datos por vídeo.**
+
+Para los 10 vídeos subidos con Upload-Post, YouTube responde «vídeo no encontrado» (comprobado tres veces). No sabemos por qué: puede que los vídeos ya no estén, que YouTube haya hecho algo con el canal o que falle Upload-Post. Hay que mirarlo en YouTube Studio antes de subir nada más.
+
+| Canal entero (último dato bueno: 23-12) | |
+|---|---|
+| Suscriptores | 11 |
+| Vistas | 12.601 |
+| Me gusta | 210 |
+| Comentarios | 9 |
+| Vista media | 13 s |
+
+| Día | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21–23 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Vistas del canal | 866 | 1.155 | 3.670 | 2.121 | 1.292 | 1.822 | 1.415 | 241 | 19 | 0 |
+
+**Conclusión:** las vistas del canal caen de golpe desde el 19 de diciembre (los últimos días pueden llegar con retraso) y hoy no se puede comparar ningún reel; el 22 repite el formato «elige uno» porque es lo que pidió el usuario (muñequitos), no porque haya datos nuevos que lo respalden.
+
 **Cambios desde el reel 4 (formato corto):**
 - **35–45 s y entre 120 y 150 palabras** (el reel 4, con 109 palabras, dura 31 s), no 65–70 s. En Shorts lo que más pesa es cuánta gente elige verlo en vez de deslizar y qué parte del vídeo ve. Un vídeo de 65 s que se ve 20 s queda en un 30 %; uno de 38 s que se ve entero, en más del 100 % si se repite.
 - **5–7 escenas**: solo los datos más fuertes. Fuera las escenas de contexto.
@@ -286,7 +304,7 @@ Son temas candidatos. Antes de escribir cada guion, se verifica con fuentes prim
 
 **Elige uno** (formato juego con muñequitos: el espectador escoge un número y tiene que ver el final para saber qué le pasa al suyo; pensado contra el fallo de siempre, que la gente se va a mitad de vídeo)
 20p. Elige un muñequito: 100 nacen en Londres en 1662, ¿el tuyo llega a viejo? (tabla de vida de Graunt, 1662; lista de muertes de Londres de 1632) · hecho: r21-elige, lo sube el usuario a mano
-20q. Elige un marinero: la vuelta al mundo de Magallanes (cuántos salieron y cuántos volvieron; por verificar)
+20q. Elige un barco: las cinco naves de Magallanes, solo una da la vuelta al mundo (Pigafetta; Armada) · hecho: r22-barco, ficha para el lun 28-12 a las 20:00 (sin subidas en Upload-Post)
 20r. Elige un gladiador: ¿sobrevive a sus combates? (lápidas y estudios de mortalidad; por verificar)
 
 Qué mirar en r21: la vista media tiene que superar el 56–61 % de los reels de dibujos, y en los comentarios tiene que haber números. Si pasa, se hace serie; el motor (`src/motor/Cien.tsx`) ya está preparado para cambiar cifras y época.

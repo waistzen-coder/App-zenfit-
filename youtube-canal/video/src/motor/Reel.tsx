@@ -48,8 +48,8 @@ const Plano: React.FC<{ children: React.ReactNode; duracion: number; indice: num
   const s = spring({ frame: f, fps, config: { stiffness: 300, damping: 22 } });
   const [dx, dy] = DIRECCIONES[indice % DIRECCIONES.length];
   const foto = def.tipo === "foto";
-  // «cien» es un plano secuencia que mueve su propia cámara y enlaza en bucle: aquí no se le añade nada.
-  if (def.tipo === "cien") return <AbsoluteFill>{children}</AbsoluteFill>;
+  // «cien» y «barcos» son planos secuencia que mueven su propia cámara y enlazan en bucle: aquí no se les añade nada.
+  if (def.tipo === "cien" || def.tipo === "barcos") return <AbsoluteFill>{children}</AbsoluteFill>;
   const barrido = primera || foto ? 0 : (1 - s) * 300;
   const desenfoque = primera ? 0 : interpolate(f, [0, 6], [foto ? 8 : 16, 0], clamp);
   const entrada = primera ? interpolate(f, [0, 8], [1.08, 1], clamp) : foto ? interpolate(s, [0, 1], [1.05, 1]) : interpolate(s, [0, 1], [1.14, 1]);

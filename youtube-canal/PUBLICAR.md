@@ -842,6 +842,21 @@ Archivo: `video/out/r21-elige.mp4` · **formato nuevo «elige uno»**: cien muñ
 
 ---
 
+## Reel 22 · Elige un barco: solo uno da la vuelta al mundo (formato juego, con muñequitos)
+
+Archivo: `video/out/r22-barco.mp4` · segundo «elige uno»: las cinco naves de Magallanes, el espectador escoge la suya y espera a ver qué le pasa · se sube a mano: ficha en `video/out/r22-barco-subir.txt`, para el lunes 28-12 a las 20:00.
+
+- Título: `Elige un barco: solo UNO da la vuelta al mundo (1519) #shorts`
+- En «Contenido alterado o sintético» marca **No** (son dibujos).
+- Portada: en el móvil, elige el primer segundo (los cinco barcos con el título «ELIGE UN BARCO»).
+- El vídeo enlaza en bucle: el final «Pues…» sigue con «Elige un barco». No le recortes nada.
+- Fuentes: Antonio Pigafetta, *Relación del primer viaje alrededor del mundo* (iba a bordo); Cuaderno monográfico 86 del Instituto de Historia y Cultura Naval (Armada); National Geographic.
+- Honestidad: volvieron 18 en la Victoria, pero otros compañeros presos en Cabo Verde y en las Molucas regresaron más tarde (está dicho en la descripción). El número de los que salieron cambia según la fuente (234–270): decimos «unos 240».
+
+**Comentario fijado:** `¿Qué barco elegiste: 1, 2, 3, 4 o 5? 👇` · Contesta a cada uno con lo que le pasó al suyo.
+
+---
+
 ## Antes de pulsar "Publicar"
 
 - [ ] YouTube: "No, no es contenido creado para niños". En "Contenido alterado o sintético", **No** en los reels de dibujos (la voz no imita a ninguna persona real) y **Sí** en los POV realistas con IA (reels 19 y 20).

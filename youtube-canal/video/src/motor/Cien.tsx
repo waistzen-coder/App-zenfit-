@@ -46,10 +46,10 @@ const PELOS = ["#5A3A22", "#C8692E", "#2B2530", "#E3B34B", "#8A5A34"];
 const tela = (n: number) => TELAS[(n * 7 + FIL(n) * 3) % 10];
 const gorroDe = (n: number) => (n * 3 + FIL(n) * 7) % 10;
 
-type Cara = "feliz" | "contento" | "miedo" | "triste" | "susto" | "dolor" | "llanto" | "ko" | "arriba";
+export type Cara = "feliz" | "contento" | "miedo" | "triste" | "susto" | "dolor" | "llanto" | "ko" | "arriba";
 const T = { stroke: C.tinta, strokeLinecap: "round" as const, strokeLinejoin: "round" as const };
 
-const Gorro: React.FC<{ tipo: number; n: number; canas: number; detras?: boolean }> = ({ tipo, n, canas, detras }) => {
+export const Gorro: React.FC<{ tipo: number; n: number; canas: number; detras?: boolean }> = ({ tipo, n, canas, detras }) => {
   const pelo = interpolateColors(canas, [0, 1], [PELOS[n % 5], "#E9E6DF"]);
   const color = TELAS[(n * 3 + 4) % 10];
   if (detras) {
@@ -83,7 +83,7 @@ const Gorro: React.FC<{ tipo: number; n: number; canas: number; detras?: boolean
   }
 };
 
-const Rostro: React.FC<{ cara: Cara; mx: number; my: number; parpado: number; bebe: number; f: number }> = ({ cara, mx, my, parpado, bebe, f }) => {
+export const Rostro: React.FC<{ cara: Cara; mx: number; my: number; parpado: number; bebe: number; f: number }> = ({ cara, mx, my, parpado, bebe, f }) => {
   const ex = 9, ey = 0;
   const linea = { fill: "none", ...T, strokeWidth: 3.6 };
   const grande = cara === "miedo" || cara === "susto";
@@ -352,9 +352,9 @@ const Escenario: React.FC<{ f: number; edad: number; noche: number }> = ({ f, ed
 
 // ---------------------------------------------------------------- Utilidades de tiempo
 const suave = Easing.inOut(Easing.cubic);
-interface Clave { f: number; [k: string]: number }
+export interface Clave { f: number; [k: string]: number }
 /** Interpola una lista de fotogramas clave (todas las claves llevan los mismos campos). */
-const claves = (lista: Clave[], f: number): Clave => {
+export const claves = (lista: Clave[], f: number): Clave => {
   if (f <= lista[0].f) return lista[0];
   for (let k = 1; k < lista.length; k++) {
     if (f < lista[k].f) {
@@ -381,7 +381,7 @@ const recorrido = (lista: number[], desde: number): number[] => {
 };
 
 // ---------------------------------------------------------------- Rótulos (fijos en pantalla)
-const Ficha: React.FC<{ x: number; titulo: string; valor: string; color: string; latido: number; entra: number }> = ({ x, titulo, valor, color, latido, entra }) => (
+export const Ficha: React.FC<{ x: number; titulo: string; valor: string; color: string; latido: number; entra: number }> = ({ x, titulo, valor, color, latido, entra }) => (
   <div style={{ position: "absolute", left: x, top: 92, width: 420, height: 196, transform: `translate(-50%, ${(1 - entra) * -340}px) scale(${1 + latido * 0.1})`, background: C.papelClaro,
     border: `8px solid ${C.tinta}`, borderRadius: 34, boxShadow: `0 10px 0 ${C.tinta}`, display: "flex", alignItems: "center", justifyContent: "center", gap: valor.length > 2 ? 14 : 22, boxSizing: "border-box" }}>
     <div style={{ fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: 38, color: C.tinta, letterSpacing: 1 }}>{titulo}</div>
@@ -389,12 +389,12 @@ const Ficha: React.FC<{ x: number; titulo: string; valor: string; color: string;
   </div>
 );
 
-const Cartel: React.FC<{ f: number; desde: number; hasta: number; titulo: string; pie: string }> = ({ f, desde, hasta, titulo, pie }) => {
+export const Cartel: React.FC<{ f: number; desde: number; hasta: number; titulo: string; pie: string; top?: number }> = ({ f, desde, hasta, titulo, pie, top = 462 }) => {
   if (f < desde || f >= hasta) return null;
   const s = spring({ frame: f - desde, fps: FPS, config: { stiffness: 300, damping: 14 } });
   const fuera = interpolate(f, [hasta - 5, hasta], [0, 1], clamp);
   return (
-    <div style={{ position: "absolute", left: 540, top: 462, transform: `translate(-50%,-50%) translateY(${-fuera * 120}px) rotate(${-3 + (1 - s) * 12}deg) scale(${0.4 + 0.6 * s})`, opacity: 1 - fuera, background: "#F7E8C4",
+    <div style={{ position: "absolute", left: 540, top, transform: `translate(-50%,-50%) translateY(${-fuera * 120}px) rotate(${-3 + (1 - s) * 12}deg) scale(${0.4 + 0.6 * s})`, opacity: 1 - fuera, background: "#F7E8C4",
       border: `8px solid ${C.tinta}`, borderRadius: 14, boxShadow: `10px 12px 0 rgba(30,27,24,0.85)`, padding: "20px 44px 16px", textAlign: "center", whiteSpace: "nowrap" }}>
       <div style={{ fontFamily: FUENTE_TITULO, fontSize: 112, lineHeight: 0.95, color: C.rojo, paddingTop: 12 }}>{titulo}</div>
       <div style={{ fontFamily: FUENTE_TEXTO, fontWeight: 800, fontSize: 36, color: C.tinta, marginTop: 2 }}>{pie}</div>
@@ -402,9 +402,9 @@ const Cartel: React.FC<{ f: number; desde: number; hasta: number; titulo: string
   );
 };
 
-const Titulo: React.FC<{ y: number; s: number; cuenta: string | null; pulso: number }> = ({ y, s, cuenta, pulso }) => (
+export const Titulo: React.FC<{ y: number; s: number; cuenta: string | null; pulso: number; lineas?: [string, string] }> = ({ y, s, cuenta, pulso, lineas = ["ELIGE UN", "MUÑEQUITO"] }) => (
   <div style={{ position: "absolute", left: 0, width: ANCHO, top: 78 + y, textAlign: "center", transform: `scale(${s})`, transformOrigin: "50% 40%" }}>
-    <div style={{ fontFamily: FUENTE_TITULO, fontSize: 132, lineHeight: 1.0, color: "#fff", WebkitTextStroke: `22px ${C.tinta}`, paintOrder: "stroke fill", letterSpacing: 2 }}>ELIGE UN<br /><span style={{ color: "#FFD43B" }}>MUÑEQUITO</span></div>
+    <div style={{ fontFamily: FUENTE_TITULO, fontSize: 132, lineHeight: 1.0, color: "#fff", WebkitTextStroke: `22px ${C.tinta}`, paintOrder: "stroke fill", letterSpacing: 2 }}>{lineas[0]}<br /><span style={{ color: "#FFD43B" }}>{lineas[1]}</span></div>
     {cuenta && <div style={{ position: "absolute", left: 846, top: -58, width: 170, height: 170, borderRadius: 100, background: C.rojo, border: `9px solid ${C.tinta}`, boxShadow: `0 9px 0 ${C.tinta}`, fontFamily: FUENTE_TITULO, fontSize: 124, lineHeight: "186px", color: "#fff", transform: `scale(${pulso}) rotate(8deg)` }}>{cuenta}</div>}
   </div>
 );

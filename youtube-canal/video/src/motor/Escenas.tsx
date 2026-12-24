@@ -1,3 +1,4 @@
+import { Barcos } from "./Barcos";
 import { Cien } from "./Cien";
 import { Foto } from "./Foto";
 import React from "react";
@@ -536,5 +537,5 @@ export const Cta: React.FC = () => {
 };
 
 export const ESCENAS: Record<string, React.FC> = {
-  cien: Cien, foto: Foto, gancho: Gancho, escena: Escena, cifra: Cifra, lista: Lista, monedas: Monedas, barras: Barras, cita: Cita, cta: Cta,
+  barcos: Barcos, cien: Cien, foto: Foto, gancho: Gancho, escena: Escena, cifra: Cifra, lista: Lista, monedas: Monedas, barras: Barras, cita: Cita, cta: Cta,
 };
