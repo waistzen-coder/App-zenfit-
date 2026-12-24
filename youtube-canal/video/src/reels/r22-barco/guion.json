@@ -6,7 +6,7 @@
     "motor": "chatterbox"
   },
   "musica": "musica/barcos.wav",
-  "volumenMusica": 1.6,
+  "volumenMusica": 1.4,
   "ySubtitulos": 1512,
   "sinMarca": true,
   "escenas": [
@@ -57,8 +57,8 @@
           "expresividad": 0.65
         },
         {
-          "texto": "El 3 se queda sin gente. Lo queman.",
-          "voz": "El tres se queda sin gente. Lo queman.",
+          "texto": "El 3 se queda sin gente. Le prenden fuego.",
+          "voz": "El tres se queda sin gente. Le prenden fuego.",
           "pausa": 0.5,
           "expresividad": 0.65
         },
@@ -150,7 +150,7 @@
         },
         "queman": {
           "linea": 7,
-          "palabra": "queman"
+          "palabra": "prenden"
         },
         "quedan2": {
           "linea": 8

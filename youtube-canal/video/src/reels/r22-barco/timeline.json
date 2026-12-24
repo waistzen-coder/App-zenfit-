@@ -6,7 +6,7 @@
    "id": "barcos",
    "tipo": "barcos",
    "inicio": 0,
-   "duracion": 1022,
+   "duracion": 1029,
    "lineas": [
     {
      "id": "barcos-0",
@@ -385,8 +385,8 @@
      "id": "barcos-7",
      "archivo": "r22-barco/voz/barcos-7.wav",
      "inicio": 627,
-     "duracion": 56,
-     "texto": "El 3 se queda sin gente. Lo queman.",
+     "duracion": 63,
+     "texto": "El 3 se queda sin gente. Le prenden fuego.",
      "palabras": [
       {
        "t": "El",
@@ -396,223 +396,228 @@
       {
        "t": "3",
        "i": 631,
-       "f": 637
+       "f": 636
       },
       {
        "t": "se",
-       "i": 637,
-       "f": 642
+       "i": 636,
+       "f": 641
       },
       {
        "t": "queda",
-       "i": 642,
-       "f": 647
+       "i": 641,
+       "f": 645
       },
       {
        "t": "sin",
-       "i": 647,
-       "f": 654
+       "i": 645,
+       "f": 649
       },
       {
        "t": "gente.",
-       "i": 654,
-       "f": 662
+       "i": 649,
+       "f": 657
       },
       {
-       "t": "Lo",
-       "i": 664,
-       "f": 667
+       "t": "Le",
+       "i": 663,
+       "f": 665
       },
       {
-       "t": "queman.",
-       "i": 667,
-       "f": 676
+       "t": "prenden",
+       "i": 665,
+       "f": 673
+      },
+      {
+       "t": "fuego.",
+       "i": 673,
+       "f": 678
       }
      ]
     },
     {
      "id": "barcos-8",
      "archivo": "r22-barco/voz/barcos-8.wav",
-     "inicio": 703,
+     "inicio": 710,
      "duracion": 50,
      "texto": "Quedan 2. ¿Sigue el tuyo?",
      "palabras": [
       {
        "t": "Quedan",
-       "i": 703,
-       "f": 712
+       "i": 710,
+       "f": 719
       },
       {
        "t": "2.",
-       "i": 712,
-       "f": 724
-      },
-      {
-       "t": "¿Sigue",
-       "i": 724,
+       "i": 719,
        "f": 731
       },
       {
-       "t": "el",
+       "t": "¿Sigue",
        "i": 731,
-       "f": 734
+       "f": 738
+      },
+      {
+       "t": "el",
+       "i": 738,
+       "f": 741
       },
       {
        "t": "tuyo?",
-       "i": 734,
-       "f": 742
+       "i": 741,
+       "f": 749
       }
      ]
     },
     {
      "id": "barcos-9",
      "archivo": "r22-barco/voz/barcos-9.wav",
-     "inicio": 764,
+     "inicio": 771,
      "duracion": 67,
      "texto": "El 1 hace agua por todas partes. Capturado.",
      "palabras": [
       {
        "t": "El",
-       "i": 764,
-       "f": 768
+       "i": 771,
+       "f": 775
       },
       {
        "t": "1",
-       "i": 768,
-       "f": 773
+       "i": 775,
+       "f": 780
       },
       {
        "t": "hace",
-       "i": 773,
-       "f": 778
+       "i": 780,
+       "f": 785
       },
       {
        "t": "agua",
-       "i": 778,
-       "f": 784
+       "i": 785,
+       "f": 791
       },
       {
        "t": "por",
-       "i": 784,
-       "f": 789
+       "i": 791,
+       "f": 796
       },
       {
        "t": "todas",
-       "i": 789,
-       "f": 793
+       "i": 796,
+       "f": 800
       },
       {
        "t": "partes.",
-       "i": 793,
-       "f": 805
+       "i": 800,
+       "f": 812
       },
       {
        "t": "Capturado.",
-       "i": 812,
-       "f": 827
+       "i": 819,
+       "f": 834
       }
      ]
     },
     {
      "id": "barcos-10",
      "archivo": "r22-barco/voz/barcos-10.wav",
-     "inicio": 851,
+     "inicio": 858,
      "duracion": 106,
      "texto": "3 años después, vuelve uno solo. El 4, con 18 hombres.",
      "palabras": [
       {
        "t": "3",
-       "i": 851,
-       "f": 857
+       "i": 858,
+       "f": 864
       },
       {
        "t": "años",
-       "i": 857,
-       "f": 861
+       "i": 864,
+       "f": 868
       },
       {
        "t": "después,",
-       "i": 861,
-       "f": 872
+       "i": 868,
+       "f": 879
       },
       {
        "t": "vuelve",
-       "i": 872,
-       "f": 890
+       "i": 879,
+       "f": 897
       },
       {
        "t": "uno",
-       "i": 890,
-       "f": 893
+       "i": 897,
+       "f": 900
       },
       {
        "t": "solo.",
-       "i": 893,
-       "f": 902
-      },
-      {
-       "t": "El",
-       "i": 906,
+       "i": 900,
        "f": 909
       },
       {
+       "t": "El",
+       "i": 913,
+       "f": 916
+      },
+      {
        "t": "4,",
-       "i": 909,
-       "f": 917
+       "i": 916,
+       "f": 924
       },
       {
        "t": "con",
-       "i": 917,
-       "f": 926
+       "i": 924,
+       "f": 933
       },
       {
        "t": "18",
-       "i": 926,
-       "f": 936
+       "i": 933,
+       "f": 943
       },
       {
        "t": "hombres.",
-       "i": 936,
-       "f": 955
+       "i": 943,
+       "f": 962
       }
      ]
     },
     {
      "id": "barcos-11",
      "archivo": "r22-barco/voz/barcos-11.wav",
-     "inicio": 977,
+     "inicio": 984,
      "duracion": 39,
      "texto": "¿No era el tuyo? Pues…",
      "palabras": [
       {
        "t": "¿No",
-       "i": 977,
-       "f": 983
+       "i": 984,
+       "f": 990
       },
       {
        "t": "era",
-       "i": 983,
-       "f": 987
+       "i": 990,
+       "f": 994
       },
       {
        "t": "el",
-       "i": 987,
-       "f": 991
+       "i": 994,
+       "f": 998
       },
       {
        "t": "tuyo?",
-       "i": 991,
-       "f": 1000
+       "i": 998,
+       "f": 1007
       },
       {
        "t": "Pues…",
-       "i": 1004,
-       "f": 1014
+       "i": 1011,
+       "f": 1021
       }
      ]
     }
    ]
   }
  ],
- "total": 1022
+ "total": 1029
 }
