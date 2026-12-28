@@ -21,7 +21,7 @@ Todo lo necesario para producir los reels del canal desde código, sin derechos 
 | `video/herramientas/revisar.mjs` | Hoja de contacto con un fotograma por escena, para revisar el reel sin renderizarlo entero. |
 | `video/herramientas/fotogramas.mjs` | Pone en fila fotogramas concretos (`node herramientas/fotogramas.mjs r02-cerveza 0 4 10`), para revisar el gancho u otro momento. |
 | `video/herramientas/render.mjs` | Renderiza los MP4 finales y sus portadas en `video/out/`. |
-| `video/herramientas/publicar.py` | Publica un reel en YouTube, TikTok, Instagram y Facebook con la API de Upload-Post (textos en `publicar.json` de cada reel). `comprobar` revisa la clave y las redes conectadas. |
+| `video/herramientas/publicar.py` | Publica un reel en YouTube, TikTok, Instagram y Facebook con la API de Upload-Post (textos en `publicar.json` de cada reel). `comprobar` revisa la clave y las redes conectadas. `estadisticas` enseña el nombre del canal y los datos de cada vídeo que hay en él ahora mismo (también los subidos a mano), y avisa de los que ya no están: ejecútalo antes de hacer un reel. |
 | `video/src/motor/` | Nico (el muñeco), iconos, fondos, tipos de escena, subtítulos karaoke y el montaje. |
 
 ## Puesta en marcha (una vez)

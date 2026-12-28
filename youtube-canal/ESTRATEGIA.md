@@ -190,6 +190,20 @@ Para los 10 vídeos subidos con Upload-Post, YouTube responde «vídeo no encont
 
 **Conclusión:** las vistas del canal caen de golpe desde el 19 de diciembre (los últimos días pueden llegar con retraso) y hoy no se puede comparar ningún reel; el 22 repite el formato «elige uno» porque es lo que pidió el usuario (muñequitos), no porque haya datos nuevos que lo respalden.
 
+**Actualización del 28 de diciembre (9:50, tarea programada): el canal ha cambiado de nombre y de tema.**
+
+El canal conectado se llama ahora **«Cámara imposible»** y solo tiene dos vídeos, los dos del espacio y subidos a mano el 22 de diciembre. Los de «Así Vivían» ya no están. Eso explica el «vídeo no encontrado» del día 24: no era un fallo de Upload-Post.
+
+| Vídeo | Duración | Vistas | Me gusta | Vista media | Suscriptores |
+|---|---|---|---|---|---|
+| Caes en un agujero negro: esto es lo que verías | 63 s | 1.320 | 51 (3,9 %) | **47 s (76 %)** | 7 |
+| «#jupiter #marte #galaxy…» (sin título, solo hashtags) | 31 s | 2 | 0 | sin dato | 0 |
+| *Para comparar:* los mejores de «Así Vivían» (15 y 18) | 29 s | 1.120–1.238 | 14–15 (1,2 %) | 16–18 s (56–61 %) | sin dato |
+
+**Conclusión:** la simulación realista del agujero negro es lo que mejor ha retenido (76 % de un vídeo el doble de largo) y triplica los me gusta por vista, pero se ha parado en las mismas ~1.300 vistas que los demás; es un solo vídeo, así que hacen falta más para saber si el formato rompe ese techo.
+
+**Decisión:** no se hace reel nuevo hasta que el usuario diga qué canal sigue. Los reels 19 a 22 están hechos y sin publicar, y son de historia: no se suben a un canal del espacio.
+
 **Cambios desde el reel 4 (formato corto):**
 - **35–45 s y entre 120 y 150 palabras** (el reel 4, con 109 palabras, dura 31 s), no 65–70 s. En Shorts lo que más pesa es cuánta gente elige verlo en vez de deslizar y qué parte del vídeo ve. Un vídeo de 65 s que se ve 20 s queda en un 30 %; uno de 38 s que se ve entero, en más del 100 % si se repite.
 - **5–7 escenas**: solo los datos más fuertes. Fuera las escenas de contexto.

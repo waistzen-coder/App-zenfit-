@@ -5,7 +5,8 @@ Uso (desde youtube-canal/video):
         Comprueba la clave, el plan, las subidas que quedan, las cuentas conectadas y lo que ya está programado.
 
     python herramientas/publicar.py estadisticas --perfil Asivivian
-        Vistas, me gusta, comentarios y duración media vista de cada vídeo de YouTube.
+        Nombre del canal y datos de cada vídeo que hay en él ahora mismo, también los subidos a mano,
+        y aviso de los que subimos y ya no están. Míralo antes de hacer un reel: el canal puede haber cambiado.
 
     python herramientas/publicar.py r01-sueldo --perfil asivivian --redes youtube,instagram,facebook
         Publica ya en esas redes (tiktok exige plan de pago en Upload-Post).
@@ -122,34 +123,61 @@ def cancelar(job: str) -> None:
     print(f"Cancelada. Subidas devueltas al cupo: {r.get('credits_refunded', '?')}")
 
 
+def en_el_canal(perfil: str) -> list[dict]:
+    """Lo que hay de verdad en el canal ahora mismo, también lo subido a mano."""
+    ids, cursor = [], None
+    while True:
+        q = {"platform": "youtube", "user": perfil} | ({"cursor": cursor} if cursor else {})
+        codigo, d = pedir("GET", "/uploadposts/media?" + urllib.parse.urlencode(q))
+        if codigo != 200 or not d.get("success"):
+            sys.exit(f"No pude leer los vídeos del canal ({codigo}): {d.get('error') or d.get('message') or d}")
+        ids += [v["id"] for v in d.get("media") or []]
+        pag = d.get("pagination") or {}
+        siguiente = pag.get("next_cursor")
+        if not pag.get("has_more") or not siguiente or siguiente == cursor:
+            break
+        cursor = siguiente
+    videos = []
+    for k in range(0, len(ids), 50):
+        codigo, d = pedir("GET", "/uploadposts/youtube/videos?" + urllib.parse.urlencode({"user": perfil, "ids": ",".join(ids[k:k + 50])}))
+        if codigo != 200 or not d.get("success"):
+            sys.exit(f"No pude leer los detalles de los vídeos ({codigo}): {d.get('error') or d.get('message') or d}")
+        videos += d.get("items") or []
+    return videos
+
+
 def estadisticas(perfil: str) -> None:
-    """Vistas, me gusta, comentarios y duración media vista de cada vídeo publicado en YouTube."""
+    """Datos de cada vídeo que hay en el canal, y aviso de los que subimos y ya no están."""
     codigo, hist = pedir("GET", "/uploadposts/history?" + urllib.parse.urlencode({"profile_username": perfil, "platform": "youtube"}))
     if codigo != 200:
         sys.exit(f"No pude leer el historial ({codigo}): {hist.get('message', hist)}")
-    entradas = hist.get("history") or []
-    vistos = set()
-    print(f"{'vídeo':22} {'publicado':16} {'vistas':>7} {'me gusta':>9} {'coment.':>8} {'% gusta':>8} {'vista media':>12}")
-    for h in sorted(entradas, key=lambda h: h.get("upload_timestamp") or ""):
-        vid = h.get("platform_post_id")
-        if not vid or vid in vistos:
-            continue
-        vistos.add(vid)
+    subidos = {h["platform_post_id"]: (h.get("request_id") or h["platform_post_id"]).rsplit("-", 1)[0]
+               for h in hist.get("history") or [] if h.get("platform_post_id")}
+    videos = en_el_canal(perfil)
+    nombre = videos[0]["snippet"].get("channelTitle") if videos else "(sin vídeos)"
+    print(f"Canal: {nombre} · {len(videos)} vídeos ahora mismo")
+    print(f"{'publicado':16} {'estado':8} {'vistas':>7} {'me gusta':>9} {'coment.':>8} {'% gusta':>8} {'vista media':>14} {'subs':>5}  vídeo")
+    for v in sorted(videos, key=lambda v: v["snippet"].get("publishedAt") or ""):
+        vid, sn = v["id"], v["snippet"]
+        cuando = (sn.get("publishedAt") or "")[:16].replace("T", " ")
+        estado = {"public": "público", "private": "privado", "unlisted": "oculto"}.get((v.get("status") or {}).get("privacyStatus"), "?")
+        titulo = subidos.get(vid) or (sn.get("title") or vid)[:60]
         codigo, d = pedir("GET", "/uploadposts/post-analytics?" + urllib.parse.urlencode({"platform_post_id": vid, "platform": "youtube", "user": perfil}))
         yt = (d.get("platforms") or {}).get("youtube") or {}
         m = yt.get("post_metrics") or {}
-        reel = (h.get("request_id") or vid).rsplit("-", 1)[0]
         if not m:  # sin métricas no son cero vistas: se dice por qué no se han podido leer
-            motivo = yt.get("post_metrics_error") or d.get("message") or f"respuesta {codigo}"
-            print(f"{reel:22} {(h.get('upload_timestamp') or '')[:16].replace('T', ' '):16} SIN DATOS: {motivo}")
+            print(f"{cuando:16} {estado:8} SIN DATOS: {yt.get('post_metrics_error') or d.get('message') or f'respuesta {codigo}'}  {titulo}")
             continue
-        vistas = m.get("views") or 0
-        gusta = m.get("likes") or 0
-        media = m.get("average_view_duration_seconds") or m.get("average_view_duration")
+        vistas, gusta = m.get("views") or 0, m.get("likes") or 0
+        media, parte = m.get("average_view_duration_seconds"), m.get("average_view_percentage")
         pct = f"{100 * gusta / vistas:.1f} %" if vistas else "-"
-        print(f"{reel:22} {(h.get('upload_timestamp') or '')[:16].replace('T', ' '):16} {vistas:>7} {gusta:>9} {m.get('comments') or 0:>8} {pct:>8} {(f'{media:.0f} s' if media else '-'):>12}")
+        vista = f"{media:.0f} s ({parte:.0f} %)" if media and parte else f"{media:.0f} s" if media else "-"
+        print(f"{cuando:16} {estado:8} {vistas:>7} {gusta:>9} {m.get('comments') or 0:>8} {pct:>8} {vista:>14} {m.get('subscribers_gained') or 0:>5}  {titulo}")
         for aviso in m.get("warnings") or []:
             print(f"    aviso: {aviso}")
+    faltan = [r for vid, r in subidos.items() if vid not in {v["id"] for v in videos}]
+    if faltan:
+        print(f"AVISO: {len(faltan)} vídeos que subimos ya no están en el canal: {', '.join(faltan)}")
 
 
 def portada_jpg(reel: str) -> Path:
