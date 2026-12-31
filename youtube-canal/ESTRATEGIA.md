@@ -204,6 +204,15 @@ El canal conectado se llama ahora **«Cámara imposible»** y solo tiene dos ví
 
 **Decisión:** no se hace reel nuevo hasta que el usuario diga qué canal sigue. Los reels 19 a 22 están hechos y sin publicar, y son de historia: no se suben a un canal del espacio.
 
+**Actualización del 31 de diciembre (9:50, tarea programada):** «Cámara imposible» sigue con los mismos dos vídeos.
+
+| Vídeo | Vistas | Me gusta | Vista media |
+|---|---|---|---|
+| Caes en un agujero negro (63 s) | 1.320 (igual que el 28) | 51 (3,9 %) | 47 s (76 %) |
+| «#jupiter #marte #galaxy…» (31 s) | 3 | 0 | sin dato |
+
+**Conclusión:** el agujero negro está parado desde el 23 de diciembre y el canal lleva desde el 25 a cero vistas diarias (los últimos días pueden llegar con retraso): ahora lo que falta no son vídeos, sino publicarlos. Sin reel nuevo hasta saber qué canal sigue: hay ocho hechos y sin publicar (los reels 19–22 y cuatro de «Cámara imposible»).
+
 **Cambios desde el reel 4 (formato corto):**
 - **35–45 s y entre 120 y 150 palabras** (el reel 4, con 109 palabras, dura 31 s), no 65–70 s. En Shorts lo que más pesa es cuánta gente elige verlo en vez de deslizar y qué parte del vídeo ve. Un vídeo de 65 s que se ve 20 s queda en un 30 %; uno de 38 s que se ve entero, en más del 100 % si se repite.
 - **5–7 escenas**: solo los datos más fuertes. Fuera las escenas de contexto.
